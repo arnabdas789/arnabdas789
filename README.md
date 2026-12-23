@@ -379,7 +379,7 @@ Audio
 <!-- FRONTEND -->
 <div align="center">
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="25" /> **Frontend Development**### Frontend Development
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="25" />  Frontend Development
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,redux,tailwind,sass,html,css,threejs" />
 </p>
