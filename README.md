@@ -379,26 +379,17 @@ Audio
 <!-- FRONTEND -->
 <div align="center">
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="25" /> **Frontend Development**
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="25" /> **Frontend Development**### Frontend Development
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,redux,tailwind,sass,html,css,threejs" />
+</p>
 
-<a href="https://reactjs.org/" target="_blank"><img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65" /></a>
-<a href="https://nextjs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nextjs" width="65" height="65" alt="Next.js" /></a>
-<a href="https://vuejs.org/" target="_blank"><img src="https://techstack-generator.vercel.app/vue-icon.svg" alt="Vue" width="65" height="65" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank"><img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="65" height="65" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" /></a>
-<a href="https://redux.js.org/" target="_blank"><img src="https://techstack-generator.vercel.app/redux-icon.svg" alt="Redux" width="65" height="65" /></a>
-<a href="https://tailwindcss.com/" target="_blank"><img src="https://skillicons.dev/icons?i=tailwind" width="65" height="65" alt="Tailwind" /></a>
-<a href="https://sass-lang.com/" target="_blank"><img src="https://techstack-generator.vercel.app/sass-icon.svg" alt="SASS" width="65" height="65" /></a>
-<a href="https://www.w3.org/html/" target="_blank"><img src="https://skillicons.dev/icons?i=html" width="65" height="65" alt="HTML5" /></a>
-<a href="https://www.w3schools.com/css/" target="_blank"><img src="https://skillicons.dev/icons?i=css" width="65" height="65" alt="CSS3" /></a>
-<a href="https://threejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=threejs" width="65" height="65" alt="Three.js" /></a>
+### Backend Development
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,fastapi,graphql,nginx" />
+</p>
 
-</div>
-
-<!-- BACKEND -->
-<div align="center">
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="25" /> **Backend Development**
+**Backend Development**
 
 <a href="https://nodejs.org" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs" width="65" height="65" alt="Node.js" /></a>
 <a href="https://expressjs.com" target="_blank"><img src="https://skillicons.dev/icons?i=express" width="65" height="65" alt="Express" /></a>
