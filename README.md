@@ -16,7 +16,7 @@ Hi there! 👋 I'm Arnab Das
 
 
 
-<p align="center"><a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_My_Website-arnab78.vercel.app-00c853?style=for-the-badge" height="70" /></a></p>
+<p align="center"><a href="https://arnab78.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=1500&pause=500&color=00C853&center=true&vCenter=true&width=500&lines=VISIT+MY+WEBSITE;ARNAB78.VERCEL.APP;CLICK+HERE" /></a></p>
 
 
 
