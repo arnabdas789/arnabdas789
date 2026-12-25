@@ -21,7 +21,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=arnabdas789&label=Profile%20views&color=0e75b6&style=flat" alt="arnabdas789" /> </p>
 
-<p align="left"><a href="https://github.com/arnabdas789/"><img title="Followers"curl -s https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/README.md | head -12
+
 
 
 - ⚡ ARNAB 人，DAS
@@ -44,7 +44,7 @@
 
 
 <div align="center">
-  <sub><b>· &nbsp; F I N D &nbsp; M E &nbsp; ·</b></sub>
+  <sub><b>· &nbsp; F I <p align="left"><a href="https://github.com/arnabdas789/"><img title="Followers" src="https://img.shields.io/github/followers/arnabdas789?style=social" /></a></p> D &nbsp; M E &nbsp; ·</b></sub>
 
   <br/><br/>
 
