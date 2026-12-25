@@ -15,7 +15,7 @@ Hi there! 👋 I'm Arnab Das
 <img src="https://img.shields.io/badge/Upload-15_Mbps-orange?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Ping-30ms-purple?style=for-the-badge" />
 </p>
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=600&pause=100&color=00C853&center=true&vCenter=true&width=300&lines=%E2%96%82; %E2%96%82%E2%96%84;%E2%96%82%E2%96%84%E2%96%86;%E2%96%82%E2%96%84%E2%96%86%E2%96%88" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=600&pause=100&color=00C853&center=true&vCenter=true&width=300&lines=Signal:+%7C;Signal:+%7C%7C;Signal:+%7C%7C%7C;Signal:+%7C%7C%7C%7C" /></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=1000&pause=200&color=2196F3&center=true&vCenter=true&width=400&lines=Network:+38+Mbps;Network:+45+Mbps;Network:+52+Mbps;Network:+47+Mbps;Network:+60+Mbps;Network:+55+Mbps" /></p>
 
 
