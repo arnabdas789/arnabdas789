@@ -508,7 +508,7 @@ Powered by arnab
 https://img.shields.io/badge/GitHub-arnabdas789-black?style=for-the-badge&logo=github
 
 ## My GitHub Stats
-![Arnab GitHub Stats](https://github-readme-stats.vercel.app/api?username=arnabdas789&show_icons=true&theme=tokyonight)
+![Arnab GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arnabdas789&theme=tokyonight)
 
 ## What I Build
 ![Web Apps](https://img.shields.io/badge/Web_Apps-075E54?style=for-the-badge)
