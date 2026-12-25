@@ -519,3 +519,6 @@ https://img.shields.io/badge/GitHub-arnabdas789-black?style=for-the-badge&logo=g
 
 ## Commits Per Hour
 ![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=arnabdas789&theme=tokyonight&utcOffset=5.5)
+
+![Repos Per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arnabdas789&theme=tokyonight)
+![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=arnabdas789&theme=tokyonight)
