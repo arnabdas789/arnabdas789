@@ -2,7 +2,9 @@
  there! 👋 I'm Arnab Das
 <p align="center"><a href="https://arnab78.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Visit+My+Website;arnab78.vercel.app;Click+Here+To+Open" /></a></p>
 (https://github.com/arnabdas789)
-<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
+<a><img 
+   /></a></p>
+8B!;My+Name+is+Arnab+Das;I+am+a+Self+Learned+Full-Stack+Developer;I+am+from+India-Kolkata;Nice+to+Meet+You)] src='https://i.imgur.com/LyHic3i.gif'/></a>
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
 <p align="center">
