@@ -376,14 +376,14 @@ Audio
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="25" /> **Frontend Development**
 
-<a href="https://reactjs.org/" target="_blank"><img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65" /></a>
+<a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="65" height="65" /></a>
 <a href="https://nextjs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nextjs" width="65" height="65" alt="Next.js" /></a>
-<a href="https://vuejs.org/" target="_blank"><img src="https://techstack-generator.vercel.app/vue-icon.svg" alt="Vue" width="65" height="65" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank"><img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="65" height="65" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" /></a>
-<a href="https://redux.js.org/" target="_blank"><img src="https://techstack-generator.vercel.app/redux-icon.svg" alt="Redux" width="65" height="65" /></a>
+<a href="https://vuejs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue" width="65" height="65" /></a>
+<a href="https://www.typescriptlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="65" height="65" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="65" height="65" /></a>
+<a href="https://redux.js.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="Redux" width="65" height="65" /></a>
 <a href="https://tailwindcss.com/" target="_blank"><img src="https://skillicons.dev/icons?i=tailwind" width="65" height="65" alt="Tailwind" /></a>
-<a href="https://sass-lang.com/" target="_blank"><img src="https://techstack-generator.vercel.app/sass-icon.svg" alt="SASS" width="65" height="65" /></a>
+<a href="https://sass-lang.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="SASS" width="65" height="65" /></a>
 <a href="https://www.w3.org/html/" target="_blank"><img src="https://skillicons.dev/icons?i=html" width="65" height="65" alt="HTML5" /></a>
 <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://skillicons.dev/icons?i=css" width="65" height="65" alt="CSS3" /></a>
 <a href="https://threejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=threejs" width="65" height="65" alt="Three.js" /></a>
@@ -398,8 +398,8 @@ Audio
 <a href="https://nodejs.org" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs" width="65" height="65" alt="Node.js" /></a>
 <a href="https://expressjs.com" target="_blank"><img src="https://skillicons.dev/icons?i=express" width="65" height="65" alt="Express" /></a>
 <a href="https://nestjs.com/" target="_blank"><img src="https://skillicons.dev/icons?i=nestjs" width="65" height="65" alt="NestJS" /></a>
-<a href="https://www.python.org" target="_blank"><img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65" /></a>
-<a href="https://www.djangoproject.com/" target="_blank"><img src="https://techstack-generator.vercel.app/django-icon.svg" alt="Django" width="65" height="65" /></a>
+<a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="65" height="65" /></a>
+<a href="https://www.djangoproject.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="Django" width="65" height="65" /></a>
 <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://skillicons.dev/icons?i=fastapi" width="65" height="65" alt="FastAPI" /></a>
 <a href="https://graphql.org" target="_blank"><img src="https://skillicons.dev/icons?i=graphql" width="65" height="65" alt="GraphQL" /></a>
 <a href="https://www.nginx.com" target="_blank"><img src="https://skillicons.dev/icons?i=nginx" width="65" height="65" alt="Nginx" /></a>
@@ -434,7 +434,6 @@ Audio
 </div>
 
 <div align="center">
-  <img src='https://randommeme-five.vercel.app/' style="height: 400px;" alt="Meme"/>
 </div>
 
 <br/>
@@ -481,7 +480,7 @@ Powered by arnab
 </p>  
 #### 📈 Contribution Graph  
 <p align="center">  
-  <img src="https://ghchart.rshah.org/techflare384" alt="GitHub Contribution Graph" width="600">  
+  <img src="https://ghchart.rshah.org/arnabdas789" alt="GitHub Contribution Graph" width="600">  
 </p>  
 ---
 ## 🚀 Quick Start  
