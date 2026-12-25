@@ -48,16 +48,14 @@ Hi there! 👋 I'm Arnab Das
 
   <br/><br/>
 
-  <a href="https://onyx.name89maggiotht.workers.dev/">
+  <a href="https://github.com/arnabdas789">
     <img src="https://img.shields.io/badge/Portfolio-1B4B75?style=for-the-badge&logo=vercel&logoColor=fafafa" alt="Portfolio"/>
   </a>&nbsp;
-  <a href="https://jp.linkedin.com/in/masaki-fukunishi">
-    <img src="https://img.shields.io/badge/LinkedIn-B87A3D?style=for-the-badge&logo=linkedin&logoColor=fafafa" alt="LinkedIn"/>
-  </a>&nbsp;
-  <a href="mailto:masakifukunishi2000@outlook.com">
+  
+  <a href="mailto:das742811@gmail.com">
     <img src="https://img.shields.io/badge/Email-9A5555?style=for-the-badge&logo=gmail&logoColor=fafafa" alt="Email"/>
   </a>&nbsp;
-  <a href="https://github.com/onyx766">
+  <a href="https://github.com/arnabdas789">
     <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=fafafa" alt="GitHub"/>
   </a>
 
@@ -69,9 +67,9 @@ Hi there! 👋 I'm Arnab Das
   <img width="55%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1b4b75,50:b87a3d,100:7d4a2a&height=3&section=header" alt=""/>
 </div>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RikuSato0/RikuSato0/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RikuSato0/RikuSato0/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/RikuSato0/RikuSato0/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/pacman-contribution-graph.svg">
 </picture>
 
 
@@ -280,7 +278,7 @@ Audio
   Hello, I'm ARNAB-DAS . I develop WHATSAPP BOTS most of the time! I'm currently not working on anything important but planning on making technology better.
 </p>
 
-<a href="https://imgbb.com/"><img src="https://github.com/MRVIVEK-CODER/MRVIVEK-CODER/raw/main/md7Oqrf.gif" alt="IMG-20250227-WA0037" border="20"></a><br/></a>
+<img src="https://raw.githubusercontent.com/arnabdas789/arnab78/main/arnab.jpg" width="400"/>
 </p>
 
 
