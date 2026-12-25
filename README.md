@@ -3,7 +3,7 @@ Hi there! 👋 I'm Arnab Das
 [![ARNAB-DAS](https://readme-typing-svg.demolab.com?font=Anton&size=30&pause=998&color=008000&background=F7F2F20A&vCenter=true&random=false&width=480&lines=Hello+Everyone%F0%9F%91%8B!;My+Name+is+Arnab+Das;I+am+a+Self+Learned+Full-Stack+Developer;I+am+from+India-Kolkata;Nice+to+Meet+You)](https://github.com/arnabdas789)
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/arnabdas789/arnab78/main/arnab.jpg" width="150">
+<img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/tenor.gif" width="150" height="150">
 </p>
 
 
@@ -278,7 +278,7 @@ Audio
   Hello, I'm ARNAB-DAS . I develop WHATSAPP BOTS most of the time! I'm currently not working on anything important but planning on making technology better.
 </p>
 
-<img src="https://raw.githubusercontent.com/arnabdas789/arnab78/main/arnab.jpg" width="400"/>
+<img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/gif.gif" width="400"/>
 </p>
 
 
@@ -418,7 +418,7 @@ Audio
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Musical%20Notes.png" width="35"/> NOW PLAYING <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Musical%20Notes.png" width="35"/>
 
-<img src="https://raw.githubusercontent.com/arnabdas789/arnab78/main/arnab.jpg" width="400"/>
+<img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/banner.jpg" width="400"/>
 
 ### 🎧 Camin — Emin
 </div>
