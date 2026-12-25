@@ -1,18 +1,15 @@
 Hi there! 👋 I'm Arnab Das
 
 [![ARNAB-DAS](https://readme-typing-svg.demolab.com?font=Anton&size=30&pause=998&color=008000&background=F7F2F20A&vCenter=true&random=false&width=480&lines=Hello+Everyone%F0%9F%91%8B!;My+Name+is+Arnab+Das;I+am+a+Self+Learned+Full-Stack+Developer;I+am+from+India-Kolkata;Nice+to+Meet+You)](https://github.com/arnabdas789)
-<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
-<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
 <p align="center">
-  <img src="https://github.com/majidtdeni666/majidtdeni666/blob/main/script/tenor.gif" width="150" height="150">
+<img src="https://raw.githubusercontent.com/arnabdas789/arnab78/main/arnab.jpg" width="150">
 </p>
 
-<img align="center" height="auto" src="https://cardivo.vercel.app/api?name=Arnab+Das&description=Hi,%20I%27m%20a%20passionate%20developer%20and%20learner%20%F0%9F%91%8B&image=https://files.catbox.moe/1i38it.jpg&backgroundColor=%23ecf0f1&github=arnabdas789&pattern=leaf&colorPattern=%23eaeaea"/>
 
 <p align="center"> 
   Visitor Count<br>
-  <img src="https://profile-counter.glitch.me/arnabdas789/count.svg" />
+  <img src="https://komarev.com/ghpvc/?username=arnabdas789&style=flat-square&color=blue" />
 </p>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Young+Serif&pause=1000&color=8FF700&center=true&vCenter=true&random=false&width=435&lines=Hey+I'm+Arnab+Das;Don't+Forget+To+Follow+Me...)](https://git.io/typing-svg)
@@ -118,21 +115,21 @@ Hi there! 👋 I'm Arnab Das
 # `Expertise`
 
 Computer Vision
-[████████▒▒](https://github.com/Tohidkhan6332) ✔️  70%
+[████████▒▒](https://github.com/arnabdas789) ✔️  70%
 
 Tabular
-[████████▒▒](https://github.com/Tohidkhan6332) ✔️  89%
+[████████▒▒](https://github.com/arnabdas789) ✔️  89%
 
 Deep Learning
-[██████████](https://github.com/Tohidkhan6332) ✔️  100%
+[██████████](https://github.com/arnabdas789) ✔️  100%
 
 
 Natural Language Processing
-[██▒▒▒▒▒▒▒](https://github.com/Tohidkhan6332) ✔️  10% 「 Translation [███████▒▒▒](https://github.com/Tohidkhan6332)    Text2Text generation [█▒▒▒▒▒▒▒▒](https://github.com/Tohidkhan6332) 」
+[██▒▒▒▒▒▒▒](https://github.com/arnabdas789) ✔️  10% 「 Translation [███████▒▒▒](https://github.com/arnabdas789)    Text2Text generation [█▒▒▒▒▒▒▒▒](https://github.com/arnabdas789) 」
 
 
 Audio 
-[███▒▒▒▒▒▒](https://github.com/Tohidkhan6332) ✔️  30% 「 Automatic Speech Recognition [█████████▒](https://github.com/Tohidkhan6332) Speech2Text generation [███▒▒▒▒▒▒](https://github.com/Tohidkhan6332) 」
+[███▒▒▒▒▒▒](https://github.com/arnabdas789) ✔️  30% 「 Automatic Speech Recognition [█████████▒](https://github.com/arnabdas789) Speech2Text generation [███▒▒▒▒▒▒](https://github.com/arnabdas789) 」
 
 
 
@@ -288,7 +285,7 @@ Audio
 
 
 <div align="center">
-<img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" alt="Mario Game" width="1000" />
+<img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/github-contribution-grid-snake.svg" alt="Mario Game" width="1000" />
 <div align="center">
 ⚡ Arnab Das INFO
 
@@ -307,8 +304,8 @@ Audio
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="35" /> **CONTRIBUTION SNAKE** <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="35" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jamesdevoff/jamesdevoff/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jamesdevoff/jamesdevoff/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/github-contribution-grid-snake.svg">
   
 <!-- ANIMATED DIVIDER -->
 <div align="center">
@@ -334,7 +331,7 @@ Audio
 </div>
 
 <br/>
-  <img src="https://img.shields.io/github/followers/jamesdevoff?label=Followers&style=for-the-badge&color=ff1493&logo=github" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/followers/arnabdas789?label=Followers&style=for-the-badge&color=ff1493&logo=github" alt="GitHub Followers" />
   <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-00CED1?style=for-the-badge" alt="Focus" />
   <img src="https://img.shields.io/badge/Lives-Worldwide-8A2BE2?style=for-the-badge" alt="Location" />
   <img src="https://img.shields.io/badge/Status-Available%20For%20Hire-success?style=for-the-badge&logo=statuspage" alt="Status" />
@@ -423,7 +420,7 @@ Audio
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Musical%20Notes.png" width="35"/> NOW PLAYING <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Musical%20Notes.png" width="35"/>
 
-<img src="https://files.catbox.moe/hbtpyr.jpg" width="400"/>
+<img src="https://raw.githubusercontent.com/arnabdas789/arnab78/main/arnab.jpg" width="400"/>
 
 ### 🎧 Camin — Emin
 </div>
@@ -453,10 +450,6 @@ Audio
 
 <div align="center">
 
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jamesdevoff)
-[![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/jamesdevoff)
-[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/jamesdevoff)
-[![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/jamesdevoff)
 
 </div>
 
@@ -485,9 +478,8 @@ Powered by arnab
 ---
 ## 📊 Project Insights  
 <p align="center">  
-  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FarnabLK%2Farnab-?ulti-device&count_bg=%2379C83D&title_bg=%23555555&icon=gitpod.svg&icon_color=%23E7E7E7&title=Views&edge_flat=false" alt="Total Views">  
-  <img src="https://img.shields.io/github/forks/arnabLK/arnab-multi-device?label=Forks&style=social" alt="Forks">  
-  <img src="https://img.shields.io/github/stars/arnabLK/arnab-multi-device?style=social" alt="Stars">  
+  <img src="https://img.shields.io/github/forks/arnabdas789/arnab78?label=Forks&style=social" alt="Forks">  
+  <img src="https://img.shields.io/github/stars/arnabdas789/arnab78?style=social" alt="Stars">  
 </p>  
 #### 📈 Contribution Graph  
 <p align="center">  
