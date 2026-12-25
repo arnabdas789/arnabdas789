@@ -21,7 +21,6 @@ Hi there! 👋 I'm Arnab Das
 
 <p align="left"><a href="https://github.com/arnabdas789/"><img title="Followers" src="https://img.shields.io/github/followers/arnabdas789?color=blue&style=flat-square"></a>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=arnabdas789" alt="arnabdas789" /></a> </p>
 
 
 - ⚡ ARNAB 人，DAS
@@ -199,7 +198,7 @@ Audio
   </a> 
   
   <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="aws" width="40" height="40"/>
   </a> 
   
   <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> 
@@ -367,7 +366,7 @@ Audio
 <!-- TECH STACK WITH ANIMATED ICONS -->
 <div align="center">
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32"> **https://arnab-das-hacker.vercel.app/** <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32">
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32"> **https://github.com/arnabdas789 <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32">
 
 </div>
 
