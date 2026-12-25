@@ -11,8 +11,7 @@
 <img align="center" height="auto" src="https://cardivo.vercel.app/api?name=Arnab+Das&description=Hi,%20I%27m%20a%20passionate%20developer%20and%20learner%20%F0%9F%91%8B&image=https://files.catbox.moe/1i38it.jpg&backgroundColor=%23ecf0f1&github=arnabdas789&pattern=leaf&colorPattern=%23eaeaea"/>
 
 <p align="center"> 
-  Visitor Count<br>
-  https://visitor-badge.laobi.icu/badge?page_id=arnabdas789.arnabdas789
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=arnabdas789.arnabdas789" />
 </p>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Young+Serif&pause=1000&color=8FF700&center=true&vCenter=true&random=false&width=435&lines=Hey+I'm+Arnab+Das;Don't+Forget+To+Follow+Me...)](https://git.io/typing-svg)
