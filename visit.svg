@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="70" viewBox="0 0 500 70">
-<rect width="500" height="70" rx="12" fill="#00c853"/>
+<rect width="500" height="70" rx="12" fill="#000000"/>
 <text x="250" y="32" font-family="Arial" font-size="24" font-weight="bold" fill="white" text-anchor="middle">VISIT MY WEBSITE
 <animate attributeName="x" values="230;270;230" dur="1.5s" repeatCount="indefinite"/>
 </text>
