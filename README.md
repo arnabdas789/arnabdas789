@@ -15,6 +15,8 @@ Hi there! 👋 I'm Arnab Das
 <img src="https://img.shields.io/badge/Upload-15_Mbps-orange?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Ping-30ms-purple?style=for-the-badge" />
 </p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=1000&pause=200&color=2196F3&center=true&vCenter=true&width=400&lines=Download:+38+Mbps;Download:+45+Mbps;Download:+52+Mbps;Download:+47+Mbps;Download:+60+Mbps;Download:+55+Mbps" /></p>
+
 
 
 <p align="center"><a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_My_Website-arnab78.vercel.app-00c853?style=for-the-badge" height="70" /></a></p>
