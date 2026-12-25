@@ -9,6 +9,13 @@ Hi there! 👋 I'm Arnab Das
 
 <p align="center"><a href="https://arnab78.vercel.app"><img src="https://cardivo.vercel.app/api?name=Arnab+Das&description=I+am+a+passionate+developer+from+Kolkata,+India&image=https%3A%2F%2Fraw.githubusercontent.com%2Farnabdas789%2Farnab78%2Fmain%2Farnab.jpg&backgroundColor=%23ffffff&github=arnabdas789" /></a></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;From+Kolkata,+India;Welcome+to+my+profile" /></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Network-4G-00C853?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Download-40_Mbps-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Upload-15_Mbps-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Ping-30ms-purple?style=for-the-badge" />
+</p>
+
 
 <p align="center"><a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/🌐_Visit_My_Website-arnab78.vercel.app-00c853?style=for-the-badge" height="70" /></a></p>
 
