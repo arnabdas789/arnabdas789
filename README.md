@@ -556,3 +556,5 @@ https://img.shields.io/badge/GitHub-arnabdas789-black?style=for-the-badge&logo=g
 - [Color Picker](https://arnabdas789.github.io/color-picker/)
 - [Quote Generator](https://arnabdas789.github.io/quote-generator/)
 - [Stopwatch](https://arnabdas789.github.io/stopwatch/)
+- [Notes App](https://arnabdas789.github.io/notes-app/)
+- [Pomodoro Timer](https://arnabdas789.github.io/pomodoro-timer/)
