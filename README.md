@@ -112,15 +112,17 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 | 24 | Portfolio | [OPEN](https://arnabdas789.github.io/arnabdas789/portfolio/) |
 
 <!-- AUTO-REPOS-START -->
-### 🔄 Live Auto-Updated Repositories
+### 🔄 Live Auto-Updated Ecosystem
+
+![Live Metrics](assets/live-stats.svg)
 
 - **[awesome-github-profile-templates](https://github.com/arnabdas789/awesome-github-profile-templates)** — Multi-Tool GitHub Profile Suite: 1-Click Templates, Live README Builder & Badge Vault (⭐ 0)
 - **[arnabx-cloud-studio](https://github.com/arnabdas789/arnabx-cloud-studio)** — Full-Stack Multi-Service Monorepo: Web SaaS Dashboard + Python REST API + CLI Tool (⭐ 0)
 - **[arnabx-nexus](https://github.com/arnabdas789/arnabx-nexus)** — All-in-One Modular Developer & Productivity Multi-App Platform (⭐ 0)
 - **[kanban-task-manager](https://github.com/arnabdas789/kanban-task-manager)** — Drag and drop kanban task board (⭐ 0)
 - **[arnabdas789.github.io](https://github.com/arnabdas789/arnabdas789.github.io)** — Arnab Das - Developer Portfolio (⭐ 0)
+- **[arnabx-devtools](https://github.com/arnabdas789/arnabx-devtools)** — 20+ free developer tools in one place - JSON formatter, Base64, QR generator, password generator and more (⭐ 0)
 
-*Last auto-synced by ArnabX Bot: 2026-12-26 17:06 UTC*
 <!-- AUTO-REPOS-END -->
 
 ## 📊 GITHUB ANALYTICS
