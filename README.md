@@ -1,57 +1,121 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00CFFF,50:0066FF,100:7B2CFF&height=180&section=header&text=ARNAB%20DAS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20CREATOR%20%7C%20PROBLEM%20SOLVER&descAlignY=60&descSize=16" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Building+Digital+Experiences;JavaScript+%7C+Python+%7C+Web+Development;Turning+Ideas+Into+Reality" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:075985,100:7C3AED&height=220&section=header&text=ARNAB%20DAS&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20CREATOR%20%7C%20TECH%20ENTHUSIAST&descAlignY=60&descSize=15" />
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-00CFFF?style=for-the-badge)](https://arnabdas789.github.io/arnabdas789/portfolio/)
-[![GitHub](https://img.shields.io/badge/GITHUB-Follow-white?style=for-the-badge&logo=github)](https://github.com/arnabdas789)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Experiences;Turning+Ideas+Into+Digital+Products;Learning+%7C+Building+%7C+Improving" />
+
+<br/>
+
+<a href="https://arnabdas789.github.io/arnabdas789/portfolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-00CFFF?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/arnabdas789?tab=repositories">
+<img src="https://img.shields.io/badge/REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=arnabdas789&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS"/>
 
 📍 Kolkata, India
+
 </div>
 
 ---
 
 ## 👨‍💻 ABOUT ME
 
-I'm Arnab Das, a developer focused on building useful, modern and interactive digital experiences.
+I'm **Arnab Das**, a developer passionate about creating modern web experiences, useful browser tools and interactive applications.
 
-- 🚀 Creating web applications and developer tools.
-- 💻 Exploring JavaScript, Python and modern web technologies.
-- 🎯 Focused on clean UI and practical solutions.
-- 🌱 Always learning and building something new.
+- 🚀 Building projects with HTML, CSS and JavaScript.
+- 🐍 Exploring Python and programming concepts.
+- 🎨 Interested in modern UI, responsive layouts and user experience.
+- 🧩 Creating practical tools and web applications.
+- 📚 Always learning and improving through projects.
 
 ---
 
-## ⚙️ TECHNOLOGY STACK
+## 🛠️ TECH STACK
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
+
+### Core Technologies
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux" />
+
 </div>
 
 ---
 
 ## 🚀 FEATURED PROJECTS
 
-| Project | Description | Demo |
-|---|---|---|
-| 🌌 NEXUS | Developer Command Center | [OPEN](https://arnabdas789.github.io/nexus-dev-command-center/) |
-| 🌦️ Weather Pro | Weather dashboard | [OPEN](https://arnabdas789.github.io/weather-app/) |
-| ✍️ Markdown Editor Pro | Live Markdown editor | [OPEN](https://arnabdas789.github.io/markdown-editor-pro/) |
-| 💰 Expense Tracker | Expense management | [OPEN](https://arnabdas789.github.io/expense-tracker/) |
-| 📝 Notes App | Browser-based notes | [OPEN](https://arnabdas789.github.io/notes-app/) |
-| ⌨️ Typing Speed Test | Typing practice | [OPEN](https://arnabdas789.github.io/typing-speed-test/) |
-| 🔐 Password Generator | Password creation tool | [OPEN](https://arnabdas789.github.io/password-generator/) |
-| 🎮 Snake Game | Classic browser game | [OPEN](https://arnabdas789.github.io/snake-game/) |
+| Project | Description |
+|---|---|
+| [NEXUS](https://arnabdas789.github.io/nexus-dev-command-center/) | Developer Command Center |
+| [Weather App](https://arnabdas789.github.io/weather-app/) | Weather dashboard |
+| [Markdown Editor Pro](https://arnabdas789.github.io/markdown-editor-pro/) | Markdown editing tool |
+| [Expense Tracker](https://arnabdas789.github.io/expense-tracker/) | Personal expense tracker |
+| [Notes App](https://arnabdas789.github.io/notes-app/) | Browser-based notes |
+| [Typing Speed Test](https://arnabdas789.github.io/typing-speed-test/) | Typing practice application |
+| [Password Generator](https://arnabdas789.github.io/password-generator/) | Password generation tool |
+| [Snake Game](https://arnabdas789.github.io/snake-game/) | Classic browser game |
 
 ---
+
+## 📦 RECENT REPOSITORIES
+
+- [AI Chatbot](https://github.com/arnabdas789/ai-chatbot)
+- [Code Editor Pro](https://github.com/arnabdas789/code-editor-pro)
+- [QR Code Generator](https://github.com/arnabdas789/qr-code-generator)
+- [Music Player](https://github.com/arnabdas789/music-player)
+- [Image Editor](https://github.com/arnabdas789/image-editor)
+- [File Converter](https://github.com/arnabdas789/file-converter)
+- [Password Manager](https://github.com/arnabdas789/password-manager)
+- [Expense Dashboard](https://github.com/arnabdas789/expense-dashboard)
+
+---
+
+## 🌐 COMPLETE PROJECT COLLECTION
+
+| # | Project | Live Demo |
+|---|---|---|
+| 1 | Weather App | [OPEN](https://arnabdas789.github.io/weather-app/) |
+| 2 | Expense Tracker | [OPEN](https://arnabdas789.github.io/expense-tracker/) |
+| 3 | Quiz App | [OPEN](https://arnabdas789.github.io/quiz-app/) |
+| 4 | Todo App | [OPEN](https://arnabdas789.github.io/todo-app/) |
+| 5 | Calculator | [OPEN](https://arnabdas789.github.io/calculator/) |
+| 6 | Snake Game | [OPEN](https://arnabdas789.github.io/snake-game/) |
+| 7 | Digital Clock | [OPEN](https://arnabdas789.github.io/digital-clock/) |
+| 8 | BMI Calculator | [OPEN](https://arnabdas789.github.io/bmi-calculator/) |
+| 9 | Password Generator | [OPEN](https://arnabdas789.github.io/password-generator/) |
+| 10 | Color Picker | [OPEN](https://arnabdas789.github.io/color-picker/) |
+| 11 | Quote Generator | [OPEN](https://arnabdas789.github.io/quote-generator/) |
+| 12 | Stopwatch | [OPEN](https://arnabdas789.github.io/stopwatch/) |
+| 13 | Notes App | [OPEN](https://arnabdas789.github.io/notes-app/) |
+| 14 | Pomodoro Timer | [OPEN](https://arnabdas789.github.io/pomodoro-timer/) |
+| 15 | Tic Tac Toe | [OPEN](https://arnabdas789.github.io/tic-tac-toe/) |
+| 16 | Typing Speed Test | [OPEN](https://arnabdas789.github.io/typing-speed-test/) |
+| 17 | NEXUS Command Center | [OPEN](https://arnabdas789.github.io/nexus-dev-command-center/) |
+| 18 | Markdown Editor Pro | [OPEN](https://arnabdas789.github.io/markdown-editor-pro/) |
+| 19 | Dice Roller | [OPEN](https://arnabdas789.github.io/dice-roller/) |
+| 20 | Age Calculator | [OPEN](https://arnabdas789.github.io/age-calculator/) |
+| 21 | Unit Converter | [OPEN](https://arnabdas789.github.io/unit-converter/) |
+| 22 | Rock Paper Scissors | [OPEN](https://arnabdas789.github.io/rock-paper-scissors/) |
+| 23 | Portfolio | [OPEN](https://arnabdas789.github.io/arnabdas789/portfolio/) |
 
 ## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arnabdas789&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arnabdas789&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arnabdas789&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=arnabdas789&theme=tokyonight&hide_border=true" />
 
@@ -59,46 +123,30 @@ I'm Arnab Das, a developer focused on building useful, modern and interactive di
 
 ---
 
-## 🌐 ALL LIVE PROJECTS
-
-- [Weather App](https://arnabdas789.github.io/weather-app/)
-- [Expense Tracker](https://arnabdas789.github.io/expense-tracker/)
-- [Quiz App](https://arnabdas789.github.io/quiz-app/)
-- [Todo App](https://arnabdas789.github.io/todo-app/)
-- [Calculator](https://arnabdas789.github.io/calculator/)
-- [Snake Game](https://arnabdas789.github.io/snake-game/)
-- [Digital Clock](https://arnabdas789.github.io/digital-clock/)
-- [BMI Calculator](https://arnabdas789.github.io/bmi-calculator/)
-- [Password Generator](https://arnabdas789.github.io/password-generator/)
-- [Color Picker](https://arnabdas789.github.io/color-picker/)
-- [Quote Generator](https://arnabdas789.github.io/quote-generator/)
-- [Stopwatch](https://arnabdas789.github.io/stopwatch/)
-- [Notes App](https://arnabdas789.github.io/notes-app/)
-- [Pomodoro Timer](https://arnabdas789.github.io/pomodoro-timer/)
-- [Tic Tac Toe](https://arnabdas789.github.io/tic-tac-toe/)
-- [Typing Speed Test](https://arnabdas789.github.io/typing-speed-test/)
-- [NEXUS Dev Command Center](https://arnabdas789.github.io/nexus-dev-command-center/)
-- [Markdown Editor Pro](https://arnabdas789.github.io/markdown-editor-pro/)
-- [Dice Roller](https://arnabdas789.github.io/dice-roller/)
-- [Age Calculator](https://arnabdas789.github.io/age-calculator/)
-- [Unit Converter](https://arnabdas789.github.io/unit-converter/)
-- [Rock Paper Scissors](https://arnabdas789.github.io/rock-paper-scissors/)
-
----
-
-## 🔗 CONNECT & EXPLORE
-
-- [GitHub Repositories](https://github.com/arnabdas789?tab=repositories)
-- [Portfolio Website](https://arnabdas789.github.io/arnabdas789/portfolio/)
+## 🌐 EXPLORE
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=arnabdas789&label=PROFILE%20VIEWS&color=00CFFF&style=for-the-badge" />
+<a href="https://github.com/arnabdas789">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://github.com/arnabdas789?tab=repositories">
+<img src="https://img.shields.io/badge/Explore-Projects-0891B2?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://arnabdas789.github.io/arnabdas789/portfolio/">
+<img src="https://img.shields.io/badge/My-Portfolio-7C3AED?style=for-the-badge&logo=vercel"/>
+</a>
 
-### ⚡ BUILD • LEARN • CREATE • REPEAT
+</div>
 
-**Thanks for visiting my developer space!**
+---
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00CFFF,50:0066FF,100:7B2CFF&height=100&section=footer" />
+<div align="center">
+
+### ⚡ BUILD. LEARN. CREATE. REPEAT.
+
+*Turning curiosity into code and ideas into projects.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:075985,100:7C3AED&height=110&section=footer"/>
 
 </div>
