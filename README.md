@@ -116,12 +116,12 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 
 ![Live Metrics](assets/live-stats.svg)
 
+- **[arnabx-ai-studio](https://github.com/arnabdas789/arnabx-ai-studio)** — 4-in-1 Browser AI & Data Studio: NLP Sentiment Analyzer, LLM Token Counter, Keyword Extractor & CSV Visualizer (⭐ 0)
+- **[arnabx-devcli](https://github.com/arnabdas789/arnabx-devcli)** — Zero-dependency installable Python CLI developer toolkit with automated multi-OS CI tests (⭐ 0)
 - **[awesome-github-profile-templates](https://github.com/arnabdas789/awesome-github-profile-templates)** — Multi-Tool GitHub Profile Suite: 1-Click Templates, Live README Builder & Badge Vault (⭐ 0)
 - **[arnabx-cloud-studio](https://github.com/arnabdas789/arnabx-cloud-studio)** — Full-Stack Multi-Service Monorepo: Web SaaS Dashboard + Python REST API + CLI Tool (⭐ 0)
 - **[arnabx-nexus](https://github.com/arnabdas789/arnabx-nexus)** — All-in-One Modular Developer & Productivity Multi-App Platform (⭐ 0)
 - **[kanban-task-manager](https://github.com/arnabdas789/kanban-task-manager)** — Drag and drop kanban task board (⭐ 0)
-- **[arnabdas789.github.io](https://github.com/arnabdas789/arnabdas789.github.io)** — Arnab Das - Developer Portfolio (⭐ 0)
-- **[arnabx-devtools](https://github.com/arnabdas789/arnabx-devtools)** — 20+ free developer tools in one place - JSON formatter, Base64, QR generator, password generator and more (⭐ 0)
 
 <!-- AUTO-REPOS-END -->
 
