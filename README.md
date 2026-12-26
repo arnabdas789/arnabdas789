@@ -59,6 +59,8 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 | [Weather App](https://arnabdas789.github.io/weather-app/) | Weather dashboard |
 | [Markdown Editor Pro](https://arnabdas789.github.io/markdown-editor-pro/) | Markdown editing tool |
 | [Expense Tracker](https://arnabdas789.github.io/expense-tracker/) | Personal expense tracker |
+| [Kanban Task Manager](https://arnabdas789.github.io/kanban-task-manager/) | Drag and drop task board |
+| [ArnabX DevTools](https://arnabdas789.github.io/arnabx-devtools/) | 12 free developer tools |
 | [Notes App](https://arnabdas789.github.io/notes-app/) | Browser-based notes |
 | [Typing Speed Test](https://arnabdas789.github.io/typing-speed-test/) | Typing practice application |
 | [Password Generator](https://arnabdas789.github.io/password-generator/) | Password generation tool |
