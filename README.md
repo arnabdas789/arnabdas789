@@ -281,7 +281,7 @@ Audio
   <img src="https://img.shields.io/badge/java-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim">
 </p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=StylishRem&show_icons=true&hide_title=true&count_private=true&hide=prs&theme=dark" alt="GitHub Stats">
+<img src="https://github-readme-stats.vercel.app/api?username=arnabdas789&show_icons=true&hide_title=true&count_private=true&hide=prs&theme=dark" alt="GitHub Stats">
 
 <p align="center">
   <img src="https://img.shields.io/badge/About%20Me-007ACC?style=flat-square&logo=info&logoColor=white" alt="About Me">
@@ -508,7 +508,7 @@ Powered by arnab
 https://img.shields.io/badge/GitHub-arnabdas789-black?style=for-the-badge&logo=github
 
 ## My GitHub Stats
-!![Arnab GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arnabdas789&theme=tokyonight)
+![Arnab GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arnabdas789&theme=tokyonight)
 
 ## What I Build
 ![Web Apps](https://img.shields.io/badge/Web_Apps-075E54?style=for-the-badge)
