@@ -90,24 +90,24 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 | 4 | Todo App | [OPEN](https://arnabdas789.github.io/todo-app/) |
 | 5 | Calculator | [OPEN](https://arnabdas789.github.io/calculator/) |
 | 6 | Snake Game | [OPEN](https://arnabdas789.github.io/snake-game/) |
-| [GitHub README Generator](https://arnabdas789.github.io/github-readme-generator/) | Generate profile README in one click |
-| 7 | Digital Clock | [OPEN](https://arnabdas789.github.io/digital-clock/) |
-| 8 | BMI Calculator | [OPEN](https://arnabdas789.github.io/bmi-calculator/) |
-| 9 | Password Generator | [OPEN](https://arnabdas789.github.io/password-generator/) |
-| 10 | Color Picker | [OPEN](https://arnabdas789.github.io/color-picker/) |
-| 11 | Quote Generator | [OPEN](https://arnabdas789.github.io/quote-generator/) |
-| 12 | Stopwatch | [OPEN](https://arnabdas789.github.io/stopwatch/) |
-| 13 | Notes App | [OPEN](https://arnabdas789.github.io/notes-app/) |
-| 14 | Pomodoro Timer | [OPEN](https://arnabdas789.github.io/pomodoro-timer/) |
-| 15 | Tic Tac Toe | [OPEN](https://arnabdas789.github.io/tic-tac-toe/) |
-| 16 | Typing Speed Test | [OPEN](https://arnabdas789.github.io/typing-speed-test/) |
-| 17 | NEXUS Command Center | [OPEN](https://arnabdas789.github.io/nexus-dev-command-center/) |
-| 18 | Markdown Editor Pro | [OPEN](https://arnabdas789.github.io/markdown-editor-pro/) |
-| 19 | Dice Roller | [OPEN](https://arnabdas789.github.io/dice-roller/) |
-| 20 | Age Calculator | [OPEN](https://arnabdas789.github.io/age-calculator/) |
-| 21 | Unit Converter | [OPEN](https://arnabdas789.github.io/unit-converter/) |
-| 22 | Rock Paper Scissors | [OPEN](https://arnabdas789.github.io/rock-paper-scissors/) |
-| 23 | Portfolio | [OPEN](https://arnabdas789.github.io/arnabdas789/portfolio/) |
+| 7 | GitHub README Generator | [OPEN](https://arnabdas789.github.io/github-readme-generator/) |
+| 8 | Digital Clock | [OPEN](https://arnabdas789.github.io/digital-clock/) |
+| 9 | BMI Calculator | [OPEN](https://arnabdas789.github.io/bmi-calculator/) |
+| 10 | Password Generator | [OPEN](https://arnabdas789.github.io/password-generator/) |
+| 11 | Color Picker | [OPEN](https://arnabdas789.github.io/color-picker/) |
+| 12 | Quote Generator | [OPEN](https://arnabdas789.github.io/quote-generator/) |
+| 13 | Stopwatch | [OPEN](https://arnabdas789.github.io/stopwatch/) |
+| 14 | Notes App | [OPEN](https://arnabdas789.github.io/notes-app/) |
+| 15 | Pomodoro Timer | [OPEN](https://arnabdas789.github.io/pomodoro-timer/) |
+| 16 | Tic Tac Toe | [OPEN](https://arnabdas789.github.io/tic-tac-toe/) |
+| 17 | Typing Speed Test | [OPEN](https://arnabdas789.github.io/typing-speed-test/) |
+| 18 | NEXUS Command Center | [OPEN](https://arnabdas789.github.io/nexus-dev-command-center/) |
+| 19 | Markdown Editor Pro | [OPEN](https://arnabdas789.github.io/markdown-editor-pro/) |
+| 20 | Dice Roller | [OPEN](https://arnabdas789.github.io/dice-roller/) |
+| 21 | Age Calculator | [OPEN](https://arnabdas789.github.io/age-calculator/) |
+| 22 | Unit Converter | [OPEN](https://arnabdas789.github.io/unit-converter/) |
+| 23 | Rock Paper Scissors | [OPEN](https://arnabdas789.github.io/rock-paper-scissors/) |
+| 24 | Portfolio | [OPEN](https://arnabdas789.github.io/arnabdas789/portfolio/) |
 
 ## 📊 GITHUB ANALYTICS
 
