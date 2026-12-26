@@ -116,12 +116,12 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 
 ![Live Metrics](assets/live-stats.svg)
 
+- **[arnabx-ui-kit](https://github.com/arnabdas789/arnabx-ui-kit)** — Zero-dependency CSS Design System & Interactive Component Playground with live theme customizer (⭐ 0)
 - **[arnabx-cyber-vault](https://github.com/arnabdas789/arnabx-cyber-vault)** — 4-in-1 Browser Cryptography & Security Lab: Web Crypto SHA-256/512 Hasher, Password Entropy & Cipher Tools (⭐ 0)
 - **[arnabx-ai-studio](https://github.com/arnabdas789/arnabx-ai-studio)** — 4-in-1 Browser AI & Data Studio: NLP Sentiment Analyzer, LLM Token Counter, Keyword Extractor & CSV Visualizer (⭐ 0)
 - **[arnabx-devcli](https://github.com/arnabdas789/arnabx-devcli)** — Zero-dependency installable Python CLI developer toolkit with automated multi-OS CI tests (⭐ 0)
 - **[awesome-github-profile-templates](https://github.com/arnabdas789/awesome-github-profile-templates)** — Multi-Tool GitHub Profile Suite: 1-Click Templates, Live README Builder & Badge Vault (⭐ 0)
 - **[arnabx-cloud-studio](https://github.com/arnabdas789/arnabx-cloud-studio)** — Full-Stack Multi-Service Monorepo: Web SaaS Dashboard + Python REST API + CLI Tool (⭐ 0)
-- **[arnabx-nexus](https://github.com/arnabdas789/arnabx-nexus)** — All-in-One Modular Developer & Productivity Multi-App Platform (⭐ 0)
 
 <!-- AUTO-REPOS-END -->
 
