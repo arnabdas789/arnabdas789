@@ -9,7 +9,7 @@ total_repos = len(repos)
 total_stars = sum(r["stargazers_count"] for r in repos)
 now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
-svg = f'''<svg width="520" height="110" xmlns="http://w3.org">
+svg = f'''<svg width="520" height="110" xmlns="http://www.w3.org/2000/svg">
   <rect width="520" height="110" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="24" y="36" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="16" font-weight="bold">⚡ ARNABX LIVE ECOSYSTEM METRICS</text>
   <text x="24" y="68" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="14">📦 Public Repos: {total_repos}   |   ⭐ Total Stars: {total_stars}</text>
