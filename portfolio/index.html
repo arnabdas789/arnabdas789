@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARNAB DAS | Developer</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080b14;color:#f5f7ff;font-family:Arial,sans-serif}
+header{padding:65px 20px;text-align:center;background:linear-gradient(135deg,#111b35,#080b14)}
+h1{font-size:42px;margin:10px 0;color:#fff}
+h1 span{color:#61d9ff}
+header p{color:#aab5ca}
+.btn{display:inline-block;padding:12px 22px;background:#61d9ff;color:#06101b;border-radius:9px;text-decoration:none;font-weight:bold;margin:10px}
+main{max-width:1050px;margin:auto;padding:25px 18px}
+h2{margin-top:30px}
+#search{width:100%;padding:14px;border-radius:10px;border:1px solid #28344e;background:#111827;color:white}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:20px}
+.card{background:#111827;border:1px solid #26344e;border-radius:14px;padding:20px}
+.card h3{margin-top:0}
+.card p{color:#aab5ca;font-size:14px}
+.card a{color:#61d9ff;text-decoration:none;font-weight:bold}
+footer{text-align:center;padding:30px;color:#8c99b2}
+</style>
+</head>
+<body>
+<header>
+<p>WELCOME TO MY WORLD</p>
+<h1>ARNAB <span>DAS</span></h1>
+<h2>WEB DEVELOPER</h2>
+<p>Building creative and useful web projects.</p>
+<a class="btn" href="https://github.com/arnabdas789">My GitHub</a>
+<a class="btn" href="#projects">Explore Projects</a>
+</header>
+<main>
+<h2 id="projects">My Projects</h2>
+<input id="search" placeholder="Search projects..." oninput="filterProjects()">
+<div class="grid" id="grid"></div>
+</main>
+<footer>© 2026 ARNAB DAS | Made with passion</footer>
+<script>
+const projects=[
+["Calculator","calculator"],["Snake Game","snake-game"],
+["Dice Roller","dice-roller"],["Age Calculator","age-calculator"],
+["Unit Converter","unit-converter"],["Rock Paper Scissors","rock-paper-scissors"],
+["Typing Speed Test","typing-speed-test"],["Tic Tac Toe","tic-tac-toe"],
+["Pomodoro Timer","pomodoro-timer"],["Notes App","notes-app"],
+["Quiz App","quiz-app"],["Expense Tracker","expense-tracker"],
+["Weather App","weather-app"],["Arnab78","arnab78"],
+["Stopwatch","stopwatch"],["Quote Generator","quote-generator"],
+["Color Picker","color-picker"],["Password Generator","password-generator"],
+["BMI Calculator","bmi-calculator"],["Digital Clock","digital-clock"],
+["Todo App","todo-app"]
+];
+function show(list){
+document.getElementById("grid").innerHTML=list.map(p=>
+`<div class="card"><h3>${p[0]}</h3><p>Explore my ${p[0]} project.</p><a target="_blank" href="https://arnabdas789.github.io/${p[1]}/">OPEN PROJECT →</a></div>`
+).join("");
+}
+function filterProjects(){
+let q=document.getElementById("search").value.toLowerCase();
+show(projects.filter(p=>p[0].toLowerCase().includes(q)));
+}
+show(projects);
+</script>
+</body>
+</html>0
+0
+
