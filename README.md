@@ -103,9 +103,7 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 | 15 | Pomodoro Timer | [OPEN](https://arnabdas789.github.io/pomodoro-timer/) |
 | 16 | Tic Tac Toe | [OPEN](https://arnabdas789.github.io/tic-tac-toe/) |
 | 17 | Typing Speed Test | [OPEN](https://arnabdas789.github.io/typing-speed-test/) |
-| 18 | **ArnabX Cloud Studio** | [Full-Stack Monorepo (Frontend + Python API + CLI)](https://arnabdas789.github.io/arnabx-cloud-studio/) |
-| **ArnabX Nexus OS** | [12-in-1 Developer & Productivity Suite (PWA)](https://arnabdas789.github.io/arnabx-nexus/) |
-| NEXUS Command Center | [OPEN](https://arnabdas789.github.io/nexus-dev-command-center/) |
+| 18 | NEXUS Command Center | [OPEN](https://arnabdas789.github.io/nexus-dev-command-center/) |
 | 19 | Markdown Editor Pro | [OPEN](https://arnabdas789.github.io/markdown-editor-pro/) |
 | 20 | Dice Roller | [OPEN](https://arnabdas789.github.io/dice-roller/) |
 | 21 | Age Calculator | [OPEN](https://arnabdas789.github.io/age-calculator/) |
