@@ -1,0 +1,22 @@
+name: ArnabX Autonomous Ecosystem CI/CD
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build-and-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Python Script
+        run: python3 -m py_compile scripts/sync_ecosystem.py
+      - name: Sync README, SVG Stats & Live Portfolio
+        run: python3 scripts/sync_ecosystem.py
+      - name: Commit & Deploy Updates
+        run: |
+          git config user.name "ArnabX DevOps Bot"
+          git config user.email "bot@github.com"
+          git add README.md portfolio/index.html assets/live-stats.svg
+          git diff --quiet && git diff --staged --quiet || (git commit -m "ci(bot): auto-sync README, SVG metrics & live portfolio" && git push)
