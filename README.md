@@ -533,3 +533,22 @@ https://img.shields.io/badge/GitHub-arnabdas789-black?style=for-the-badge&logo=g
 - [Color Picker](https://arnabdas789.github.io/color-picker/)
 - [Quote Generator](https://arnabdas789.github.io/quote-generator/)
 - [Stopwatch](https://arnabdas789.github.io/stopwatch/)
+
+## 🚀 Projects
+
+| Project | Live Demo |
+|---|---|
+| 🐍 Snake Game | https://arnabdas789.github.io/snake-game/ |
+| 🧮 Calculator | https://arnabdas789.github.io/calculator/ |
+| ✅ Todo App | https://arnabdas789.github.io/todo-app/ |
+| 🕐 Digital Clock | https://arnabdas789.github.io/digital-clock/ |
+| ⚖️ BMI Calculator | https://arnabdas789.github.io/bmi-calculator/ |
+| 🔐 Password Generator | https://arnabdas789.github.io/password-generator/ |
+| 🎨 Color Picker | https://arnabdas789.github.io/color-picker/ |
+| 💬 Quote Generator | https://arnabdas789.github.io/quote-generator/ |
+| ⏱️ Stopwatch | https://arnabdas789.github.io/stopwatch/ |
+
+## 🛠️ Tech Stack
+
+JavaScript · Python · HTML · CSS · Git · GitHub
+
