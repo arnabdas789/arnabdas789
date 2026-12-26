@@ -541,3 +541,18 @@ https://img.shields.io/badge/GitHub-arnabdas789-black?style=for-the-badge&logo=g
 
 ![Repos Per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arnabdas789&theme=tokyonight)
 ![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=arnabdas789&theme=tokyonight)
+
+## My Projects
+
+- [Weather App](https://arnabdas789.github.io/weather-app/) - Live weather, city search
+- [Expense Tracker](https://arnabdas789.github.io/expense-tracker/) - Daily kharcha total
+- [Quiz App](https://arnabdas789.github.io/quiz-app/) - Quiz game with score
+- [Todo App](https://arnabdas789.github.io/todo-app/)
+- [Calculator](https://arnabdas789.github.io/calculator/)
+- [Snake Game](https://arnabdas789.github.io/snake-game/)
+- [Digital Clock](https://arnabdas789.github.io/digital-clock/)
+- [BMI Calculator](https://arnabdas789.github.io/bmi-calculator/)
+- [Password Generator](https://arnabdas789.github.io/password-generator/)
+- [Color Picker](https://arnabdas789.github.io/color-picker/)
+- [Quote Generator](https://arnabdas789.github.io/quote-generator/)
+- [Stopwatch](https://arnabdas789.github.io/stopwatch/)
