@@ -25,5 +25,4 @@ JavaScript · Python · HTML · CSS · Git · GitHub
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=arnabdas789&show_icons=true&theme=tokyonight)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=arnabdas789&layout=compact&theme=tokyonight)
+![Stats](https://streak-stats.demolab.com?user=arnabdas789&theme=tokyonight)
