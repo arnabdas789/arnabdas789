@@ -653,3 +653,4 @@ https://img.shields.io/badge/GitHub-arnabdas789-black?style=for-the-badge&logo=g
 - [todo-app](https://arnabdas789.github.io/todo-app/)
 - [calculator](https://arnabdas789.github.io/calculator/)
 - [snake-game](https://arnabdas789.github.io/snake-game/)
+- [nexus-dev-command-center](https://arnabdas789.github.io/nexus-dev-command-center/)
