@@ -1,4 +1,8 @@
 <div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00CFFF,50:0066FF,100:7B2CFF&height=180&section=header&text=ARNAB%20DAS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20CREATOR%20%7C%20PROBLEM%20SOLVER&descAlignY=60&descSize=16" />
+</div>
+
+<div align="center">
 
 # ⚡ ARNAB DAS
 
@@ -125,3 +129,7 @@ I'm Arnab Das, a developer focused on building useful, modern and interactive di
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=arnabdas789&label=PROFILE%20VIEWS&color=00CFFF&style=for-the-badge" />
 </p>
+
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00CFFF,50:0066FF,100:7B2CFF&height=100&section=footer" />
+</div>
