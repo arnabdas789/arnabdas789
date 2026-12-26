@@ -63,8 +63,7 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 | [Typing Speed Test](https://arnabdas789.github.io/typing-speed-test/) | Typing practice application |
 | [Password Generator](https://arnabdas789.github.io/password-generator/) | Password generation tool |
 | [Snake Game](https://arnabdas789.github.io/snake-game/) | Classic browser game |
-- 🚀 [GitHub README Generator](https://github.com/arnabdas789/github-readme-generator) - [Live Demo](https://arnabdas789.github.io/github-readme-generator/)
-0
+| [GitHub README Generator](https://arnabdas789.github.io/github-readme-generator/) | Generate profile README in one click |
 
 ---
 
@@ -91,6 +90,7 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 | 4 | Todo App | [OPEN](https://arnabdas789.github.io/todo-app/) |
 | 5 | Calculator | [OPEN](https://arnabdas789.github.io/calculator/) |
 | 6 | Snake Game | [OPEN](https://arnabdas789.github.io/snake-game/) |
+| [GitHub README Generator](https://arnabdas789.github.io/github-readme-generator/) | Generate profile README in one click |
 | 7 | Digital Clock | [OPEN](https://arnabdas789.github.io/digital-clock/) |
 | 8 | BMI Calculator | [OPEN](https://arnabdas789.github.io/bmi-calculator/) |
 | 9 | Password Generator | [OPEN](https://arnabdas789.github.io/password-generator/) |
