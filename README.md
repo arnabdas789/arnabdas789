@@ -79,6 +79,25 @@ Hi there! 👋 I'm Arnab Das
 <div align="center">
   <img width="55%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1b4b75,50:b87a3d,100:7d4a2a&height=3&section=header" alt=""/>
 </div>
+
+## 🚀 Projects
+
+| Project | Demo |
+|---|---|
+| 🐍 Snake Game | https://arnabdas789.github.io/snake-game/ |
+| 🧮 Calculator | https://arnabdas789.github.io/calculator/ |
+| ✅ Todo App | https://arnabdas789.github.io/todo-app/ |
+| 🕐 Digital Clock | https://arnabdas789.github.io/digital-clock/ |
+| ⚖️ BMI Calculator | https://arnabdas789.github.io/bmi-calculator/ |
+| 🔐 Password Generator | https://arnabdas789.github.io/password-generator/ |
+| 🎨 Color Picker | https://arnabdas789.github.io/color-picker/ |
+| 💬 Quote Generator | https://arnabdas789.github.io/quote-generator/ |
+| ⏱️ Stopwatch | https://arnabdas789.github.io/stopwatch/ |
+
+## 🛠️ Tech Stack
+
+JavaScript · Python · HTML · CSS · Git · GitHub
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/pacman-contribution-graph.svg">
@@ -533,22 +552,3 @@ https://img.shields.io/badge/GitHub-arnabdas789-black?style=for-the-badge&logo=g
 - [Color Picker](https://arnabdas789.github.io/color-picker/)
 - [Quote Generator](https://arnabdas789.github.io/quote-generator/)
 - [Stopwatch](https://arnabdas789.github.io/stopwatch/)
-
-## 🚀 Projects
-
-| Project | Demo |
-|---|---|
-| 🐍 Snake Game | https://arnabdas789.github.io/snake-game/ |
-| 🧮 Calculator | https://arnabdas789.github.io/calculator/ |
-| ✅ Todo App | https://arnabdas789.github.io/todo-app/ |
-| 🕐 Digital Clock | https://arnabdas789.github.io/digital-clock/ |
-| ⚖️ BMI Calculator | https://arnabdas789.github.io/bmi-calculator/ |
-| 🔐 Password Generator | https://arnabdas789.github.io/password-generator/ |
-| 🎨 Color Picker | https://arnabdas789.github.io/color-picker/ |
-| 💬 Quote Generator | https://arnabdas789.github.io/quote-generator/ |
-| ⏱️ Stopwatch | https://arnabdas789.github.io/stopwatch/ |
-
-## 🛠️ Tech Stack
-
-JavaScript · Python · HTML · CSS · Git · GitHub
-
