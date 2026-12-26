@@ -111,9 +111,9 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=arnabdas789&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arnabdas789&theme=tokyonight" />
 
-<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=arnabdas789&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arnabdas789&theme=tokyonight" />
 
 <br/>
 
