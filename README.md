@@ -49,6 +49,14 @@ I'm Arnab Das, a developer focused on building useful, modern and interactive di
 
 ---
 
+
+## 🏆 GITHUB TROPHIES
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=arnabdas789&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
+</p>
+
+---
 ## 📊 GITHUB ANALYTICS
 
 <div align="center">
@@ -62,6 +70,13 @@ I'm Arnab Das, a developer focused on building useful, modern and interactive di
 </div>
 
 ---
+
+
+## 📈 CONTRIBUTION ACTIVITY
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=arnabdas789&theme=tokyo-night&hide_border=true&area=true" />
+</p>
 
 ## 🌐 EXPLORE MORE
 
@@ -104,3 +119,9 @@ I'm Arnab Das, a developer focused on building useful, modern and interactive di
 - [Age Calculator](https://arnabdas789.github.io/age-calculator/)
 - [Unit Converter](https://arnabdas789.github.io/unit-converter/)
 - [Rock Paper Scissors](https://arnabdas789.github.io/rock-paper-scissors/)
+
+---
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=arnabdas789&label=PROFILE%20VIEWS&color=00CFFF&style=for-the-badge" />
+</p>
