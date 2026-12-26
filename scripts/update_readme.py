@@ -1,7 +1,7 @@
 import urllib.request, json, datetime
 
 user = "arnabdas789"
-url = f"https://github.com{user}/repos?sort=updated&per_page=5"
+url = f"https://api.github.com/users/{user}/repos?sort=updated&per_page=5"
 req = urllib.request.Request(url, headers={"User-Agent": "ArnabX-Bot"})
 repos = json.loads(urllib.request.urlopen(req).read().decode())
 
