@@ -116,12 +116,12 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 
 ![Live Metrics](assets/live-stats.svg)
 
-- **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — Master Command Portal connecting all 20 ArnabX Open-Source Pillars with live GitHub API telemetry (⭐ 0)
-- **[arnabx-math-engine](https://github.com/arnabdas789/arnabx-math-engine)** — In-browser statistics analyzer, prime factorizer & vector engine. (⭐ 0)
-- **[arnabx-color-studio](https://github.com/arnabdas789/arnabx-color-studio)** — WCAG AA/AAA contrast ratio checker, HEX/RGB converter & palette builder. (⭐ 0)
-- **[arnabx-perf-lab](https://github.com/arnabdas789/arnabx-perf-lab)** — Browser FPS frame-rate, JS execution & Core Vitals benchmark. (⭐ 0)
-- **[arnabx-git-graph](https://github.com/arnabdas789/arnabx-git-graph)** — Visual Git commit, branching & merge-tree simulator. (⭐ 0)
-- **[arnabx-parser-lab](https://github.com/arnabdas789/arnabx-parser-lab)** — 3-in-1 Browser Parsing Studio: Live Regex Pattern Tester, Deep URL Query Decompiler & CSV-to-JSON Converter (⭐ 0)
+- **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — Master Command Portal connecting all 24 ArnabX Open-Source Pillars with live GitHub API telemetry (⭐ 0)
+- **[arnabx-time-zone](https://github.com/arnabdas789/arnabx-time-zone)** — Live UTC/IST world clock & bidirectional Unix Epoch timestamp converter. (⭐ 0)
+- **[arnabx-svg-forge](https://github.com/arnabdas789/arnabx-svg-forge)** — Custom SVG status badge & repo banner generator with 1-click code copy. (⭐ 0)
+- **[arnabx-md-studio](https://github.com/arnabdas789/arnabx-md-studio)** — Real-time Markdown-to-HTML compiler & live preview studio. (⭐ 0)
+- **[arnabx-jwt-lab](https://github.com/arnabdas789/arnabx-jwt-lab)** — Client-side JWT token header/payload decoder & expiration inspector. (⭐ 0)
+- **[arnabx-devlog](https://github.com/arnabdas789/arnabx-devlog)** — Automated Daily Engineering Journal & Live GitHub Activity Timeline powered by Python & GitHub Actions (⭐ 0)
 
 <!-- AUTO-REPOS-END -->
 
