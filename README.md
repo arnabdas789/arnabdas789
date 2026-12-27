@@ -5,4 +5,4 @@
 
 - [Ecosystem Hub](https://github.com/arnabdas789/arnabx-ecosystem-hub) · [Nexus OS](https://github.com/arnabdas789/arnabx-nexus) · [Cloud Studio](https://github.com/arnabdas789/arnabx-cloud-studio) · [Sentinel](https://github.com/arnabdas789/arnabx-sentinel) · [DevCLI](https://github.com/arnabdas789/arnabx-devcli)
 
-![Metrics](assets/live-stats.svg/arnabdas789/raw/main/assets/live-stats.svg)
+![Metrics](assets/live-stats.svg)
