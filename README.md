@@ -116,12 +116,12 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 
 ![Live Metrics](assets/live-stats.svg)
 
+- **[arnabx-arch-lab](https://github.com/arnabdas789/arnabx-arch-lab)** — Interactive System Design & Cloud Architecture Simulator: Load Balancer Failover, Rate Limiter & Cache Latency Lab (⭐ 0)
 - **[arnabx-devlog](https://github.com/arnabdas789/arnabx-devlog)** — Automated Daily Engineering Journal & Live GitHub Activity Timeline powered by Python & GitHub Actions (⭐ 0)
 - **[arnabx-docs](https://github.com/arnabdas789/arnabx-docs)** — Official Searchable Developer Documentation & Architecture Reference for the ArnabX Ecosystem (⭐ 0)
 - **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — Master Command Portal connecting all 12 ArnabX Open-Source Pillars with live GitHub API telemetry (⭐ 0)
 - **[arnabx-algo-lab](https://github.com/arnabdas789/arnabx-algo-lab)** — Interactive Computer Science & Algorithms Visualizer: Live Sorting Animations, Binary Search Tracer & Big-O Bench (⭐ 0)
 - **[arnabx-sentinel](https://github.com/arnabdas789/arnabx-sentinel)** — Automated SRE Uptime Monitor & Live Status Dashboard auditing 10 live cloud services via GitHub Actions (⭐ 0)
-- **[arnabx-devops-cockpit](https://github.com/arnabdas789/arnabx-devops-cockpit)** — 3-in-1 Interactive DevOps Studio: Git Command Rescue Builder, Linux CHMOD Calculator & HTTP Status Debugger (⭐ 0)
 
 <!-- AUTO-REPOS-END -->
 
