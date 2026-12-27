@@ -8,7 +8,7 @@
   <img src="./assets/flagship-hud.svg" alt="Flagship Distributed and Swarm Engines HUD" width="100%" />
 </div>
 
-![Engineering Pillars 3D Matrix](https://github.com)
+![Engineering Pillars 3D Matrix](https://github.com/arnabdas789/arnabdas789/raw/main/assets/pillars-hud.svg)
 
 ### 🧠 Engineering Pillars & Architecture Matrix
 
