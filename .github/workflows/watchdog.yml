@@ -1,0 +1,27 @@
+name: ArnabX Autonomous Ecosystem Watchdog
+on:
+  schedule:
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+permissions:
+  issues: write
+  contents: read
+jobs:
+  health-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe Master Portal & Shell Endpoints
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -c '
+          import urllib.request, subprocess
+          urls = ["https://github.io", "https://github.io"]
+          for u in urls:
+              try:
+                  code = urllib.request.urlopen(u, timeout=10).status
+                  print(f"✅ {u} -> HTTP {code}")
+              except Exception as e:
+                  print(f"🚨 ALERT: {u} failed ({e})")
+                  subprocess.run(["gh", "issue", "create", "-R", "arnabdas789/arnabdas789", "--title", f"🚨 Watchdog Alert: {u} Down", "--body", str(e)])
+          '
