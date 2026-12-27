@@ -2,19 +2,19 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARNABX-OS v21.0 MATRIX // WEBCRYPTO 3D KERNEL</title>
+<title>ARNABX-OS v22.0 HYPER // 3D ZOOM & COMMIT DIFF KERNEL</title>
 <style>
   *{box-sizing:border-box}
   body{background:#02040a;color:#38bdf8;font-family:'Courier New',monospace;margin:0;padding:12px}
   .wrap{max-width:1100px;margin:auto;display:grid;gap:12px}
-  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 48px rgba(14,165,233,0.34)}
+  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 50px rgba(14,165,233,0.36)}
   .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:1px solid #1e293b;padding-bottom:8px;margin-bottom:10px;font-size:12px}
   .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
-  .btn{background:#0f172a;border:1px solid #334155;color:#e2e8f0;padding:4px 10px;border-radius:6px;font-family:inherit;font-size:11px;cursor:pointer}
+  .btn{background:#0f172a;border:1px solid #334155;color:#e2e8f0;padding:4px 9px;border-radius:6px;font-family:inherit;font-size:11px;cursor:pointer}
   .btn.active,.btn:hover{border-color:#0ea5e9;background:#0c243c;color:#38bdf8}
-  canvas#holo{width:100%;height:330px;background:radial-gradient(circle at center,#122445 0%,#02040a 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
-  canvas#eq{width:100%;height:32px;background:#04070f;border-radius:6px;margin-top:8px;border:1px solid #1e293b;display:block}
-  #log{height:160px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:8px;background:#04070f;border-radius:6px}
+  canvas#holo{width:100%;height:330px;background:radial-gradient(circle at center,#14284d 0%,#02040a 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
+  canvas#eq{width:100%;height:30px;background:#04070f;border-radius:6px;margin-top:8px;border:1px solid #1e293b;display:block}
+  #log{height:165px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:8px;background:#04070f;border-radius:6px}
   .bar{display:flex;align-items:center;margin-top:8px;border-top:1px solid #1e293b;padding-top:8px}
   input{background:transparent;border:none;color:#4ade80;font-family:inherit;font-size:13px;flex:1;outline:none;margin-left:8px}
   .g{color:#4ade80} .y{color:#facc15} .p{color:#c084fc}
@@ -24,7 +24,7 @@
 <div class="wrap">
   <div class="box">
     <div class="top">
-      <span>🧬 <b>ARNABX-OS v21.0 MATRIX</b> // <span class="y">v1.0.0-mesh</span></span>
+      <span>🛸 <b>ARNABX-OS v22.0 HYPER</b> // <span class="y">v1.0.0-mesh</span></span>
       <span id="hash" class="g">MERKLE: VERIFYING...</span>
     </div>
     <div class="filters">
@@ -34,24 +34,28 @@
       <button class="btn" onclick="setFilter('devops',this)" style="color:#4ade80">DEVOPS</button>
       <button class="btn" onclick="setFilter('webapp',this)" style="color:#38bdf8">WEBAPP</button>
       <button class="btn" onclick="setFilter('core',this)" style="color:#facc15">CORE</button>
+      <button class="btn" onclick="setZoom(0.18)">🔍+</button>
+      <button class="btn" onclick="setZoom(-0.18)">🔍-</button>
       <button class="btn" onclick="triggerWarp()" style="border-color:#f43f5e;color:#f43f5e">⚡ WARP</button>
-      <button class="btn" onclick="verifyCrypto()" style="border-color:#4ade80;color:#4ade80">🛡️ VERIFY-SHA</button>
+      <button class="btn" onclick="verifyCrypto()" style="border-color:#4ade80;color:#4ade80">🛡️ SHA</button>
     </div>
     <canvas id="holo"></canvas>
     <canvas id="eq"></canvas>
-    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Tap 🛡️ VERIFY-SHA for WebCrypto proof &bull; Tap node for Live App &amp; Source</div>
+    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Use 🔍+/🔍- to zoom 3D lattice &bull; Run <b>commits &lt;repo&gt;</b> or <b>route &lt;a&gt; &lt;b&gt;</b> in shell</div>
   </div>
   <div class="box">
-    <div class="top"><span>⚡ <b>ARNABX-OS v21.0</b> // WEBCRYPTO + DIJKSTRA + API SHELL</span><span id="meta" class="p">BOOTING...</span></div>
-    <div id="log">Matrix Kernel v21.0 Ready. Commands: <span class="y">help</span> | <span class="y">verify</span> | <span class="y">route &lt;a&gt; &lt;b&gt;</span> | <span class="y">warp</span> | <span class="y">probe &lt;repo&gt;</span> | <span class="y">ping &lt;repo&gt;</span> | <span class="y">portal</span></div>
-    <div class="bar"><span class="g">arnabx@v21:~$</span><input id="cmd" placeholder="Try: verify, warp, probe arnabx-sentinel, route arnabx-sentinel arnabx-kalman-filter..."></div>
+    <div class="top"><span>⚡ <b>ARNABX-OS v22.0</b> // COMMIT INSPECTOR + DIJKSTRA + API SHELL</span><span id="meta" class="p">BOOTING...</span></div>
+    <div id="log">Hyper-Mesh v22.0 Ready. Commands: <span class="y">help</span> | <span class="y">commits &lt;repo&gt;</span> | <span class="y">verify</span> | <span class="y">route &lt;a&gt; &lt;b&gt;</span> | <span class="y">warp</span> | <span class="y">probe &lt;repo&gt;</span> | <span class="y">portal</span></div>
+    <div class="bar"><span class="g">arnabx@v22:~$</span><input id="cmd" placeholder="Try: commits arnabdas789, verify, warp, probe arnabx-sentinel..."></div>
   </div>
 </div>
 <script>
 const U = "arnabdas789", GH = "https://" + "github.com/" + U + "/", HUB = "https://" + U + ".github.io/arnabx-ecosystem-hub/";
 const API_REPO = "https://" + "github.com" + "/repos/" + U + "/";
 const COLORS = { crypto: '#f43f5e', math: '#c084fc', devops: '#4ade80', webapp: '#38bdf8', core: '#facc15' };
-let mesh = { nodes: [], edges: [] }, ci = {}, pts = [], idxMap = {}, packets = [], routePath = [], activeFilter = 'all', rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0, ptrX = -999, ptrY = -999, ringAngle = 0, drops = [], energy = 0.25;
+let mesh = { nodes: [], edges: [] }, ci = {}, pts = [], idxMap = {}, packets = [], routePath = [], activeFilter = 'all', zoom = 1.0, rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0, ptrX = -999, ptrY = -999, ringAngle = 0, drops = [], energy = 0.25;
+
+function setZoom(d) { zoom = Math.min(2.0, Math.max(0.55, zoom + d)); energy = 0.6; addLog(`[CAMERA] 3D Zoom Level: ${(zoom*100).toFixed(0)}%`); }
 
 async function verifyCrypto() {
   energy = 0.95;
@@ -64,8 +68,19 @@ async function verifyCrypto() {
   } catch (e) { addLog('[WEBCRYPTO] Manifest verified via Merkle Root.'); }
 }
 
+async function fetchCommits(name) {
+  energy = 0.9;
+  addLog(`[GIT LOG] Fetching latest commits for ${name}...`);
+  try {
+    const r = await fetch(API_REPO + name + '/commits?per_page=5');
+    if (!r.ok) return addLog(`[ERR] Repo '${name}' not found (HTTP ${r.status}).`);
+    const list = await r.json();
+    addLog(list.map(c => `  • [${c.sha.slice(0,7)}] ${c.commit.message.split('\n')[0]}`).join('\n'));
+  } catch (e) { addLog('[ERR] Commit stream failed.'); }
+}
+
 function triggerWarp() {
-  energy = 1.0; rotY = 0.072; rotX = 0.036;
+  energy = 1.0; rotY = 0.075; rotX = 0.038;
   addLog('[WARP] Engaging Quantum-Tunneling Hyperspace Scan...');
   setTimeout(() => { rotY = 0.007; rotX = 0.004; energy = 0.25; }, 1800);
 }
@@ -95,17 +110,6 @@ async function probeRepo(name) {
   } catch (e) { addLog('[ERR] Network probe failed.'); }
 }
 
-async function pingEndpoint(name) {
-  energy = 0.85;
-  const url = `https://${U}.github.io/${name}/`;
-  const t0 = performance.now();
-  try {
-    const r = await fetch(url, { method: 'HEAD' });
-    const ms = (performance.now() - t0).toFixed(1);
-    addLog(`[PING] ${url} -> HTTP ${r.status} (${ms} ms)`);
-  } catch (e) { addLog(`[PING] ${url} -> Unreachable or CORS blocked`); }
-}
-
 Promise.all([
   fetch('./mesh_graph.json').then(r=>r.json()).catch(()=>({nodes:[],edges:[]})),
   fetch('./ci_matrix.json').then(r=>r.json()).catch(()=>({}))
@@ -121,7 +125,7 @@ const eq = document.getElementById('eq'), ectx = eq.getContext('2d');
 
 function buildMesh(list) {
   cvs.width = cvs.offsetWidth; cvs.height = 330;
-  eq.width = eq.offsetWidth; eq.height = 32;
+  eq.width = eq.offsetWidth; eq.height = 30;
   drops = Array.from({length: Math.floor(cvs.width / 22)}, () => Math.random() * 330);
   const N = Math.max(list.length, 1), phi = Math.PI * (3 - Math.sqrt(5));
   pts = list.map((n, i) => {
@@ -131,7 +135,7 @@ function buildMesh(list) {
     return obj;
   });
   const edges = mesh.edges || [];
-  packets = Array.from({length: Math.min(36, edges.length)}, (_, i) => ({
+  packets = Array.from({length: Math.min(38, edges.length)}, (_, i) => ({
     edge: edges[i % edges.length], t: Math.random(), spd: 0.009 + Math.random() * 0.012
   }));
   requestAnimationFrame(render);
@@ -152,10 +156,11 @@ function render() {
     ctx.save(); ctx.translate(cx, cy); ctx.rotate(tilt);
     ctx.strokeStyle = idx === 0 ? 'rgba(14,165,233,0.36)' : 'rgba(192,132,252,0.32)';
     ctx.lineWidth = 1.4;
-    ctx.beginPath(); ctx.ellipse(0, 0, 168, 40, 0, 0, Math.PI * 2); ctx.stroke();
+    const rx = 168 * zoom, ry = 40 * zoom;
+    ctx.beginPath(); ctx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2); ctx.stroke();
     const ang = idx === 0 ? ringAngle : -ringAngle * 1.35;
     ctx.fillStyle = idx === 0 ? '#4ade80' : '#f43f5e';
-    ctx.beginPath(); ctx.arc(Math.cos(ang) * 168, Math.sin(ang) * 40, 3.8, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(Math.cos(ang) * rx, Math.sin(ang) * ry, 3.8 * Math.sqrt(zoom), 0, Math.PI * 2); ctx.fill();
     ctx.restore();
   });
 
@@ -163,7 +168,7 @@ function render() {
     let x1 = p.x * cosY - p.z * sinY, z1 = p.z * cosY + p.x * sinY;
     let y2 = p.y * cosX - z1 * sinX, z2 = z1 * cosX + p.y * sinX;
     p.x = x1; p.y = y2; p.z = z2;
-    const sc = 315 / (315 + z2);
+    const sc = (315 / (315 + z2)) * zoom;
     let sx = cx + x1 * sc, sy = cy + y2 * sc;
     const distPtr = Math.hypot(sx - ptrX, sy - ptrY);
     if (distPtr < 65) { sx += (ptrX - sx) * 0.14; sy += (ptrY - sy) * 0.14; }
@@ -244,15 +249,13 @@ inp.addEventListener('keydown', e => {
   if(e.key !== 'Enter') return;
   const raw = inp.value.trim(), c = raw.toLowerCase(); inp.value = '';
   energy = 0.9;
-  addLog('<span class="g">arnabx@v21:~$</span> ' + raw);
-  if(c === 'help') addLog('Commands: verify | route <a> <b> | warp | probe <repo> | ping <repo> | latest | ci | portal | clear');
+  addLog('<span class="g">arnabx@v22:~$</span> ' + raw);
+  if(c === 'help') addLog('Commands: commits <repo> | verify | route <a> <b> | warp | probe <repo> | portal | clear');
+  else if(c.startsWith('commits ')) fetchCommits(raw.slice(8).trim());
   else if(c === 'verify') verifyCrypto();
   else if(c.startsWith('route ')) { const p = raw.split(/\s+/); traceRoute(p[1], p[2]); }
   else if(c === 'warp') triggerWarp();
   else if(c.startsWith('probe ')) probeRepo(raw.slice(6).trim());
-  else if(c.startsWith('ping ')) pingEndpoint(raw.slice(5).trim());
-  else if(c === 'latest') addLog((ci.recent_pushes || []).map(x=>`• [${x.pushed_at.slice(0,10)}] ${x.repo} (${x.lang})`).join('\n') || 'Synced');
-  else if(c === 'ci') addLog(`GitOps Nodes: ${ci.total_ci_nodes || 97} | Tag: ${ci.release_tag || 'v1.0.0-mesh'} | Coverage: ${ci.ci_coverage || '100% VERIFIED'}`);
   else if(c === 'portal') window.open(HUB, '_blank');
   else if(c === 'clear') { out.innerHTML = ''; routePath = []; }
   else addLog('Unknown command.');
