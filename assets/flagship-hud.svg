@@ -1,29 +1,29 @@
-<svg width="900" height="235" viewBox="0 0 900 235" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="4" y="4" width="892" height="227" rx="18" fill="#050914" stroke="#00F0FF" stroke-width="2.5"/>
-  <text x="450" y="42" text-anchor="middle" fill="#38BDF8" font-family="sans-serif" font-size="22" font-weight="900">FLAGSHIP DISTRIBUTED &amp; SWARM ENGINES</text>
-  <text x="450" y="62" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="11.5">ZERO-DEPENDENCY CORE INFRASTRUCTURE // ARNABDAS789</text>
+<svg width="900" height="275" viewBox="0 0 900 275" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="892" height="267" rx="18" fill="#050914" stroke="#00F0FF" stroke-width="2.6"/>
+  <text x="450" y="44" text-anchor="middle" fill="#38BDF8" font-family="sans-serif" font-size="24" font-weight="900" letter-spacing="1">FLAGSHIP SYSTEMS &amp; NEURAL ENGINES</text>
+  <text x="450" y="68" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="13.5" font-weight="bold">ZERO-DEPENDENCY CORE INFRASTRUCTURE // ARNABDAS789</text>
 
-  <rect x="28" y="78" width="412" height="62" rx="12" fill="#0B1326" stroke="#F59E0B" stroke-width="1.6"/>
-  <circle cx="62" cy="109" r="18" fill="#451A03" stroke="#F59E0B" stroke-width="1.5"/>
-  <text x="62" y="114" text-anchor="middle" fill="#FBBF24" font-family="monospace" font-size="11" font-weight="bold">LAG</text>
-  <text x="92" y="104" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800">arnab-x-lag — Raft Consensus &amp; Chaos Engine</text>
-  <text x="92" y="124" fill="#94A3B8" font-family="sans-serif" font-size="12">5-node Raft election, CRC32 WAL &amp; lag fault-injector</text>
+  <rect x="26" y="88" width="414" height="76" rx="14" fill="#0B1326" stroke="#F59E0B" stroke-width="1.8"/>
+  <circle cx="64" cy="126" r="22" fill="#451A03" stroke="#F59E0B" stroke-width="1.8"/>
+  <text x="64" y="132" text-anchor="middle" fill="#FBBF24" font-family="monospace" font-size="13" font-weight="bold">LAG</text>
+  <text x="98" y="119" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">arnab-x-lag &amp; arnab-x-kv</text>
+  <text x="98" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="14">5-Node Raft Consensus &amp; LSM Storage</text>
 
-  <rect x="460" y="78" width="412" height="62" rx="12" fill="#0B1326" stroke="#00F0FF" stroke-width="1.6"/>
-  <circle cx="494" cy="109" r="18" fill="#082F49" stroke="#00F0FF" stroke-width="1.5"/>
-  <text x="494" y="114" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="11" font-weight="bold">DAS</text>
-  <text x="524" y="104" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800">das-x-arnab — AI Swarm War-Room Engine</text>
-  <text x="524" y="124" fill="#94A3B8" font-family="sans-serif" font-size="12">Lock-free ring buffer, AST blast-radius &amp; live SSE</text>
+  <rect x="460" y="88" width="414" height="76" rx="14" fill="#0B1326" stroke="#00F0FF" stroke-width="1.8"/>
+  <circle cx="498" cy="126" r="22" fill="#082F49" stroke="#00F0FF" stroke-width="1.8"/>
+  <text x="498" y="132" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="13" font-weight="bold">VM</text>
+  <text x="532" y="119" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">arnab-x-wasm &amp; arnab-x-vm</text>
+  <text x="532" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="14">Bytecode Emitter &amp; Mark-Sweep GC</text>
 
-  <rect x="28" y="152" width="412" height="62" rx="12" fill="#0B1326" stroke="#22C55E" stroke-width="1.6"/>
-  <circle cx="62" cy="183" r="18" fill="#052E16" stroke="#22C55E" stroke-width="1.5"/>
-  <text x="62" y="188" text-anchor="middle" fill="#4ADE80" font-family="monospace" font-size="11" font-weight="bold">OSS</text>
-  <text x="92" y="178" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800">Open-Source Upstream Contributions</text>
-  <text x="92" y="198" fill="#94A3B8" font-family="sans-serif" font-size="12">Verified UI geometry &amp; CI fixes merged via PRs</text>
+  <rect x="26" y="178" width="414" height="76" rx="14" fill="#0B1326" stroke="#22C55E" stroke-width="1.8"/>
+  <circle cx="64" cy="216" r="22" fill="#052E16" stroke="#22C55E" stroke-width="1.8"/>
+  <text x="64" y="222" text-anchor="middle" fill="#4ADE80" font-family="monospace" font-size="13" font-weight="bold">ZKP</text>
+  <text x="98" y="209" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">arnab-x-zkp &amp; arnab-x-sql</text>
+  <text x="98" y="233" fill="#CBD5E1" font-family="sans-serif" font-size="14">secp256k1 Schnorr ZKP &amp; MVCC B+Tree</text>
 
-  <rect x="460" y="152" width="412" height="62" rx="12" fill="#0B1326" stroke="#A855F7" stroke-width="1.6"/>
-  <circle cx="494" cy="183" r="18" fill="#2E1065" stroke="#A855F7" stroke-width="1.5"/>
-  <text x="494" y="188" text-anchor="middle" fill="#E879F9" font-family="monospace" font-size="11" font-weight="bold">V22</text>
-  <text x="524" y="178" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800">ARNABX-OS v22.0 Hyper-Mesh Kernel</text>
-  <text x="524" y="198" fill="#94A3B8" font-family="sans-serif" font-size="12">106+ repositories indexed with Merkle verification</text>
+  <rect x="460" y="178" width="414" height="76" rx="14" fill="#0B1326" stroke="#A855F7" stroke-width="1.8"/>
+  <circle cx="498" cy="216" r="22" fill="#2E1065" stroke="#A855F7" stroke-width="1.8"/>
+  <text x="498" y="222" text-anchor="middle" fill="#E879F9" font-family="monospace" font-size="13" font-weight="bold">NN</text>
+  <text x="532" y="209" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">arnab-x-nn &amp; das-x-arnab</text>
+  <text x="532" y="233" fill="#CBD5E1" font-family="sans-serif" font-size="14">Reverse-Mode Autograd &amp; Swarm AST</text>
 </svg>

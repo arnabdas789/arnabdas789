@@ -91,9 +91,9 @@ readme = f"""<div align="center">
 | **🌐 Master Portal** — *31-Pillar Hub* | [Launch App](https://arnab78.vercel.app) |
 | **💸 Expense Tracker** — *Finance & Budget* | [Open Repo]({gh_base}/expense-tracker) |
 | **📋 Kanban Task Manager** — *Workflow* | [Open Repo]({gh_base}/kanban-task-manager) |
-| **🌦️ Weather Pro** | Live Telemetry & Forecast | [Open Repo]({gh_base}/weather-pro) |
-| **🖥️ Nexus Command Center** | Developer Workspace | [Open Repo]({gh_base}/nexus-dev-command-center) |
-| **🛠️ ArnabX DevCLI** | Python Automation CLI | [Open Repo]({gh_base}/arnabx-devcli) |
+| **🌦️ Weather Pro** — *Live Telemetry & Forecast* | [Open Repo]({gh_base}/weather-pro) |
+| **🖥️ Nexus Command Center** — *Developer Workspace* | [Open Repo]({gh_base}/nexus-dev-command-center) |
+| **🛠️ ArnabX DevCLI** — *Python Automation CLI* | [Open Repo]({gh_base}/arnabx-devcli) |
 
 ---
 
