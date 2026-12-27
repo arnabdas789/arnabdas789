@@ -35,7 +35,7 @@
 ### 🚀 Featured Live Apps & Pillars
 
 | Featured App / Pillar | Action |
-| :--- | :--- | :--- |
+| :--- | :---: |
 | **🌐 Master Portal** — *31-Pillar Hub* | [Launch App](https://arnab78.vercel.app) |
 | **💸 Expense Tracker** — *Finance & Budget* | [Open Repo](https://github.com/arnabdas789/expense-tracker) |
 | **📋 Kanban Task Manager** — *Workflow* | [Open Repo](https://github.com/arnabdas789/kanban-task-manager) |
@@ -48,8 +48,8 @@
 ### ⚡ Latest Auto-Synced Updates ([View Full DevLog](./DAILY.md))
 
 | Repository & Overview | Stars |
-| :--- | :--- | :--- |
-| **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — *Master Command Portal connecting 31 Verified ArnabX Open-Sou* | ⭐ 0 |
+| :--- | :---: |
+| **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — *Master Command Portal connecting 31 Verified ArnabX Pillars* | ⭐ 0 |
 | **[arnabx-lorenz-attractor](https://github.com/arnabdas789/arnabx-lorenz-attractor)** — *🦋 Chaos Theory Lorenz Trajectory* | ⭐ 0 |
 | **[arnabx-nand-alu](https://github.com/arnabdas789/arnabx-nand-alu)** — *🔌 4-Bit ALU Carry-Lookahead Adder* | ⭐ 0 |
 | **[arnabx-base58-bitcoin](https://github.com/arnabdas789/arnabx-base58-bitcoin)** — *🪙 Cryptographic Base58Check Encoder* | ⭐ 0 |

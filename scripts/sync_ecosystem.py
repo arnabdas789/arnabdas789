@@ -63,7 +63,7 @@ readme = f"""<div align="center">
 ### 🧠 Engineering Pillars & Architecture Matrix
 
 | Domain | Core Engines Built | Stack |
-| :--- | :--- | :--- |
+| :--- | :---: |
 | **🔐 Cryptography & Security** | **[arnab-x-zkp](https://github.com/arnabdas789/arnab-x-zkp)** (secp256k1 Schnorr ZKP + Pedersen), AES-256-GCM, RSA-2048, Merkle Tree | `Web Crypto` `Python` `Number Theory` |
 | **⚛️ Quantum & Scientific Sim** | Qubit Bloch Simulator, N-Body Orbital Gravity, Lorenz Chaos, Mandelbrot | `HTML5 Canvas` `Physics` `Linear Algebra` |
 | **🤖 AI, ML & Signal Processing** | K-Means Clustering, DFT Spectrum Analyzer, Markov Chain, Kalman Filter | `DSP` `Stochastic Models` `Algorithms` |
@@ -87,7 +87,7 @@ readme = f"""<div align="center">
 ### 🚀 Featured Live Apps & Pillars
 
 | Featured App / Pillar | Action |
-| :--- | :--- | :--- |
+| :--- | :---: |
 | **🌐 Master Portal** — *31-Pillar Hub* | [Launch App](https://arnab78.vercel.app) |
 | **💸 Expense Tracker** — *Finance & Budget* | [Open Repo]({gh_base}/expense-tracker) |
 | **📋 Kanban Task Manager** — *Workflow* | [Open Repo]({gh_base}/kanban-task-manager) |
@@ -100,7 +100,7 @@ readme = f"""<div align="center">
 ### ⚡ Latest Auto-Synced Updates ([View Full DevLog](./DAILY.md))
 
 | Repository & Overview | Stars |
-| :--- | :--- | :--- |
+| :--- | :---: |
 {latest_table}
 
 ---
