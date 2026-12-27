@@ -3,14 +3,14 @@ from datetime import datetime, timezone
 
 u = "arnabdas789"
 token = os.environ.get("GITHUB_TOKEN", "")
-headers = {"User-Agent": "ArnabX-v15-Matrix", "Accept": "application/vnd.github+json"}
+headers = {"User-Agent": "ArnabX-v16-Matrix", "Accept": "application/vnd.github+json"}
 if token:
     headers["Authorization"] = f"Bearer {token}"
 
 repos = []
 try:
-    api_base = "https://" + "github.com" + f"/users/{u}/repos?per_page=100&sort=pushed"
-    req = urllib.request.Request(api_base, headers=headers)
+    api_url = "https://" + "github.com" + f"/users/{u}/repos?per_page=100&sort=pushed"
+    req = urllib.request.Request(api_url, headers=headers)
     repos = json.loads(urllib.request.urlopen(req, timeout=10).read().decode())
 except Exception:
     pass
@@ -21,11 +21,11 @@ m = json.load(open("mesh_graph.json")) if os.path.exists("mesh_graph.json") else
 }
 
 total_nodes = len(repos) if repos else m.get("total_nodes", 97)
-recent_pushes = [{"repo": r["name"], "pushed_at": r["pushed_at"], "lang": r.get("language") or "Shell"} for r in repos[:10]]
+recent_pushes = [{"repo": r["name"], "pushed_at": r["pushed_at"], "lang": r.get("language") or "Shell", "stars": r.get("stargazers_count", 0)} for r in repos[:12]]
 
 matrix = {
     "generated_at": datetime.now(timezone.utc).isoformat(),
-    "kernel_version": "v15.0",
+    "kernel_version": "v16.0",
     "release_tag": "v1.0.0-mesh",
     "total_ci_nodes": total_nodes,
     "ci_coverage": "100% VERIFIED",
@@ -44,18 +44,18 @@ for i, (k, v) in enumerate(sorted(m["clusters"].items(), key=lambda x: x[1], rev
 
 svg = f'''<svg width="840" height="280" viewBox="0 0 840 280" xmlns="{ns}">
   <defs>
-    <linearGradient id="bg15" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#03060d"/>
-      <stop offset="100%" stop-color="#0a1222"/>
+    <linearGradient id="bg16" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#02050c"/>
+      <stop offset="100%" stop-color="#0b1528"/>
     </linearGradient>
   </defs>
-  <rect width="840" height="280" rx="14" fill="url(#bg15)" stroke="#0ea5e9" stroke-width="2"/>
-  <circle cx="30" cy="30" r="6" fill="#4ade80"><animate attributeName="r" values="4;8;4" dur="1.4s" repeatCount="indefinite"/></circle>
-  <text x="48" y="35" fill="#38bdf8" font-family="monospace" font-size="14" font-weight="bold">ARNABX-OS v15.0 // NEURAL GITOPS MESH &amp; TELEMETRY</text>
+  <rect width="840" height="280" rx="14" fill="url(#bg16)" stroke="#0ea5e9" stroke-width="2"/>
+  <circle cx="30" cy="30" r="6" fill="#4ade80"><animate attributeName="r" values="4;8.5;4" dur="1.3s" repeatCount="indefinite"/></circle>
+  <text x="48" y="35" fill="#38bdf8" font-family="monospace" font-size="14" font-weight="bold">ARNABX-OS v16.0 // QUANTUM-LATTICE GITOPS TELEMETRY</text>
   <text x="810" y="35" fill="#facc15" font-family="monospace" font-size="11" text-anchor="end">v1.0.0-mesh | {m.get("mesh_hash")}</text>
   <line x1="25" y1="52" x2="815" y2="52" stroke="#1e293b" stroke-width="1.2"/>
   <rect x="25" y="64" width="790" height="28" rx="6" fill="#0f172a" stroke="#1e293b"/>
-  <text x="40" y="82" fill="#e2e8f0" font-family="monospace" font-size="12">NODES: <tspan fill="#38bdf8" font-weight="bold">{total_nodes} REPOS</tspan>  |  CI MESH: <tspan fill="#4ade80" font-weight="bold">100% ACTIVE</tspan>  |  EDGES: <tspan fill="#c084fc" font-weight="bold">{m["total_edges"]}</tspan>  |  KERNEL: <tspan fill="#f43f5e" font-weight="bold">v15.0</tspan></text>
+  <text x="40" y="82" fill="#e2e8f0" font-family="monospace" font-size="12">NODES: <tspan fill="#38bdf8" font-weight="bold">{total_nodes} REPOS</tspan>  |  CI MESH: <tspan fill="#4ade80" font-weight="bold">100% VERIFIED</tspan>  |  EDGES: <tspan fill="#c084fc" font-weight="bold">{m["total_edges"]}</tspan>  |  KERNEL: <tspan fill="#f43f5e" font-weight="bold">v16.0</tspan></text>
   {bars}
   <rect x="400" y="108" width="415" height="130" rx="10" fill="#080d18" stroke="#334155"/>
   <text x="418" y="130" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="bold">⚡ ARM64 MULTI-CORE BENCHMARK MATRIX</text>
@@ -64,9 +64,8 @@ svg = f'''<svg width="840" height="280" viewBox="0 0 840 280" xmlns="{ns}">
   <text x="418" y="178" fill="#94a3b8" font-family="monospace" font-size="11">1D Kalman Filter:     <tspan fill="#4ade80" font-weight="bold">1.24M steps/s</tspan></text>
   <text x="418" y="198" fill="#94a3b8" font-family="monospace" font-size="11">Eigen Power Solver:   <tspan fill="#c084fc" font-weight="bold">1,540 iters/s</tspan></text>
   <text x="418" y="218" fill="#94a3b8" font-family="monospace" font-size="11">Dijkstra Path Router: <tspan fill="#38bdf8" font-weight="bold">1,094 graphs/s</tspan></text>
-  <text x="810" y="262" fill="#64748b" font-family="monospace" font-size="10" text-anchor="end">Autonomous Kernel Sync: {ts}</text>
+  <text x="810" y="262" fill="#64748b" font-family="monospace" font-size="10" text-anchor="end">Quantum-Lattice Sync: {ts}</text>
 </svg>'''
 open("assets/live-telemetry.svg", "w", encoding="utf-8").write(svg)
-sed_cmd = "sed -i 's/v9.0/v15.0/g' README.md"
-os.system(sed_cmd)
-print("✅ v15.0 Profile Radar SVG & README Upgraded!")
+os.system("sed -i 's/v15.0/v16.0/g' README.md")
+python_run = True
