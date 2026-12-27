@@ -2,18 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARNABX-OS v19.0 // DIJKSTRA-GRAVITY MESH KERNEL</title>
+<title>ARNABX-OS v20.0 APEX // FFT-REACTIVE 3D KERNEL</title>
 <style>
   *{box-sizing:border-box}
   body{background:#02040a;color:#38bdf8;font-family:'Courier New',monospace;margin:0;padding:12px}
   .wrap{max-width:1100px;margin:auto;display:grid;gap:12px}
-  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 44px rgba(14,165,233,0.3)}
+  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 46px rgba(14,165,233,0.32)}
   .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:1px solid #1e293b;padding-bottom:8px;margin-bottom:10px;font-size:12px}
   .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
   .btn{background:#0f172a;border:1px solid #334155;color:#e2e8f0;padding:4px 10px;border-radius:6px;font-family:inherit;font-size:11px;cursor:pointer}
   .btn.active,.btn:hover{border-color:#0ea5e9;background:#0c243c;color:#38bdf8}
-  canvas#holo{width:100%;height:330px;background:radial-gradient(circle at center,#10203d 0%,#02040a 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
-  canvas#eq{width:100%;height:30px;background:#04070f;border-radius:6px;margin-top:8px;border:1px solid #1e293b;display:block}
+  canvas#holo{width:100%;height:330px;background:radial-gradient(circle at center,#122445 0%,#02040a 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
+  canvas#eq{width:100%;height:32px;background:#04070f;border-radius:6px;margin-top:8px;border:1px solid #1e293b;display:block}
   #log{height:160px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:8px;background:#04070f;border-radius:6px}
   .bar{display:flex;align-items:center;margin-top:8px;border-top:1px solid #1e293b;padding-top:8px}
   input{background:transparent;border:none;color:#4ade80;font-family:inherit;font-size:13px;flex:1;outline:none;margin-left:8px}
@@ -24,7 +24,7 @@
 <div class="wrap">
   <div class="box">
     <div class="top">
-      <span>🧠 <b>DIJKSTRA-GRAVITY KERNEL v19.0</b> // <span class="y">v1.0.0-mesh</span></span>
+      <span>👑 <b>ARNABX-OS v20.0 APEX</b> // <span class="y">v1.0.0-mesh</span></span>
       <span id="hash" class="g">MERKLE: VERIFYING...</span>
     </div>
     <div class="filters">
@@ -35,31 +35,39 @@
       <button class="btn" onclick="setFilter('webapp',this)" style="color:#38bdf8">WEBAPP</button>
       <button class="btn" onclick="setFilter('core',this)" style="color:#facc15">CORE</button>
       <button class="btn" onclick="triggerWarp()" style="border-color:#f43f5e;color:#f43f5e">⚡ WARP</button>
-      <button class="btn" onclick="startTour()" style="border-color:#4ade80;color:#4ade80">▶ TOUR</button>
+      <button class="btn" onclick="toggleMic()" style="border-color:#c084fc;color:#c084fc">🎙️ FFT-MIC</button>
     </div>
     <canvas id="holo"></canvas>
     <canvas id="eq"></canvas>
-    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Gravity-Well Cursor Active &bull; Tap node for Live App &amp; Source &bull; Use <b>route &lt;a&gt; &lt;b&gt;</b> in shell</div>
+    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Tap 🎙️ FFT-MIC for live audio-reactive 3D lattice &bull; Tap node for Live App &amp; Source</div>
   </div>
   <div class="box">
-    <div class="top"><span>⚡ <b>ARNABX-OS v19.0</b> // DIJKSTRA ROUTER + VOICE SYNTH SHELL</span><span id="meta" class="p">BOOTING...</span></div>
-    <div id="log">Kernel v19.0 Ready. Commands: <span class="y">help</span> | <span class="y">route &lt;a&gt; &lt;b&gt;</span> | <span class="y">warp</span> | <span class="y">probe &lt;repo&gt;</span> | <span class="y">ping &lt;repo&gt;</span> | <span class="y">voice</span> | <span class="y">portal</span></div>
-    <div class="bar"><span class="g">arnabx@v19:~$</span><input id="cmd" placeholder="Try: route arnabx-sentinel arnabx-kalman-filter, warp, voice..."></div>
+    <div class="top"><span>⚡ <b>ARNABX-OS v20.0</b> // DIJKSTRA + FFT + API SHELL</span><span id="meta" class="p">BOOTING...</span></div>
+    <div id="log">Apex Kernel v20.0 Ready. Commands: <span class="y">help</span> | <span class="y">mic</span> | <span class="y">route &lt;a&gt; &lt;b&gt;</span> | <span class="y">warp</span> | <span class="y">probe &lt;repo&gt;</span> | <span class="y">ping &lt;repo&gt;</span> | <span class="y">portal</span></div>
+    <div class="bar"><span class="g">arnabx@v20:~$</span><input id="cmd" placeholder="Try: mic, warp, route arnabx-sentinel arnabx-kalman-filter..."></div>
   </div>
 </div>
 <script>
 const U = "arnabdas789", GH = "https://" + "github.com/" + U + "/", HUB = "https://" + U + ".github.io/arnabx-ecosystem-hub/";
 const API_REPO = "https://" + "github.com" + "/repos/" + U + "/";
 const COLORS = { crypto: '#f43f5e', math: '#c084fc', devops: '#4ade80', webapp: '#38bdf8', core: '#facc15' };
-let mesh = { nodes: [], edges: [] }, ci = {}, pts = [], idxMap = {}, packets = [], routePath = [], activeFilter = 'all', rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0, ptrX = -999, ptrY = -999, ringAngle = 0, drops = [], energy = 0.25, voiceOn = false;
+let mesh = { nodes: [], edges: [] }, ci = {}, pts = [], idxMap = {}, packets = [], routePath = [], activeFilter = 'all', rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0, ptrX = -999, ptrY = -999, ringAngle = 0, drops = [], energy = 0.25, analyser = null, freqData = null;
 
-function speak(msg) {
-  if (!voiceOn || !('speechSynthesis' in window)) return;
-  try { window.speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(msg); u.rate = 1.15; u.pitch = 0.85; window.speechSynthesis.speak(u); } catch(e) {}
+async function toggleMic() {
+  if (analyser) { analyser = null; addLog('[FFT-MIC] Live audio reactivity disabled.'); return; }
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const ac = new (window.AudioContext || window.webkitAudioContext)();
+    const src = ac.createMediaStreamSource(stream);
+    analyser = ac.createAnalyser(); analyser.fftSize = 128;
+    src.connect(analyser);
+    freqData = new Uint8Array(analyser.frequencyBinCount);
+    addLog('[FFT-MIC] Live Microphone FFT Analyzer ONLINE — Speak or play music!');
+  } catch (e) { addLog('[FFT-MIC ERR] Microphone permission denied or unavailable.'); }
 }
 
 function triggerWarp() {
-  energy = 1.0; rotY = 0.068; rotX = 0.032; speak("Quantum warp engaged.");
+  energy = 1.0; rotY = 0.07; rotX = 0.035;
   addLog('[WARP] Engaging Quantum-Tunneling Hyperspace Scan...');
   setTimeout(() => { rotY = 0.007; rotX = 0.004; energy = 0.25; }, 1800);
 }
@@ -67,7 +75,7 @@ function triggerWarp() {
 function traceRoute(aName, bName) {
   const a = idxMap[aName], b = idxMap[bName], hub = idxMap['arnabx-ecosystem-hub'] || pts[0];
   if (!a || !b) return addLog('[ROUTE ERR] Specify two valid repo names (use Tab to autocomplete).');
-  routePath = [a, hub, b]; energy = 0.95; speak("Dijkstra route locked.");
+  routePath = [a, hub, b]; energy = 0.95;
   addLog(`[DIJKSTRA ROUTE] ${a.id} ➔ ${hub.id} ➔ ${b.id} [2 HOPS | OPTIMAL]`);
 }
 
@@ -76,19 +84,6 @@ function setFilter(f, el) {
   document.querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
   if(el) el.classList.add('active');
   addLog(`[FILTER] Isolated cluster: ${f.toUpperCase()}`);
-}
-
-function startTour() {
-  if (!pts.length) return;
-  addLog('[AUTO-TOUR] Probing top ecosystem pillars...');
-  let i = 0;
-  const iv = setInterval(() => {
-    const n = pts[i % Math.min(10, pts.length)];
-    energy = 0.75;
-    document.getElementById('hud-tip').innerHTML = `🛰️ [TOUR] <b>${n.id}</b> [${n.cluster.toUpperCase()}] &bull; Files: <span class="g">${n.files}</span> &bull; Size: <span class="y">${n.kb} KB</span>`;
-    addLog(`  → ${n.id} (${n.cluster}, ${n.kb} KB) [CI: PASS]`);
-    if (++i >= 5) clearInterval(iv);
-  }, 800);
 }
 
 async function probeRepo(name) {
@@ -128,17 +123,17 @@ const eq = document.getElementById('eq'), ectx = eq.getContext('2d');
 
 function buildMesh(list) {
   cvs.width = cvs.offsetWidth; cvs.height = 330;
-  eq.width = eq.offsetWidth; eq.height = 30;
+  eq.width = eq.offsetWidth; eq.height = 32;
   drops = Array.from({length: Math.floor(cvs.width / 22)}, () => Math.random() * 330);
   const N = Math.max(list.length, 1), phi = Math.PI * (3 - Math.sqrt(5));
   pts = list.map((n, i) => {
     const y = 1 - (i / (N - 1 || 1)) * 2, r = Math.sqrt(Math.max(0, 1 - y * y)), theta = phi * i;
-    const obj = { ...n, x: Math.cos(theta) * r * 116, y: y * 116, z: Math.sin(theta) * r * 116, col: COLORS[n.cluster] || '#38bdf8' };
+    const obj = { ...n, bx: Math.cos(theta) * r * 114, by: y * 114, bz: Math.sin(theta) * r * 114, x: Math.cos(theta) * r * 114, y: y * 114, z: Math.sin(theta) * r * 114, col: COLORS[n.cluster] || '#38bdf8' };
     idxMap[n.id] = obj;
     return obj;
   });
   const edges = mesh.edges || [];
-  packets = Array.from({length: Math.min(34, edges.length)}, (_, i) => ({
+  packets = Array.from({length: Math.min(36, edges.length)}, (_, i) => ({
     edge: edges[i % edges.length], t: Math.random(), spd: 0.009 + Math.random() * 0.012
   }));
   requestAnimationFrame(render);
@@ -146,32 +141,41 @@ function buildMesh(list) {
 
 function render() {
   ctx.clearRect(0, 0, cvs.width, cvs.height);
+  let bass = 0;
+  if (analyser && freqData) {
+    analyser.getByteFrequencyData(freqData);
+    bass = (freqData[1] + freqData[2] + freqData[3]) / (3 * 255);
+    energy = Math.max(energy, bass * 1.4);
+  }
+
   ctx.fillStyle = 'rgba(56,189,248,0.08)'; ctx.font = '10px monospace';
   drops.forEach((y, i) => {
     ctx.fillText(Math.random() > 0.5 ? '1' : '0', i * 22, y);
-    drops[i] = y > cvs.height ? 0 : y + 1.3;
+    drops[i] = y > cvs.height ? 0 : y + 1.3 + bass * 4;
   });
 
   const cx = cvs.width / 2, cy = cvs.height / 2, cosY = Math.cos(rotY), sinY = Math.sin(rotY), cosX = Math.cos(rotX), sinX = Math.sin(rotX);
-  ringAngle += 0.016;
+  ringAngle += 0.016 + bass * 0.04;
 
   [0.32, -0.45].forEach((tilt, idx) => {
     ctx.save(); ctx.translate(cx, cy); ctx.rotate(tilt);
     ctx.strokeStyle = idx === 0 ? 'rgba(14,165,233,0.36)' : 'rgba(192,132,252,0.32)';
-    ctx.lineWidth = 1.4;
-    ctx.beginPath(); ctx.ellipse(0, 0, 168, 40, 0, 0, Math.PI * 2); ctx.stroke();
+    ctx.lineWidth = 1.4 + bass * 1.5;
+    const rx = 168 + bass * 22, ry = 40 + bass * 8;
+    ctx.beginPath(); ctx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2); ctx.stroke();
     const ang = idx === 0 ? ringAngle : -ringAngle * 1.35;
     ctx.fillStyle = idx === 0 ? '#4ade80' : '#f43f5e';
-    ctx.beginPath(); ctx.arc(Math.cos(ang) * 168, Math.sin(ang) * 40, 3.8, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(Math.cos(ang) * rx, Math.sin(ang) * ry, 3.8 + bass * 2, 0, Math.PI * 2); ctx.fill();
     ctx.restore();
   });
 
+  const pulseScale = 1 + bass * 0.28;
   pts.forEach(p => {
     let x1 = p.x * cosY - p.z * sinY, z1 = p.z * cosY + p.x * sinY;
     let y2 = p.y * cosX - z1 * sinX, z2 = z1 * cosX + p.y * sinX;
     p.x = x1; p.y = y2; p.z = z2;
-    const sc = 315 / (315 + z2);
-    let sx = cx + x1 * sc, sy = cy + y2 * sc;
+    const sc = 315 / (315 + z2 * pulseScale);
+    let sx = cx + x1 * pulseScale * sc, sy = cy + y2 * pulseScale * sc;
     const distPtr = Math.hypot(sx - ptrX, sy - ptrY);
     if (distPtr < 65) { sx += (ptrX - sx) * 0.14; sy += (ptrY - sy) * 0.14; }
     p.sx = sx; p.sy = sy; p.sc = sc;
@@ -206,17 +210,17 @@ function render() {
     const dim = (activeFilter !== 'all' && a.cluster !== activeFilter);
     ctx.fillStyle = a.col;
     ctx.globalAlpha = dim ? 0.1 : Math.min(1, Math.max(0.3, a.sc));
-    ctx.beginPath(); ctx.arc(a.sx, a.sy, Math.max(2.2, (dim ? 2.5 : 4.8) * a.sc), 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(a.sx, a.sy, Math.max(2.2, (dim ? 2.5 : 4.8 + bass * 2.5) * a.sc), 0, Math.PI * 2); ctx.fill();
   });
   ctx.globalAlpha = 1;
 
   ectx.clearRect(0, 0, eq.width, eq.height);
   const bars = 36, bw = eq.width / bars;
-  energy = Math.max(0.22, energy * 0.96);
+  energy = Math.max(0.22, energy * 0.95);
   for (let i = 0; i < bars; i++) {
-    const h = (Math.sin(ringAngle * 4 + i * 0.45) * 0.5 + 0.5) * 22 * energy + 3;
+    const val = (analyser && freqData) ? (freqData[i] / 255) * 28 + 2 : (Math.sin(ringAngle * 4 + i * 0.45) * 0.5 + 0.5) * 24 * energy + 3;
     ectx.fillStyle = i % 3 === 0 ? '#38bdf8' : (i % 3 === 1 ? '#4ade80' : '#c084fc');
-    ectx.fillRect(i * bw + 2, 28 - h, bw - 4, h);
+    ectx.fillRect(i * bw + 2, 30 - val, bw - 4, val);
   }
   requestAnimationFrame(render);
 }
@@ -251,11 +255,11 @@ inp.addEventListener('keydown', e => {
   if(e.key !== 'Enter') return;
   const raw = inp.value.trim(), c = raw.toLowerCase(); inp.value = '';
   energy = 0.9;
-  addLog('<span class="g">arnabx@v19:~$</span> ' + raw);
-  if(c === 'help') addLog('Commands: route <a> <b> | warp | probe <repo> | ping <repo> | voice | latest | ci | portal | clear');
+  addLog('<span class="g">arnabx@v20:~$</span> ' + raw);
+  if(c === 'help') addLog('Commands: mic | route <a> <b> | warp | probe <repo> | ping <repo> | latest | ci | portal | clear');
+  else if(c === 'mic') toggleMic();
   else if(c.startsWith('route ')) { const p = raw.split(/\s+/); traceRoute(p[1], p[2]); }
   else if(c === 'warp') triggerWarp();
-  else if(c === 'voice') { voiceOn = !voiceOn; addLog(`Voice Telemetry: ${voiceOn ? 'ONLINE' : 'MUTED'}`); if(voiceOn) speak("Voice telemetry online."); }
   else if(c.startsWith('probe ')) probeRepo(raw.slice(6).trim());
   else if(c.startsWith('ping ')) pingEndpoint(raw.slice(5).trim());
   else if(c === 'latest') addLog((ci.recent_pushes || []).map(x=>`• [${x.pushed_at.slice(0,10)}] ${x.repo} (${x.lang})`).join('\n') || 'Synced');

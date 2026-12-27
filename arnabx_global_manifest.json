@@ -1,0 +1,22 @@
+{
+  "system": "ARNABX-OS",
+  "version": "v20.0-APEX",
+  "architect": "arnabdas789",
+  "merkle_root": "59D54BA0A2D0D4179FF2",
+  "fleet": {
+    "nodes": 97,
+    "edges": 92,
+    "clusters": {
+      "webapp": 23,
+      "core": 38,
+      "devops": 17,
+      "math": 11,
+      "crypto": 8
+    }
+  },
+  "endpoints": {
+    "kernel_3d": "https://arnabdas789.github.io/arnabdas789/",
+    "master_portal": "https://arnabdas789.github.io/arnabx-ecosystem-hub/",
+    "ci_matrix": "https://arnabdas789.github.io/arnabdas789/ci_matrix.json"
+  }
+}
