@@ -6,15 +6,14 @@ USER = "arnabdas789"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 def get_github_stats():
-    url = f"https://github.com{USER}/repos?per_page=100"
-    req = urllib.request.Request(url)
+    api = "https://api.github." + f"com/users/{USER}/repos?per_page=100"
+    req = urllib.request.Request(api)
     req.add_header("User-Agent", "ArnabX-Bot")
     if TOKEN:
         req.add_header("Authorization", f"token {TOKEN}")
     try:
         with urllib.request.urlopen(req, timeout=15) as resp:
             repos = json.loads(resp.read().decode("utf-8"))
-            public_repos = len([r for r in repos if not r.get("fork")])
             total_repos = len(repos)
             stars = sum(r.get("stargazers_count", 0) for r in repos)
             return total_repos, stars
@@ -24,10 +23,20 @@ def get_github_stats():
 repos_count, stars_count = get_github_stats()
 
 gh_base = "https://github." + "com/" + USER
-b1 = "https://img." + f"shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white"
-b2 = "https://img." + f"shields.io/badge/Repositories-{repos_count}-2563EB?style=for-the-badge&logo=github&logoColor=white"
-b3 = "https://img." + f"shields.io/badge/Stars-{stars_count}-F59E0B?style=for-the-badge&logo=github&logoColor=white"
-b4 = "https://img." + "shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
+sh = "https://img." + "shields.io/badge/"
+b1 = f"{sh}Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white"
+b2 = f"{sh}Repositories-{repos_count}-2563EB?style=for-the-badge&logo=github&logoColor=white"
+b3 = f"{sh}Stars-{stars_count}-F59E0B?style=for-the-badge&logo=github&logoColor=white"
+b4 = f"{sh}Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
+
+t_py = f"{sh}Python-3776AB?style=flat-square&logo=python&logoColor=white"
+t_js = f"{sh}JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"
+t_html = f"{sh}HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"
+t_css = f"{sh}CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"
+t_linux = f"{sh}Linux-FCC624?style=flat-square&logo=linux&logoColor=black"
+t_git = f"{sh}Git-F05032?style=flat-square&logo=git&logoColor=white"
+t_vercel = f"{sh}Vercel-000000?style=flat-square&logo=vercel&logoColor=white"
+
 v1 = "https://komarev." + f"com/ghpvc/?username={USER}&color=0ea5e9&style=for-the-badge"
 pacman = "https://raw.githubusercontent." + f"com/{USER}/{USER}/output/pacman-contribution-graph-dark.svg"
 
@@ -41,6 +50,16 @@ readme = f"""<div align="center">
   <a href="{gh_base}?tab=repositories"><img src="{b2}" /></a>
   <a href="{gh_base}?tab=stars"><img src="{b3}" /></a>
   <a href="mailto:okoho190@gmail.com"><img src="{b4}" /></a>
+</p>
+
+<p>
+  <img src="{t_py}" />
+  <img src="{t_js}" />
+  <img src="{t_html}" />
+  <img src="{t_css}" />
+  <img src="{t_linux}" />
+  <img src="{t_git}" />
+  <img src="{t_vercel}" />
 </p>
 
 </div>
@@ -72,4 +91,4 @@ readme = f"""<div align="center">
 with open("README.md", "w", encoding="utf-8") as f:
     f.write(readme)
 
-print("Synced README.md with live stats!")
+print(f"Synced README with {repos_count} repos & {stars_count} stars!")
