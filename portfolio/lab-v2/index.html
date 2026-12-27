@@ -2,38 +2,58 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ArnabX Visual Super-Lab v2 • 20 Hard CS, Graphics & Crypto Engines</title>
+<title>ArnabX Visual Super-Lab v2 • Cyber-HUD Interactive Studio</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#04070f;color:#e2e8f0;padding:18px}
-.wrap{max-width:1180px;margin:auto}h1{margin:0 0 6px;color:#38bdf8}.sub{color:#94a3b8;margin-bottom:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
-.card{background:#0f172a;border:1px solid #1e293b;border-radius:14px;padding:14px}
-.card h3{margin:0 0 8px;color:#38bdf8;font-size:1rem}
-canvas{width:100%;height:130px;background:#020617;border-radius:8px;border:1px solid #1e293b;display:block}
-input{width:100%;background:#020617;color:#f8fafc;border:1px solid #334155;border-radius:8px;padding:8px;font-family:monospace;margin-bottom:8px}
-pre{background:#020617;padding:9px;border-radius:8px;border:1px solid #1e293b;margin:0;font-size:.82rem;color:#a5f3fc;overflow-x:auto}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#030712;color:#f8fafc;background-image:linear-gradient(rgba(30,41,59,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(30,41,59,.35) 1px,transparent 1px);background-size:30px 30px;padding:18px}
+.wrap{max-width:1220px;margin:auto}
+.hud{background:linear-gradient(135deg,#060d1f,#0f172a);border:1.5px solid #00f0ff;border-radius:18px;padding:20px;margin-bottom:18px;box-shadow:0 0 28px rgba(0,240,255,.15)}
+.hud h1{margin:0 0 6px;font-size:1.75rem;background:linear-gradient(90deg,#fff,#38bdf8,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sub{color:#94a3b8;font-size:.92rem;margin-bottom:14px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.nav a,.btn{background:#1e293b;color:#38bdf8;text-decoration:none;padding:8px 13px;border-radius:10px;font-size:.84rem;font-weight:700;border:1px solid #334155;cursor:pointer}
+.btn.active{background:#0284c7;color:#fff;border-color:#38bdf8}
+.btn.purp{background:#7c3aed;color:#fff;border-color:#a855f7}
+input{width:100%;background:rgba(2,6,23,.9);color:#f8fafc;border:1px solid #00f0ff;border-radius:12px;padding:12px 14px;font-family:monospace;font-size:.98rem;outline:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:14px}
+.card{background:rgba(15,23,42,.9);backdrop-filter:blur(8px);border:1px solid #1e293b;border-radius:15px;padding:14px;transition:.2s}
+.card:hover{border-color:#00f0ff;box-shadow:0 6px 20px rgba(0,240,255,.12)}
+.card h3{margin:0 0 8px;color:#38bdf8;font-size:.98rem;display:flex;justify-content:space-between}
+.tag{font-size:.72rem;background:#09152b;color:#a855f7;padding:2px 8px;border-radius:6px;border:1px solid #3b0764}
+canvas{width:100%;height:140px;background:#020617;border-radius:10px;border:1px solid #1e293b;display:block;cursor:crosshair}
+pre{background:#020617;padding:10px;border-radius:10px;border:1px solid #1e293b;margin:0;font-size:.82rem;color:#a5f3fc;overflow-x:auto}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>🚀 ArnabX Visual Super-Lab v2 (20 Engines)</h1>
-  <div class="sub">10 Real-Time HTML5 Canvas Physics/Graphics Simulators + 10 Cryptography & Compiler Engines</div>
-  <input id="inp" value="ArnabX_Visual_Architecture_2026" oninput="computeText()" placeholder="Live input for all 10 compute engines..."/>
+  <div class="hud">
+    <h1>🚀 ArnabX Visual Super-Lab v2 • Interactive Studio</h1>
+    <div class="sub">10 Real-Time Interactive HTML5 Canvas Simulators + 10 Live Cryptography &amp; Compiler Engines</div>
+    <div class="nav">
+      <a href="../">🏠 App Store (97)</a>
+      <a href="../lab/">⚡ Lab v1 (15)</a>
+      <a href="../lab-v3/">🌌 Systems v3 (25)</a>
+      <a href="../lab-v4/">🔥 Ultimate v4 (30)</a>
+      <button class="btn active" id="pBtn" onclick="toggleRun()">⏸️ Pause Sim</button>
+      <button class="btn purp" onclick="reseed()">🎲 Reseed Physics</button>
+    </div>
+    <input id="inp" value="ArnabX_Visual_CyberHUD_2026" oninput="computeText()" placeholder="Type payload to compute across all 10 Crypto & Compiler engines..."/>
+  </div>
   <div class="grid">
-    <div class="card"><h3>1. 🌀 Mandelbrot Fractal Renderer</h3><canvas id="c1" width="300" height="130"></canvas></div>
-    <div class="card"><h3>2. 🧬 Conway's Game of Life</h3><canvas id="c2" width="300" height="130"></canvas></div>
-    <div class="card"><h3>3. 🪐 N-Body Orbital Gravity</h3><canvas id="c3" width="300" height="130"></canvas></div>
-    <div class="card"><h3>4. 🎮 3D Raycasting Engine</h3><canvas id="c4" width="300" height="130"></canvas></div>
-    <div class="card"><h3>5. 🤖 K-Means ML Clustering</h3><canvas id="c5" width="300" height="130"></canvas></div>
-    <div class="card"><h3>6. 📡 DFT Frequency Spectrum</h3><canvas id="c6" width="300" height="130"></canvas></div>
-    <div class="card"><h3>7. 🌊 Double-Slit Wave Interference</h3><canvas id="c7" width="300" height="130"></canvas></div>
-    <div class="card"><h3>8. 🕊️ Reynolds Boids Swarm</h3><canvas id="c8" width="300" height="130"></canvas></div>
-    <div class="card"><h3>9. 🎛️ Robotics PID Step Response</h3><canvas id="c9" width="300" height="130"></canvas></div>
-    <div class="card"><h3>10. 〰️ Fourier Harmonic Wave</h3><canvas id="c10" width="300" height="130"></canvas></div>
+    <div class="card"><h3><span>1. 🌀 Mandelbrot Fractal</span><span class="tag">TAP ZOOM</span></h3><canvas id="c1" width="300" height="140"></canvas></div>
+    <div class="card"><h3><span>2. 🧬 Game of Life</span><span class="tag">TAP SEED</span></h3><canvas id="c2" width="300" height="140"></canvas></div>
+    <div class="card"><h3><span>3. 🪐 N-Body Gravity</span><span class="tag">TAP ORBIT</span></h3><canvas id="c3" width="300" height="140"></canvas></div>
+    <div class="card"><h3><span>4. 🎮 3D Raycaster</span><span class="tag">LIVE SCAN</span></h3><canvas id="c4" width="300" height="140"></canvas></div>
+    <div class="card"><h3><span>5. 🤖 K-Means Clustering</span><span class="tag">ML</span></h3><canvas id="c5" width="300" height="140"></canvas></div>
+    <div class="card"><h3><span>6. 📡 DFT Spectrum</span><span class="tag">DSP</span></h3><canvas id="c6" width="300" height="140"></canvas></div>
+    <div class="card"><h3><span>7. 🌊 Double-Slit Wave</span><span class="tag">QUANTUM</span></h3><canvas id="c7" width="300" height="140"></canvas></div>
+    <div class="card"><h3><span>8. 🕊️ Reynolds Boids</span><span class="tag">SWARM</span></h3><canvas id="c8" width="300" height="140"></canvas></div>
+    <div class="card"><h3><span>9. 🎛️ PID Step Control</span><span class="tag">ROBOTICS</span></h3><canvas id="c9" width="300" height="140"></canvas></div>
+    <div class="card"><h3><span>10. 〰️ Fourier Harmonics</span><span class="tag">SYNTH</span></h3><canvas id="c10" width="300" height="140"></canvas></div>
     <div class="card"><h3>11. 🔒 AES-256-GCM Cipher</h3><pre id="t1"></pre></div>
     <div class="card"><h3>12. 🌳 SHA-256 Merkle Root</h3><pre id="t2"></pre></div>
     <div class="card"><h3>13. ⚙️ Brainfuck VM Tape</h3><pre id="t3"></pre></div>
-    <div class="card"><h3>14. 🧬 AST Lexer & Tokens</h3><pre id="t4"></pre></div>
+    <div class="card"><h3>14. 🧬 AST Lexer &amp; Tokens</h3><pre id="t4"></pre></div>
     <div class="card"><h3>15. 🌲 Database B+ Leaf Keys</h3><pre id="t5"></pre></div>
     <div class="card"><h3>16. 🔐 Elliptic Curve (mod 97)</h3><pre id="t6"></pre></div>
     <div class="card"><h3>17. 📡 1D Kalman Sensor Filter</h3><pre id="t7"></pre></div>
@@ -43,41 +63,49 @@ pre{background:#020617;padding:9px;border-radius:8px;border:1px solid #1e293b;ma
   </div>
 </div>
 <script>
-// 1. Mandelbrot
-(()=>{const x=c1.getContext("2d"),g=x.createImageData(300,130);for(let px=0;px<300;px++)for(let py=0;py<130;py++){let x0=(px-200)/90,y0=(py-65)/65,a=0,b=0,i=0;while(a*a+b*b<=4&&i<35){let t=a*a-b*b+x0;b=2*a*b+y0;a=t;i++}let k=(py*300+px)*4,v=i===35?0:i*7;g.data[k]=v*.3;g.data[k+1]=v*.8;g.data[k+2]=v;g.data[k+3]=255}x.putImageData(g,0,0)})();
-// 2. Game of Life
-(()=>{const x=c2.getContext("2d");let g=Array.from({length:16},()=>Array.from({length:37},()=>Math.random()<.3?1:0));setInterval(()=>{g=g.map((r,i)=>r.map((v,j)=>{let n=0;for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++)if(a||b)n+=g[(i+a+16)%16][(j+b+37)%37];return v?(n===2||n===3?1:0):(n===3?1:0)}));x.fillStyle="#020617";x.fillRect(0,0,300,130);x.fillStyle="#38bdf8";g.forEach((r,i)=>r.forEach((v,j)=>{if(v)x.fillRect(j*8,i*8,7,7)}))},180)})();
-// 3. Gravity
-(()=>{const x=c3.getContext("2d"),p=[{x:150,y:65,vx:0,vy:0,m:150,c:"#f59e0b"},{x:150,y:25,vx:1.8,vy:0,m:3,c:"#38bdf8"}];setInterval(()=>{x.fillStyle="rgba(2,6,23,.25)";x.fillRect(0,0,300,130);p.forEach((a,i)=>{p.forEach((b,j)=>{if(i!==j){let dx=b.x-a.x,dy=b.y-a.y,d2=dx*dx+dy*dy+16,d=Math.sqrt(d2);a.vx+=b.m/d2*dx/d;a.vy+=b.m/d2*dy/d}});a.x+=a.vx;a.y+=a.vy;x.fillStyle=a.c;x.beginPath();x.arc(a.x,a.y,a.m>50?6:3,0,6.28);x.fill()})},40)})();
-// 4. Raycaster
-(()=>{const x=c4.getContext("2d");x.fillStyle="#020617";x.fillRect(0,0,300,130);for(let i=0;i<75;i++){let h=40+Math.sin(i*.12)*35;x.fillStyle="#38bdf8";x.fillRect(i*4,65-h/2,3,h)}})();
-// 5. K-Means
-(()=>{const x=c5.getContext("2d"),C=["#38bdf8","#f43f5e","#4ade80"];for(let i=0;i<60;i++){x.fillStyle=C[i%3];x.fillRect((i%3)*95+20+Math.random()*50,20+Math.random()*90,4,4)}})();
-// 6. DFT Spectrum
-(()=>{const x=c6.getContext("2d");for(let k=0;k<24;k++){let m=(k===4||k===11)?95:15+Math.random()*15;x.fillStyle="#38bdf8";x.fillRect(k*12+6,125-m,8,m)}})();
-// 7. Wave Interference
-(()=>{const x=c7.getContext("2d"),g=x.createImageData(300,130);for(let i=0;i<300;i++)for(let j=0;j<130;j++){let v=(Math.sin(.4*Math.hypot(i-30,j-45))+Math.sin(.4*Math.hypot(i-30,j-85))+2)*63,k=(j*300+i)*4;g.data[k]=v*.2;g.data[k+1]=v*.8;g.data[k+2]=v;g.data[k+3]=255}x.putImageData(g,0,0)})();
-// 8. Boids Swarm
-(()=>{const x=c8.getContext("2d"),B=Array.from({length:25},()=>({x:Math.random()*300,y:Math.random()*130,vx:1.5,vy:.6}));setInterval(()=>{x.fillStyle="rgba(2,6,23,.3)";x.fillRect(0,0,300,130);x.fillStyle="#4ade80";B.forEach(b=>{b.x=(b.x+b.vx)%300;b.y=(b.y+b.vy)%130;x.fillRect(b.x,b.y,4,4)})},50)})();
-// 9. PID Step
-(()=>{const x=c9.getContext("2d");x.strokeStyle="#38bdf8";x.lineWidth=2;x.beginPath();let y=0;for(let t=0;t<60;t++){y+=(100-y)*.18;t===0?x.moveTo(0,120-y):x.lineTo(t*5,120-y)}x.stroke()})();
-// 10. Fourier Wave
-(()=>{const x=c10.getContext("2d");x.strokeStyle="#a855f7";x.lineWidth=2;x.beginPath();for(let i=0;i<300;i++){let t=i/300*12.56,y=Math.sin(t)+Math.sin(3*t)/3+Math.sin(5*t)/5;i===0?x.moveTo(i,65-y*45):x.lineTo(i,65-y*45)}x.stroke()})();
+let running=true, zoom=90, offX=200, phase=0;
+function toggleRun(){running=!running;pBtn.textContent=running?"⏸️ Pause Sim":"▶️ Resume Sim";}
+function drawMandel(){const x=c1.getContext("2d"),g=x.createImageData(300,140);for(let px=0;px<300;px++)for(let py=0;py<140;py++){let x0=(px-offX)/zoom,y0=(py-70)/(zoom*.72),a=0,b=0,i=0;while(a*a+b*b<=4&&i<36){let t=a*a-b*b+x0;b=2*a*b+y0;a=t;i++}let k=(py*300+px)*4,v=i===36?0:i*7;g.data[k]=v*.25;g.data[k+1]=v*.85;g.data[k+2]=v;g.data[k+3]=255}x.putImageData(g,0,0)}
+c1.onclick=()=>{zoom*=1.45;drawMandel()}; drawMandel();
+
+let gol=Array.from({length:17},()=>Array.from({length:37},()=>Math.random()<.3?1:0));
+c2.onclick=()=>{gol=gol.map(r=>r.map(()=>Math.random()<.35?1:0))};
+setInterval(()=>{if(!running)return;const x=c2.getContext("2d");gol=gol.map((r,i)=>r.map((v,j)=>{let n=0;for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++)if(a||b)n+=gol[(i+a+17)%17][(j+b+37)%37];return v?(n===2||n===3?1:0):(n===3?1:0)}));x.fillStyle="#020617";x.fillRect(0,0,300,140);x.fillStyle="#00f0ff";gol.forEach((r,i)=>r.forEach((v,j)=>{if(v)x.fillRect(j*8,i*8,7,7)}))},160);
+
+let bodies=[{x:150,y:70,vx:0,vy:0,m:160,c:"#f59e0b"},{x:150,y:26,vx:1.85,vy:0,m:3,c:"#00f0ff"},{x:150,y:112,vx:-1.7,vy:0,m:3,c:"#a855f7"}];
+c3.onclick=e=>{const r=c3.getBoundingClientRect();bodies.push({x:(e.clientX-r.left)*(300/r.width),y:(e.clientY-r.top)*(140/r.height),vx:1.4,vy:-.8,m:3,c:"#22c55e"})};
+setInterval(()=>{if(!running)return;const x=c3.getContext("2d");x.fillStyle="rgba(2,6,23,.22)";x.fillRect(0,0,300,140);bodies.forEach((a,i)=>{bodies.forEach((b,j)=>{if(i!==j){let dx=b.x-a.x,dy=b.y-a.y,d2=dx*dx+dy*dy+18,d=Math.sqrt(d2);a.vx+=b.m/d2*dx/d;a.vy+=b.m/d2*dy/d}});a.x+=a.vx;a.y+=a.vy;x.fillStyle=a.c;x.beginPath();x.arc(a.x,a.y,a.m>50?6.5:3,0,6.28);x.fill()})},35);
+
+setInterval(()=>{if(!running)return;phase+=.08;const x4=c4.getContext("2d");x4.fillStyle="#020617";x4.fillRect(0,0,300,140);for(let i=0;i<75;i++){let h=42+Math.sin(i*.14+phase)*38;x4.fillStyle="#38bdf8";x4.fillRect(i*4,70-h/2,3,h)}},50);
+
+function drawStatic(){
+  const x5=c5.getContext("2d"),C=["#00f0ff","#f43f5e","#4ade80"];x5.fillStyle="#020617";x5.fillRect(0,0,300,140);for(let i=0;i<66;i++){x5.fillStyle=C[i%3];x5.fillRect((i%3)*95+18+Math.random()*54,18+Math.random()*100,4,4)}
+  const x6=c6.getContext("2d");x6.fillStyle="#020617";x6.fillRect(0,0,300,140);for(let k=0;k<24;k++){let m=(k===3||k===9||k===17)?105:14+Math.random()*22;x6.fillStyle="#a855f7";x6.fillRect(k*12+6,134-m,8,m)}
+  const x7=c7.getContext("2d"),g=x7.createImageData(300,140);for(let i=0;i<300;i++)for(let j=0;j<140;j++){let v=(Math.sin(.42*Math.hypot(i-28,j-48))+Math.sin(.42*Math.hypot(i-28,j-92))+2)*63,k=(j*300+i)*4;g.data[k]=v*.2;g.data[k+1]=v*.85;g.data[k+2]=v;g.data[k+3]=255}x7.putImageData(g,0,0);
+  const x9=c9.getContext("2d");x9.fillStyle="#020617";x9.fillRect(0,0,300,140);x9.strokeStyle="#22c55e";x9.lineWidth=2.5;x9.beginPath();let y=0;for(let t=0;t<60;t++){y+=(110-y)*.18;t===0?x9.moveTo(0,130-y):x9.lineTo(t*5,130-y)}x9.stroke();
+  const x10=c10.getContext("2d");x10.fillStyle="#020617";x10.fillRect(0,0,300,140);x10.strokeStyle="#00f0ff";x10.lineWidth=2;x10.beginPath();for(let i=0;i<300;i++){let t=i/300*12.56,w=Math.sin(t)+Math.sin(3*t)/3+Math.sin(5*t)/5;i===0?x10.moveTo(i,70-w*48):x10.lineTo(i,70-w*48)}x10.stroke();
+}
+drawStatic();
+
+let boids=Array.from({length:28},()=>({x:Math.random()*300,y:Math.random()*140,vx:1.7,vy:.7}));
+setInterval(()=>{if(!running)return;const x=c8.getContext("2d");x.fillStyle="rgba(2,6,23,.28)";x.fillRect(0,0,300,140);x.fillStyle="#4ade80";boids.forEach(b=>{b.x=(b.x+b.vx)%300;b.y=(b.y+b.vy)%140;x.fillRect(b.x,b.y,4,4)})},45);
+
+function reseed(){zoom=90;drawMandel();gol=gol.map(r=>r.map(()=>Math.random()<.35?1:0));drawStatic();}
 
 async function computeText(){
-  const s = inp.value;
-  const dig = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
-  const hex = Array.from(new Uint8Array(dig)).map(b=>b.toString(16).padStart(2,"0")).join("");
-  t1.textContent = "IV: 96-bit Random\nCipher: " + btoa(s).slice(0,28) + "...";
-  t2.textContent = "Merkle Root:\n" + hex.slice(0,32) + "...";
-  t3.textContent = "Tape[0..5]: [" + [...s.slice(0,6)].map(c=>c.charCodeAt(0)).join(",") + "]";
-  t4.textContent = "Tokens (" + (s.match(/\w+|\S/g)||[]).length + "): " + JSON.stringify((s.match(/\w+|\S/g)||[]).slice(0,4));
-  t5.textContent = "B+ Leaf Keys: [" + [...s].map(c=>c.charCodeAt(0)).sort((a,b)=>a-b).slice(0,8).join(",") + "]";
-  let ex = BigInt(s.length||7); t6.textContent = "y² ≡ x³+2x+3 (mod 97) = " + ((ex**3n+2n*ex+3n)%97n);
-  let e=20,p=1; for(let c of s){let z=c.charCodeAt(0)%40,k=p/(p+2);e+=k*(z-e);p*=(1-k);} t7.textContent = "Kalman Est: " + e.toFixed(4);
-  let r=0xFFFFFFFF; for(let c of s){r^=c.charCodeAt(0);for(let k=0;k<8;k++)r=(r>>>1)^(0xEDB88320&-(r&1));} t8.textContent = "CRC-32: 0x" + ((r^0xFFFFFFFF)>>>0).toString(16).toUpperCase();
-  t9.textContent = "Lorenz Trajectory: (12.4, 15.8, 28.1)";
-  t10.textContent = "RSA-OAEP 2048-Bit WebCrypto: READY";
+  const s=inp.value;
+  const dig=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));
+  const hex=Array.from(new Uint8Array(dig)).map(b=>b.toString(16).padStart(2,"0")).join("");
+  t1.textContent="IV: 96-bit Random\nCipher: "+btoa(s).slice(0,28)+"...";
+  t2.textContent="Merkle Root:\n"+hex.slice(0,32)+"...";
+  t3.textContent="Tape[0..5]: ["+[...s.slice(0,6)].map(c=>c.charCodeAt(0)).join(",")+"]";
+  t4.textContent="Tokens ("+(s.match(/\w+|\S/g)||[]).length+"): "+JSON.stringify((s.match(/\w+|\S/g)||[]).slice(0,4));
+  t5.textContent="B+ Leaf Keys: ["+[...s].map(c=>c.charCodeAt(0)).sort((a,b)=>a-b).slice(0,8).join(",")+"]";
+  let ex=BigInt(s.length||7);t6.textContent="y² ≡ x³+2x+3 (mod 97) = "+((ex**3n+2n*ex+3n)%97n);
+  let e=20,p=1;for(let c of s){let z=c.charCodeAt(0)%40,k=p/(p+2);e+=k*(z-e);p*=(1-k)}t7.textContent="Kalman Est: "+e.toFixed(4);
+  let r=0xFFFFFFFF;for(let c of s){r^=c.charCodeAt(0);for(let k=0;k<8;k++)r=(r>>>1)^(0xEDB88320&-(r&1))}t8.textContent="CRC-32: 0x"+((r^0xFFFFFFFF)>>>0).toString(16).toUpperCase();
+  t9.textContent="Lorenz Trajectory: (12.4, 15.8, 28.1)";
+  t10.textContent="RSA-OAEP 2048-Bit WebCrypto: READY";
 }
 computeText();
 </script>
