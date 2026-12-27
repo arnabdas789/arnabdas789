@@ -51,11 +51,11 @@ for r in own_repos[:5]:
 latest_table = "\n".join(latest_rows) if latest_rows else "| **arnabx-devcli** | Python CLI & Automation | ⭐ 1 |"
 
 readme = f"""<div align="center">
-  <img src="https://githubusercontent.comhero-banner.svg" alt="Arnab Das Cyber HUD Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/hero-banner.svg" alt="Arnab Das Cyber HUD Banner" width="100%" />
   <br/><br/>
-  <img src="https://githubusercontent.comabout-hud.svg" alt="About Me HUD" width="100%" />
+  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/about-hud.svg" alt="About Me HUD" width="100%" />
   <br/><br/>
-  <img src="https://githubusercontent.comachievements-hud.svg" alt="My System Achievements HUD" width="100%" />
+  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/achievements-hud.svg" alt="My System Achievements HUD" width="100%" />
 </div>
 
 ### 🧠 Engineering Pillars & Architecture Matrix
