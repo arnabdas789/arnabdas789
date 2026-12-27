@@ -1,22 +1,38 @@
-<svg width="900" height="185" viewBox="0 0 900 185" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="4" y="4" width="892" height="177" rx="14" fill="#060D1C" stroke="#1E3A5F" stroke-width="2"/>
-  <path d="M4 28H896" stroke="#1E3A5F" stroke-width="1"/>
-  <text x="24" y="21" fill="#22C55E" font-family="monospace" font-size="11" font-weight="bold">// ABOUT_ME.SYS</text>
-  <text x="24" y="56" fill="#38BDF8" font-family="sans-serif" font-size="20" font-weight="800">Full-Stack Systems Architect and AI/Security Developer</text>
-  <text x="24" y="84" fill="#CBD5E1" font-family="sans-serif" font-size="13">Architecting zero-backend browser engines, autonomous Python CLI tools,</text>
-  <text x="24" y="105" fill="#CBD5E1" font-family="sans-serif" font-size="13">and interactive simulations in Cryptography, Quantum, ML and Systems.</text>
-  <rect x="24" y="128" width="690" height="34" rx="8" fill="#09152B" stroke="#00F0FF" stroke-width="1"/>
-  <text x="40" y="150" fill="#38BDF8" font-family="monospace" font-size="12.5" font-weight="bold">⚡ Live Ecosystem: arnabdas789.github.io/arnabdas789/ | Super-Lab: /lab/</text>
-  <g transform="translate(745, 36)">
-    <rect x="0" y="0" width="126" height="126" rx="16" fill="#0B162C" stroke="#8B5CF6" stroke-width="2"/>
-    <path d="M28 52 C28 24, 98 24, 98 52 L104 82 L88 66 L78 80 L63 64 L48 80 L38 66 L22 82 Z" fill="#1E293B" stroke="#38BDF8" stroke-width="1.8"/>
-    <circle cx="63" cy="68" r="26" fill="#FDE68A"/>
-    <path d="M35 58 C42 36, 84 36, 91 58 L84 52 L68 58 L63 48 L56 58 L42 52 Z" fill="#0F172A"/>
-    <rect x="42" y="61" width="42" height="13" rx="6" fill="#020617" stroke="#00F0FF" stroke-width="1.8"/>
-    <circle cx="53" cy="67.5" r="3" fill="#00F0FF"/>
-    <circle cx="73" cy="67.5" r="3" fill="#00F0FF"/>
-    <path d="M56 82 Q63 87 70 82" stroke="#0F172A" stroke-width="2" fill="none" stroke-linecap="round"/>
-    <path d="M32 124 C32 98, 94 98, 94 124" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.5"/>
-    <text x="63" y="117" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="9" font-weight="bold">DEV//ANIME</text>
+<svg width="900" height="195" viewBox="0 0 900 195" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="900" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050B18"/><stop offset="100%" stop-color="#0D1730"/>
+    </linearGradient>
+    <filter id="aglow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="4" y="4" width="892" height="187" rx="16" fill="url(#abg)" stroke="#38BDF8" stroke-width="2"/>
+  <path d="M4 32H896" stroke="#1E3A5F" stroke-width="1.2"/>
+  <circle cx="22" cy="18" r="4" fill="#EF4444"/><circle cx="36" cy="18" r="4" fill="#F59E0B"/><circle cx="50" cy="18" r="4" fill="#22C55E"/>
+  <text x="68" y="22" fill="#38BDF8" font-family="monospace" font-size="11.5" font-weight="bold">~/arnabdas789/ABOUT_ME.SYS — NEURAL PROFILE</text>
+  <text x="26" y="62" fill="#FFFFFF" font-family="sans-serif" font-size="21" font-weight="800">Full-Stack Systems Architect and AI / Security Engineer</text>
+  <text x="26" y="90" fill="#CBD5E1" font-family="sans-serif" font-size="13.5">Building zero-backend browser engines, autonomous Python DevOps automation,</text>
+  <text x="26" y="112" fill="#CBD5E1" font-family="sans-serif" font-size="13.5">and interactive simulations across Cryptography, Quantum, ML and Systems.</text>
+  <rect x="26" y="134" width="685" height="38" rx="10" fill="#08142B" stroke="#A855F7" stroke-width="1.4" filter="url(#aglow)"/>
+  <text x="42" y="158" fill="#38BDF8" font-family="monospace" font-size="12.5" font-weight="bold">⚡ App Store: arnabdas789.github.io/arnabdas789/ | Super-Lab: /lab/</text>
+  <!-- Detailed Cyber-Anime Hacker Character Portrait -->
+  <g transform="translate(736, 40)">
+    <rect x="0" y="0" width="138" height="138" rx="18" fill="#070E1F" stroke="#A855F7" stroke-width="2.2" filter="url(#aglow)"/>
+    <!-- Neon Energy Aura -->
+    <circle cx="69" cy="68" r="52" fill="#1E1B4B" opacity="0.6"/>
+    <path d="M18 120 L120 18" stroke="#00F0FF" stroke-width="2.5" opacity="0.7" filter="url(#aglow)"/>
+    <!-- Anime Spiky Cyber Hair -->
+    <path d="M26 60 C24 22, 114 22, 112 60 L118 86 L98 68 L86 84 L69 64 L52 84 L40 68 L20 86 Z" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M38 40 L52 24 L69 36 L86 22 L100 40" stroke="#A855F7" stroke-width="2.5" fill="none"/>
+    <!-- Face & Jawline -->
+    <path d="M43 56 L43 76 Q69 102 95 76 L95 56 Z" fill="#FDE68A"/>
+    <!-- Front Anime Hair Bangs -->
+    <path d="M36 62 C44 36, 94 36, 102 62 L88 52 L75 63 L69 48 L61 63 L48 52 Z" fill="#090D16"/>
+    <!-- Glowing Cyber Visor -->
+    <rect x="44" y="62" width="50" height="15" rx="7" fill="#020617" stroke="#00F0FF" stroke-width="2" filter="url(#aglow)"/>
+    <rect x="50" y="67" width="14" height="5" rx="2.5" fill="#00F0FF"/>
+    <rect x="74" y="67" width="14" height="5" rx="2.5" fill="#00F0FF"/>
+    <!-- Cyber Jacket Collar -->
+    <path d="M28 136 L38 98 L69 112 L100 98 L110 136 Z" fill="#1E1B4B" stroke="#00F0FF" stroke-width="1.8"/>
+    <text x="69" y="130" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="9.5" font-weight="bold">ARNAB//AI</text>
   </g>
 </svg>
