@@ -116,12 +116,12 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 
 ![Live Metrics](assets/live-stats.svg)
 
+- **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — Master Command Portal connecting all 30 ArnabX Open-Source Pillars with live GitHub API telemetry (⭐ 0)
 - **[arnabx-cron-studio](https://github.com/arnabdas789/arnabx-cron-studio)** — Open-source project (⭐ 0)
 - **[arnabx-qr-forge](https://github.com/arnabdas789/arnabx-qr-forge)** — Open-source project (⭐ 0)
 - **[arnabx-yaml-json](https://github.com/arnabdas789/arnabx-yaml-json)** — Open-source project (⭐ 0)
 - **[arnabx-ip-subnet](https://github.com/arnabdas789/arnabx-ip-subnet)** — Open-source project (⭐ 0)
 - **[arnabx-base-conv](https://github.com/arnabdas789/arnabx-base-conv)** — Open-source project (⭐ 0)
-- **[arnabx-uuid-lab](https://github.com/arnabdas789/arnabx-uuid-lab)** — Open-source project (⭐ 0)
 
 <!-- AUTO-REPOS-END -->
 
