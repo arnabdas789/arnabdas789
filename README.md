@@ -116,12 +116,12 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 
 ![Live Metrics](assets/live-stats.svg)
 
+- **[arnabx-sentinel](https://github.com/arnabdas789/arnabx-sentinel)** — Automated SRE Uptime Monitor & Live Status Dashboard auditing 40 live cloud services via GitHub Actions (⭐ 0)
 - **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — Master Command Portal connecting all 40 ArnabX Open-Source Pillars with live GitHub API telemetry (⭐ 0)
 - **[arnabx-cron-studio](https://github.com/arnabdas789/arnabx-cron-studio)** — Open-source project (⭐ 0)
 - **[arnabx-qr-forge](https://github.com/arnabdas789/arnabx-qr-forge)** — Open-source project (⭐ 0)
 - **[arnabx-yaml-json](https://github.com/arnabdas789/arnabx-yaml-json)** — Open-source project (⭐ 0)
 - **[arnabx-ip-subnet](https://github.com/arnabdas789/arnabx-ip-subnet)** — Open-source project (⭐ 0)
-- **[arnabx-base-conv](https://github.com/arnabdas789/arnabx-base-conv)** — Open-source project (⭐ 0)
 
 <!-- AUTO-REPOS-END -->
 
