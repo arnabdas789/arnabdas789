@@ -18,7 +18,7 @@
 
 | Pillar Module | Architecture & Role | Live Endpoint |
 | :--- | :--- | :--- |
-| **🌌 3D Neural Mesh Kernel** | Interactive 3D Fibonacci Sphere & AST Shell (`v17.0`) | [Launch 3D Shell](https://arnabdas789.github.io/arnabdas789/) |
+| **🌌 3D Neural Mesh Kernel** | Interactive 3D Fibonacci Sphere & AST Shell (`v18.0`) | [Launch 3D Shell](https://arnabdas789.github.io/arnabdas789/) |
 | **🌐 Master Command Portal** | Central Fleet Telemetry & SHA-256 Verifier | [Open Portal](https://arnabdas789.github.io/arnabx-ecosystem-hub/) |
 | **🖥️ Nexus Command Center** | Browser-Native Developer Workspace & Orchestrator | [Open Workspace](https://arnabdas789.github.io/nexus-dev-command-center/) |
 | **🛠️ ArnabX DevCLI** | Multi-Threaded Python CLI for Parallel Fleet Sync | [View Source](https://github.com/arnabdas789/arnabx-devcli) |
