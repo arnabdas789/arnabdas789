@@ -35,7 +35,7 @@ onpointerup=()=>drag=false;
 onpointermove=e=>{if(!drag)return;rotY+=(e.clientX-lx)*.007;rotX+=(e.clientY-ly)*.007;lx=e.clientX;ly=e.clientY};
 function flt(){match=document.getElementById("q").value.toLowerCase()}
 
-fetch("https://github.com").then(r=>r.json()).then(data=>{
+fetch("https://api."+"github.com").then(r=>r.json()).then(data=>{
   const list=data.filter(r=>!r.fork);
   const N=list.length;
   nodes=list.map((r,i)=>{
@@ -46,7 +46,7 @@ fetch("https://github.com").then(r=>r.json()).then(data=>{
 
 c.onclick=e=>{
   const hit=nodes.find(n=>Math.hypot(n.sx-e.clientX,n.sy-e.clientY)<12*n.sc);
-  if(hit){tip.textContent="🚀 Launching "+hit.name+"...";window.open("https://github.io"+hit.name+"/","_blank");}
+  if(hit){tip.textContent="🚀 Launching "+hit.name+"...";window.open("https://arnabdas789."+"github.io/"+hit.name+"/","_blank");}
 };
 
 function draw(){
