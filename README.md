@@ -116,12 +116,12 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 
 ![Live Metrics](assets/live-stats.svg)
 
+- **[arnabx-webhook-lab](https://github.com/arnabdas789/arnabx-webhook-lab)** — Developer Network & API Lab: Browser HTTP Client, Live DNS Resolver, Cron Parser & Python Mock Server (⭐ 0)
 - **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — Master Command Portal connecting all 7 ArnabX Open-Source Pillars with live GitHub API telemetry (⭐ 0)
 - **[arnabx-ui-kit](https://github.com/arnabdas789/arnabx-ui-kit)** — Zero-dependency CSS Design System & Interactive Component Playground with live theme customizer (⭐ 0)
 - **[arnabx-cyber-vault](https://github.com/arnabdas789/arnabx-cyber-vault)** — 4-in-1 Browser Cryptography & Security Lab: Web Crypto SHA-256/512 Hasher, Password Entropy & Cipher Tools (⭐ 0)
 - **[arnabx-ai-studio](https://github.com/arnabdas789/arnabx-ai-studio)** — 4-in-1 Browser AI & Data Studio: NLP Sentiment Analyzer, LLM Token Counter, Keyword Extractor & CSV Visualizer (⭐ 0)
 - **[arnabx-devcli](https://github.com/arnabdas789/arnabx-devcli)** — Zero-dependency installable Python CLI developer toolkit with automated multi-OS CI tests (⭐ 0)
-- **[awesome-github-profile-templates](https://github.com/arnabdas789/awesome-github-profile-templates)** — Multi-Tool GitHub Profile Suite: 1-Click Templates, Live README Builder & Badge Vault (⭐ 0)
 
 <!-- AUTO-REPOS-END -->
 
