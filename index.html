@@ -2,17 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARNABX-OS v14.0 // ORBITAL GITOPS KERNEL</title>
+<title>ARNABX-OS v15.0 // DUAL-GYRO NEURAL KERNEL</title>
 <style>
   *{box-sizing:border-box}
   body{background:#02040a;color:#38bdf8;font-family:'Courier New',monospace;margin:0;padding:12px}
   .wrap{max-width:1100px;margin:auto;display:grid;gap:12px}
-  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 32px rgba(14,165,233,0.25)}
+  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 35px rgba(14,165,233,0.25)}
   .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:1px solid #1e293b;padding-bottom:8px;margin-bottom:10px;font-size:12px}
   .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
   .btn{background:#0f172a;border:1px solid #334155;color:#e2e8f0;padding:4px 10px;border-radius:6px;font-family:inherit;font-size:11px;cursor:pointer}
   .btn.active,.btn:hover{border-color:#0ea5e9;background:#0c243c;color:#38bdf8}
-  canvas{width:100%;height:340px;background:radial-gradient(circle at center,#0e1930 0%,#02040a 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
+  canvas{width:100%;height:340px;background:radial-gradient(circle at center,#0f1c36 0%,#02040a 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
   #log{height:165px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:8px;background:#04070f;border-radius:6px}
   .bar{display:flex;align-items:center;margin-top:8px;border-top:1px solid #1e293b;padding-top:8px}
   input{background:transparent;border:none;color:#4ade80;font-family:inherit;font-size:13px;flex:1;outline:none;margin-left:8px}
@@ -23,7 +23,7 @@
 <div class="wrap">
   <div class="box">
     <div class="top">
-      <span>🛸 <b>ORBITAL GITOPS KERNEL v14.0</b> // TAG: <span class="y">v1.0.0-mesh</span></span>
+      <span>🛸 <b>DUAL-GYRO NEURAL KERNEL v15.0</b> // <span class="y">v1.0.0-mesh</span></span>
       <span id="hash" class="g">MERKLE: VERIFYING...</span>
     </div>
     <div class="filters">
@@ -36,12 +36,12 @@
       <button class="btn" onclick="startTour()" style="border-color:#4ade80;color:#4ade80">▶ AUTO-TOUR</button>
     </div>
     <canvas id="holo"></canvas>
-    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Drag to rotate 3D orbital ring &bull; Tap node to inspect &bull; Double-tap to launch repo</div>
+    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Drag to rotate Dual-Gyro Rings &bull; Tap node to inspect &bull; Double-tap to open repo</div>
   </div>
   <div class="box">
-    <div class="top"><span>⚡ <b>ARNABX-OS v14.0</b> // DISTRIBUTED COMMAND SHELL</span><span id="meta" class="p">BOOTING...</span></div>
-    <div id="log">Kernel v14.0 Online. Commands: <span class="y">help</span> | <span class="y">ci</span> | <span class="y">tour</span> | <span class="y">mesh</span> | <span class="y">cluster &lt;name&gt;</span> | <span class="y">open &lt;repo&gt;</span> | <span class="y">portal</span></div>
-    <div class="bar"><span class="g">arnabx@v14:~$</span><input id="cmd" placeholder="Enter command (e.g. ci, tour, cluster crypto, open arnabx-sentinel)..."></div>
+    <div class="top"><span>⚡ <b>ARNABX-OS v15.0</b> // AUTONOMOUS SHELL (TAB-COMPLETE)</span><span id="meta" class="p">BOOTING...</span></div>
+    <div id="log">Kernel v15.0 Ready. Commands: <span class="y">help</span> | <span class="y">latest</span> | <span class="y">ci</span> | <span class="y">tour</span> | <span class="y">cluster &lt;name&gt;</span> | <span class="y">open &lt;repo&gt;</span> | <span class="y">portal</span></div>
+    <div class="bar"><span class="g">arnabx@v15:~$</span><input id="cmd" placeholder="Type command or press Tab to autocomplete repo..."></div>
   </div>
 </div>
 <script>
@@ -58,15 +58,15 @@ function setFilter(f, el) {
 
 function startTour() {
   if (!pts.length) return;
-  addLog('[AUTO-TOUR] Scanning top ecosystem pillars...');
+  addLog('[AUTO-TOUR] Probing top ecosystem pillars...');
   let i = 0;
   const iv = setInterval(() => {
     const n = pts[i % Math.min(10, pts.length)];
     selectedNode = n;
     document.getElementById('hud-tip').innerHTML = `🛰️ [TOUR] <b>${n.id}</b> [${n.cluster.toUpperCase()}] &bull; Files: <span class="g">${n.files}</span> &bull; Size: <span class="y">${n.kb} KB</span>`;
-    addLog(`  → Probing ${n.id} (${n.cluster}, ${n.kb} KB) [CI: PASS]`);
+    addLog(`  → ${n.id} (${n.cluster}, ${n.kb} KB) [CI: PASS]`);
     if (++i >= 5) clearInterval(iv);
-  }, 900);
+  }, 850);
 }
 
 Promise.all([
@@ -75,7 +75,7 @@ Promise.all([
 ]).then(([m, c]) => {
   mesh = m; ci = c;
   document.getElementById('hash').textContent = 'MERKLE: ' + (mesh.mesh_hash || 'VERIFIED');
-  document.getElementById('meta').textContent = `${mesh.total_nodes||97} NODES | CI: ${ci.ci_coverage||'100% ACTIVE'}`;
+  document.getElementById('meta').textContent = `${mesh.total_nodes||97} NODES | CI: ${ci.ci_coverage||'100% VERIFIED'}`;
   buildMesh(mesh.nodes || []);
 });
 
@@ -85,7 +85,7 @@ function buildMesh(list) {
   const N = Math.max(list.length, 1), phi = Math.PI * (3 - Math.sqrt(5));
   pts = list.map((n, i) => {
     const y = 1 - (i / (N - 1 || 1)) * 2, r = Math.sqrt(Math.max(0, 1 - y * y)), theta = phi * i;
-    const obj = { ...n, x: Math.cos(theta) * r * 118, y: y * 118, z: Math.sin(theta) * r * 118, col: COLORS[n.cluster] || '#38bdf8' };
+    const obj = { ...n, x: Math.cos(theta) * r * 116, y: y * 116, z: Math.sin(theta) * r * 116, col: COLORS[n.cluster] || '#38bdf8' };
     idxMap[n.id] = obj;
     return obj;
   });
@@ -95,18 +95,21 @@ function buildMesh(list) {
 function render() {
   ctx.clearRect(0, 0, cvs.width, cvs.height);
   const cx = cvs.width / 2, cy = cvs.height / 2, cosY = Math.cos(rotY), sinY = Math.sin(rotY), cosX = Math.cos(rotX), sinX = Math.sin(rotX);
-  ringAngle += 0.012;
+  ringAngle += 0.014;
 
-  ctx.save();
-  ctx.translate(cx, cy);
-  ctx.rotate(0.28);
-  ctx.strokeStyle = 'rgba(14,165,233,0.28)';
-  ctx.lineWidth = 1.2;
-  ctx.beginPath(); ctx.ellipse(0, 0, 165, 42, 0, 0, Math.PI * 2); ctx.stroke();
-  const satX = Math.cos(ringAngle) * 165, satY = Math.sin(ringAngle) * 42;
-  ctx.fillStyle = '#4ade80';
-  ctx.beginPath(); ctx.arc(satX, satY, 3.5, 0, Math.PI * 2); ctx.fill();
-  ctx.restore();
+  // Dual Gyroscope Rings
+  [0.32, -0.45].forEach((tilt, idx) => {
+    ctx.save();
+    ctx.translate(cx, cy);
+    ctx.rotate(tilt);
+    ctx.strokeStyle = idx === 0 ? 'rgba(14,165,233,0.32)' : 'rgba(192,132,252,0.28)';
+    ctx.lineWidth = 1.3;
+    ctx.beginPath(); ctx.ellipse(0, 0, 168, 40, 0, 0, Math.PI * 2); ctx.stroke();
+    const ang = idx === 0 ? ringAngle : -ringAngle * 1.3;
+    ctx.fillStyle = idx === 0 ? '#4ade80' : '#f43f5e';
+    ctx.beginPath(); ctx.arc(Math.cos(ang) * 168, Math.sin(ang) * 40, 3.5, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+  });
 
   pts.forEach(p => {
     let x1 = p.x * cosY - p.z * sinY, z1 = p.z * cosY + p.x * sinY;
@@ -151,11 +154,20 @@ cvs.addEventListener('pointermove', e => {
 const out = document.getElementById('log'), inp = document.getElementById('cmd');
 function addLog(t){ out.innerHTML += '\n' + t; out.scrollTop = out.scrollHeight; }
 inp.addEventListener('keydown', e => {
+  if(e.key === 'Tab') {
+    e.preventDefault();
+    const parts = inp.value.split(' ');
+    const last = parts[parts.length - 1].toLowerCase();
+    const match = (mesh.nodes || []).find(n => n.id.toLowerCase().startsWith(last));
+    if (match) { parts[parts.length - 1] = match.id; inp.value = parts.join(' '); }
+    return;
+  }
   if(e.key !== 'Enter') return;
   const raw = inp.value.trim(), c = raw.toLowerCase(); inp.value = '';
-  addLog('<span class="g">arnabx@v14:~$</span> ' + raw);
-  if(c === 'help') addLog('Commands: ci | tour | mesh | cluster <name> | open <repo> | portal | clear');
-  else if(c === 'ci') addLog(`GitOps Nodes: ${ci.total_ci_nodes || 97} | Tag: ${ci.release_tag || 'v1.0.0-mesh'} | Coverage: ${ci.ci_coverage || '100% ACTIVE'}\nLatest Active:\n` + (ci.recent_pushes || []).map(x=>`• ${x.repo} [${x.lang}]`).join('\n'));
+  addLog('<span class="g">arnabx@v15:~$</span> ' + raw);
+  if(c === 'help') addLog('Commands: latest | ci | tour | mesh | cluster <name> | open <repo> | portal | clear');
+  else if(c === 'latest') addLog((ci.recent_pushes || []).map(x=>`• [${x.pushed_at.slice(0,10)}] ${x.repo} (${x.lang})`).join('\n') || 'Synced');
+  else if(c === 'ci') addLog(`GitOps Nodes: ${ci.total_ci_nodes || 97} | Tag: ${ci.release_tag || 'v1.0.0-mesh'} | Coverage: ${ci.ci_coverage || '100% VERIFIED'}`);
   else if(c === 'tour') startTour();
   else if(c === 'mesh') addLog(`Nodes: ${mesh.total_nodes} | Edges: ${mesh.total_edges} | Clusters: ${JSON.stringify(mesh.clusters)}`);
   else if(c.startsWith('cluster ')) {

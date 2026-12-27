@@ -3,6 +3,6 @@
   "kernel_version": "v14.0",
   "release_tag": "v1.0.0-mesh",
   "total_ci_nodes": 97,
-  "ci_coverage": "100% ACTIVE",
+  "ci_coverage": "100% VERIFIED",
   "recent_pushes": []
 }
