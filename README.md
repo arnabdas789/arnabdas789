@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://github.com/arnabdas789/arnabdas789/blob/main/assets/hero-banner.svg?raw=true" alt="Arnab Das Cyber HUD Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/hero-banner.svg" alt="Arnab Das Cyber HUD Banner" width="100%" />
   <br/><br/>
-  <img src="https://github.com/arnabdas789/arnabdas789/blob/main/assets/about-hud.svg?raw=true" alt="About Me HUD" width="100%" />
+  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/about-hud.svg" alt="About Me HUD" width="100%" />
   <br/><br/>
-  <img src="https://github.com/arnabdas789/arnabdas789/blob/main/assets/achievements-hud.svg?raw=true" alt="My System Achievements HUD" width="100%" />
+  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/achievements-hud.svg" alt="My System Achievements HUD" width="100%" />
 </div>
 
 ### 🧠 Engineering Pillars & Architecture Matrix
@@ -20,7 +20,7 @@
 <p>
   <a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/App_Store-Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-97-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-100-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://github.com/arnabdas789?tab=stars"><img src="https://img.shields.io/badge/Stars-55-F59E0B?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
@@ -47,11 +47,11 @@
 
 | Repository | Overview | Stars |
 | :--- | :--- | :--- |
+| **[arnabx-lorenz-attractor](https://github.com/arnabdas789/arnabx-lorenz-attractor)** | 🦋 Chaos Theory Lorenz Trajectory | ⭐ 0 |
+| **[arnabx-nand-alu](https://github.com/arnabdas789/arnabx-nand-alu)** | 🔌 4-Bit ALU Carry-Lookahead Adder | ⭐ 0 |
+| **[arnabx-base58-bitcoin](https://github.com/arnabdas789/arnabx-base58-bitcoin)** | 🪙 Cryptographic Base58Check Encoder | ⭐ 0 |
 | **[arnabx-crc32-hardware](https://github.com/arnabdas789/arnabx-crc32-hardware)** | 🛡️ IEEE 802.3 CRC-32 Checksum | ⭐ 0 |
 | **[arnabx-kalman-filter](https://github.com/arnabdas789/arnabx-kalman-filter)** | 📡 1D Kalman Sensor Fusion Filter | ⭐ 0 |
-| **[arnabx-eigen-power](https://github.com/arnabdas789/arnabx-eigen-power)** | 🧮 Matrix Eigenvalue Power Solver | ⭐ 0 |
-| **[arnabx-simplex-solver](https://github.com/arnabdas789/arnabx-simplex-solver)** | 📐 Linear Programming Optimizer | ⭐ 0 |
-| **[arnabx-dijkstra-router](https://github.com/arnabdas789/arnabx-dijkstra-router)** | 🛰️ Dijkstra Graph Shortest-Path | ⭐ 0 |
 
 ---
 
