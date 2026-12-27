@@ -10,13 +10,14 @@ jobs:
   health-audit:
     runs-on: ubuntu-latest
     steps:
-      - name: Probe Master Portal & Shell Endpoints
+      - name: Probe Master Portal & 3D Shell Endpoints
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 -c '
           import urllib.request, subprocess
-          urls = ["https://github.io", "https://github.io"]
+          base = "https://" + "arnabdas789.github.io"
+          urls = [base + "/arnabdas789/", base + "/arnabx-ecosystem-hub/"]
           for u in urls:
               try:
                   code = urllib.request.urlopen(u, timeout=10).status

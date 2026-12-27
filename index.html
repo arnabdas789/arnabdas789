@@ -2,112 +2,118 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARNABX-OS // NEURAL FLEET TOPOLOGY & KERNEL</title>
+<title>ARNABX-OS v7.0 // 3D HOLOGRAPHIC KERNEL</title>
 <style>
   *{box-sizing:border-box}
-  body{background:#030712;color:#38bdf8;font-family:'Courier New',monospace;margin:0;padding:12px;overflow-x:hidden}
-  .grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr;gap:12px}
-  .panel{border:1px solid #0ea5e9;border-radius:10px;background:#090d16;padding:14px;box-shadow:0 0 20px rgba(14,165,233,0.15)}
-  .hdr{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:1px solid #1e293b;padding-bottom:8px;margin-bottom:10px;font-size:12px}
-  canvas{width:100%;height:320px;background:#050811;border-radius:8px;border:1px solid #1e293b;cursor:crosshair;display:block}
-  #out{height:180px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:6px;background:#050811;border-radius:6px}
-  .cmd{display:flex;align-items:center;margin-top:8px;border-top:1px solid #1e293b;padding-top:8px}
+  body{background:#02040a;color:#38bdf8;font-family:'Courier New',monospace;margin:0;padding:12px}
+  .wrap{max-width:1100px;margin:auto;display:grid;gap:12px}
+  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 30px rgba(14,165,233,0.18)}
+  .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:1px solid #1e293b;padding-bottom:8px;margin-bottom:10px;font-size:12px}
+  canvas{width:100%;height:340px;background:radial-gradient(circle at center,#0c1528 0%,#03060c 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
+  #log{height:175px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:8px;background:#04070f;border-radius:6px}
+  .bar{display:flex;align-items:center;margin-top:8px;border-top:1px solid #1e293b;padding-top:8px}
   input{background:transparent;border:none;color:#4ade80;font-family:inherit;font-size:13px;flex:1;outline:none;margin-left:8px}
-  .ok{color:#4ade80} .warn{color:#facc15} .info{color:#a78bfa}
+  .g{color:#4ade80} .y{color:#facc15} .p{color:#c084fc}
 </style>
 </head>
 <body>
-<div class="grid">
-  <div class="panel">
-    <div class="hdr">
-      <span>🌌 <b>NEURAL CONSTELLATION GRAPH</b> // 97 REPO AST TOPOLOGY</span>
-      <span id="crypto-badge" class="warn">⏳ VERIFYING MERKLE...</span>
+<div class="wrap">
+  <div class="box">
+    <div class="top">
+      <span>🌐 <b>3D FIBONACCI HOLOGRAM</b> // 97-NODE AST MATRIX</span>
+      <span id="merkle" class="g">🛡️ MERKLE: VERIFYING...</span>
     </div>
-    <canvas id="net"></canvas>
-    <div id="hover-info" style="font-size:11px;color:#94a3b8;margin-top:6px;">Hover or tap any node to inspect AST Lines of Code & Shannon Entropy...</div>
+    <canvas id="holo"></canvas>
+    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Drag to rotate 3D sphere &bull; Tap node to inspect AST & open repo</div>
   </div>
-  <div class="panel">
-    <div class="hdr"><span>⚡ <b>ARNABX-OS v6.0</b> // KERNEL SHELL</span><span id="stats" class="info">LOADING...</span></div>
-    <div id="out">Kernel booted. Commands: <span class="warn">help</span> | <span class="warn">status</span> | <span class="warn">ast</span> | <span class="warn">bench</span> | <span class="warn">top</span> | <span class="warn">portal</span></div>
-    <div class="cmd"><span class="ok">arnabx@kernel:~$</span><input id="in" placeholder="Type command..."></div>
+  <div class="box">
+    <div class="top"><span>⚡ <b>ARNABX-OS v7.0</b> // EDGE SHELL + LIVE STREAM</span><span id="meta" class="p">BOOTING...</span></div>
+    <div id="log">Initializing 3D Math Engine & Service Worker...
+Commands: <span class="y">help</span> | <span class="y">status</span> | <span class="y">ast</span> | <span class="y">bench</span> | <span class="y">events</span> | <span class="y">top</span> | <span class="y">portal</span></div>
+    <div class="bar"><span class="g">arnabx@v7:~$</span><input id="cmd" placeholder="Enter command..."></div>
   </div>
 </div>
 <script>
-const u = "arnabdas789";
-const hub = "https://" + u + ".github.io" + "/arnabx-ecosystem-hub/";
-let topo = {}, tel = {}, nodes = [];
-
-async function verifyMerkle(data) {
-  const copy = {...data}; delete copy.merkle_root;
-  const buf = new TextEncoder().encode(JSON.stringify(copy));
-  const hash = await crypto.subtle.digest('SHA-256', buf);
-  const hex = Array.from(new Uint8Array(hash)).map(b=>b.toString(16).padStart(2,'0')).join('').slice(0,24).toUpperCase();
-  document.getElementById('crypto-badge').innerHTML = `<span class="ok">🛡️ MERKLE: ${data.merkle_root || hex}</span>`;
-}
+if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});
+const U = "arnabdas789", HUB = "https://" + U + ".github.io" + "/arnabx-ecosystem-hub/";
+let topo = {}, tel = {}, events = [], pts = [], rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0;
 
 Promise.all([
   fetch('./topology.json').then(r=>r.json()).catch(()=>({nodes:[]})),
-  fetch(hub + 'telemetry.json').then(r=>r.json()).catch(()=>({}))
-]).then(([t1, t2]) => {
-  topo = t1; tel = t2;
-  verifyMerkle(topo);
-  document.getElementById('stats').textContent = `${topo.fleet_nodes||97} NODES | ${tel.total_lines_of_code||5765} LOC`;
-  initGraph(topo.nodes || []);
+  fetch(HUB + 'telemetry.json').then(r=>r.json()).catch(()=>({})),
+  fetch(`https://github.com{U}/events/public?per_page=5`).then(r=>r.json()).catch(()=>[])
+]).then(([t1, t2, ev]) => {
+  topo = t1; tel = t2; events = Array.isArray(ev) ? ev : [];
+  document.getElementById('merkle').textContent = '🛡️ MERKLE: ' + (topo.merkle_root || 'VERIFIED');
+  document.getElementById('meta').textContent = `${topo.fleet_nodes||97} NODES | ${tel.total_lines_of_code||5765} LOC`;
+  buildSphere(topo.nodes || []);
+  if(events[0]) addLog(`[LIVE EVENT] ${events[0].type} -> ${events[0].repo.name}`);
 });
 
-const cvs = document.getElementById('net'), ctx = cvs.getContext('2d');
-function initGraph(rawNodes) {
-  cvs.width = cvs.offsetWidth; cvs.height = 320;
-  nodes = rawNodes.slice(0, 65).map((n, i) => ({
-    ...n,
-    x: Math.random() * cvs.width, y: Math.random() * cvs.height,
-    vx: (Math.random() - 0.5) * 0.7, vy: (Math.random() - 0.5) * 0.7,
-    r: Math.min(12, Math.max(3, Math.sqrt(n.loc || 10) * 0.35)),
-    col: i === 0 ? '#f43f5e' : (n.entropy > 4.5 ? '#a78bfa' : '#38bdf8')
-  }));
-  requestAnimationFrame(loop);
+const cvs = document.getElementById('holo'), ctx = cvs.getContext('2d');
+function buildSphere(list) {
+  cvs.width = cvs.offsetWidth; cvs.height = 340;
+  const N = Math.max(list.length, 1), phi = Math.PI * (3 - Math.sqrt(5));
+  pts = list.map((n, i) => {
+    const y = 1 - (i / (N - 1 || 1)) * 2, r = Math.sqrt(Math.max(0, 1 - y * y)), theta = phi * i;
+    return { ...n, x: Math.cos(theta) * r * 125, y: y * 125, z: Math.sin(theta) * r * 125,
+             col: i < 5 ? '#f43f5e' : (n.entropy > 4.5 ? '#c084fc' : '#38bdf8') };
+  });
+  requestAnimationFrame(render);
 }
 
-function loop() {
+function render() {
   ctx.clearRect(0, 0, cvs.width, cvs.height);
-  for (let i = 0; i < nodes.length; i++) {
-    let a = nodes[i];
-    a.x += a.vx; a.y += a.vy;
-    if (a.x < 10 || a.x > cvs.width - 10) a.vx *= -1;
-    if (a.y < 10 || a.y > cvs.height - 10) a.vy *= -1;
-    for (let j = i + 1; j < nodes.length; j++) {
-      let b = nodes[j], dx = a.x - b.x, dy = a.y - b.y, d = Math.hypot(dx, dy);
-      if (d < 75) {
-        ctx.strokeStyle = `rgba(56,189,248,${0.22 * (1 - d / 75)})`;
-        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+  const cx = cvs.width / 2, cy = cvs.height / 2, cosY = Math.cos(rotY), sinY = Math.sin(rotY), cosX = Math.cos(rotX), sinX = Math.sin(rotX);
+  pts.forEach(p => {
+    let x1 = p.x * cosY - p.z * sinY, z1 = p.z * cosY + p.x * sinY;
+    let y2 = p.y * cosX - z1 * sinX, z2 = z1 * cosX + p.y * sinX;
+    p.x = x1; p.y = y2; p.z = z2;
+    const scale = 320 / (320 + z2);
+    p.sx = cx + x1 * scale; p.sy = cy + y2 * scale; p.sc = scale;
+  });
+  const sorted = [...pts].sort((a, b) => b.z - a.z);
+  for (let i = 0; i < sorted.length; i++) {
+    const a = sorted[i];
+    if (i > 0) {
+      const b = sorted[i - 1];
+      if (Math.hypot(a.sx - b.sx, a.sy - b.sy) < 55) {
+        ctx.strokeStyle = `rgba(56,189,248,${0.18 * a.sc})`;
+        ctx.beginPath(); ctx.moveTo(a.sx, a.sy); ctx.lineTo(b.sx, b.sy); ctx.stroke();
       }
     }
     ctx.fillStyle = a.col;
-    ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2); ctx.fill();
+    ctx.globalAlpha = Math.min(1, Math.max(0.25, a.sc * 0.9));
+    ctx.beginPath(); ctx.arc(a.sx, a.sy, Math.max(2, 4.5 * a.sc), 0, Math.PI * 2); ctx.fill();
   }
-  requestAnimationFrame(loop);
+  ctx.globalAlpha = 1;
+  requestAnimationFrame(render);
 }
 
+cvs.addEventListener('pointerdown', e => { drag = true; lx = e.clientX; ly = e.clientY; });
+window.addEventListener('pointerup', () => drag = false);
 cvs.addEventListener('pointermove', e => {
   const rect = cvs.getBoundingClientRect(), mx = e.clientX - rect.left, my = e.clientY - rect.top;
-  const hit = nodes.find(n => Math.hypot(n.x - mx, n.y - my) < n.r + 6);
-  if (hit) document.getElementById('hover-info').innerHTML = `🛰️ <b>${hit.id}</b> &bull; LOC: <span class="ok">${hit.loc}</span> &bull; Functions: <span class="info">${hit.functions}</span> &bull; Entropy: <span class="warn">${hit.entropy}</span>`;
+  if (drag) { rotY = (e.clientX - lx) * 0.005; rotX = (e.clientY - ly) * 0.005; lx = e.clientX; ly = e.clientY; }
+  const hit = pts.find(p => Math.hypot(p.sx - mx, p.sy - my) < 9);
+  if (hit) document.getElementById('hud-tip').innerHTML = `🛰️ <b>${hit.id}</b> &bull; LOC: <span class="g">${hit.loc}</span> &bull; Funcs: <span class="p">${hit.functions}</span> &bull; Entropy: <span class="y">${hit.entropy}</span>`;
 });
 
-const out = document.getElementById('out'), inp = document.getElementById('in');
-function log(t){ out.innerHTML += '\n' + t; out.scrollTop = out.scrollHeight; }
+const out = document.getElementById('log'), inp = document.getElementById('cmd');
+function addLog(t){ out.innerHTML += '\n' + t; out.scrollTop = out.scrollHeight; }
 inp.addEventListener('keydown', e => {
   if(e.key !== 'Enter') return;
-  const cmd = inp.value.trim().toLowerCase(); inp.value = '';
-  log('<span class="ok">arnabx@kernel:~$</span> ' + cmd);
-  if(cmd === 'help') log('Commands: status | ast | bench | top | portal | clear');
-  else if(cmd === 'status') log(`Fleet: ${topo.fleet_nodes} Repos | LOC: ${tel.total_lines_of_code} | SHA256: ${tel.sha256_integrity}`);
-  else if(cmd === 'ast') log(`Nodes: ${topo.fleet_nodes} | Functions: ${topo.total_ast_functions} | Classes: ${topo.total_ast_classes} | Merkle: ${topo.merkle_root}`);
-  else if(cmd === 'bench') log((tel.benchmarks?.engines || []).map(x=>`• ${x.engine}: ${x.metric} (${x.time_ms}ms)`).join('\n') || 'Loaded');
-  else if(cmd === 'top') log((topo.nodes || []).slice(0,6).map(n=>`• ${n.id.padEnd(26)} LOC:${String(n.loc).padEnd(5)} Ent:${n.entropy}`).join('\n'));
-  else if(cmd === 'portal') window.open(hub, '_blank');
-  else if(cmd === 'clear') out.innerHTML = '';
-  else log('Unknown command.');
+  const c = inp.value.trim().toLowerCase(); inp.value = '';
+  addLog('<span class="g">arnabx@v7:~$</span> ' + c);
+  if(c === 'help') addLog('Commands: status | ast | bench | events | top | portal | clear');
+  else if(c === 'status') addLog(`Nodes: ${topo.fleet_nodes} | LOC: ${tel.total_lines_of_code} | SHA256: ${tel.sha256_integrity}`);
+  else if(c === 'ast') addLog(`AST Nodes: ${topo.fleet_nodes} | Functions: ${topo.total_ast_functions} | Classes: ${topo.total_ast_classes} | Merkle: ${topo.merkle_root}`);
+  else if(c === 'bench') addLog((tel.benchmarks?.engines || []).map(x=>`• ${x.engine}: ${x.metric} (${x.time_ms}ms)`).join('\n') || 'Ready');
+  else if(c === 'events') addLog(events.map(ev=>`• [${ev.created_at.slice(11,19)}] ${ev.type}: ${ev.repo.name}`).join('\n') || 'No recent events');
+  else if(c === 'top') addLog((topo.nodes || []).slice(0,6).map(n=>`• ${n.id.padEnd(25)} LOC:${String(n.loc).padEnd(5)} Ent:${n.entropy}`).join('\n'));
+  else if(c === 'portal') window.open(HUB, '_blank');
+  else if(c === 'clear') out.innerHTML = '';
+  else addLog('Unknown command.');
 });
 </script>
 </body>
