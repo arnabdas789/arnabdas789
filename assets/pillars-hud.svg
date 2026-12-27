@@ -1,0 +1,43 @@
+<svg width="1000" height="230" viewBox="0 0 1000 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="1000" y2="230" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#03050C"/><stop offset="50%" stop-color="#0B132B"/><stop offset="100%" stop-color="#03050C"/></linearGradient>
+    <linearGradient id="pBrd" x1="0" y1="0" x2="1000" y2="230" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#00F5D4"/><stop offset="35%" stop-color="#38BDF8"/><stop offset="70%" stop-color="#A855F7"/><stop offset="100%" stop-color="#FF2A5F"/></linearGradient>
+    <filter id="pGlw" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <polygon points="22,6 978,6 994,22 994,208 978,224 22,224 6,208 6,22" fill="url(#pBg)" stroke="url(#pBrd)" stroke-width="2.2"/>
+  <text x="500" y="34" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-weight="900" font-size="14" letter-spacing="2.4" filter="url(#pGlw)">3D ENGINEERING PILLARS &amp; QUANTUM ARCHITECTURE MATRIX</text>
+  <line x1="120" y1="124" x2="880" y2="124" stroke="#1E293B" stroke-width="3"/>
+  <line x1="120" y1="124" x2="880" y2="124" stroke="#FF2A5F" stroke-width="2" stroke-dasharray="16 22"><animate attributeName="stroke-dashoffset" from="0" to="76" dur="1.3s" repeatCount="indefinite"/></line>
+  <g transform="translate(36, 58)">
+    <polygon points="6,6 218,6 218,136 6,136" fill="#00F5D4" fill-opacity="0.12"/>
+    <rect x="0" y="0" width="212" height="130" rx="10" fill="#050B18" stroke="#00F5D4" stroke-width="1.6"/>
+    <text x="106" y="28" text-anchor="middle" fill="#00F5D4" font-family="monospace" font-weight="900" font-size="12.5">🔐 CRYPTO &amp; ZKP</text>
+    <text x="106" y="54" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-weight="700" font-size="12">secp256k1 Schnorr</text>
+    <text x="106" y="76" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10.5">AES-256-GCM • RSA-2048</text>
+    <rect x="41" y="96" width="130" height="20" rx="10" fill="#042F2E"/><text x="106" y="109" text-anchor="middle" fill="#2DD4BF" font-family="monospace" font-size="9.5" font-weight="800">ZERO-KNOWLEDGE</text>
+  </g>
+  <g transform="translate(274, 58)">
+    <polygon points="6,6 218,6 218,136 6,136" fill="#38BDF8" fill-opacity="0.12"/>
+    <rect x="0" y="0" width="212" height="130" rx="10" fill="#050B18" stroke="#38BDF8" stroke-width="1.6"/>
+    <text x="106" y="28" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-weight="900" font-size="12.5">⚛ QUANTUM &amp; CHAOS</text>
+    <text x="106" y="54" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-weight="700" font-size="12">Qubit Bloch &amp; Lorenz</text>
+    <text x="106" y="76" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10.5">N-Body Gravity • Fractal</text>
+    <rect x="41" y="96" width="130" height="20" rx="10" fill="#172554"/><text x="106" y="109" text-anchor="middle" fill="#60A5FA" font-family="monospace" font-size="9.5" font-weight="800">4D SIMULATION</text>
+  </g>
+  <g transform="translate(512, 58)">
+    <polygon points="6,6 218,6 218,136 6,136" fill="#A855F7" fill-opacity="0.12"/>
+    <rect x="0" y="0" width="212" height="130" rx="10" fill="#050B18" stroke="#A855F7" stroke-width="1.6"/>
+    <text x="106" y="28" text-anchor="middle" fill="#C084FC" font-family="monospace" font-weight="900" font-size="12.5">🤖 AI, ML &amp; DSP</text>
+    <text x="106" y="54" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-weight="700" font-size="12">K-Means &amp; Kalman</text>
+    <text x="106" y="76" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10.5">DFT Spectrum • Markov</text>
+    <rect x="41" y="96" width="130" height="20" rx="10" fill="#3B0764"/><text x="106" y="109" text-anchor="middle" fill="#E879F9" font-family="monospace" font-size="9.5" font-weight="800">NEURAL SIGNAL</text>
+  </g>
+  <g transform="translate(750, 58)">
+    <polygon points="6,6 218,6 218,136 6,136" fill="#FF2A5F" fill-opacity="0.12"/>
+    <rect x="0" y="0" width="212" height="130" rx="10" fill="#050B18" stroke="#FF2A5F" stroke-width="1.6"/>
+    <text x="106" y="28" text-anchor="middle" fill="#FF2A5F" font-family="monospace" font-weight="900" font-size="12.5">🌐 SWARM &amp; VMs</text>
+    <text x="106" y="54" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-weight="700" font-size="12">5-Node Raft &amp; JIT VM</text>
+    <text x="106" y="76" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10.5">AST Blast-Radius • WAL</text>
+    <rect x="41" y="96" width="130" height="20" rx="10" fill="#4C0519"/><text x="106" y="109" text-anchor="middle" fill="#FB7185" font-family="monospace" font-size="9.5" font-weight="800">CONSENSUS MESH</text>
+  </g>
+</svg>
