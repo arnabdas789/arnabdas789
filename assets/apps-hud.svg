@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="1600" height="520" viewBox="0 0 1600 520">
+    <defs>
+      <linearGradient id="bg" x2="1" y2="1">
+        <stop stop-color="#050816"/>
+        <stop offset="1" stop-color="#10294a"/>
+      </linearGradient>
+      <pattern id="grid" width="40" height="40"
+      patternUnits="userSpaceOnUse">
+        <path d="M40 0H0V40" fill="none"
+        stroke="#00f5d4" stroke-opacity=".13"/>
+      </pattern>
+    </defs>
+    <rect width="1600" height="520" rx="22" fill="url(#bg)"/>
+    <rect width="1600" height="520" rx="22" fill="url(#grid)"/>
+    <rect x="24" y="24" width="1552" height="472" rx="18"
+    fill="none" stroke="#00f5d4" stroke-width="2"/>
+    <text x="65" y="90" fill="#00f5d4" font-size="17"
+    font-family="monospace">ARNABX ECOSYSTEM • SYSTEM HUD</text>
+    <text x="65" y="155" fill="#ffffff" font-size="49"
+    font-family="Arial" font-weight="bold">APPLICATION MATRIX</text>
+    <text x="67" y="225" fill="#a8bfd9" font-size="21"
+    font-family="Arial">Applications • Tools • Developer Platform</text>
+    
+        <rect x="60" y="265" width="345" height="145" rx="15"
+        fill="#0b1930" stroke="#00f5d4" stroke-opacity=".7"/>
+        <text x="82" y="310" fill="#00f5d4" font-size="29"
+        font-family="monospace">01</text>
+        <text x="82" y="350" fill="#ffffff" font-size="21"
+        font-family="Arial" font-weight="bold">WEB APPLICATIONS</text>
+        <text x="82" y="383" fill="#9bb4d0" font-size="14"
+        font-family="Arial">Interactive browser experiences</text>
+        <rect x="440" y="265" width="345" height="145" rx="15"
+        fill="#0b1930" stroke="#00f5d4" stroke-opacity=".7"/>
+        <text x="462" y="310" fill="#00f5d4" font-size="29"
+        font-family="monospace">02</text>
+        <text x="462" y="350" fill="#ffffff" font-size="21"
+        font-family="Arial" font-weight="bold">DEVELOPER TOOLS</text>
+        <text x="462" y="383" fill="#9bb4d0" font-size="14"
+        font-family="Arial">Automation and workflows</text>
+        <rect x="820" y="265" width="345" height="145" rx="15"
+        fill="#0b1930" stroke="#00f5d4" stroke-opacity=".7"/>
+        <text x="842" y="310" fill="#00f5d4" font-size="29"
+        font-family="monospace">03</text>
+        <text x="842" y="350" fill="#ffffff" font-size="21"
+        font-family="Arial" font-weight="bold">LIVE DIRECTORY</text>
+        <text x="842" y="383" fill="#9bb4d0" font-size="14"
+        font-family="Arial">Explore ArnabX projects</text>
+    <text x="65" y="465" fill="#00f5d4" font-size="14"
+    font-family="monospace">ARNAB DAS • OPEN SOURCE ARCHITECT</text>
+    </svg>

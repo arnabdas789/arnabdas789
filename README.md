@@ -10,6 +10,10 @@
 
 ![Engineering Pillars 3D Matrix](https://github.com/arnabdas789/arnabdas789/raw/main/assets/pillars-hud.svg)
 
+![Applications 3D HUD](./assets/apps-hud.svg)
+
+![System Telemetry 3D HUD](./assets/telemetry-hud.svg)
+
 ### 🧠 Engineering Pillars & Architecture Matrix
 
 | Engineering Pillar | Core Engines & Algorithms |
