@@ -1,1 +1,65 @@
-<meta http-equiv='refresh' content='0;url=https://arnabdas789.github.io/arnabx-ecosystem-hub/'>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ArnabX App Store & Portfolio</title>
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#090d16;color:#f1f5f9;padding:20px}
+  .wrap{max-width:1050px;margin:auto}
+  header{text-align:center;padding:24px 0}
+  h1{margin:0;background:linear-gradient(90deg,#38bdf8,#818cf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-size:2rem}
+  .controls{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:20px 0}
+  input{padding:10px 16px;border-radius:10px;border:1px solid #1e293b;background:#0f172a;color:#fff;width:260px}
+  button{padding:9px 16px;border-radius:10px;border:1px solid #1e293b;background:#0f172a;color:#94a3b8;cursor:pointer;font-weight:600}
+  button.active,button:hover{background:#38bdf8;color:#090d16;border-color:#38bdf8}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+  .card{background:rgba(15,23,42,.85);border:1px solid #1e293b;border-radius:14px;padding:18px;display:flex;flex-direction:column;justify-content:space-between}
+  .card:hover{border-color:#38bdf8;transform:translateY(-2px);transition:.2s}
+  .badge{font-size:11px;padding:3px 8px;border-radius:6px;background:#1e293b;color:#38bdf8;text-transform:uppercase}
+  .links{display:flex;gap:10px;margin-top:14px}
+  .links a{flex:1;text-align:center;padding:8px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600}
+  .btn-live{background:#38bdf8;color:#090d16}
+  .btn-code{background:#1e293b;color:#f8fafc}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>⚡ ArnabX Ecosystem Hub</h1>
+    <p style="color:#94a3b8">67 Repositories • 55 Stars • Synced 2026-12-27 08:14 UTC</p>
+  </header>
+  <div class="controls">
+    <input id="q" placeholder="Search apps & tools..." oninput="render()" />
+    <button class="active" onclick="setCat('all',this)">All</button>
+    <button onclick="setCat('productivity',this)">Productivity</button>
+    <button onclick="setCat('tools',this)">DevTools</button>
+    <button onclick="setCat('games',this)">Games</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</div>
+<script>
+const DATA = [];
+let cat = 'all';
+function setCat(c, el){ cat=c; document.querySelectorAll('button').forEach(b=>b.classList.remove('active')); el.classList.add('active'); render(); }
+function render(){
+  const q = document.getElementById('q').value.toLowerCase();
+  const list = DATA.filter(x => (cat==='all'||x.cat===cat) && (x.name.toLowerCase().includes(q)||x.desc.toLowerCase().includes(q)));
+  document.getElementById('grid').innerHTML = list.map(x => `
+    <div class="card">
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <span class="badge">${x.cat}</span><span>⭐ ${x.stars}</span>
+        </div>
+        <h3 style="margin:10px 0 6px;font-size:1.1rem">${x.name}</h3>
+        <p style="margin:0;color:#94a3b8;font-size:0.88rem;line-height:1.4">${x.desc}</p>
+      </div>
+      <div class="links">
+        <a class="btn-live" href="${x.live}" target="_blank">Live Demo</a>
+        <a class="btn-code" href="${x.repo}" target="_blank">Source</a>
+      </div>
+    </div>`).join('');
+}
+render();
+</script>
+</body>
+</html>
