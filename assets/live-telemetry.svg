@@ -1,16 +1,56 @@
-<svg width="820" height="255" viewBox="0 0 820 255" xmlns="http://w3.org">
-  <rect width="820" height="255" rx="12" fill="#060a12" stroke="#0ea5e9" stroke-width="1.5"/>
-  <circle cx="28" cy="28" r="5" fill="#4ade80"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></circle>
-  <text x="44" y="33" fill="#38bdf8" font-family="monospace" font-size="14" font-weight="bold">ARNABX-OS v11.0 // DISTRIBUTED FLEET &amp; HARDWARE TELEMETRY</text>
-  <text x="790" y="33" fill="#facc15" font-family="monospace" font-size="11" text-anchor="end">MESH: 59D54BA0A2D0D4179FF2</text>
-  <line x1="25" y1="48" x2="795" y2="48" stroke="#1e293b"/>
-  <text x="30" y="75" fill="#e2e8f0" font-family="monospace" font-size="12">NODES: <tspan fill="#38bdf8" font-weight="bold">97</tspan>  |  EDGES: <tspan fill="#4ade80" font-weight="bold">92</tspan>  |  AST LOC: <tspan fill="#c084fc" font-weight="bold">5,765+</tspan>  |  CI: <tspan fill="#f43f5e" font-weight="bold">ACTIVE</tspan></text>
-  <text x="30" y="116" fill="#94a3b8" font-family="monospace" font-size="11">CORE   </text><rect x="95" y="105" width="260" height="12" rx="3" fill="#1e293b"/><rect x="95" y="105" width="247" height="12" rx="3" fill="#facc15"/><text x="365" y="116" fill="#facc15" font-family="monospace" font-size="11" font-weight="bold">38</text><text x="30" y="140" fill="#94a3b8" font-family="monospace" font-size="11">WEBAPP </text><rect x="95" y="129" width="260" height="12" rx="3" fill="#1e293b"/><rect x="95" y="129" width="149" height="12" rx="3" fill="#38bdf8"/><text x="365" y="140" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="bold">23</text><text x="30" y="164" fill="#94a3b8" font-family="monospace" font-size="11">DEVOPS </text><rect x="95" y="153" width="260" height="12" rx="3" fill="#1e293b"/><rect x="95" y="153" width="110" height="12" rx="3" fill="#4ade80"/><text x="365" y="164" fill="#4ade80" font-family="monospace" font-size="11" font-weight="bold">17</text><text x="30" y="188" fill="#94a3b8" font-family="monospace" font-size="11">MATH   </text><rect x="95" y="177" width="260" height="12" rx="3" fill="#1e293b"/><rect x="95" y="177" width="71" height="12" rx="3" fill="#c084fc"/><text x="365" y="188" fill="#c084fc" font-family="monospace" font-size="11" font-weight="bold">11</text><text x="30" y="212" fill="#94a3b8" font-family="monospace" font-size="11">CRYPTO </text><rect x="95" y="201" width="260" height="12" rx="3" fill="#1e293b"/><rect x="95" y="201" width="52" height="12" rx="3" fill="#f43f5e"/><text x="365" y="212" fill="#f43f5e" font-family="monospace" font-size="11" font-weight="bold">8</text>
-  <rect x="425" y="100" width="365" height="120" rx="8" fill="#0d1320" stroke="#1e293b"/>
-  <text x="440" y="122" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="bold">ARM64 HARDWARE BENCHMARKS</text>
-  <text x="440" y="145" fill="#94a3b8" font-family="monospace" font-size="11">IEEE CRC-32 Engine:   <tspan fill="#4ade80" font-weight="bold">13,638.3 MB/s</tspan></text>
-  <text x="440" y="165" fill="#94a3b8" font-family="monospace" font-size="11">1D Kalman Filter:     <tspan fill="#4ade80" font-weight="bold">1.24M steps/s</tspan></text>
-  <text x="440" y="185" fill="#94a3b8" font-family="monospace" font-size="11">Eigen Power Solver:   <tspan fill="#c084fc" font-weight="bold">1,540 iters/s</tspan></text>
-  <text x="440" y="205" fill="#94a3b8" font-family="monospace" font-size="11">Dijkstra Path Router: <tspan fill="#38bdf8" font-weight="bold">1,094 graphs/s</tspan></text>
-  <text x="790" y="240" fill="#475569" font-family="monospace" font-size="10" text-anchor="end">Autonomous Sync: 2026-12-27 12:37 UTC</text>
+<svg width="840" height="270" viewBox="0 0 840 270" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="100%" stop-color="#0b1324"/>
+    </linearGradient>
+  </defs>
+  <rect width="840" height="270" rx="14" fill="url(#bg)" stroke="#0ea5e9" stroke-width="1.8"/>
+  <circle cx="30" cy="30" r="6" fill="#4ade80">
+    <animate attributeName="r" values="4;7;4" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="48" y="35" fill="#38bdf8" font-family="monospace" font-size="14" font-weight="bold">ARNABX-OS v12.0 // LIVE TELEMETRY &amp; CLUSTER RADAR</text>
+  <text x="810" y="35" fill="#facc15" font-family="monospace" font-size="11" text-anchor="end">MERKLE: 59D54BA0A2D0D4179FF2</text>
+  <line x1="25" y1="52" x2="815" y2="52" stroke="#1e293b" stroke-width="1.2"/>
+
+  <rect x="25" y="64" width="790" height="28" rx="6" fill="#0f172a" stroke="#1e293b"/>
+  <text x="40" y="82" fill="#e2e8f0" font-family="monospace" font-size="12">
+    FLEET: <tspan fill="#38bdf8" font-weight="bold">97 REPOS</tspan>   |   
+    EDGES: <tspan fill="#4ade80" font-weight="bold">92 LINKS</tspan>   |   
+    AST CODE: <tspan fill="#c084fc" font-weight="bold">5,765+ LOC</tspan>   |   
+    STATUS: <tspan fill="#4ade80" font-weight="bold">AUTONOMOUS</tspan>
+  </text>
+
+  
+    <text x="30" y="123" fill="#94a3b8" font-family="monospace" font-size="11" font-weight="bold">CORE   </text>
+    <rect x="95" y="112" width="240" height="12" rx="4" fill="#1e293b"/>
+    <rect x="95" y="112" width="228" height="12" rx="4" fill="#facc15"/>
+    <text x="345" y="123" fill="#facc15" font-family="monospace" font-size="11" font-weight="bold">38</text>
+    <text x="30" y="148" fill="#94a3b8" font-family="monospace" font-size="11" font-weight="bold">WEBAPP </text>
+    <rect x="95" y="137" width="240" height="12" rx="4" fill="#1e293b"/>
+    <rect x="95" y="137" width="138" height="12" rx="4" fill="#38bdf8"/>
+    <text x="345" y="148" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="bold">23</text>
+    <text x="30" y="173" fill="#94a3b8" font-family="monospace" font-size="11" font-weight="bold">DEVOPS </text>
+    <rect x="95" y="162" width="240" height="12" rx="4" fill="#1e293b"/>
+    <rect x="95" y="162" width="102" height="12" rx="4" fill="#4ade80"/>
+    <text x="345" y="173" fill="#4ade80" font-family="monospace" font-size="11" font-weight="bold">17</text>
+    <text x="30" y="198" fill="#94a3b8" font-family="monospace" font-size="11" font-weight="bold">MATH   </text>
+    <rect x="95" y="187" width="240" height="12" rx="4" fill="#1e293b"/>
+    <rect x="95" y="187" width="66" height="12" rx="4" fill="#c084fc"/>
+    <text x="345" y="198" fill="#c084fc" font-family="monospace" font-size="11" font-weight="bold">11</text>
+    <text x="30" y="223" fill="#94a3b8" font-family="monospace" font-size="11" font-weight="bold">CRYPTO </text>
+    <rect x="95" y="212" width="240" height="12" rx="4" fill="#1e293b"/>
+    <rect x="95" y="212" width="48" height="12" rx="4" fill="#f43f5e"/>
+    <text x="345" y="223" fill="#f43f5e" font-family="monospace" font-size="11" font-weight="bold">8</text>
+
+  <rect x="400" y="106" width="415" height="128" rx="10" fill="#0a101d" stroke="#334155"/>
+  <text x="418" y="128" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="bold">⚡ ARM64 MULTI-CORE BENCHMARK MATRIX</text>
+  <line x1="418" y1="136" x2="795" y2="136" stroke="#1e293b"/>
+  <text x="418" y="156" fill="#94a3b8" font-family="monospace" font-size="11">IEEE 802.3 CRC-32:    <tspan fill="#4ade80" font-weight="bold">13,638.3 MB/s</tspan> (9.1ms)</text>
+  <text x="418" y="176" fill="#94a3b8" font-family="monospace" font-size="11">1D Kalman Filter:     <tspan fill="#4ade80" font-weight="bold">1.24M steps/s</tspan></text>
+  <text x="418" y="196" fill="#94a3b8" font-family="monospace" font-size="11">Eigen Power Solver:   <tspan fill="#c084fc" font-weight="bold">1,540 iters/s</tspan></text>
+  <text x="418" y="216" fill="#94a3b8" font-family="monospace" font-size="11">Dijkstra Path Router: <tspan fill="#38bdf8" font-weight="bold">1,094 graphs/s</tspan></text>
+
+  <text x="810" y="255" fill="#64748b" font-family="monospace" font-size="10" text-anchor="end">Kernel Telemetry Sync: 2026-12-27 12:40 UTC</text>
 </svg>
