@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/hero-banner.svg" alt="Arnab Das Cyber HUD Banner" width="100%" />
+  <img src="https://github.com/arnabdas789/arnabdas789/blob/main/assets/hero-banner.svg?raw=true" alt="Arnab Das Cyber HUD Banner" width="100%" />
   <br/><br/>
-  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/about-hud.svg" alt="About Me HUD" width="100%" />
+  <img src="https://github.com/arnabdas789/arnabdas789/blob/main/assets/about-hud.svg?raw=true" alt="About Me HUD" width="100%" />
   <br/><br/>
-  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/achievements-hud.svg" alt="My System Achievements HUD" width="100%" />
+  <img src="https://github.com/arnabdas789/arnabdas789/blob/main/assets/achievements-hud.svg?raw=true" alt="My System Achievements HUD" width="100%" />
 </div>
 
 ### 🧠 Engineering Pillars & Architecture Matrix
@@ -20,7 +20,7 @@
 <p>
   <a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/App_Store-Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-67-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-87-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://github.com/arnabdas789?tab=stars"><img src="https://img.shields.io/badge/Stars-55-F59E0B?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
@@ -47,7 +47,11 @@
 
 | Repository | Overview | Stars |
 | :--- | :--- | :--- |
-| **arnabx-devcli** | Python CLI & Automation | ⭐ 1 |
+| **[arnabx-skip-list](https://github.com/arnabdas789/arnabx-skip-list)** | 🪜 Probabilistic Multi-Level Skip List Analyzer | ⭐ 0 |
+| **[arnabx-token-bucket](https://github.com/arnabdas789/arnabx-token-bucket)** | 🪣 Distributed API Rate-Limiter Token Bucket Engine | ⭐ 0 |
+| **[arnabx-markov-decision](https://github.com/arnabdas789/arnabx-markov-decision)** | 🤖 Reinforcement Learning Bellman Value-Iteration | ⭐ 0 |
+| **[arnabx-qr-decomposition](https://github.com/arnabdas789/arnabx-qr-decomposition)** | 📐 Gram-Schmidt Orthogonal Vector Projection Lab | ⭐ 0 |
+| **[arnabx-hamming-ecc](https://github.com/arnabdas789/arnabx-hamming-ecc)** | 🛡️ Hamming(7,4) Error-Correction Syndrome Decoder | ⭐ 0 |
 
 ---
 
