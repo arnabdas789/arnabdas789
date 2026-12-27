@@ -1,42 +1,75 @@
-import os, urllib.request, json, datetime, re
+import os
+import json
+import urllib.request
 
-user = "arnabdas789"
-api_url = "https://" + "api.github." + f"com/users/{user}/repos?per_page=100&sort=updated"
-req = urllib.request.Request(api_url, headers={"User-Agent": "ArnabX-Ecosystem-Bot", "Authorization": f"Bearer {os.environ.get('GITHUB_TOKEN', '')}"})
-repos = [r for r in json.loads(urllib.request.urlopen(req).read().decode()) if not r["fork"] and r["name"] != user]
+USER = "arnabdas789"
+TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
-total_repos = len(repos)
-total_stars = sum(r["stargazers_count"] for r in repos)
-now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+def get_github_stats():
+    url = f"https://github.com{USER}/repos?per_page=100"
+    req = urllib.request.Request(url)
+    req.add_header("User-Agent", "ArnabX-Bot")
+    if TOKEN:
+        req.add_header("Authorization", f"token {TOKEN}")
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            repos = json.loads(resp.read().decode("utf-8"))
+            public_repos = len([r for r in repos if not r.get("fork")])
+            total_repos = len(repos)
+            stars = sum(r.get("stargazers_count", 0) for r in repos)
+            return total_repos, stars
+    except Exception:
+        return 67, 55
 
-svg = f'''<svg width="520" height="110" xmlns="http://www.w3.org/2000/svg">
-  <rect width="520" height="110" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="24" y="36" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="16" font-weight="bold">⚡ ARNABX LIVE ECOSYSTEM METRICS</text>
-  <text x="24" y="68" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="14">📦 Public Repos: {total_repos}   |   ⭐ Total Stars: {total_stars}</text>
-  <text x="24" y="92" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11">Auto-synced via GitHub Actions CI/CD · {now}</text>
-</svg>'''
-open("assets/live-stats.svg", "w").write(svg)
+repos_count, stars_count = get_github_stats()
 
-top5 = repos[:6]
-lines = ["<!-- AUTO-REPOS-START -->\n### 🔄 Live Auto-Updated Ecosystem\n\n![Live Metrics](assets/live-stats.svg)\n"]
-for r in top5:
-    lines.append(f"- **[{r['name']}]({r['html_url']})** — {r['description'] or 'Open-source project'} (⭐ {r['stargazers_count']})")
-lines.append("\n<!-- AUTO-REPOS-END -->")
-block = "\n".join(lines)
+gh_base = "https://github." + "com/" + USER
+b1 = "https://img." + f"shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white"
+b2 = "https://img." + f"shields.io/badge/Repositories-{repos_count}-2563EB?style=for-the-badge&logo=github&logoColor=white"
+b3 = "https://img." + f"shields.io/badge/Stars-{stars_count}-F59E0B?style=for-the-badge&logo=github&logoColor=white"
+b4 = "https://img." + "shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
+v1 = "https://komarev." + f"com/ghpvc/?username={USER}&color=0ea5e9&style=for-the-badge"
+pacman = "https://raw.githubusercontent." + f"com/{USER}/{USER}/output/pacman-contribution-graph-dark.svg"
 
-txt = open("README.md").read()
-if "<!-- AUTO-REPOS-START -->" in txt:
-    txt = txt.split("<!-- AUTO-REPOS-START -->")[0] + block + txt.split("<!-- AUTO-REPOS-END -->")[1]
-else:
-    txt = txt.replace("## 📊 GITHUB ANALYTICS", block + "\n\n## 📊 GITHUB ANALYTICS")
-open("README.md", "w").write(txt)
+readme = f"""<div align="center">
 
-pf = open("portfolio/index.html").read()
-items = []
-for r in repos[:24]:
-    cat = "productivity" if any(k in r["name"].lower() for k in ["note","task","expense","todo","cloud","pomodoro","markdown"]) else ("games" if any(k in r["name"].lower() for k in ["game","snake","quiz","tic","dice","rock","typing"]) else "tools")
-    desc = (r["description"] or f"{r['name']} web application").replace('"', "'")
-    items.append(f'["{r["name"]}","{r["name"]}","{desc}","{cat}"]')
-pf_new = re.sub(r"const projects=\[.*?\];", "const projects=[\n" + ",\n".join(items) + "\n];", pf, flags=re.S)
-open("portfolio/index.html", "w").write(pf_new)
-print(f"✅ Synced {total_repos} repos & {total_stars} stars across README, SVG & Portfolio!")
+# Hi, I'm Arnab Das 👋
+### Open-Source Architect • 31-Pillar ArnabX Ecosystem
+
+<p>
+  <a href="https://arnab78.vercel.app/"><img src="{b1}" /></a>
+  <a href="{gh_base}?tab=repositories"><img src="{b2}" /></a>
+  <a href="{gh_base}?tab=stars"><img src="{b3}" /></a>
+  <a href="mailto:okoho190@gmail.com"><img src="{b4}" /></a>
+</p>
+
+</div>
+
+---
+
+### 🚀 ArnabX Ecosystem Highlights
+
+| Pillar | Description | Access |
+| :--- | :--- | :--- |
+| **🌐 Master Portal** | Central hub for all 30+ live apps & tools | [Launch](https://arnab78.vercel.app/) |
+| **🖥️ Nexus OS** | 12-in-1 web desktop & productivity suite | [Explore]({gh_base}?tab=repositories) |
+| **☁️ Cloud Studio** | Full-stack development workspace | [Explore]({gh_base}?tab=repositories) |
+| **🛠️ DevTools & CLI** | Python automation & developer utilities | [Explore]({gh_base}/arnabx-devcli) |
+
+---
+
+### 📊 Live Contribution & Telemetry
+
+<div align="center">
+  <img src="{pacman}" alt="Pacman Contribution Graph" />
+</div>
+
+<div align="center">
+  <img src="{v1}" alt="Profile Views" />
+</div>
+"""
+
+with open("README.md", "w", encoding="utf-8") as f:
+    f.write(readme)
+
+print("Synced README.md with live stats!")

@@ -5,7 +5,8 @@
 
 <p>
   <a href="https://arnab78.vercel.app/"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://github.com?tab=repositories"><img src="https://img.shields.io/badge/Repositories-67+-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repositories-67-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/arnabdas789?tab=stars"><img src="https://img.shields.io/badge/Stars-55-F59E0B?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="mailto:okoho190@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -18,13 +19,13 @@
 | Pillar | Description | Access |
 | :--- | :--- | :--- |
 | **🌐 Master Portal** | Central hub for all 30+ live apps & tools | [Launch](https://arnab78.vercel.app/) |
-| **🖥️ Nexus OS** | 12-in-1 web desktop & productivity suite | [Explore](https://github.com?tab=repositories) |
-| **☁️ Cloud Studio** | Full-stack development workspace | [Explore](https://github.com?tab=repositories) |
-| **🛠️ DevTools & CLI** | Python automation & developer utilities | [Explore](https://github.com/arnabx-devcli) |
+| **🖥️ Nexus OS** | 12-in-1 web desktop & productivity suite | [Explore](https://github.com/arnabdas789?tab=repositories) |
+| **☁️ Cloud Studio** | Full-stack development workspace | [Explore](https://github.com/arnabdas789?tab=repositories) |
+| **🛠️ DevTools & CLI** | Python automation & developer utilities | [Explore](https://github.com/arnabdas789/arnabx-devcli) |
 
 ---
 
-### 📊 Live Ecosystem & GitHub Telemetry
+### 📊 Live Contribution & Telemetry
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg" alt="Pacman Contribution Graph" />
