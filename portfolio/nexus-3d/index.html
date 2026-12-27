@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ArnabX 3D Neural Nexus • 100-Repo Spatial Graph</title>
+<style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;background:#02050e;color:#f8fafc;font-family:system-ui,sans-serif}
+canvas{display:block;width:100vw;height:100vh;cursor:grab}
+.hud{position:fixed;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;background:rgba(6,13,31,.82);backdrop-filter:blur(12px);border:1px solid #00f0ff;border-radius:14px;padding:12px 16px;z-index:10}
+.hud h1{margin:0;font-size:1.15rem;color:#38bdf8}
+.nav{display:flex;gap:8px;flex-wrap:wrap}
+.nav a{background:#1e293b;color:#38bdf8;text-decoration:none;padding:6px 11px;border-radius:8px;font-size:.82rem;font-weight:700}
+input{background:#091326;color:#fff;border:1px solid #a855f7;border-radius:8px;padding:7px 12px;font-size:.88rem;outline:none;min-width:210px}
+.tip{position:fixed;bottom:14px;left:14px;background:rgba(15,23,42,.9);border:1px solid #38bdf8;border-radius:10px;padding:10px 14px;font-size:.85rem;color:#a5f3fc}
+</style>
+</head>
+<body>
+<div class="hud">
+  <h1>🌐 ArnabX 3D Neural Nexus (100 Live Nodes)</h1>
+  <div class="nav">
+    <a href="../">🏠 App Store (100)</a>
+    <a href="../lab/">⚡ Lab v1</a>
+    <a href="../lab-v2/">🚀 Visual v2</a>
+    <input id="q" placeholder="🔍 Highlight 3D node (quantum, crypto, ai)..." oninput="flt()"/>
+  </div>
+</div>
+<canvas id="c"></canvas>
+<div class="tip" id="tip">Drag to rotate 3D Sphere • Tap any glowing node to launch live app</div>
+<script>
+const c=document.getElementById("c"),ctx=c.getContext("2d");
+let W=c.width=innerWidth,H=c.height=innerHeight,rotY=0,rotX=.3,drag=false,lx=0,ly=0,nodes=[],match="";
+onresize=()=>{W=c.width=innerWidth;H=c.height=innerHeight};
+c.onpointerdown=e=>{drag=true;lx=e.clientX;ly=e.clientY};
+onpointerup=()=>drag=false;
+onpointermove=e=>{if(!drag)return;rotY+=(e.clientX-lx)*.007;rotX+=(e.clientY-ly)*.007;lx=e.clientX;ly=e.clientY};
+function flt(){match=document.getElementById("q").value.toLowerCase()}
+
+fetch("https://github.com").then(r=>r.json()).then(data=>{
+  const list=data.filter(r=>!r.fork);
+  const N=list.length;
+  nodes=list.map((r,i)=>{
+    const phi=Math.acos(-1+(2*i+1)/N),theta=Math.sqrt(N*Math.PI)*phi;
+    return {name:r.name,desc:r.description||"",x:Math.cos(theta)*Math.sin(phi),y:Math.sin(theta)*Math.sin(phi),z:Math.cos(phi),sx:0,sy:0,sc:1};
+  });
+});
+
+c.onclick=e=>{
+  const hit=nodes.find(n=>Math.hypot(n.sx-e.clientX,n.sy-e.clientY)<12*n.sc);
+  if(hit){tip.textContent="🚀 Launching "+hit.name+"...";window.open("https://github.io"+hit.name+"/","_blank");}
+};
+
+function draw(){
+  ctx.fillStyle="rgba(2,5,14,.32)";ctx.fillRect(0,0,W,H);
+  if(!drag)rotY+=.0035;
+  const R=Math.min(W,H)*.34,cy=Math.cos(rotY),sy=Math.sin(rotY),cx=Math.cos(rotX),sx=Math.sin(rotX);
+  nodes.forEach(n=>{
+    let x1=n.x*cy-n.z*sy,z1=n.z*cy+n.x*sy;
+    let y2=n.y*cx-z1*sx,z2=z1*cx+n.y*sx;
+    n.sc=400/(400+z2*R);n.sx=W/2+x1*R*n.sc;n.sy=H/2+y2*R*n.sc;n.z2=z2;
+  });
+  nodes.sort((a,b)=>b.z2-a.z2);
+  ctx.strokeStyle="rgba(56,189,248,.12)";ctx.lineWidth=1;
+  for(let i=0;i<nodes.length;i+=2){
+    const a=nodes[i],b=nodes[(i+7)%nodes.length];
+    if(a&&b){ctx.beginPath();ctx.moveTo(a.sx,a.sy);ctx.lineTo(b.sx,b.sy);ctx.stroke();}
+  }
+  nodes.forEach(n=>{
+    const hit=match&&(n.name+n.desc).toLowerCase().includes(match);
+    ctx.fillStyle=hit?"#f59e0b":(n.z2<0?"#00f0ff":"#a855f7");
+    ctx.beginPath();ctx.arc(n.sx,n.sy,(hit?7:4)*n.sc,0,6.28);ctx.fill();
+    if(n.z2<-0.35||hit){ctx.fillStyle=hit?"#fde047":"#cbd5e1";ctx.font=`${Math.round(11*n.sc)}px monospace`;ctx.fillText(n.name.replace("arnabx-",""),n.sx+8,n.sy+4);}
+  });
+  requestAnimationFrame(draw);
+}
+draw();
+</script>
+</body>
+</html>
