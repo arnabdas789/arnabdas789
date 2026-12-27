@@ -64,7 +64,7 @@ readme = f"""<div align="center">
 
 | Domain | Core Engines Built | Stack |
 | :--- | :--- | :--- |
-| **🔐 Cryptography & Security** | 256-Bit AES-GCM Vault, 2048-Bit RSA Keygen, SHA-256 Merkle Tree, CRC-32 | `Web Crypto` `Python` `Number Theory` |
+| **🔐 Cryptography & Security** | **[arnab-x-zkp](https://github.com/arnabdas789/arnab-x-zkp)** (secp256k1 Schnorr ZKP + Pedersen), AES-256-GCM, RSA-2048, Merkle Tree | `Web Crypto` `Python` `Number Theory` |
 | **⚛️ Quantum & Scientific Sim** | Qubit Bloch Simulator, N-Body Orbital Gravity, Lorenz Chaos, Mandelbrot | `HTML5 Canvas` `Physics` `Linear Algebra` |
 | **🤖 AI, ML & Signal Processing** | K-Means Clustering, DFT Spectrum Analyzer, Markov Chain, Kalman Filter | `DSP` `Stochastic Models` `Algorithms` |
 | **🌐 Distributed Systems & VMs** | **[arnab-x-lag](https://github.com/arnabdas789/arnab-x-lag)** (5-Node Raft + CRC32 WAL), **[das-x-arnab](https://github.com/arnabdas789/das-x-arnab)** (AST Blast-Radius), JIT VM | `Distributed Systems` `Node.js` `Chaos` |
