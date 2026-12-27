@@ -2,15 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARNABX-OS v7.0 // 3D HOLOGRAPHIC KERNEL</title>
+<title>ARNABX-OS v8.0 // MULTI-THREADED 3D KERNEL</title>
 <style>
   *{box-sizing:border-box}
   body{background:#02040a;color:#38bdf8;font-family:'Courier New',monospace;margin:0;padding:12px}
   .wrap{max-width:1100px;margin:auto;display:grid;gap:12px}
-  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 30px rgba(14,165,233,0.18)}
+  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 30px rgba(14,165,233,0.2)}
   .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:1px solid #1e293b;padding-bottom:8px;margin-bottom:10px;font-size:12px}
-  canvas{width:100%;height:340px;background:radial-gradient(circle at center,#0c1528 0%,#03060c 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
-  #log{height:175px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:8px;background:#04070f;border-radius:6px}
+  canvas{width:100%;height:330px;background:radial-gradient(circle at center,#0c1528 0%,#03060c 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
+  #log{height:185px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:8px;background:#04070f;border-radius:6px}
   .bar{display:flex;align-items:center;margin-top:8px;border-top:1px solid #1e293b;padding-top:8px}
   input{background:transparent;border:none;color:#4ade80;font-family:inherit;font-size:13px;flex:1;outline:none;margin-left:8px}
   .g{color:#4ade80} .y{color:#facc15} .p{color:#c084fc}
@@ -20,43 +20,69 @@
 <div class="wrap">
   <div class="box">
     <div class="top">
-      <span>🌐 <b>3D FIBONACCI HOLOGRAM</b> // 97-NODE AST MATRIX</span>
+      <span>🌐 <b>3D FIBONACCI HOLOGRAM</b> // WEB-WORKER THREADED</span>
       <span id="merkle" class="g">🛡️ MERKLE: VERIFYING...</span>
     </div>
     <canvas id="holo"></canvas>
-    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Drag to rotate 3D sphere &bull; Tap node to inspect AST & open repo</div>
+    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Drag to rotate 3D lattice &bull; Tap node for acoustic telemetry &amp; AST metrics</div>
   </div>
   <div class="box">
-    <div class="top"><span>⚡ <b>ARNABX-OS v7.0</b> // EDGE SHELL + LIVE STREAM</span><span id="meta" class="p">BOOTING...</span></div>
-    <div id="log">Initializing 3D Math Engine & Service Worker...
-Commands: <span class="y">help</span> | <span class="y">status</span> | <span class="y">ast</span> | <span class="y">bench</span> | <span class="y">events</span> | <span class="y">top</span> | <span class="y">portal</span></div>
-    <div class="bar"><span class="g">arnabx@v7:~$</span><input id="cmd" placeholder="Enter command..."></div>
+    <div class="top"><span>⚡ <b>ARNABX-OS v8.0</b> // IPC BUS + AUDIO SYNTH</span><span id="meta" class="p">BOOTING...</span></div>
+    <div id="log">Spawning Background Web Worker & BroadcastChannel IPC...
+Commands: <span class="y">help</span> | <span class="y">find &lt;name&gt;</span> | <span class="y">entropy</span> | <span class="y">ast</span> | <span class="y">bench</span> | <span class="y">events</span> | <span class="y">audio</span> | <span class="y">portal</span></div>
+    <div class="bar"><span class="g">arnabx@v8:~$</span><input id="cmd" placeholder="Enter command (e.g. find crypto, entropy, bench)..."></div>
   </div>
 </div>
 <script>
 if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});
 const U = "arnabdas789", HUB = "https://" + U + ".github.io" + "/arnabx-ecosystem-hub/";
-let topo = {}, tel = {}, events = [], pts = [], rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0;
+const API_EV = "https://" + "github.com" + "/users/" + U + "/events/public?per_page=5";
+const worker = new Worker('./worker.js');
+const bus = new BroadcastChannel('arnabx_ipc');
+let topo = {}, tel = {}, events = [], pts = [], highEnt = [], rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0, soundOn = true, actx = null;
+
+function beep(freq = 520, dur = 0.04) {
+  if (!soundOn) return;
+  try {
+    if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+    const o = actx.createOscillator(), g = actx.createGain();
+    o.type = 'sine'; o.frequency.value = freq;
+    g.gain.setValueAtTime(0.03, actx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.0001, actx.currentTime + dur);
+    o.connect(g); g.connect(actx.destination); o.start(); o.stop(actx.currentTime + dur);
+  } catch(e) {}
+}
+
+worker.onmessage = e => {
+  if (e.data.type === 'READY') {
+    highEnt = e.data.highEntropy;
+    addLog(`[WORKER] Indexed ${e.data.count} AST nodes on background thread.`);
+  } else if (e.data.type === 'RESULTS') {
+    addLog(e.data.hits.map(n => `• ${n.id.padEnd(26)} LOC:${String(n.loc).padEnd(5)} Ent:${n.entropy}`).join('\n') || 'No matching nodes.');
+  }
+};
 
 Promise.all([
   fetch('./topology.json').then(r=>r.json()).catch(()=>({nodes:[]})),
   fetch(HUB + 'telemetry.json').then(r=>r.json()).catch(()=>({})),
-  fetch(`https://github.com{U}/events/public?per_page=5`).then(r=>r.json()).catch(()=>[])
+  fetch(API_EV).then(r=>r.json()).catch(()=>[])
 ]).then(([t1, t2, ev]) => {
   topo = t1; tel = t2; events = Array.isArray(ev) ? ev : [];
   document.getElementById('merkle').textContent = '🛡️ MERKLE: ' + (topo.merkle_root || 'VERIFIED');
   document.getElementById('meta').textContent = `${topo.fleet_nodes||97} NODES | ${tel.total_lines_of_code||5765} LOC`;
+  worker.postMessage({ type: 'LOAD', payload: topo.nodes || [] });
   buildSphere(topo.nodes || []);
-  if(events[0]) addLog(`[LIVE EVENT] ${events[0].type} -> ${events[0].repo.name}`);
+  bus.postMessage({ type: 'KERNEL_BOOT', merkle: topo.merkle_root });
+  if(events[0]) addLog(`[LIVE STREAM] ${events[0].type} -> ${events[0].repo.name}`);
 });
 
 const cvs = document.getElementById('holo'), ctx = cvs.getContext('2d');
 function buildSphere(list) {
-  cvs.width = cvs.offsetWidth; cvs.height = 340;
+  cvs.width = cvs.offsetWidth; cvs.height = 330;
   const N = Math.max(list.length, 1), phi = Math.PI * (3 - Math.sqrt(5));
   pts = list.map((n, i) => {
     const y = 1 - (i / (N - 1 || 1)) * 2, r = Math.sqrt(Math.max(0, 1 - y * y)), theta = phi * i;
-    return { ...n, x: Math.cos(theta) * r * 125, y: y * 125, z: Math.sin(theta) * r * 125,
+    return { ...n, x: Math.cos(theta) * r * 120, y: y * 120, z: Math.sin(theta) * r * 120,
              col: i < 5 ? '#f43f5e' : (n.entropy > 4.5 ? '#c084fc' : '#38bdf8') };
   });
   requestAnimationFrame(render);
@@ -69,7 +95,7 @@ function render() {
     let x1 = p.x * cosY - p.z * sinY, z1 = p.z * cosY + p.x * sinY;
     let y2 = p.y * cosX - z1 * sinX, z2 = z1 * cosX + p.y * sinX;
     p.x = x1; p.y = y2; p.z = z2;
-    const scale = 320 / (320 + z2);
+    const scale = 310 / (310 + z2);
     p.sx = cx + x1 * scale; p.sy = cy + y2 * scale; p.sc = scale;
   });
   const sorted = [...pts].sort((a, b) => b.z - a.z);
@@ -90,7 +116,7 @@ function render() {
   requestAnimationFrame(render);
 }
 
-cvs.addEventListener('pointerdown', e => { drag = true; lx = e.clientX; ly = e.clientY; });
+cvs.addEventListener('pointerdown', e => { drag = true; lx = e.clientX; ly = e.clientY; beep(320, 0.03); });
 window.addEventListener('pointerup', () => drag = false);
 cvs.addEventListener('pointermove', e => {
   const rect = cvs.getBoundingClientRect(), mx = e.clientX - rect.left, my = e.clientY - rect.top;
@@ -103,17 +129,19 @@ const out = document.getElementById('log'), inp = document.getElementById('cmd')
 function addLog(t){ out.innerHTML += '\n' + t; out.scrollTop = out.scrollHeight; }
 inp.addEventListener('keydown', e => {
   if(e.key !== 'Enter') return;
-  const c = inp.value.trim().toLowerCase(); inp.value = '';
-  addLog('<span class="g">arnabx@v7:~$</span> ' + c);
-  if(c === 'help') addLog('Commands: status | ast | bench | events | top | portal | clear');
-  else if(c === 'status') addLog(`Nodes: ${topo.fleet_nodes} | LOC: ${tel.total_lines_of_code} | SHA256: ${tel.sha256_integrity}`);
+  const raw = inp.value.trim(), c = raw.toLowerCase(); inp.value = '';
+  beep(640, 0.04);
+  addLog('<span class="g">arnabx@v8:~$</span> ' + raw);
+  if(c === 'help') addLog('Commands: find <name> | entropy | ast | bench | events | audio | portal | clear');
+  else if(c.startsWith('find ')) worker.postMessage({ type: 'SEARCH', query: raw.slice(5) });
+  else if(c === 'entropy') addLog(highEnt.map(n=>`• ${n.id.padEnd(26)} Shannon Entropy: ${n.entropy}`).join('\n'));
   else if(c === 'ast') addLog(`AST Nodes: ${topo.fleet_nodes} | Functions: ${topo.total_ast_functions} | Classes: ${topo.total_ast_classes} | Merkle: ${topo.merkle_root}`);
   else if(c === 'bench') addLog((tel.benchmarks?.engines || []).map(x=>`• ${x.engine}: ${x.metric} (${x.time_ms}ms)`).join('\n') || 'Ready');
   else if(c === 'events') addLog(events.map(ev=>`• [${ev.created_at.slice(11,19)}] ${ev.type}: ${ev.repo.name}`).join('\n') || 'No recent events');
-  else if(c === 'top') addLog((topo.nodes || []).slice(0,6).map(n=>`• ${n.id.padEnd(25)} LOC:${String(n.loc).padEnd(5)} Ent:${n.entropy}`).join('\n'));
+  else if(c === 'audio') { soundOn = !soundOn; addLog(`Acoustic Synth: ${soundOn ? 'ONLINE' : 'MUTED'}`); }
   else if(c === 'portal') window.open(HUB, '_blank');
   else if(c === 'clear') out.innerHTML = '';
-  else addLog('Unknown command.');
+  else addLog('Unknown command. Type "help".');
 });
 </script>
 </body>

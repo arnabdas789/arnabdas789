@@ -1,3 +1,3 @@
-const CACHE = 'arnabx-os-v7';
-self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', './index.html', './topology.json']))));
+const CACHE = 'arnabx-os-v8';
+self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', './index.html', './worker.js', './topology.json']))));
 self.addEventListener('fetch', e => e.respondWith(caches.match(e.request).then(r => r || fetch(e.request))));
