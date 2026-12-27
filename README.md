@@ -116,12 +116,12 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 
 ![Live Metrics](assets/live-stats.svg)
 
-- **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — Master Command Portal connecting all 16 ArnabX Open-Source Pillars with live GitHub API telemetry (⭐ 0)
+- **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — Master Command Portal connecting all 20 ArnabX Open-Source Pillars with live GitHub API telemetry (⭐ 0)
+- **[arnabx-math-engine](https://github.com/arnabdas789/arnabx-math-engine)** — In-browser statistics analyzer, prime factorizer & vector engine. (⭐ 0)
+- **[arnabx-color-studio](https://github.com/arnabdas789/arnabx-color-studio)** — WCAG AA/AAA contrast ratio checker, HEX/RGB converter & palette builder. (⭐ 0)
+- **[arnabx-perf-lab](https://github.com/arnabdas789/arnabx-perf-lab)** — Browser FPS frame-rate, JS execution & Core Vitals benchmark. (⭐ 0)
+- **[arnabx-git-graph](https://github.com/arnabdas789/arnabx-git-graph)** — Visual Git commit, branching & merge-tree simulator. (⭐ 0)
 - **[arnabx-parser-lab](https://github.com/arnabdas789/arnabx-parser-lab)** — 3-in-1 Browser Parsing Studio: Live Regex Pattern Tester, Deep URL Query Decompiler & CSV-to-JSON Converter (⭐ 0)
-- **[arnabx-arch-lab](https://github.com/arnabdas789/arnabx-arch-lab)** — Interactive System Design & Cloud Architecture Simulator: Load Balancer Failover, Rate Limiter & Cache Latency Lab (⭐ 0)
-- **[arnabx-devlog](https://github.com/arnabdas789/arnabx-devlog)** — Automated Daily Engineering Journal & Live GitHub Activity Timeline powered by Python & GitHub Actions (⭐ 0)
-- **[arnabx-docs](https://github.com/arnabdas789/arnabx-docs)** — Official Searchable Developer Documentation & Architecture Reference for the ArnabX Ecosystem (⭐ 0)
-- **[arnabx-algo-lab](https://github.com/arnabdas789/arnabx-algo-lab)** — Interactive Computer Science & Algorithms Visualizer: Live Sorting Animations, Binary Search Tracer & Big-O Bench (⭐ 0)
 
 <!-- AUTO-REPOS-END -->
 
