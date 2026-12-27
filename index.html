@@ -2,15 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARNABX-OS v9.0 // DISTRIBUTED 3D MESH</title>
+<title>ARNABX-OS v13.0 // 3D RAYCAST MESH KERNEL</title>
 <style>
   *{box-sizing:border-box}
   body{background:#02040a;color:#38bdf8;font-family:'Courier New',monospace;margin:0;padding:12px}
   .wrap{max-width:1100px;margin:auto;display:grid;gap:12px}
-  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 30px rgba(14,165,233,0.2)}
+  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 30px rgba(14,165,233,0.22)}
   .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:1px solid #1e293b;padding-bottom:8px;margin-bottom:10px;font-size:12px}
-  canvas{width:100%;height:340px;background:radial-gradient(circle at center,#0d172a 0%,#02040a 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
-  #log{height:185px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:8px;background:#04070f;border-radius:6px}
+  .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+  .btn{background:#0f172a;border:1px solid #334155;color:#e2e8f0;padding:4px 10px;border-radius:6px;font-family:inherit;font-size:11px;cursor:pointer}
+  .btn.active,.btn:hover{border-color:#0ea5e9;background:#0c243c;color:#38bdf8}
+  canvas{width:100%;height:330px;background:radial-gradient(circle at center,#0d172a 0%,#02040a 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
+  #log{height:165px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:8px;background:#04070f;border-radius:6px}
   .bar{display:flex;align-items:center;margin-top:8px;border-top:1px solid #1e293b;padding-top:8px}
   input{background:transparent;border:none;color:#4ade80;font-family:inherit;font-size:13px;flex:1;outline:none;margin-left:8px}
   .g{color:#4ade80} .y{color:#facc15} .p{color:#c084fc}
@@ -20,41 +23,55 @@
 <div class="wrap">
   <div class="box">
     <div class="top">
-      <span>🕸️ <b>3D MULTI-CLUSTER MESH</b> // <span style="color:#f43f5e">CRYPTO</span> &bull; <span style="color:#c084fc">MATH</span> &bull; <span style="color:#4ade80">DEVOPS</span> &bull; <span style="color:#38bdf8">WEBAPP</span></span>
-      <span id="hash" class="g">MESH HASH: SYNCING...</span>
+      <span>🌐 <b>3D RAYCAST MESH KERNEL v13.0</b></span>
+      <span id="hash" class="g">MERKLE: VERIFYING...</span>
+    </div>
+    <div class="filters" id="fbar">
+      <button class="btn active" onclick="setFilter('all',this)">ALL (97)</button>
+      <button class="btn" onclick="setFilter('crypto',this)" style="color:#f43f5e">CRYPTO</button>
+      <button class="btn" onclick="setFilter('math',this)" style="color:#c084fc">MATH</button>
+      <button class="btn" onclick="setFilter('devops',this)" style="color:#4ade80">DEVOPS</button>
+      <button class="btn" onclick="setFilter('webapp',this)" style="color:#38bdf8">WEBAPP</button>
+      <button class="btn" onclick="setFilter('core',this)" style="color:#facc15">CORE</button>
     </div>
     <canvas id="holo"></canvas>
-    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Drag to rotate 3D cluster mesh &bull; Tap node to inspect files &amp; cluster links</div>
+    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Drag to rotate &bull; Tap node to inspect &bull; Double-tap node to open GitHub repo</div>
   </div>
   <div class="box">
-    <div class="top"><span>⚡ <b>ARNABX-OS v9.0</b> // MULTI-REPO ORCHESTRATOR</span><span id="meta" class="p">BOOTING...</span></div>
-    <div id="log">Mounting Distributed Mesh Graph & AST Topology...
-Commands: <span class="y">help</span> | <span class="y">mesh</span> | <span class="y">cluster &lt;crypto|math|devops|webapp&gt;</span> | <span class="y">find &lt;name&gt;</span> | <span class="y">bench</span> | <span class="y">portal</span></div>
-    <div class="bar"><span class="g">arnabx@mesh:~$</span><input id="cmd" placeholder="Enter command (e.g. mesh, cluster crypto, find kalman)..."></div>
+    <div class="top"><span>⚡ <b>ARNABX-OS v13.0</b> // COMMAND SHELL</span><span id="meta" class="p">BOOTING...</span></div>
+    <div id="log">Kernel v13.0 Online. Commands: <span class="y">help</span> | <span class="y">mesh</span> | <span class="y">cluster &lt;name&gt;</span> | <span class="y">find &lt;name&gt;</span> | <span class="y">open &lt;repo&gt;</span> | <span class="y">bench</span> | <span class="y">portal</span></div>
+    <div class="bar"><span class="g">arnabx@v13:~$</span><input id="cmd" placeholder="Enter command (e.g. open arnabx-sentinel, cluster math)..."></div>
   </div>
 </div>
 <script>
-const U = "arnabdas789", HUB = "https://" + U + ".github.io" + "/arnabx-ecosystem-hub/";
+const U = "arnabdas789", GH = "https://" + "github.com/" + U + "/", HUB = "https://" + U + ".github.io/arnabx-ecosystem-hub/";
 const COLORS = { crypto: '#f43f5e', math: '#c084fc', devops: '#4ade80', webapp: '#38bdf8', core: '#facc15' };
-let mesh = { nodes: [], edges: [] }, tel = {}, pts = [], idxMap = {}, rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0;
+let mesh = { nodes: [], edges: [] }, tel = {}, pts = [], idxMap = {}, activeFilter = 'all', selectedNode = null, rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0;
+
+function setFilter(f, el) {
+  activeFilter = f;
+  document.querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  addLog(`[FILTER] Isolated cluster: ${f.toUpperCase()}`);
+}
 
 Promise.all([
   fetch('./mesh_graph.json').then(r=>r.json()).catch(()=>({nodes:[],edges:[]})),
   fetch(HUB + 'telemetry.json').then(r=>r.json()).catch(()=>({}))
 ]).then(([m, t]) => {
   mesh = m; tel = t;
-  document.getElementById('hash').textContent = 'MESH: ' + (mesh.mesh_hash || 'VERIFIED');
+  document.getElementById('hash').textContent = 'MERKLE: ' + (mesh.mesh_hash || 'VERIFIED');
   document.getElementById('meta').textContent = `${mesh.total_nodes||97} NODES | ${mesh.total_edges||92} EDGES`;
   buildMesh(mesh.nodes || []);
 });
 
 const cvs = document.getElementById('holo'), ctx = cvs.getContext('2d');
 function buildMesh(list) {
-  cvs.width = cvs.offsetWidth; cvs.height = 340;
+  cvs.width = cvs.offsetWidth; cvs.height = 330;
   const N = Math.max(list.length, 1), phi = Math.PI * (3 - Math.sqrt(5));
   pts = list.map((n, i) => {
     const y = 1 - (i / (N - 1 || 1)) * 2, r = Math.sqrt(Math.max(0, 1 - y * y)), theta = phi * i;
-    const obj = { ...n, x: Math.cos(theta) * r * 125, y: y * 125, z: Math.sin(theta) * r * 125, col: COLORS[n.cluster] || '#38bdf8' };
+    const obj = { ...n, x: Math.cos(theta) * r * 122, y: y * 122, z: Math.sin(theta) * r * 122, col: COLORS[n.cluster] || '#38bdf8' };
     idxMap[n.id] = obj;
     return obj;
   });
@@ -68,33 +85,40 @@ function render() {
     let x1 = p.x * cosY - p.z * sinY, z1 = p.z * cosY + p.x * sinY;
     let y2 = p.y * cosX - z1 * sinX, z2 = z1 * cosX + p.y * sinX;
     p.x = x1; p.y = y2; p.z = z2;
-    const sc = 320 / (320 + z2);
+    const sc = 315 / (315 + z2);
     p.sx = cx + x1 * sc; p.sy = cy + y2 * sc; p.sc = sc;
   });
   (mesh.edges || []).forEach(e => {
     const a = idxMap[e.source], b = idxMap[e.target];
-    if (a && b) {
+    if (a && b && (activeFilter === 'all' || e.cluster === activeFilter)) {
       ctx.strokeStyle = COLORS[e.cluster] || '#38bdf8';
-      ctx.globalAlpha = 0.14 * Math.min(a.sc, b.sc);
+      ctx.globalAlpha = 0.16 * Math.min(a.sc, b.sc);
       ctx.beginPath(); ctx.moveTo(a.sx, a.sy); ctx.lineTo(b.sx, b.sy); ctx.stroke();
     }
   });
   [...pts].sort((a, b) => b.z - a.z).forEach(a => {
+    const dim = (activeFilter !== 'all' && a.cluster !== activeFilter);
     ctx.fillStyle = a.col;
-    ctx.globalAlpha = Math.min(1, Math.max(0.3, a.sc));
-    ctx.beginPath(); ctx.arc(a.sx, a.sy, Math.max(2.2, 4.5 * a.sc), 0, Math.PI * 2); ctx.fill();
+    ctx.globalAlpha = dim ? 0.1 : Math.min(1, Math.max(0.3, a.sc));
+    ctx.beginPath(); ctx.arc(a.sx, a.sy, Math.max(2.2, (dim ? 2.5 : 4.8) * a.sc), 0, Math.PI * 2); ctx.fill();
   });
   ctx.globalAlpha = 1;
   requestAnimationFrame(render);
 }
 
-cvs.addEventListener('pointerdown', e => { drag = true; lx = e.clientX; ly = e.clientY; });
+cvs.addEventListener('pointerdown', e => {
+  drag = true; lx = e.clientX; ly = e.clientY;
+  const rect = cvs.getBoundingClientRect(), mx = e.clientX - rect.left, my = e.clientY - rect.top;
+  const hit = pts.find(p => Math.hypot(p.sx - mx, p.sy - my) < 11);
+  if (hit) {
+    selectedNode = hit;
+    document.getElementById('hud-tip').innerHTML = `🛰️ <b>${hit.id}</b> [${hit.cluster.toUpperCase()}] &bull; Files: <span class="g">${hit.files}</span> &bull; <a href="${GH}${hit.id}" target="_blank" style="color:#38bdf8">Open Repo ↗</a>`;
+  }
+});
+cvs.addEventListener('dblclick', () => { if (selectedNode) window.open(GH + selectedNode.id, '_blank'); });
 window.addEventListener('pointerup', () => drag = false);
 cvs.addEventListener('pointermove', e => {
-  const rect = cvs.getBoundingClientRect(), mx = e.clientX - rect.left, my = e.clientY - rect.top;
   if (drag) { rotY = (e.clientX - lx) * 0.005; rotX = (e.clientY - ly) * 0.005; lx = e.clientX; ly = e.clientY; }
-  const hit = pts.find(p => Math.hypot(p.sx - mx, p.sy - my) < 9);
-  if (hit) document.getElementById('hud-tip').innerHTML = `🛰️ <b>${hit.id}</b> &bull; Cluster: <span class="p">${hit.cluster.toUpperCase()}</span> &bull; Files: <span class="g">${hit.files}</span> &bull; Size: <span class="y">${hit.kb} KB</span>`;
 });
 
 const out = document.getElementById('log'), inp = document.getElementById('cmd');
@@ -102,18 +126,18 @@ function addLog(t){ out.innerHTML += '\n' + t; out.scrollTop = out.scrollHeight;
 inp.addEventListener('keydown', e => {
   if(e.key !== 'Enter') return;
   const raw = inp.value.trim(), c = raw.toLowerCase(); inp.value = '';
-  addLog('<span class="g">arnabx@mesh:~$</span> ' + raw);
-  if(c === 'help') addLog('Commands: mesh | cluster <crypto|math|devops|webapp> | find <name> | bench | portal | clear');
+  addLog('<span class="g">arnabx@v13:~$</span> ' + raw);
+  if(c === 'help') addLog('Commands: mesh | cluster <name> | find <name> | open <repo> | bench | portal | clear');
   else if(c === 'mesh') addLog(`Nodes: ${mesh.total_nodes} | Edges: ${mesh.total_edges} | Clusters: ${JSON.stringify(mesh.clusters)}`);
   else if(c.startsWith('cluster ')) {
     const cl = c.slice(8).trim();
-    const list = (mesh.nodes || []).filter(n => n.cluster === cl);
-    addLog(list.map(n => `• [${n.cluster}] ${n.id} (${n.files} files, ${n.kb} KB)`).join('\n') || 'Cluster not found.');
+    addLog((mesh.nodes || []).filter(n => n.cluster === cl).map(n => `• ${n.id} (${n.files} files, ${n.kb} KB)`).join('\n') || 'Not found.');
   }
   else if(c.startsWith('find ')) {
     const q = c.slice(5);
-    addLog((mesh.nodes || []).filter(n => n.id.includes(q)).slice(0,10).map(n => `• [${n.cluster}] ${n.id} (${n.kb} KB)`).join('\n') || 'No match.');
+    addLog((mesh.nodes || []).filter(n => n.id.includes(q)).slice(0,10).map(n => `• [${n.cluster}] ${n.id}`).join('\n') || 'No match.');
   }
+  else if(c.startsWith('open ')) window.open(GH + raw.slice(5).trim(), '_blank');
   else if(c === 'bench') addLog((tel.benchmarks?.engines || []).map(x=>`• ${x.engine}: ${x.metric}`).join('\n') || 'Ready');
   else if(c === 'portal') window.open(HUB, '_blank');
   else if(c === 'clear') out.innerHTML = '';
