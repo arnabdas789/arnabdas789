@@ -52,8 +52,8 @@ readme = f"""<div align="center">
 | Pillar | Description | Access |
 | :--- | :--- | :--- |
 | **🌐 Master Portal** | Central hub for all 30+ live apps & tools | [Launch](https://arnab78.vercel.app/) |
-| **🖥️ Nexus OS** | 12-in-1 web desktop & productivity suite | [Explore]({gh_base}?tab=repositories) |
-| **☁️ Cloud Studio** | Full-stack development workspace | [Explore]({gh_base}?tab=repositories) |
+| **🖥️ Nexus Command Center** | Dev dashboard with Pomodoro, weather & telemetry | [Explore]({gh_base}/nexus-dev-command-center) |
+| **⚡ README Generator** | Build pro GitHub profile READMEs in seconds | [Explore]({gh_base}/github-readme-generator) |
 | **🛠️ DevTools & CLI** | Python automation & developer utilities | [Explore]({gh_base}/arnabx-devcli) |
 
 ---

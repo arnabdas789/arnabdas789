@@ -19,8 +19,8 @@
 | Pillar | Description | Access |
 | :--- | :--- | :--- |
 | **🌐 Master Portal** | Central hub for all 30+ live apps & tools | [Launch](https://arnab78.vercel.app/) |
-| **🖥️ Nexus OS** | 12-in-1 web desktop & productivity suite | [Explore](https://github.com/arnabdas789?tab=repositories) |
-| **☁️ Cloud Studio** | Full-stack development workspace | [Explore](https://github.com/arnabdas789?tab=repositories) |
+| **🖥️ Nexus Command Center** | Dev dashboard with Pomodoro, weather & telemetry | [Explore](https://github.com/arnabdas789/nexus-dev-command-center) |
+| **⚡ README Generator** | Build pro GitHub profile READMEs in seconds | [Explore](https://github.com/arnabdas789/github-readme-generator) |
 | **🛠️ DevTools & CLI** | Python automation & developer utilities | [Explore](https://github.com/arnabdas789/arnabx-devcli) |
 
 ---
