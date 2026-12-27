@@ -1,8 +1,35 @@
-# Hi, I'm Arnab Das 👋
-**31 Verified Ecosystem Pillars** · **67 Repos** · **55 Stars**
+<div align="center">
 
-🌐 [Master Portal](https://arnabdas789.github.io/arnabx-ecosystem-hub/) | 🛰️ [SRE Status](https://arnabdas789.github.io/arnabx-sentinel/) | 📓 [DevLog](https://arnabdas789.github.io/arnabx-devlog/)
+<img src="https://demolab.com" alt="Typing SVG" />
 
-- [Ecosystem Hub](https://github.com/arnabdas789/arnabx-ecosystem-hub) · [Nexus OS](https://github.com/arnabdas789/arnabx-nexus) · [Cloud Studio](https://github.com/arnabdas789/arnabx-cloud-studio) · [Sentinel](https://github.com/arnabdas789/arnabx-sentinel) · [DevCLI](https://github.com/arnabdas789/arnabx-devcli)
+<p>
+  <a href="https://arnab78.vercel.app/"><img src="https://shields.io" /></a>
+  <a href="https://github.com"><img src="https://shields.io" /></a>
+  <a href="mailto:okoho190@gmail.com"><img src="https://shields.io" /></a>
+</p>
 
-![Metrics](assets/live-stats.svg)
+</div>
+
+---
+
+### 🚀 ArnabX Ecosystem Highlights
+
+| Pillar | Description | Access |
+| :--- | :--- | :--- |
+| **🌐 Master Portal** | Central hub for all 30+ live apps & tools | [Launch](https://arnab78.vercel.app/) |
+| **🖥️ Nexus OS** | 12-in-1 web desktop & productivity suite | [Explore](https://github.com) |
+| **☁️ Cloud Studio** | Full-stack development workspace | [Explore](https://github.com) |
+| **🛠️ DevTools & CLI** | Python automation & developer utilities | [Explore](https://github.com) |
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="165" src="https://vercel.app" />
+  <img height="165" src="https://demolab.com" />
+</div>
+
+<div align="center">
+  <img src="https://komarev.com" />
+</div>
