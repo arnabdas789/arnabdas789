@@ -1,28 +1,36 @@
-<svg width="900" height="260" viewBox="0 0 900 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="270" viewBox="0 0 900 270" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg1" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg1" x1="0" y1="0" x2="900" y2="270" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#030712"/><stop offset="50%" stop-color="#0B132B"/><stop offset="100%" stop-color="#050B1A"/>
     </linearGradient>
     <linearGradient id="neon1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00F0FF"/><stop offset="50%" stop-color="#A855F7"/><stop offset="100%" stop-color="#F59E0B"/>
     </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
   </defs>
-  <rect x="4" y="4" width="892" height="252" rx="18" fill="url(#bg1)" stroke="url(#neon1)" stroke-width="3"/>
-  <path d="M28 4H110M790 4H872M28 256H110M790 256H872" stroke="#00F0FF" stroke-width="4.5" stroke-linecap="round"/>
-  <circle cx="135" cy="130" r="82" stroke="#00F0FF" stroke-width="2" stroke-dasharray="12 6"/>
-  <circle cx="135" cy="130" r="70" fill="#091326" stroke="#A855F7" stroke-width="3"/>
-  <text x="135" y="125" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="28" font-weight="bold">AX//100</text>
-  <text x="135" y="148" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="11">CORE ARCHITECT</text>
-  <text x="248" y="54" fill="#00F0FF" font-family="monospace" font-size="11.5" font-weight="bold">// SYSTEM_ARCHITECT_ID: ARNABX-01</text>
-  <text x="248" y="102" fill="#FFFFFF" font-family="sans-serif" font-size="44" font-weight="900">Arnab Das</text>
-  <text x="248" y="136" fill="#38BDF8" font-family="sans-serif" font-size="19.5" font-weight="700">Open-Source Architect | AI, Quantum and Cybersecurity</text>
-  <text x="248" y="166" fill="#94A3B8" font-family="sans-serif" font-size="13.5">31-Pillar ArnabX Ecosystem | Autonomous DevCLI | 100+ Live Web Engines</text>
-  <rect x="248" y="186" width="380" height="34" rx="10" fill="#071326" stroke="#00F0FF" stroke-width="1.5"/>
-  <circle cx="268" cy="203" r="5.5" fill="#22C55E"/>
-  <text x="284" y="208" fill="#F8FAFC" font-family="monospace" font-size="12" font-weight="bold">ONLINE // 100 LIVE REPOS | OPEN TO COLLAB</text>
-  <g transform="translate(765, 62)">
-    <rect x="0" y="30" width="8" height="80" rx="4" fill="#00F0FF"/><rect x="16" y="10" width="8" height="120" rx="4" fill="#A855F7"/>
-    <rect x="32" y="45" width="8" height="50" rx="4" fill="#38BDF8"/><rect x="48" y="20" width="8" height="100" rx="4" fill="#F59E0B"/>
-    <rect x="64" y="38" width="8" height="64" rx="4" fill="#22C55E"/><rect x="80" y="15" width="8" height="110" rx="4" fill="#00F0FF"/>
+  <rect x="4" y="4" width="892" height="262" rx="18" fill="url(#bg1)" stroke="url(#neon1)" stroke-width="3"/>
+  <rect x="6" y="6" width="888" height="258" rx="16" fill="url(#grid)"/>
+  <path d="M28 4H120M780 4H872M28 266H120M780 266H872" stroke="#00F0FF" stroke-width="4.5" stroke-linecap="round"/>
+
+  <circle cx="132" cy="135" r="86" stroke="#00F0FF" stroke-width="2.2" stroke-dasharray="14 7"/>
+  <circle cx="132" cy="135" r="73" fill="#091326" stroke="#A855F7" stroke-width="3.2"/>
+  <text x="132" y="130" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="30" font-weight="bold">AX//112</text>
+  <text x="132" y="155" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="12.5" font-weight="bold">CORE ARCHITECT</text>
+
+  <text x="246" y="54" fill="#00F0FF" font-family="monospace" font-size="13.5" font-weight="bold" letter-spacing="0.8">// SYSTEM_ARCHITECT_ID: ARNABX-01</text>
+  <text x="246" y="106" fill="#FFFFFF" font-family="sans-serif" font-size="48" font-weight="900">Arnab Das</text>
+  <text x="246" y="142" fill="#38BDF8" font-family="sans-serif" font-size="21" font-weight="800">Open-Source Architect | AI, Quantum &amp; Cybersecurity</text>
+  <text x="246" y="174" fill="#CBD5E1" font-family="sans-serif" font-size="15.5" font-weight="500">31-Pillar ArnabX Ecosystem • Autonomous DevCLI • 112+ Live Engines</text>
+
+  <rect x="246" y="196" width="445" height="40" rx="11" fill="#071326" stroke="#00F0FF" stroke-width="1.8"/>
+  <circle cx="268" cy="216" r="6" fill="#22C55E"/>
+  <text x="286" y="221" fill="#F8FAFC" font-family="monospace" font-size="14" font-weight="bold">ONLINE // 112+ LIVE REPOS | OPEN TO COLLAB</text>
+
+  <g transform="translate(765, 65)">
+    <rect x="0" y="32" width="9" height="84" rx="4.5" fill="#00F0FF"/><rect x="18" y="10" width="9" height="128" rx="4.5" fill="#A855F7"/>
+    <rect x="36" y="48" width="9" height="52" rx="4.5" fill="#38BDF8"/><rect x="54" y="20" width="9" height="106" rx="4.5" fill="#F59E0B"/>
+    <rect x="72" y="40" width="9" height="68" rx="4.5" fill="#22C55E"/><rect x="90" y="14" width="9" height="118" rx="4.5" fill="#00F0FF"/>
   </g>
 </svg>
