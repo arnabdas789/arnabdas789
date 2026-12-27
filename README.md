@@ -4,7 +4,7 @@
 ### Open-Source Architect • 31-Pillar ArnabX Ecosystem
 
 <p>
-  <a href="https://vercel.app"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/App_Store-Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-67-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://github.com/arnabdas789?tab=stars"><img src="https://img.shields.io/badge/Stars-55-F59E0B?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -20,7 +20,7 @@
 
 | App / Pillar | Category | Live / Repo |
 | :--- | :--- | :--- |
-| **🌐 Master Portal** | Central 31-Pillar Hub | [Launch App](https://vercel.app) |
+| **🌐 Master Portal** | Central 31-Pillar Hub | [Launch App](https://arnab78.vercel.app) |
 | **💸 Expense Tracker** | Personal Finance & Budget | [Open Repo](https://github.com/arnabdas789/expense-tracker) |
 | **📋 Kanban Task Manager** | Productivity & Workflow | [Open Repo](https://github.com/arnabdas789/kanban-task-manager) |
 | **🌦️ Weather Pro** | Live Telemetry & Forecast | [Open Repo](https://github.com/arnabdas789/weather-pro) |

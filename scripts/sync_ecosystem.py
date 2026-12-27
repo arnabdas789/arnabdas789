@@ -56,7 +56,7 @@ readme = f"""<div align="center">
 ### Open-Source Architect • 31-Pillar ArnabX Ecosystem
 
 <p>
-  <a href="https://vercel.app"><img src="{b1}" /></a>
+  <a href="https://arnab78.vercel.app"><img src="{b1}" /></a>
   <a href="{pages_base}/{USER}/"><img src="{b2}" /></a>
   <a href="{gh_base}?tab=repositories"><img src="{b3}" /></a>
   <a href="{gh_base}?tab=stars"><img src="{b4}" /></a>
@@ -72,7 +72,7 @@ readme = f"""<div align="center">
 
 | App / Pillar | Category | Live / Repo |
 | :--- | :--- | :--- |
-| **🌐 Master Portal** | Central 31-Pillar Hub | [Launch App](https://vercel.app) |
+| **🌐 Master Portal** | Central 31-Pillar Hub | [Launch App](https://arnab78.vercel.app) |
 | **💸 Expense Tracker** | Personal Finance & Budget | [Open Repo]({gh_base}/expense-tracker) |
 | **📋 Kanban Task Manager** | Productivity & Workflow | [Open Repo]({gh_base}/kanban-task-manager) |
 | **🌦️ Weather Pro** | Live Telemetry & Forecast | [Open Repo]({gh_base}/weather-pro) |
