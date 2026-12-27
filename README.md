@@ -4,6 +4,8 @@
   <img src="https://arnabdas789.github.io/arnabdas789/assets/about-hud.svg" alt="About Me HUD" width="100%" />
   <br/><br/>
   <img src="https://arnabdas789.github.io/arnabdas789/assets/achievements-hud.svg" alt="My System Achievements HUD" width="100%" />
+  <br/><br/>
+  <img src="./assets/flagship-hud.svg" alt="Flagship Distributed and Swarm Engines HUD" width="100%" />
 </div>
 
 ### 🧠 Engineering Pillars & Architecture Matrix
@@ -13,7 +15,7 @@
 | **🔐 Cryptography & Security** | 256-Bit AES-GCM Vault, 2048-Bit RSA Keygen, SHA-256 Merkle Tree, CRC-32 | `Web Crypto` `Python` `Number Theory` |
 | **⚛️ Quantum & Scientific Sim** | Qubit Bloch Simulator, N-Body Orbital Gravity, Lorenz Chaos, Mandelbrot | `HTML5 Canvas` `Physics` `Linear Algebra` |
 | **🤖 AI, ML & Signal Processing** | K-Means Clustering, DFT Spectrum Analyzer, Markov Chain, Kalman Filter | `DSP` `Stochastic Models` `Algorithms` |
-| **🌐 Distributed Systems & VMs** | Raft Consensus, Consistent Hash Ring, O(1) LRU Cache, Brainfuck JIT VM | `Systems` `Data Structures` `CLI` |
+| **🌐 Distributed Systems & VMs** | **[arnab-x-lag](https://github.com)** (5-Node Raft + CRC32 WAL), **[das-x-arnab](https://github.com)** (AST Blast-Radius), JIT VM | `Distributed Systems` `Node.js` `Chaos` |
 
 ### Open-Source Architect • 31-Pillar ArnabX Ecosystem
 
