@@ -116,12 +116,12 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 
 ![Live Metrics](assets/live-stats.svg)
 
+- **[arnabx-docs](https://github.com/arnabdas789/arnabx-docs)** — Official Searchable Developer Documentation & Architecture Reference for the ArnabX Ecosystem (⭐ 0)
 - **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — Master Command Portal connecting all 12 ArnabX Open-Source Pillars with live GitHub API telemetry (⭐ 0)
 - **[arnabx-algo-lab](https://github.com/arnabdas789/arnabx-algo-lab)** — Interactive Computer Science & Algorithms Visualizer: Live Sorting Animations, Binary Search Tracer & Big-O Bench (⭐ 0)
 - **[arnabx-sentinel](https://github.com/arnabdas789/arnabx-sentinel)** — Automated SRE Uptime Monitor & Live Status Dashboard auditing 10 live cloud services via GitHub Actions (⭐ 0)
 - **[arnabx-devops-cockpit](https://github.com/arnabdas789/arnabx-devops-cockpit)** — 3-in-1 Interactive DevOps Studio: Git Command Rescue Builder, Linux CHMOD Calculator & HTTP Status Debugger (⭐ 0)
 - **[arnabx-data-forge](https://github.com/arnabdas789/arnabx-data-forge)** — 4-in-1 Browser SQL & Schema Studio: Live SQL Sandbox, JSON-to-SQL Generator, Mock Seeder & SQL Formatter (⭐ 0)
-- **[arnabx-webhook-lab](https://github.com/arnabdas789/arnabx-webhook-lab)** — Developer Network & API Lab: Browser HTTP Client, Live DNS Resolver, Cron Parser & Python Mock Server (⭐ 0)
 
 <!-- AUTO-REPOS-END -->
 
