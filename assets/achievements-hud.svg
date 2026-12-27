@@ -1,25 +1,29 @@
-<svg width="900" height="235" viewBox="0 0 900 235" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="4" y="4" width="892" height="227" rx="18" fill="#050914" stroke="#F59E0B" stroke-width="2.5"/>
-  <text x="450" y="42" text-anchor="middle" fill="#FBBF24" font-family="sans-serif" font-size="22" font-weight="900">SYSTEM MILESTONES AND TELEMETRY</text>
-  <text x="450" y="62" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="11.5">VERIFIED AUTONOMOUS ARCHITECTURE ACHIEVEMENTS</text>
-  <rect x="28" y="78" width="412" height="62" rx="12" fill="#0B1326" stroke="#00F0FF" stroke-width="1.6"/>
-  <circle cx="62" cy="109" r="18" fill="#082F49" stroke="#00F0FF" stroke-width="1.5"/>
-  <text x="62" y="114" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="12" font-weight="bold">100</text>
-  <text x="92" y="104" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800">100+ Live Repositories and Pages</text>
-  <text x="92" y="124" fill="#94A3B8" font-family="sans-serif" font-size="12">Zero-backend web apps deployed via CI/CD</text>
-  <rect x="460" y="78" width="412" height="62" rx="12" fill="#0B1326" stroke="#A855F7" stroke-width="1.6"/>
-  <circle cx="494" cy="109" r="18" fill="#2E1065" stroke="#A855F7" stroke-width="1.5"/>
-  <text x="494" y="114" text-anchor="middle" fill="#E879F9" font-family="monospace" font-size="12" font-weight="bold">90X</text>
-  <text x="524" y="104" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800">90+ Super-Lab Interactive Engines</text>
-  <text x="524" y="124" fill="#94A3B8" font-family="sans-serif" font-size="12">Quantum, AI Core, AES-256 Crypto and ZKP</text>
-  <rect x="28" y="152" width="412" height="62" rx="12" fill="#0B1326" stroke="#22C55E" stroke-width="1.6"/>
-  <circle cx="62" cy="183" r="18" fill="#052E16" stroke="#22C55E" stroke-width="1.5"/>
-  <text x="62" y="188" text-anchor="middle" fill="#4ADE80" font-family="monospace" font-size="12" font-weight="bold">OPS</text>
-  <text x="92" y="178" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800">Autonomous Ops Tower and CLI</text>
-  <text x="92" y="198" fill="#94A3B8" font-family="sans-serif" font-size="12">6-hourly self-healing GitHub Actions sync</text>
-  <rect x="460" y="152" width="412" height="62" rx="12" fill="#0B1326" stroke="#F59E0B" stroke-width="1.6"/>
-  <circle cx="494" cy="183" r="18" fill="#451A03" stroke="#F59E0B" stroke-width="1.5"/>
-  <text x="494" y="188" text-anchor="middle" fill="#FBBF24" font-family="monospace" font-size="12" font-weight="bold">55+</text>
-  <text x="524" y="178" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="800">55+ Open-Source Community Stars</text>
-  <text x="524" y="198" fill="#94A3B8" font-family="sans-serif" font-size="12">31-Pillar modular developer architecture</text>
+<svg width="900" height="275" viewBox="0 0 900 275" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="892" height="267" rx="18" fill="#050914" stroke="#F59E0B" stroke-width="2.6"/>
+  <text x="450" y="44" text-anchor="middle" fill="#FBBF24" font-family="sans-serif" font-size="24" font-weight="900" letter-spacing="1">SYSTEM MILESTONES &amp; TELEMETRY</text>
+  <text x="450" y="68" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="13.5" font-weight="bold">VERIFIED AUTONOMOUS ARCHITECTURE ACHIEVEMENTS</text>
+
+  <rect x="26" y="88" width="414" height="76" rx="14" fill="#0B1326" stroke="#00F0FF" stroke-width="1.8"/>
+  <circle cx="64" cy="126" r="22" fill="#082F49" stroke="#00F0FF" stroke-width="1.8"/>
+  <text x="64" y="132" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="14" font-weight="bold">112+</text>
+  <text x="98" y="119" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">112+ Live Repos &amp; Pages</text>
+  <text x="98" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="14">Zero-backend web apps via CI/CD</text>
+
+  <rect x="460" y="88" width="414" height="76" rx="14" fill="#0B1326" stroke="#A855F7" stroke-width="1.8"/>
+  <circle cx="498" cy="126" r="22" fill="#2E1065" stroke="#A855F7" stroke-width="1.8"/>
+  <text x="498" y="132" text-anchor="middle" fill="#E879F9" font-family="monospace" font-size="14" font-weight="bold">90X</text>
+  <text x="532" y="119" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">90+ Super-Lab Engines</text>
+  <text x="532" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="14">Quantum, AI Core, AES-256 &amp; ZKP</text>
+
+  <rect x="26" y="178" width="414" height="76" rx="14" fill="#0B1326" stroke="#22C55E" stroke-width="1.8"/>
+  <circle cx="64" cy="216" r="22" fill="#052E16" stroke="#22C55E" stroke-width="1.8"/>
+  <text x="64" y="222" text-anchor="middle" fill="#4ADE80" font-family="monospace" font-size="14" font-weight="bold">OPS</text>
+  <text x="98" y="209" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">Autonomous Ops Tower</text>
+  <text x="98" y="233" fill="#CBD5E1" font-family="sans-serif" font-size="14">6-hourly self-healing Actions sync</text>
+
+  <rect x="460" y="178" width="414" height="76" rx="14" fill="#0B1326" stroke="#F59E0B" stroke-width="1.8"/>
+  <circle cx="498" cy="216" r="22" fill="#451A03" stroke="#F59E0B" stroke-width="1.8"/>
+  <text x="498" y="222" text-anchor="middle" fill="#FBBF24" font-family="monospace" font-size="14" font-weight="bold">55+</text>
+  <text x="532" y="209" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">55+ Community Stars</text>
+  <text x="532" y="233" fill="#CBD5E1" font-family="sans-serif" font-size="14">31-Pillar modular architecture</text>
 </svg>
