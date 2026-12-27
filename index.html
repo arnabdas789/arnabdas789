@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARNABX-OS v8.0 // MULTI-THREADED 3D KERNEL</title>
+<title>ARNABX-OS v9.0 // DISTRIBUTED 3D MESH</title>
 <style>
   *{box-sizing:border-box}
   body{background:#02040a;color:#38bdf8;font-family:'Courier New',monospace;margin:0;padding:12px}
   .wrap{max-width:1100px;margin:auto;display:grid;gap:12px}
   .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 30px rgba(14,165,233,0.2)}
   .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:1px solid #1e293b;padding-bottom:8px;margin-bottom:10px;font-size:12px}
-  canvas{width:100%;height:330px;background:radial-gradient(circle at center,#0c1528 0%,#03060c 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
+  canvas{width:100%;height:340px;background:radial-gradient(circle at center,#0d172a 0%,#02040a 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
   #log{height:185px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:8px;background:#04070f;border-radius:6px}
   .bar{display:flex;align-items:center;margin-top:8px;border-top:1px solid #1e293b;padding-top:8px}
   input{background:transparent;border:none;color:#4ade80;font-family:inherit;font-size:13px;flex:1;outline:none;margin-left:8px}
@@ -20,70 +20,43 @@
 <div class="wrap">
   <div class="box">
     <div class="top">
-      <span>🌐 <b>3D FIBONACCI HOLOGRAM</b> // WEB-WORKER THREADED</span>
-      <span id="merkle" class="g">🛡️ MERKLE: VERIFYING...</span>
+      <span>🕸️ <b>3D MULTI-CLUSTER MESH</b> // <span style="color:#f43f5e">CRYPTO</span> &bull; <span style="color:#c084fc">MATH</span> &bull; <span style="color:#4ade80">DEVOPS</span> &bull; <span style="color:#38bdf8">WEBAPP</span></span>
+      <span id="hash" class="g">MESH HASH: SYNCING...</span>
     </div>
     <canvas id="holo"></canvas>
-    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Drag to rotate 3D lattice &bull; Tap node for acoustic telemetry &amp; AST metrics</div>
+    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Drag to rotate 3D cluster mesh &bull; Tap node to inspect files &amp; cluster links</div>
   </div>
   <div class="box">
-    <div class="top"><span>⚡ <b>ARNABX-OS v8.0</b> // IPC BUS + AUDIO SYNTH</span><span id="meta" class="p">BOOTING...</span></div>
-    <div id="log">Spawning Background Web Worker & BroadcastChannel IPC...
-Commands: <span class="y">help</span> | <span class="y">find &lt;name&gt;</span> | <span class="y">entropy</span> | <span class="y">ast</span> | <span class="y">bench</span> | <span class="y">events</span> | <span class="y">audio</span> | <span class="y">portal</span></div>
-    <div class="bar"><span class="g">arnabx@v8:~$</span><input id="cmd" placeholder="Enter command (e.g. find crypto, entropy, bench)..."></div>
+    <div class="top"><span>⚡ <b>ARNABX-OS v9.0</b> // MULTI-REPO ORCHESTRATOR</span><span id="meta" class="p">BOOTING...</span></div>
+    <div id="log">Mounting Distributed Mesh Graph & AST Topology...
+Commands: <span class="y">help</span> | <span class="y">mesh</span> | <span class="y">cluster &lt;crypto|math|devops|webapp&gt;</span> | <span class="y">find &lt;name&gt;</span> | <span class="y">bench</span> | <span class="y">portal</span></div>
+    <div class="bar"><span class="g">arnabx@mesh:~$</span><input id="cmd" placeholder="Enter command (e.g. mesh, cluster crypto, find kalman)..."></div>
   </div>
 </div>
 <script>
-if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});
 const U = "arnabdas789", HUB = "https://" + U + ".github.io" + "/arnabx-ecosystem-hub/";
-const API_EV = "https://" + "github.com" + "/users/" + U + "/events/public?per_page=5";
-const worker = new Worker('./worker.js');
-const bus = new BroadcastChannel('arnabx_ipc');
-let topo = {}, tel = {}, events = [], pts = [], highEnt = [], rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0, soundOn = true, actx = null;
-
-function beep(freq = 520, dur = 0.04) {
-  if (!soundOn) return;
-  try {
-    if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
-    const o = actx.createOscillator(), g = actx.createGain();
-    o.type = 'sine'; o.frequency.value = freq;
-    g.gain.setValueAtTime(0.03, actx.currentTime);
-    g.gain.exponentialRampToValueAtTime(0.0001, actx.currentTime + dur);
-    o.connect(g); g.connect(actx.destination); o.start(); o.stop(actx.currentTime + dur);
-  } catch(e) {}
-}
-
-worker.onmessage = e => {
-  if (e.data.type === 'READY') {
-    highEnt = e.data.highEntropy;
-    addLog(`[WORKER] Indexed ${e.data.count} AST nodes on background thread.`);
-  } else if (e.data.type === 'RESULTS') {
-    addLog(e.data.hits.map(n => `• ${n.id.padEnd(26)} LOC:${String(n.loc).padEnd(5)} Ent:${n.entropy}`).join('\n') || 'No matching nodes.');
-  }
-};
+const COLORS = { crypto: '#f43f5e', math: '#c084fc', devops: '#4ade80', webapp: '#38bdf8', core: '#facc15' };
+let mesh = { nodes: [], edges: [] }, tel = {}, pts = [], idxMap = {}, rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0;
 
 Promise.all([
-  fetch('./topology.json').then(r=>r.json()).catch(()=>({nodes:[]})),
-  fetch(HUB + 'telemetry.json').then(r=>r.json()).catch(()=>({})),
-  fetch(API_EV).then(r=>r.json()).catch(()=>[])
-]).then(([t1, t2, ev]) => {
-  topo = t1; tel = t2; events = Array.isArray(ev) ? ev : [];
-  document.getElementById('merkle').textContent = '🛡️ MERKLE: ' + (topo.merkle_root || 'VERIFIED');
-  document.getElementById('meta').textContent = `${topo.fleet_nodes||97} NODES | ${tel.total_lines_of_code||5765} LOC`;
-  worker.postMessage({ type: 'LOAD', payload: topo.nodes || [] });
-  buildSphere(topo.nodes || []);
-  bus.postMessage({ type: 'KERNEL_BOOT', merkle: topo.merkle_root });
-  if(events[0]) addLog(`[LIVE STREAM] ${events[0].type} -> ${events[0].repo.name}`);
+  fetch('./mesh_graph.json').then(r=>r.json()).catch(()=>({nodes:[],edges:[]})),
+  fetch(HUB + 'telemetry.json').then(r=>r.json()).catch(()=>({}))
+]).then(([m, t]) => {
+  mesh = m; tel = t;
+  document.getElementById('hash').textContent = 'MESH: ' + (mesh.mesh_hash || 'VERIFIED');
+  document.getElementById('meta').textContent = `${mesh.total_nodes||97} NODES | ${mesh.total_edges||92} EDGES`;
+  buildMesh(mesh.nodes || []);
 });
 
 const cvs = document.getElementById('holo'), ctx = cvs.getContext('2d');
-function buildSphere(list) {
-  cvs.width = cvs.offsetWidth; cvs.height = 330;
+function buildMesh(list) {
+  cvs.width = cvs.offsetWidth; cvs.height = 340;
   const N = Math.max(list.length, 1), phi = Math.PI * (3 - Math.sqrt(5));
   pts = list.map((n, i) => {
     const y = 1 - (i / (N - 1 || 1)) * 2, r = Math.sqrt(Math.max(0, 1 - y * y)), theta = phi * i;
-    return { ...n, x: Math.cos(theta) * r * 120, y: y * 120, z: Math.sin(theta) * r * 120,
-             col: i < 5 ? '#f43f5e' : (n.entropy > 4.5 ? '#c084fc' : '#38bdf8') };
+    const obj = { ...n, x: Math.cos(theta) * r * 125, y: y * 125, z: Math.sin(theta) * r * 125, col: COLORS[n.cluster] || '#38bdf8' };
+    idxMap[n.id] = obj;
+    return obj;
   });
   requestAnimationFrame(render);
 }
@@ -95,34 +68,33 @@ function render() {
     let x1 = p.x * cosY - p.z * sinY, z1 = p.z * cosY + p.x * sinY;
     let y2 = p.y * cosX - z1 * sinX, z2 = z1 * cosX + p.y * sinX;
     p.x = x1; p.y = y2; p.z = z2;
-    const scale = 310 / (310 + z2);
-    p.sx = cx + x1 * scale; p.sy = cy + y2 * scale; p.sc = scale;
+    const sc = 320 / (320 + z2);
+    p.sx = cx + x1 * sc; p.sy = cy + y2 * sc; p.sc = sc;
   });
-  const sorted = [...pts].sort((a, b) => b.z - a.z);
-  for (let i = 0; i < sorted.length; i++) {
-    const a = sorted[i];
-    if (i > 0) {
-      const b = sorted[i - 1];
-      if (Math.hypot(a.sx - b.sx, a.sy - b.sy) < 55) {
-        ctx.strokeStyle = `rgba(56,189,248,${0.18 * a.sc})`;
-        ctx.beginPath(); ctx.moveTo(a.sx, a.sy); ctx.lineTo(b.sx, b.sy); ctx.stroke();
-      }
+  (mesh.edges || []).forEach(e => {
+    const a = idxMap[e.source], b = idxMap[e.target];
+    if (a && b) {
+      ctx.strokeStyle = COLORS[e.cluster] || '#38bdf8';
+      ctx.globalAlpha = 0.14 * Math.min(a.sc, b.sc);
+      ctx.beginPath(); ctx.moveTo(a.sx, a.sy); ctx.lineTo(b.sx, b.sy); ctx.stroke();
     }
+  });
+  [...pts].sort((a, b) => b.z - a.z).forEach(a => {
     ctx.fillStyle = a.col;
-    ctx.globalAlpha = Math.min(1, Math.max(0.25, a.sc * 0.9));
-    ctx.beginPath(); ctx.arc(a.sx, a.sy, Math.max(2, 4.5 * a.sc), 0, Math.PI * 2); ctx.fill();
-  }
+    ctx.globalAlpha = Math.min(1, Math.max(0.3, a.sc));
+    ctx.beginPath(); ctx.arc(a.sx, a.sy, Math.max(2.2, 4.5 * a.sc), 0, Math.PI * 2); ctx.fill();
+  });
   ctx.globalAlpha = 1;
   requestAnimationFrame(render);
 }
 
-cvs.addEventListener('pointerdown', e => { drag = true; lx = e.clientX; ly = e.clientY; beep(320, 0.03); });
+cvs.addEventListener('pointerdown', e => { drag = true; lx = e.clientX; ly = e.clientY; });
 window.addEventListener('pointerup', () => drag = false);
 cvs.addEventListener('pointermove', e => {
   const rect = cvs.getBoundingClientRect(), mx = e.clientX - rect.left, my = e.clientY - rect.top;
   if (drag) { rotY = (e.clientX - lx) * 0.005; rotX = (e.clientY - ly) * 0.005; lx = e.clientX; ly = e.clientY; }
   const hit = pts.find(p => Math.hypot(p.sx - mx, p.sy - my) < 9);
-  if (hit) document.getElementById('hud-tip').innerHTML = `🛰️ <b>${hit.id}</b> &bull; LOC: <span class="g">${hit.loc}</span> &bull; Funcs: <span class="p">${hit.functions}</span> &bull; Entropy: <span class="y">${hit.entropy}</span>`;
+  if (hit) document.getElementById('hud-tip').innerHTML = `🛰️ <b>${hit.id}</b> &bull; Cluster: <span class="p">${hit.cluster.toUpperCase()}</span> &bull; Files: <span class="g">${hit.files}</span> &bull; Size: <span class="y">${hit.kb} KB</span>`;
 });
 
 const out = document.getElementById('log'), inp = document.getElementById('cmd');
@@ -130,18 +102,22 @@ function addLog(t){ out.innerHTML += '\n' + t; out.scrollTop = out.scrollHeight;
 inp.addEventListener('keydown', e => {
   if(e.key !== 'Enter') return;
   const raw = inp.value.trim(), c = raw.toLowerCase(); inp.value = '';
-  beep(640, 0.04);
-  addLog('<span class="g">arnabx@v8:~$</span> ' + raw);
-  if(c === 'help') addLog('Commands: find <name> | entropy | ast | bench | events | audio | portal | clear');
-  else if(c.startsWith('find ')) worker.postMessage({ type: 'SEARCH', query: raw.slice(5) });
-  else if(c === 'entropy') addLog(highEnt.map(n=>`• ${n.id.padEnd(26)} Shannon Entropy: ${n.entropy}`).join('\n'));
-  else if(c === 'ast') addLog(`AST Nodes: ${topo.fleet_nodes} | Functions: ${topo.total_ast_functions} | Classes: ${topo.total_ast_classes} | Merkle: ${topo.merkle_root}`);
-  else if(c === 'bench') addLog((tel.benchmarks?.engines || []).map(x=>`• ${x.engine}: ${x.metric} (${x.time_ms}ms)`).join('\n') || 'Ready');
-  else if(c === 'events') addLog(events.map(ev=>`• [${ev.created_at.slice(11,19)}] ${ev.type}: ${ev.repo.name}`).join('\n') || 'No recent events');
-  else if(c === 'audio') { soundOn = !soundOn; addLog(`Acoustic Synth: ${soundOn ? 'ONLINE' : 'MUTED'}`); }
+  addLog('<span class="g">arnabx@mesh:~$</span> ' + raw);
+  if(c === 'help') addLog('Commands: mesh | cluster <crypto|math|devops|webapp> | find <name> | bench | portal | clear');
+  else if(c === 'mesh') addLog(`Nodes: ${mesh.total_nodes} | Edges: ${mesh.total_edges} | Clusters: ${JSON.stringify(mesh.clusters)}`);
+  else if(c.startsWith('cluster ')) {
+    const cl = c.slice(8).trim();
+    const list = (mesh.nodes || []).filter(n => n.cluster === cl);
+    addLog(list.map(n => `• [${n.cluster}] ${n.id} (${n.files} files, ${n.kb} KB)`).join('\n') || 'Cluster not found.');
+  }
+  else if(c.startsWith('find ')) {
+    const q = c.slice(5);
+    addLog((mesh.nodes || []).filter(n => n.id.includes(q)).slice(0,10).map(n => `• [${n.cluster}] ${n.id} (${n.kb} KB)`).join('\n') || 'No match.');
+  }
+  else if(c === 'bench') addLog((tel.benchmarks?.engines || []).map(x=>`• ${x.engine}: ${x.metric}`).join('\n') || 'Ready');
   else if(c === 'portal') window.open(HUB, '_blank');
   else if(c === 'clear') out.innerHTML = '';
-  else addLog('Unknown command. Type "help".');
+  else addLog('Unknown command.');
 });
 </script>
 </body>
