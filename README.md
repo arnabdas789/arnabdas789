@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com" alt="Typing SVG" />
+# Hi, I'm Arnab Das 👋
+### Open-Source Architect • 31-Pillar ArnabX Ecosystem
 
 <p>
   <a href="https://arnab78.vercel.app/"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
@@ -23,11 +24,10 @@
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 Live Ecosystem & GitHub Telemetry
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=arnabdas789&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://streak-stats.demolab.comarnabdas789&theme=tokyonight&hide_border=true" />
+  <img src="./assets/live-stats.svg" alt="ArnabX Live Stats" />
 </div>
 
 <div align="center">
@@ -35,5 +35,5 @@
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=arnabdas789&color=0ea5e9&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=arnabdas789&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 </div>
