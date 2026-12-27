@@ -6,7 +6,7 @@
 <p>
   <a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/App_Store-Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-67-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-71-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://github.com/arnabdas789?tab=stars"><img src="https://img.shields.io/badge/Stars-55-F59E0B?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
@@ -33,7 +33,11 @@
 
 | Repository | Overview | Stars |
 | :--- | :--- | :--- |
-| **arnabx-devcli** | Python CLI & Automation | ⭐ 1 |
+| **[arnabx-cron-architect](https://github.com/arnabdas789/arnabx-cron-architect)** | ⏱️ Visual Cron Schedule Builder & Next-Execution Simulator | ⭐ 0 |
+| **[arnabx-json-studio](https://github.com/arnabdas789/arnabx-json-studio)** | 🧬 High-Speed JSON Formatter, Minifier, Size Analyzer & YAML  | ⭐ 0 |
+| **[arnabx-jwt-auditor](https://github.com/arnabdas789/arnabx-jwt-auditor)** | 🔐 Cryptographic JWT Decoder, Expiry Countdown & Security Aud | ⭐ 0 |
+| **[arnabx-regex-forge](https://github.com/arnabdas789/arnabx-regex-forge)** | ⚡ Real-Time Regex Engine, Capture Group Inspector & Latency  | ⭐ 0 |
+| **[arnabx-devcli](https://github.com/arnabdas789/arnabx-devcli)** | Zero-dependency installable Python CLI developer toolkit wit | ⭐ 0 |
 
 ---
 
