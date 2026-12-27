@@ -35,6 +35,18 @@
 
 ---
 
+### ⚡ Latest Ecosystem Updates (Auto-Synced)
+
+| Repository | Overview | Stars |
+| :--- | :--- | :--- |
+| **[arnabdas789.github.io](https://github.com/arnabdas789/arnabdas789.github.io)** | Arnab Das - Developer Portfolio | ⭐ 0 |
+| **[kanban-task-manager](https://github.com/arnabdas789/kanban-task-manager)** | Drag and drop kanban task board | ⭐ 0 |
+| **[arnabx-uuid-lab](https://github.com/arnabdas789/arnabx-uuid-lab)** | 🚀 Arnabx Uuid Lab — Part of the 31-Pillar ArnabX Open-Source Ecos | ⭐ 0 |
+| **[arnabx-base-conv](https://github.com/arnabdas789/arnabx-base-conv)** | 🚀 Arnabx Base Conv — Part of the 31-Pillar ArnabX Open-Source Eco | ⭐ 0 |
+| **[arnabx-ip-subnet](https://github.com/arnabdas789/arnabx-ip-subnet)** | 🚀 Arnabx Ip Subnet — Part of the 31-Pillar ArnabX Open-Source Eco | ⭐ 0 |
+
+---
+
 ### 📊 Live Contribution & Telemetry
 
 <div align="center">
