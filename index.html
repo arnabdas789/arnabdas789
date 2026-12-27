@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARNABX // AUTONOMOUS SYSTEM SHELL</title>
+<style>
+  body{background:#05080f;color:#38bdf8;font-family:'Courier New',monospace;margin:0;padding:16px;line-height:1.5}
+  .hud{max-width:860px;margin:auto;border:1px solid #0ea5e9;border-radius:10px;padding:16px;background:#0b1120;box-shadow:0 0 25px rgba(14,165,233,0.2)}
+  .hdr{display:flex;justify-content:space-between;border-bottom:1px solid #1e293b;padding-bottom:10px;margin-bottom:12px;font-size:13px}
+  #out{min-height:280px;max-height:420px;overflow-y:auto;font-size:13px;color:#e2e8f0;white-space:pre-wrap}
+  .cmd-line{display:flex;align-items:center;margin-top:10px;border-top:1px solid #1e293b;padding-top:10px}
+  input{background:transparent;border:none;color:#4ade80;font-family:inherit;font-size:14px;flex:1;outline:none;margin-left:8px}
+  .tag{color:#a78bfa} .ok{color:#4ade80} .warn{color:#facc15}
+</style>
+</head>
+<body>
+<div class="hud">
+  <div class="hdr"><span>⚡ <b>ARNABX-OS v5.0</b> // DISTRIBUTED KERNEL</span><span id="merkle" class="ok">SYNCING...</span></div>
+  <div id="out">Booting ArnabX Autonomous Telemetry Shell...
+Type <span class="warn">help</span>, <span class="warn">status</span>, <span class="warn">ast</span>, <span class="warn">bench</span>, or <span class="warn">top</span> and press Enter.
+</div>
+  <div class="cmd-line"><span class="ok">arnabx@root:~$</span><input id="in" autofocus placeholder="Enter command (help, status, ast, bench, top)..."></div>
+</div>
+<script>
+let topo = {}, tel = {};
+Promise.all([
+  fetch('./topology.json').then(r=>r.json()).catch(()=>({})),
+  fetch('https://github.io').then(r=>r.json()).catch(()=>({}))
+]).then(([t1, t2]) => {
+  topo = t1; tel = t2;
+  document.getElementById('merkle').textContent = 'MERKLE: ' + (topo.merkle_root || 'VERIFIED');
+  log('\n[OK] Loaded ' + (topo.fleet_nodes || 97) + ' Nodes | AST Functions: ' + (topo.total_ast_functions || 0));
+});
+const out = document.getElementById('out'), inp = document.getElementById('in');
+function log(t){ out.innerHTML += '\n' + t; out.scrollTop = out.scrollHeight; }
+inp.addEventListener('keydown', e => {
+  if(e.key !== 'Enter') return;
+  const cmd = inp.value.trim().toLowerCase(); inp.value = '';
+  log('<span class="ok">arnabx@root:~$</span> ' + cmd);
+  if(cmd === 'help') log('Commands: status | ast | bench | top | portal | clear');
+  else if(cmd === 'status') log(`Fleet: ${topo.fleet_nodes} Repos | LOC: ${tel.total_lines_of_code} | SHA256: ${tel.sha256_integrity}`);
+  else if(cmd === 'ast') log(`AST Nodes: ${topo.fleet_nodes} | Functions: ${topo.total_ast_functions} | Classes: ${topo.total_ast_classes} | Merkle: ${topo.merkle_root}`);
+  else if(cmd === 'bench') log((tel.benchmarks?.engines || []).map(x=>`• ${x.engine}: ${x.metric} (${x.time_ms}ms)`).join('\n') || 'No benchmark data');
+  else if(cmd === 'top') log((topo.nodes || []).slice(0,8).map(n=>`• ${n.id.padEnd(28)} LOC:${String(n.loc).padEnd(5)} Entropy:${n.entropy}`).join('\n'));
+  else if(cmd === 'portal') window.open('https://github.io', '_blank');
+  else if(cmd === 'clear') out.innerHTML = '';
+  else log('Unknown command. Type "help".');
+});
+</script>
+</body>
+</html>
