@@ -116,12 +116,12 @@ I'm **Arnab Das**, a developer passionate about creating modern web experiences,
 
 ![Live Metrics](assets/live-stats.svg)
 
-- **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — Master Command Portal connecting all 24 ArnabX Open-Source Pillars with live GitHub API telemetry (⭐ 0)
-- **[arnabx-time-zone](https://github.com/arnabdas789/arnabx-time-zone)** — Live UTC/IST world clock & bidirectional Unix Epoch timestamp converter. (⭐ 0)
-- **[arnabx-svg-forge](https://github.com/arnabdas789/arnabx-svg-forge)** — Custom SVG status badge & repo banner generator with 1-click code copy. (⭐ 0)
-- **[arnabx-md-studio](https://github.com/arnabdas789/arnabx-md-studio)** — Real-time Markdown-to-HTML compiler & live preview studio. (⭐ 0)
-- **[arnabx-jwt-lab](https://github.com/arnabdas789/arnabx-jwt-lab)** — Client-side JWT token header/payload decoder & expiration inspector. (⭐ 0)
-- **[arnabx-devlog](https://github.com/arnabdas789/arnabx-devlog)** — Automated Daily Engineering Journal & Live GitHub Activity Timeline powered by Python & GitHub Actions (⭐ 0)
+- **[arnabx-cron-studio](https://github.com/arnabdas789/arnabx-cron-studio)** — Open-source project (⭐ 0)
+- **[arnabx-qr-forge](https://github.com/arnabdas789/arnabx-qr-forge)** — Open-source project (⭐ 0)
+- **[arnabx-yaml-json](https://github.com/arnabdas789/arnabx-yaml-json)** — Open-source project (⭐ 0)
+- **[arnabx-ip-subnet](https://github.com/arnabdas789/arnabx-ip-subnet)** — Open-source project (⭐ 0)
+- **[arnabx-base-conv](https://github.com/arnabdas789/arnabx-base-conv)** — Open-source project (⭐ 0)
+- **[arnabx-uuid-lab](https://github.com/arnabdas789/arnabx-uuid-lab)** — Open-source project (⭐ 0)
 
 <!-- AUTO-REPOS-END -->
 
