@@ -1,110 +1,168 @@
-<svg width="1000" height="320" viewBox="0 0 1000 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1000" height="340" viewBox="0 0 1000 340" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="spaceBg" x1="500" y1="0" x2="500" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#02040A"/>
-      <stop offset="52%" stop-color="#070D1E"/>
-      <stop offset="56%" stop-color="#0D1936"/>
-      <stop offset="100%" stop-color="#030610"/>
-    </linearGradient>
-    <linearGradient id="floorFade" x1="500" y1="175" x2="500" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.05"/>
-      <stop offset="35%" stop-color="#00F5D4" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.85"/>
-    </linearGradient>
-    <linearGradient id="horizonGlow" x1="0" y1="175" x2="1000" y2="175" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#00F5D4" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#FF2A5F" stop-opacity="1"/>
-      <stop offset="75%" stop-color="#8B5CF6" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="metal3D" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="55%" stop-color="#E2E8F0"/>
-      <stop offset="100%" stop-color="#64748B"/>
-    </linearGradient>
-    <linearGradient id="frameNeon" x1="0" y1="0" x2="1000" y2="320" gradientUnits="userSpaceOnUse">
+    <radialGradient id="voidCore" cx="50%" cy="52%" r="65%">
+      <stop offset="0%" stop-color="#0B1630"/>
+      <stop offset="55%" stop-color="#040814"/>
+      <stop offset="100%" stop-color="#010206"/>
+    </radialGradient>
+    <linearGradient id="hyperBorder" x1="0" y1="0" x2="1000" y2="340" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00F5D4"/>
-      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="30%" stop-color="#3B82F6"/>
+      <stop offset="70%" stop-color="#A855F7"/>
       <stop offset="100%" stop-color="#FF2A5F"/>
     </linearGradient>
-    <filter id="neon3D" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="4.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <linearGradient id="gridBeam" x1="500" y1="185" x2="500" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.05"/>
+      <stop offset="40%" stop-color="#00F5D4" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FF2A5F" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="titanChrome" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#E2E8F0"/>
+      <stop offset="85%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <filter id="hyperGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="bannerClip">
-      <polygon points="26,6 974,6 994,26 994,294 974,314 26,314 6,294 6,26"/>
+    <clipPath id="hyperClip">
+      <polygon points="30,6 970,6 994,30 994,310 970,334 30,334 6,310 6,30"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#bannerClip)">
-    <rect x="0" y="0" width="1000" height="320" fill="url(#spaceBg)"/>
-    <ellipse cx="220" cy="110" rx="240" ry="90" fill="#00F5D4" fill-opacity="0.06" filter="url(#neon3D)"/>
-    <ellipse cx="800" cy="120" rx="220" ry="95" fill="#FF2A5F" fill-opacity="0.07" filter="url(#neon3D)"/>
-    <g fill="#00F5D4">
-      <circle cx="120" cy="55" r="1.5" opacity="0.7"><animate attributeName="cy" values="55;45;55" dur="4s" repeatCount="indefinite"/></circle>
-      <circle cx="310" cy="40" r="2" fill="#FF2A5F" opacity="0.8"><animate attributeName="cy" values="40;52;40" dur="5s" repeatCount="indefinite"/></circle>
-      <circle cx="680" cy="48" r="1.8" opacity="0.6"><animate attributeName="cy" values="48;36;48" dur="3.5s" repeatCount="indefinite"/></circle>
-      <circle cx="890" cy="65" r="2" fill="#38BDF8" opacity="0.75"><animate attributeName="cy" values="65;50;65" dur="4.5s" repeatCount="indefinite"/></circle>
+
+  <g clip-path="url(#hyperClip)">
+    <rect x="0" y="0" width="1000" height="340" fill="url(#voidCore)"/>
+
+    <!-- Deep Ambient Nebula Flares -->
+    <circle cx="150" cy="170" r="140" fill="#00F5D4" fill-opacity="0.08" filter="url(#hyperGlow)"/>
+    <circle cx="860" cy="170" r="140" fill="#FF2A5F" fill-opacity="0.08" filter="url(#hyperGlow)"/>
+    <circle cx="500" cy="185" r="180" fill="#3B82F6" fill-opacity="0.06" filter="url(#hyperGlow)"/>
+
+    <!-- 3D Horizon Sun / Plasma Core Behind Deck -->
+    <circle cx="500" cy="185" r="85" fill="#FF2A5F" fill-opacity="0.09" filter="url(#hyperGlow)"/>
+    <line x1="0" y1="185" x2="1000" y2="185" stroke="url(#hyperBorder)" stroke-width="2.5" filter="url(#hyperGlow)"/>
+
+    <!-- 3D Perspective Hyper-Grid Floor -->
+    <g stroke="url(#gridBeam)" stroke-width="1.2">
+      <line x1="500" y1="185" x2="-300" y2="340"/><line x1="500" y1="185" x2="-120" y2="340"/>
+      <line x1="500" y1="185" x2="60" y2="340"/><line x1="500" y1="185" x2="220" y2="340"/>
+      <line x1="500" y1="185" x2="365" y2="340"/><line x1="500" y1="185" x2="500" y2="340"/>
+      <line x1="500" y1="185" x2="635" y2="340"/><line x1="500" y1="185" x2="780" y2="340"/>
+      <line x1="500" y1="185" x2="940" y2="340"/><line x1="500" y1="185" x2="1120" y2="340"/>
+      <line x1="500" y1="185" x2="1300" y2="340"/>
+      <line x1="0" y1="194" x2="1000" y2="194" stroke-opacity="0.35"><animate attributeName="y1" values="186;204" dur="1s" repeatCount="indefinite"/><animate attributeName="y2" values="186;204" dur="1s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="212" x2="1000" y2="212" stroke-opacity="0.55"><animate attributeName="y1" values="204;232" dur="1s" repeatCount="indefinite"/><animate attributeName="y2" values="204;232" dur="1s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="240" x2="1000" y2="240" stroke-opacity="0.75"><animate attributeName="y1" values="232;270" dur="1s" repeatCount="indefinite"/><animate attributeName="y2" values="232;270" dur="1s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="280" x2="1000" y2="280" stroke-opacity="0.9"><animate attributeName="y1" values="270;318" dur="1s" repeatCount="indefinite"/><animate attributeName="y2" values="270;318" dur="1s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="322" x2="1000" y2="322" stroke-opacity="1"><animate attributeName="y1" values="318;360" dur="1s" repeatCount="indefinite"/><animate attributeName="y2" values="318;360" dur="1s" repeatCount="indefinite"/></line>
     </g>
-    <line x1="0" y1="175" x2="1000" y2="175" stroke="url(#horizonGlow)" stroke-width="2.5" filter="url(#neon3D)"/>
-    <g stroke="url(#floorFade)" stroke-width="1.1">
-      <line x1="500" y1="175" x2="-250" y2="320"/><line x1="500" y1="175" x2="-80" y2="320"/>
-      <line x1="500" y1="175" x2="90" y2="320"/><line x1="500" y1="175" x2="240" y2="320"/>
-      <line x1="500" y1="175" x2="375" y2="320"/><line x1="500" y1="175" x2="500" y2="320"/>
-      <line x1="500" y1="175" x2="625" y2="320"/><line x1="500" y1="175" x2="760" y2="320"/>
-      <line x1="500" y1="175" x2="910" y2="320"/><line x1="500" y1="175" x2="1080" y2="320"/>
-      <line x1="500" y1="175" x2="1250" y2="320"/>
-      <line x1="0" y1="182" x2="1000" y2="182" stroke-opacity="0.3"><animate attributeName="y1" values="176;192" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y2" values="176;192" dur="1.2s" repeatCount="indefinite"/></line>
-      <line x1="0" y1="196" x2="1000" y2="196" stroke-opacity="0.5"><animate attributeName="y1" values="192;216" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y2" values="192;216" dur="1.2s" repeatCount="indefinite"/></line>
-      <line x1="0" y1="220" x2="1000" y2="220" stroke-opacity="0.7"><animate attributeName="y1" values="216;250" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y2" values="216;250" dur="1.2s" repeatCount="indefinite"/></line>
-      <line x1="0" y1="255" x2="1000" y2="255" stroke-opacity="0.85"><animate attributeName="y1" values="250;292" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y2" values="250;292" dur="1.2s" repeatCount="indefinite"/></line>
-      <line x1="0" y1="295" x2="1000" y2="295" stroke-opacity="1"><animate attributeName="y1" values="292;335" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y2" values="292;335" dur="1.2s" repeatCount="indefinite"/></line>
+
+    <!-- Animated Circuit Data Bus Top -->
+    <path d="M 40 28 L 280 28 L 300 16 L 700 16 L 720 28 L 960 28" stroke="#1E293B" stroke-width="1.5" fill="none"/>
+    <circle r="3.5" fill="#00F5D4" filter="url(#hyperGlow)">
+      <animateMotion dur="3.5s" repeatCount="indefinite" path="M 40 28 L 280 28 L 300 16 L 700 16 L 720 28 L 960 28"/>
+    </circle>
+    <circle r="3.5" fill="#FF2A5F" filter="url(#hyperGlow)">
+      <animateMotion dur="3.5s" begin="1.75s" repeatCount="indefinite" path="M 960 28 L 720 28 L 700 16 L 300 16 L 280 28 L 40 28"/>
+    </circle>
+
+    <!-- LEFT 3D MULTI-AXIS GYROSCOPIC REACTOR -->
+    <g transform="translate(142, 172)">
+      <!-- Outer Radar Sweep Arc -->
+      <circle cx="0" cy="0" r="96" stroke="#00F5D4" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="4 6"/>
+      <path d="M 0 -96 A 96 96 0 0 1 83 -48" stroke="#00F5D4" stroke-width="3" stroke-linecap="round" filter="url(#hyperGlow)">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4s" repeatCount="indefinite"/>
+      </path>
+      <!-- 3D Orbital Gyro Rings -->
+      <ellipse cx="0" cy="0" rx="90" ry="28" stroke="#00F5D4" stroke-width="1.8" transform="rotate(-30)" filter="url(#hyperGlow)">
+        <animateTransform attributeName="transform" type="rotate" from="-30 0 0" to="330 0 0" dur="9s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="0" cy="0" rx="90" ry="28" stroke="#FF2A5F" stroke-width="1.8" transform="rotate(30)" filter="url(#hyperGlow)">
+        <animateTransform attributeName="transform" type="rotate" from="30 0 0" to="-330 0 0" dur="7s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="0" cy="0" rx="28" ry="90" stroke="#A855F7" stroke-width="1.5">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="12s" repeatCount="indefinite"/>
+      </ellipse>
+      <!-- Core Sphere -->
+      <circle cx="0" cy="0" r="54" fill="#030712" fill-opacity="0.95" stroke="#00F5D4" stroke-width="2.2"/>
+      <text x="0" y="-4" text-anchor="middle" fill="#00F5D4" font-family="sans-serif" font-weight="900" font-size="22" letter-spacing="1" filter="url(#hyperGlow)">AX//100</text>
+      <text x="0" y="14" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="8.5" font-weight="700" letter-spacing="1.5">HYPER_KERNEL</text>
+      <rect x="-24" y="23" width="48" height="2.5" fill="#FF2A5F"/>
     </g>
-    <g transform="translate(142, 158)">
-      <ellipse cx="0" cy="0" rx="86" ry="30" stroke="#00F5D4" stroke-width="1.8" transform="rotate(-28)" filter="url(#neon3D)"><animateTransform attributeName="transform" type="rotate" from="-28 0 0" to="332 0 0" dur="10s" repeatCount="indefinite"/></ellipse>
-      <ellipse cx="0" cy="0" rx="86" ry="30" stroke="#FF2A5F" stroke-width="1.8" transform="rotate(28)" filter="url(#neon3D)"><animateTransform attributeName="transform" type="rotate" from="28 0 0" to="-332 0 0" dur="8s" repeatCount="indefinite"/></ellipse>
-      <ellipse cx="0" cy="0" rx="74" ry="74" stroke="#3B82F6" stroke-width="1" stroke-dasharray="10 6"/>
-      <circle cx="0" cy="0" r="52" fill="#050A15" fill-opacity="0.92" stroke="#00F5D4" stroke-width="2"/>
-      <text x="0" y="-3" text-anchor="middle" fill="#00F5D4" font-family="sans-serif" font-weight="900" font-size="22" letter-spacing="1" filter="url(#neon3D)">AX//100</text>
-      <text x="0" y="15" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="8.5" font-weight="700" letter-spacing="1.6">3D CORE ENGINE</text>
-    </g>
-    <g transform="translate(262, 64)">
-      <rect x="0" y="-14" width="275" height="22" rx="4" fill="#081226" fill-opacity="0.85" stroke="#00F5D4" stroke-width="1"/>
-      <text x="12" y="1" fill="#00F5D4" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.8">// LIVE_3D_ENV: ARNABX-01</text>
-      <text x="4" y="56" fill="#FF2A5F" fill-opacity="0.65" font-family="sans-serif" font-weight="900" font-size="50" letter-spacing="1">ARNAB DAS</text>
-      <text x="2" y="54" fill="#00F5D4" fill-opacity="0.8" font-family="sans-serif" font-weight="900" font-size="50" letter-spacing="1">ARNAB DAS</text>
-      <text x="0" y="52" fill="url(#metal3D)" font-family="sans-serif" font-weight="900" font-size="50" letter-spacing="1">ARNAB DAS</text>
-      <rect x="-6" y="68" width="490" height="66" rx="8" fill="#040814" fill-opacity="0.78" stroke="#1E293B" stroke-width="1"/>
-      <text x="8" y="92" fill="#38BDF8" font-family="sans-serif" font-weight="700" font-size="18">Open-Source Architect <tspan fill="#FF2A5F">//</tspan> AI, Quantum &amp; Cybersecurity</text>
-      <text x="8" y="118" fill="#CBD5E1" font-family="monospace" font-size="12.5">31-Pillar ArnabX Ecosystem • Autonomous DevCLI • 112+ Live Engines</text>
-      <g transform="translate(0, 152)">
-        <polygon points="0,0 445,0 458,17 445,34 0,34 10,17" fill="#060D1F" fill-opacity="0.92" stroke="#00F5D4" stroke-width="1.4"/>
-        <circle cx="25" cy="17" r="5" fill="#10B981" filter="url(#neon3D)"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/></circle>
-        <text x="42" y="21" fill="#F8FAFC" font-family="monospace" font-size="11.5" font-weight="700" letter-spacing="1.3">ONLINE <tspan fill="#00F5D4">//</tspan> 112 LIVE REPOS <tspan fill="#FF2A5F">|</tspan> <tspan fill="#FBBF24">OPEN TO COLLAB</tspan></text>
+
+    <!-- CENTER 3D COMMAND DECK & EXTRUDED IDENTITY -->
+    <g transform="translate(262, 66)">
+      <!-- Top Telemetry Badge -->
+      <polygon points="0,-16 320,-16 332,-4 320,8 0,8" fill="#071124" stroke="#00F5D4" stroke-width="1.1"/>
+      <text x="12" y="0" fill="#00F5D4" font-family="monospace" font-size="10.5" font-weight="800" letter-spacing="1.8">
+        // KERNEL_ID: ARNABX-01 <tspan fill="#FF2A5F">[v22.0_HYPER]</tspan>
+      </text>
+
+      <!-- 3D Deep Extruded Typography -->
+      <text x="5" y="59" fill="#FF2A5F" fill-opacity="0.75" font-family="sans-serif" font-weight="900" font-size="52" letter-spacing="1.5">ARNAB DAS</text>
+      <text x="2.5" y="56.5" fill="#00F5D4" fill-opacity="0.85" font-family="sans-serif" font-weight="900" font-size="52" letter-spacing="1.5">ARNAB DAS</text>
+      <text x="0" y="54" fill="url(#titanChrome)" font-family="sans-serif" font-weight="900" font-size="52" letter-spacing="1.5">ARNAB DAS</text>
+
+      <!-- Glass Cyber Console Panel -->
+      <polygon points="0,70 482,70 494,82 494,142 0,142" fill="#030712" fill-opacity="0.84" stroke="#334155" stroke-width="1.2"/>
+      <line x1="0" y1="70" x2="140" y2="70" stroke="#00F5D4" stroke-width="2.5"/>
+      <text x="14" y="96" fill="#38BDF8" font-family="sans-serif" font-weight="800" font-size="18">
+        Open-Source Architect  <tspan fill="#FF2A5F">//</tspan>  AI, Quantum &amp; Cybersecurity
+      </text>
+      <text x="14" y="123" fill="#CBD5E1" font-family="monospace" font-size="12.5">
+        31-Pillar ArnabX Ecosystem • Autonomous DevCLI • 112+ Live Engines
+      </text>
+
+      <!-- Live Status Tactical Bar -->
+      <g transform="translate(0, 160)">
+        <polygon points="0,0 475,0 490,18 475,36 0,36 12,18" fill="#050B1A" fill-opacity="0.95" stroke="url(#hyperBorder)" stroke-width="1.6"/>
+        <circle cx="28" cy="18" r="5.5" fill="#10B981" filter="url(#hyperGlow)">
+          <animate attributeName="r" values="4.5;6.5;4.5" dur="1.3s" repeatCount="indefinite"/>
+        </circle>
+        <text x="46" y="22" fill="#F8FAFC" font-family="monospace" font-size="11.5" font-weight="800" letter-spacing="1.4">
+          ONLINE <tspan fill="#00F5D4">//</tspan> 112 LIVE REPOS <tspan fill="#FF2A5F">|</tspan> <tspan fill="#FBBF24">OPEN TO COLLAB</tspan>
+        </text>
       </g>
     </g>
-    <g transform="translate(868, 155)">
-      <polygon points="-45,95 45,95 22,55 -22,55" fill="#00F5D4" fill-opacity="0.14"/>
-      <ellipse cx="0" cy="95" rx="48" ry="10" fill="#050B18" stroke="#00F5D4" stroke-width="1.5" filter="url(#neon3D)"/>
+
+    <!-- RIGHT 3D DOUBLE-TESSERACT QUANTUM CORE -->
+    <g transform="translate(868, 168)">
+      <!-- Holographic Projector Base -->
+      <polygon points="-55,105 55,105 26,60 -26,60" fill="#00F5D4" fill-opacity="0.16"/>
+      <ellipse cx="0" cy="105" rx="58" ry="11" fill="#040914" stroke="#00F5D4" stroke-width="1.6" filter="url(#hyperGlow)"/>
+      <ellipse cx="0" cy="105" rx="34" ry="6" stroke="#FF2A5F" stroke-width="1.2"/>
+
+      <!-- Levitating 3D Tesseract (Outer + Inner Hypercube) -->
       <g>
-        <animateTransform attributeName="transform" type="translate" values="0,-6; 0,8; 0,-6" dur="3.2s" repeatCount="indefinite"/>
-        <polygon points="0,-52 44,-26 44,26 0,52 -44,26 -44,-26" fill="#00F5D4" fill-opacity="0.06" stroke="#00F5D4" stroke-width="1.8" filter="url(#neon3D)"/>
-        <line x1="0" y1="-52" x2="0" y2="0" stroke="#3B82F6" stroke-width="1.2" stroke-dasharray="3 3"/>
-        <line x1="-44" y1="26" x2="0" y2="0" stroke="#3B82F6" stroke-width="1.2" stroke-dasharray="3 3"/>
-        <line x1="44" y1="26" x2="0" y2="0" stroke="#3B82F6" stroke-width="1.2" stroke-dasharray="3 3"/>
-        <line x1="0" y1="52" x2="0" y2="0" stroke="#FF2A5F" stroke-width="2"/>
-        <line x1="-44" y1="-26" x2="0" y2="0" stroke="#FF2A5F" stroke-width="2"/>
-        <line x1="44" y1="-26" x2="0" y2="0" stroke="#FF2A5F" stroke-width="2"/>
-        <circle cx="0" cy="0" r="10" fill="#FF2A5F" filter="url(#neon3D)"><animate attributeName="r" values="8;12;8" dur="2s" repeatCount="indefinite"/></circle>
+        <animateTransform attributeName="transform" type="translate" values="0,-8; 0,8; 0,-8" dur="3s" repeatCount="indefinite"/>
+        <!-- Outer Cube -->
+        <polygon points="0,-58 50,-29 50,29 0,58 -50,29 -50,-29" fill="#00F5D4" fill-opacity="0.05" stroke="#00F5D4" stroke-width="1.8" filter="url(#hyperGlow)"/>
+        <line x1="0" y1="58" x2="0" y2="0" stroke="#00F5D4" stroke-width="1.5"/>
+        <line x1="-50" y1="-29" x2="0" y2="0" stroke="#00F5D4" stroke-width="1.5"/>
+        <line x1="50" y1="-29" x2="0" y2="0" stroke="#00F5D4" stroke-width="1.5"/>
+        <!-- Inner Suspended Hyper-Cube -->
+        <polygon points="0,-28 24,-14 24,14 0,28 -24,14 -24,-14" fill="#FF2A5F" fill-opacity="0.18" stroke="#FF2A5F" stroke-width="1.6" filter="url(#hyperGlow)"/>
+        <!-- Tesseract Corner Struts -->
+        <line x1="0" y1="-58" x2="0" y2="-28" stroke="#A855F7" stroke-width="1" stroke-dasharray="2 2"/>
+        <line x1="50" y1="29" x2="24" y2="14" stroke="#A855F7" stroke-width="1" stroke-dasharray="2 2"/>
+        <line x1="-50" y1="29" x2="-24" y2="14" stroke="#A855F7" stroke-width="1" stroke-dasharray="2 2"/>
+        <!-- Singularity Core -->
+        <circle cx="0" cy="0" r="7" fill="#FFFFFF" filter="url(#hyperGlow)">
+          <animate attributeName="r" values="5;9;5" dur="1.6s" repeatCount="indefinite"/>
+        </circle>
       </g>
-      <text x="0" y="118" text-anchor="middle" fill="#00F5D4" font-family="monospace" font-size="9.5" font-weight="700" letter-spacing="1.5">QUANTUM_NODE // 3D</text>
+      <text x="0" y="130" text-anchor="middle" fill="#00F5D4" font-family="monospace" font-size="9.5" font-weight="800" letter-spacing="1.5">TESSERACT // 4D</text>
     </g>
-    <rect x="0" y="0" width="1000" height="3" fill="#00F5D4" fill-opacity="0.22" filter="url(#neon3D)"><animate attributeName="y" values="0;320;0" dur="6s" repeatCount="indefinite"/></rect>
+
+    <!-- Live Laser Scanline -->
+    <rect x="0" y="0" width="1000" height="3" fill="#00F5D4" fill-opacity="0.25" filter="url(#hyperGlow)">
+      <animate attributeName="y" values="0;340;0" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
   </g>
-  <polygon points="26,6 974,6 994,26 994,294 974,314 26,314 6,294 6,26" stroke="url(#frameNeon)" stroke-width="2.6"/>
-  <path d="M 6 60 L 6 26 L 26 6 L 80 6" stroke="#00F5D4" stroke-width="4" filter="url(#neon3D)"/>
-  <path d="M 994 260 L 994 294 L 974 314 L 920 314" stroke="#FF2A5F" stroke-width="4" filter="url(#neon3D)"/>
+
+  <!-- Heavy Tactical Outer Frame -->
+  <polygon points="30,6 970,6 994,30 994,310 970,334 30,334 6,310 6,30" stroke="url(#hyperBorder)" stroke-width="2.8"/>
+  <path d="M 6 70 L 6 30 L 30 6 L 90 6" stroke="#00F5D4" stroke-width="4.5" filter="url(#hyperGlow)"/>
+  <path d="M 994 270 L 994 310 L 970 334 L 910 334" stroke="#FF2A5F" stroke-width="4.5" filter="url(#hyperGlow)"/>
 </svg>

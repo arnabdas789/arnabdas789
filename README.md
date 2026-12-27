@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://arnabdas789.github.io/arnabdas789/assets/hero-banner.svg" alt="Arnab Das Cyber HUD Banner" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Arnab Das Cyber HUD Banner" width="100%" />
   <br/><br/>
-  <img src="https://arnabdas789.github.io/arnabdas789/assets/about-hud.svg" alt="About Me HUD" width="100%" />
+  <img src="./assets/about-hud.svg" alt="About Me HUD" width="100%" />
   <br/><br/>
-  <img src="https://arnabdas789.github.io/arnabdas789/assets/achievements-hud.svg" alt="My System Achievements HUD" width="100%" />
+  <img src="./assets/achievements-hud.svg" alt="My System Achievements HUD" width="100%" />
   <br/><br/>
   <img src="./assets/flagship-hud.svg" alt="Flagship Distributed and Swarm Engines HUD" width="100%" />
 </div>
