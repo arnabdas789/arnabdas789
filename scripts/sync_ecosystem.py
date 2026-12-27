@@ -86,11 +86,11 @@ readme = f"""<div align="center">
 
 ### 🚀 Featured Live Apps & Pillars
 
-| App / Pillar | Category | Live / Repo |
+| Featured App / Pillar | Action |
 | :--- | :--- | :--- |
-| **🌐 Master Portal** | Central 31-Pillar Hub | [Launch App](https://arnab78.vercel.app) |
-| **💸 Expense Tracker** | Personal Finance & Budget | [Open Repo]({gh_base}/expense-tracker) |
-| **📋 Kanban Task Manager** | Productivity & Workflow | [Open Repo]({gh_base}/kanban-task-manager) |
+| **🌐 Master Portal** — *31-Pillar Hub* | [Launch App](https://arnab78.vercel.app) |
+| **💸 Expense Tracker** — *Finance & Budget* | [Open Repo]({gh_base}/expense-tracker) |
+| **📋 Kanban Task Manager** — *Workflow* | [Open Repo]({gh_base}/kanban-task-manager) |
 | **🌦️ Weather Pro** | Live Telemetry & Forecast | [Open Repo]({gh_base}/weather-pro) |
 | **🖥️ Nexus Command Center** | Developer Workspace | [Open Repo]({gh_base}/nexus-dev-command-center) |
 | **🛠️ ArnabX DevCLI** | Python Automation CLI | [Open Repo]({gh_base}/arnabx-devcli) |
@@ -99,7 +99,7 @@ readme = f"""<div align="center">
 
 ### ⚡ Latest Auto-Synced Updates ([View Full DevLog](./DAILY.md))
 
-| Repository | Overview | Stars |
+| Repository & Overview | Stars |
 | :--- | :--- | :--- |
 {latest_table}
 

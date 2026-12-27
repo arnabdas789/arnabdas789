@@ -34,11 +34,11 @@
 
 ### 🚀 Featured Live Apps & Pillars
 
-| App / Pillar | Category | Live / Repo |
+| Featured App / Pillar | Action |
 | :--- | :--- | :--- |
-| **🌐 Master Portal** | Central 31-Pillar Hub | [Launch App](https://arnab78.vercel.app) |
-| **💸 Expense Tracker** | Personal Finance & Budget | [Open Repo](https://github.com/arnabdas789/expense-tracker) |
-| **📋 Kanban Task Manager** | Productivity & Workflow | [Open Repo](https://github.com/arnabdas789/kanban-task-manager) |
+| **🌐 Master Portal** — *31-Pillar Hub* | [Launch App](https://arnab78.vercel.app) |
+| **💸 Expense Tracker** — *Finance & Budget* | [Open Repo](https://github.com/arnabdas789/expense-tracker) |
+| **📋 Kanban Task Manager** — *Workflow* | [Open Repo](https://github.com/arnabdas789/kanban-task-manager) |
 | **🌦️ Weather Pro** | Live Telemetry & Forecast | [Open Repo](https://github.com/arnabdas789/weather-pro) |
 | **🖥️ Nexus Command Center** | Developer Workspace | [Open Repo](https://github.com/arnabdas789/nexus-dev-command-center) |
 | **🛠️ ArnabX DevCLI** | Python Automation CLI | [Open Repo](https://github.com/arnabdas789/arnabx-devcli) |
@@ -47,13 +47,13 @@
 
 ### ⚡ Latest Auto-Synced Updates ([View Full DevLog](./DAILY.md))
 
-| Repository | Overview | Stars |
+| Repository & Overview | Stars |
 | :--- | :--- | :--- |
-| **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** | Master Command Portal connecting 31 Verified ArnabX Open-Sou | ⭐ 0 |
-| **[arnabx-lorenz-attractor](https://github.com/arnabdas789/arnabx-lorenz-attractor)** | 🦋 Chaos Theory Lorenz Trajectory | ⭐ 0 |
-| **[arnabx-nand-alu](https://github.com/arnabdas789/arnabx-nand-alu)** | 🔌 4-Bit ALU Carry-Lookahead Adder | ⭐ 0 |
-| **[arnabx-base58-bitcoin](https://github.com/arnabdas789/arnabx-base58-bitcoin)** | 🪙 Cryptographic Base58Check Encoder | ⭐ 0 |
-| **[arnabx-crc32-hardware](https://github.com/arnabdas789/arnabx-crc32-hardware)** | 🛡️ IEEE 802.3 CRC-32 Checksum | ⭐ 0 |
+| **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** — *Master Command Portal connecting 31 Verified ArnabX Open-Sou* | ⭐ 0 |
+| **[arnabx-lorenz-attractor](https://github.com/arnabdas789/arnabx-lorenz-attractor)** — *🦋 Chaos Theory Lorenz Trajectory* | ⭐ 0 |
+| **[arnabx-nand-alu](https://github.com/arnabdas789/arnabx-nand-alu)** — *🔌 4-Bit ALU Carry-Lookahead Adder* | ⭐ 0 |
+| **[arnabx-base58-bitcoin](https://github.com/arnabdas789/arnabx-base58-bitcoin)** — *🪙 Cryptographic Base58Check Encoder* | ⭐ 0 |
+| **[arnabx-crc32-hardware](https://github.com/arnabdas789/arnabx-crc32-hardware)** — *🛡️ IEEE 802.3 CRC-32 Checksum* | ⭐ 0 |
 
 ---
 
