@@ -1,3 +1,13 @@
+
+# [3D-HUD LOCK] Preserve custom v35.0 3D HUD SVGs across autonomous sync
+import shutil as _shutil, os as _os
+_HUD_FILES = ["hero-banner.svg", "about-hud.svg", "achievements-hud.svg", "flagship-hud.svg"]
+_HUD_BAK = {}
+for _hf in _HUD_FILES:
+    _hp = _os.path.join("assets", _hf)
+    if _os.path.exists(_hp):
+        _HUD_BAK[_hf] = open(_hp, "rb").read()
+
 import os, json, datetime, urllib.request
 
 USER = "arnabdas789"
@@ -214,3 +224,10 @@ function flt(){{
 </html>"""
 open("portfolio/index.html", "w", encoding="utf-8").write(html)
 print("✅ Copy 1 Complete: README v3, DAILY.md & Glassmorphism Portfolio generated!")
+
+
+# [3D-HUD LOCK] Restore preserved v35.0 3D HUD SVGs after sync
+for _hf, _data in _HUD_BAK.items():
+    _os.makedirs("assets", exist_ok=True)
+    open(_os.path.join("assets", _hf), "wb").write(_data)
+print("🔒 v35.0 3D HUD Banners locked & preserved!")
