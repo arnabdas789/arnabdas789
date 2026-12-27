@@ -1,12 +1,33 @@
 <div align="center">
 
-# Hi, I'm Arnab Das 👋
+<div align="center">
+
+<img src="https://demolab.com" alt="Typing SVG" />
+
+<p>
+  <a href="https://vercel.app"><img src="https://shields.io"/></a>
+  <a href="https://github.io"><img src="https://shields.io"/></a>
+  <a href="https://github.io"><img src="https://shields.io"/></a>
+  <a href="https://github.io"><img src="https://shields.io"/></a>
+</p>
+
+</div>
+
+### 🧠 Engineering Pillars & Architecture Matrix
+
+| Domain | Core Engines Built | Stack |
+| :--- | :--- | :--- |
+| **🔐 Cryptography & Security** | 256-Bit AES-GCM Vault, 2048-Bit RSA Keygen, SHA-256 Merkle Tree, CRC-32 | `Web Crypto` `Python` `Number Theory` |
+| **⚛️ Quantum & Scientific Sim** | Qubit Bloch Simulator, N-Body Orbital Gravity, Lorenz Chaos, Mandelbrot | `HTML5 Canvas` `Physics` `Linear Algebra` |
+| **🤖 AI, ML & Signal Processing** | K-Means Clustering, DFT Spectrum Analyzer, Markov Chain, Kalman Filter | `DSP` `Stochastic Models` `Algorithms` |
+| **🌐 Distributed Systems & VMs** | Raft Consensus, Consistent Hash Ring, O(1) LRU Cache, Brainfuck JIT VM | `Systems` `Data Structures` `CLI` |
+
 ### Open-Source Architect • 31-Pillar ArnabX Ecosystem
 
 <p>
   <a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/App_Store-Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-87-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-67-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://github.com/arnabdas789?tab=stars"><img src="https://img.shields.io/badge/Stars-55-F59E0B?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
@@ -33,11 +54,7 @@
 
 | Repository | Overview | Stars |
 | :--- | :--- | :--- |
-| **[arnabx-skip-list](https://github.com/arnabdas789/arnabx-skip-list)** | 🪜 Probabilistic Multi-Level Skip List Analyzer | ⭐ 0 |
-| **[arnabx-token-bucket](https://github.com/arnabdas789/arnabx-token-bucket)** | 🪣 Distributed API Rate-Limiter Token Bucket Engine | ⭐ 0 |
-| **[arnabx-markov-decision](https://github.com/arnabdas789/arnabx-markov-decision)** | 🤖 Reinforcement Learning Bellman Value-Iteration | ⭐ 0 |
-| **[arnabx-qr-decomposition](https://github.com/arnabdas789/arnabx-qr-decomposition)** | 📐 Gram-Schmidt Orthogonal Vector Projection Lab | ⭐ 0 |
-| **[arnabx-hamming-ecc](https://github.com/arnabdas789/arnabx-hamming-ecc)** | 🛡️ Hamming(7,4) Error-Correction Syndrome Decoder | ⭐ 0 |
+| **arnabx-devcli** | Python CLI & Automation | ⭐ 1 |
 
 ---
 

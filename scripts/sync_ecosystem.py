@@ -52,7 +52,28 @@ latest_table = "\n".join(latest_rows) if latest_rows else "| **arnabx-devcli** |
 
 readme = f"""<div align="center">
 
-# Hi, I'm Arnab Das 👋
+<div align="center">
+
+<img src="https://demolab.com" alt="Typing SVG" />
+
+<p>
+  <a href="https://vercel.app"><img src="https://shields.io"/></a>
+  <a href="https://github.io"><img src="https://shields.io"/></a>
+  <a href="https://github.io"><img src="https://shields.io"/></a>
+  <a href="https://github.io"><img src="https://shields.io"/></a>
+</p>
+
+</div>
+
+### 🧠 Engineering Pillars & Architecture Matrix
+
+| Domain | Core Engines Built | Stack |
+| :--- | :--- | :--- |
+| **🔐 Cryptography & Security** | 256-Bit AES-GCM Vault, 2048-Bit RSA Keygen, SHA-256 Merkle Tree, CRC-32 | `Web Crypto` `Python` `Number Theory` |
+| **⚛️ Quantum & Scientific Sim** | Qubit Bloch Simulator, N-Body Orbital Gravity, Lorenz Chaos, Mandelbrot | `HTML5 Canvas` `Physics` `Linear Algebra` |
+| **🤖 AI, ML & Signal Processing** | K-Means Clustering, DFT Spectrum Analyzer, Markov Chain, Kalman Filter | `DSP` `Stochastic Models` `Algorithms` |
+| **🌐 Distributed Systems & VMs** | Raft Consensus, Consistent Hash Ring, O(1) LRU Cache, Brainfuck JIT VM | `Systems` `Data Structures` `CLI` |
+
 ### Open-Source Architect • 31-Pillar ArnabX Ecosystem
 
 <p>
