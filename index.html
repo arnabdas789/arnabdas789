@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARNABX-OS v16.0 // QUANTUM-LATTICE KERNEL</title>
+<title>ARNABX-OS v17.0 // PACKET-ROUTING MESH KERNEL</title>
 <style>
   *{box-sizing:border-box}
   body{background:#02040a;color:#38bdf8;font-family:'Courier New',monospace;margin:0;padding:12px}
   .wrap{max-width:1100px;margin:auto;display:grid;gap:12px}
-  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 38px rgba(14,165,233,0.28)}
+  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 40px rgba(14,165,233,0.28)}
   .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:1px solid #1e293b;padding-bottom:8px;margin-bottom:10px;font-size:12px}
   .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
   .btn{background:#0f172a;border:1px solid #334155;color:#e2e8f0;padding:4px 10px;border-radius:6px;font-family:inherit;font-size:11px;cursor:pointer}
@@ -23,7 +23,7 @@
 <div class="wrap">
   <div class="box">
     <div class="top">
-      <span>⚛️ <b>QUANTUM-LATTICE KERNEL v16.0</b> // <span class="y">v1.0.0-mesh</span></span>
+      <span>📡 <b>PACKET-ROUTING KERNEL v17.0</b> // <span class="y">v1.0.0-mesh</span></span>
       <span id="hash" class="g">MERKLE: VERIFYING...</span>
     </div>
     <div class="filters">
@@ -37,19 +37,19 @@
       <button class="btn" onclick="toggleRain()" style="border-color:#c084fc;color:#c084fc">🌧️ HEX-RAIN</button>
     </div>
     <canvas id="holo"></canvas>
-    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Drag to rotate Quantum Lattice &bull; Tap node for Live Web App &amp; GitHub links</div>
+    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Drag to rotate 3D Packet Mesh &bull; Tap node for Live Web App &amp; Source links</div>
   </div>
   <div class="box">
-    <div class="top"><span>⚡ <b>ARNABX-OS v16.0</b> // LIVE API PROBE SHELL</span><span id="meta" class="p">BOOTING...</span></div>
-    <div id="log">Kernel v16.0 Ready. Commands: <span class="y">help</span> | <span class="y">probe &lt;repo&gt;</span> | <span class="y">latest</span> | <span class="y">ci</span> | <span class="y">tour</span> | <span class="y">cluster &lt;name&gt;</span> | <span class="y">portal</span></div>
-    <div class="bar"><span class="g">arnabx@v16:~$</span><input id="cmd" placeholder="Try: probe arnabx-sentinel, latest, tour, cluster crypto..."></div>
+    <div class="top"><span>⚡ <b>ARNABX-OS v17.0</b> // LIVE PROBE + LATENCY PING SHELL</span><span id="meta" class="p">BOOTING...</span></div>
+    <div id="log">Kernel v17.0 Ready. Commands: <span class="y">help</span> | <span class="y">probe &lt;repo&gt;</span> | <span class="y">ping &lt;repo&gt;</span> | <span class="y">latest</span> | <span class="y">ci</span> | <span class="y">tour</span> | <span class="y">portal</span></div>
+    <div class="bar"><span class="g">arnabx@v17:~$</span><input id="cmd" placeholder="Try: probe arnabx-sentinel, ping expense-tracker, tour..."></div>
   </div>
 </div>
 <script>
 const U = "arnabdas789", GH = "https://" + "github.com/" + U + "/", HUB = "https://" + U + ".github.io/arnabx-ecosystem-hub/";
 const API_REPO = "https://" + "github.com" + "/repos/" + U + "/";
 const COLORS = { crypto: '#f43f5e', math: '#c084fc', devops: '#4ade80', webapp: '#38bdf8', core: '#facc15' };
-let mesh = { nodes: [], edges: [] }, ci = {}, pts = [], idxMap = {}, activeFilter = 'all', selectedNode = null, rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0, ringAngle = 0, rainOn = true, drops = [];
+let mesh = { nodes: [], edges: [] }, ci = {}, pts = [], idxMap = {}, packets = [], activeFilter = 'all', selectedNode = null, rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0, ringAngle = 0, rainOn = true, drops = [];
 
 function toggleRain() { rainOn = !rainOn; addLog(`[VISUAL] Hex Data Rain: ${rainOn ? 'ENABLED' : 'DISABLED'}`); }
 function setFilter(f, el) {
@@ -73,13 +73,23 @@ function startTour() {
 }
 
 async function probeRepo(name) {
-  addLog(`[API PROBE] Querying GitHub Live API for ${name}...`);
+  addLog(`[API PROBE] Querying GitHub API for ${name}...`);
   try {
     const r = await fetch(API_REPO + name);
     if (!r.ok) return addLog(`[ERR] Repo '${name}' not found (HTTP ${r.status}).`);
     const d = await r.json();
     addLog(`  ★ Stars: ${d.stargazers_count} | Forks: ${d.forks_count} | Lang: ${d.language || 'Multi'} | Updated: ${d.pushed_at.slice(0,10)}\n  Desc: ${d.description || 'ArnabX Pillar'}`);
   } catch (e) { addLog('[ERR] Network probe failed.'); }
+}
+
+async function pingEndpoint(name) {
+  const url = `https://${U}.github.io/${name}/`;
+  const t0 = performance.now();
+  try {
+    const r = await fetch(url, { method: 'HEAD' });
+    const ms = (performance.now() - t0).toFixed(1);
+    addLog(`[PING] ${url} -> HTTP ${r.status} (${ms} ms)`);
+  } catch (e) { addLog(`[PING] ${url} -> Unreachable or CORS blocked`); }
 }
 
 Promise.all([
@@ -103,6 +113,10 @@ function buildMesh(list) {
     idxMap[n.id] = obj;
     return obj;
   });
+  const edges = mesh.edges || [];
+  packets = Array.from({length: Math.min(28, edges.length)}, (_, i) => ({
+    edge: edges[i % edges.length], t: Math.random(), spd: 0.008 + Math.random() * 0.01
+  }));
   requestAnimationFrame(render);
 }
 
@@ -143,8 +157,17 @@ function render() {
     const a = idxMap[e.source], b = idxMap[e.target];
     if (a && b && (activeFilter === 'all' || e.cluster === activeFilter)) {
       ctx.strokeStyle = COLORS[e.cluster] || '#38bdf8';
-      ctx.globalAlpha = 0.16 * Math.min(a.sc, b.sc);
+      ctx.globalAlpha = 0.14 * Math.min(a.sc, b.sc);
       ctx.beginPath(); ctx.moveTo(a.sx, a.sy); ctx.lineTo(b.sx, b.sy); ctx.stroke();
+    }
+  });
+  packets.forEach(pkt => {
+    pkt.t = (pkt.t + pkt.spd) % 1;
+    const a = idxMap[pkt.edge?.source], b = idxMap[pkt.edge?.target];
+    if (a && b && (activeFilter === 'all' || pkt.edge.cluster === activeFilter)) {
+      ctx.fillStyle = '#ffffff';
+      ctx.globalAlpha = 0.85 * Math.min(a.sc, b.sc);
+      ctx.beginPath(); ctx.arc(a.sx + (b.sx - a.sx) * pkt.t, a.sy + (b.sy - a.sy) * pkt.t, 2.2, 0, Math.PI * 2); ctx.fill();
     }
   });
   [...pts].sort((a, b) => b.z - a.z).forEach(a => {
@@ -184,9 +207,10 @@ inp.addEventListener('keydown', e => {
   }
   if(e.key !== 'Enter') return;
   const raw = inp.value.trim(), c = raw.toLowerCase(); inp.value = '';
-  addLog('<span class="g">arnabx@v16:~$</span> ' + raw);
-  if(c === 'help') addLog('Commands: probe <repo> | latest | ci | tour | cluster <name> | open <repo> | portal | clear');
+  addLog('<span class="g">arnabx@v17:~$</span> ' + raw);
+  if(c === 'help') addLog('Commands: probe <repo> | ping <repo> | latest | ci | tour | cluster <name> | open <repo> | portal | clear');
   else if(c.startsWith('probe ')) probeRepo(raw.slice(6).trim());
+  else if(c.startsWith('ping ')) pingEndpoint(raw.slice(5).trim());
   else if(c === 'latest') addLog((ci.recent_pushes || []).map(x=>`• [${x.pushed_at.slice(0,10)}] ${x.repo} (${x.lang})`).join('\n') || 'Synced');
   else if(c === 'ci') addLog(`GitOps Nodes: ${ci.total_ci_nodes || 97} | Tag: ${ci.release_tag || 'v1.0.0-mesh'} | Coverage: ${ci.ci_coverage || '100% VERIFIED'}`);
   else if(c === 'tour') startTour();
