@@ -1,726 +1,976 @@
-<svg width="1000" height="410" viewBox="0 0 1000 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1000" height="420" viewBox="0 0 1000 420" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="mvVoid" cx="50%" cy="50%" r="72%">
-      <stop offset="0%" stop-color="#193478"/>
+    <radialGradient id="chVoid" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#1B3A85"/>
       <stop offset="44%" stop-color="#040818"/>
       <stop offset="100%" stop-color="#010205"/>
     </radialGradient>
-    <linearGradient id="mvBorder" x1="0" y1="0" x2="1000" y2="410" gradientUnits="userSpaceOnUse">
+    <linearGradient id="chBorder" x1="0" y1="0" x2="1000" y2="420" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00F5D4"/>
       <stop offset="25%" stop-color="#38BDF8"/>
       <stop offset="50%" stop-color="#A855F7"/>
       <stop offset="75%" stop-color="#FF2A5F"/>
       <stop offset="100%" stop-color="#FBBF24"/>
     </linearGradient>
-    <linearGradient id="mvFloor" x1="500" y1="205" x2="500" y2="410" gradientUnits="userSpaceOnUse">
+    <linearGradient id="chFloor" x1="500" y1="210" x2="500" y2="420" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.02"/>
       <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#FF2A5F" stop-opacity="0.98"/>
     </linearGradient>
-    <linearGradient id="mvCeil" x1="500" y1="205" x2="500" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="chCeil" x1="500" y1="210" x2="500" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#A855F7" stop-opacity="0.02"/>
       <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.25"/>
       <stop offset="100%" stop-color="#00F5D4" stop-opacity="0.48"/>
     </linearGradient>
-    <linearGradient id="mvChrome" x1="0%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="chChrome" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
       <stop offset="45%" stop-color="#F8FAFC"/>
       <stop offset="78%" stop-color="#94A3B8"/>
       <stop offset="100%" stop-color="#00F5D4"/>
     </linearGradient>
-    <filter id="mGlow" x="-40%" y="-40%" width="180%" height="180%">
+    <filter id="xGlow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="mClip">
-      <polygon points="42,6 958,6 994,42 994,368 958,404 42,404 6,368 6,42"/>
+    <clipPath id="xClip">
+      <polygon points="44,6 956,6 994,44 994,376 956,414 44,414 6,376 6,44"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#mClip)">
-    <rect x="0" y="0" width="1000" height="410" fill="url(#mvVoid)"/>
+  <g clip-path="url(#xClip)">
+    <rect x="0" y="0" width="1000" height="420" fill="url(#chVoid)"/>
 
     <!-- Dual 3D Cyber-Wormhole Ceiling Rays -->
-    <g stroke="url(#mvCeil)" stroke-width="0.95">
-      <line x1="500" y1="205" x2="-260" y2="0"/><line x1="500" y1="205" x2="40" y2="0"/>
-      <line x1="500" y1="205" x2="305" y2="0"/><line x1="500" y1="205" x2="500" y2="0"/>
-      <line x1="500" y1="205" x2="695" y2="0"/><line x1="500" y1="205" x2="960" y2="0"/>
-      <line x1="500" y1="205" x2="1260" y2="0"/>
+    <g stroke="url(#chCeil)" stroke-width="0.95">
+      <line x1="500" y1="210" x2="-280" y2="0"/><line x1="500" y1="210" x2="30" y2="0"/>
+      <line x1="500" y1="210" x2="300" y2="0"/><line x1="500" y1="210" x2="500" y2="0"/>
+      <line x1="500" y1="210" x2="700" y2="0"/><line x1="500" y1="210" x2="970" y2="0"/>
+      <line x1="500" y1="210" x2="1280" y2="0"/>
     </g>
 
     <!-- 3D Hyperspace Warp Starfield -->
     <g>
-      <circle cx="520.0" cy="205.6" r="1.4" fill="#00F5D4" opacity="0">
-        <animate attributeName="cx" values="520.0;1059.0" dur="1.0s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="205.6;220.0" dur="1.0s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.0s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.0s" begin="0.0s" repeatCount="indefinite"/>
+      <circle cx="518.0" cy="210.4" r="1.4" fill="#00F5D4" opacity="0">
+        <animate attributeName="cx" values="518.0;1069.3" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="210.4;222.7" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="519.2" cy="207.8" r="1.4" fill="#FF2A5F" opacity="0">
-        <animate attributeName="cx" values="519.2;1037.5" dur="1.25s" begin="0.2s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="207.8;275.1" dur="1.25s" begin="0.2s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.25s" begin="0.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.25s" begin="0.2s" repeatCount="indefinite"/>
+      <circle cx="517.5" cy="212.2" r="1.4" fill="#FF2A5F" opacity="0">
+        <animate attributeName="cx" values="517.5;1052.8" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="212.2;272.2" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="517.5" cy="209.9" r="1.4" fill="#A855F7" opacity="0">
-        <animate attributeName="cx" values="517.5;989.1" dur="1.5s" begin="0.4s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="209.9;326.8" dur="1.5s" begin="0.4s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.5s" begin="0.4s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.5s" begin="0.4s" repeatCount="indefinite"/>
+      <circle cx="516.3" cy="213.9" r="1.4" fill="#A855F7" opacity="0">
+        <animate attributeName="cx" values="516.3;1015.1" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="213.9;319.2" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="514.9" cy="211.7" r="1.4" fill="#00F5D4" opacity="0">
-        <animate attributeName="cx" values="514.9;916.1" dur="1.75s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="211.7;372.3" dur="1.75s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.75s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.75s" begin="0.6s" repeatCount="indefinite"/>
+      <circle cx="514.4" cy="215.4" r="1.4" fill="#00F5D4" opacity="0">
+        <animate attributeName="cx" values="514.4;957.5" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="215.4;362.1" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="511.5" cy="213.2" r="1.4" fill="#FF2A5F" opacity="0">
-        <animate attributeName="cx" values="511.5;822.3" dur="1.0s" begin="0.8s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="213.2;409.5" dur="1.0s" begin="0.8s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.0s" begin="0.8s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.0s" begin="0.8s" repeatCount="indefinite"/>
+      <circle cx="512.1" cy="216.7" r="1.4" fill="#FF2A5F" opacity="0">
+        <animate attributeName="cx" values="512.1;882.4" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="216.7;399.1" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="507.6" cy="214.3" r="1.4" fill="#A855F7" opacity="0">
-        <animate attributeName="cx" values="507.6;712.3" dur="1.25s" begin="1.0s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="214.3;436.3" dur="1.25s" begin="1.0s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.25s" begin="1.0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.25s" begin="1.0s" repeatCount="indefinite"/>
+      <circle cx="509.2" cy="217.7" r="1.4" fill="#A855F7" opacity="0">
+        <animate attributeName="cx" values="509.2;792.6" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="217.7;428.8" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="503.3" cy="214.9" r="1.4" fill="#00F5D4" opacity="0">
-        <animate attributeName="cx" values="503.3;591.6" dur="1.5s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="214.9;451.6" dur="1.5s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.5s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.5s" begin="1.2s" repeatCount="indefinite"/>
+      <circle cx="506.0" cy="218.5" r="1.4" fill="#00F5D4" opacity="0">
+        <animate attributeName="cx" values="506.0;691.5" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="218.5;450.2" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="498.8" cy="215.0" r="1.4" fill="#FF2A5F" opacity="0">
-        <animate attributeName="cx" values="498.8;466.4" dur="1.75s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="215.0;454.6" dur="1.75s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.75s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.75s" begin="0.0s" repeatCount="indefinite"/>
+      <circle cx="502.6" cy="218.9" r="1.4" fill="#FF2A5F" opacity="0">
+        <animate attributeName="cx" values="502.6;583.1" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="218.9;462.3" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="494.4" cy="214.6" r="1.4" fill="#A855F7" opacity="0">
-        <animate attributeName="cx" values="494.4;342.9" dur="1.0s" begin="0.2s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="214.6;445.0" dur="1.0s" begin="0.2s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.0s" begin="0.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.0s" begin="0.2s" repeatCount="indefinite"/>
+      <circle cx="499.1" cy="219.0" r="1.4" fill="#A855F7" opacity="0">
+        <animate attributeName="cx" values="499.1;471.5" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="219.0;464.7" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="490.3" cy="213.7" r="1.4" fill="#00F5D4" opacity="0">
-        <animate attributeName="cx" values="490.3;227.2" dur="1.25s" begin="0.4s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="213.7;423.3" dur="1.25s" begin="0.4s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.25s" begin="0.4s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.25s" begin="0.4s" repeatCount="indefinite"/>
+      <circle cx="495.6" cy="218.7" r="1.4" fill="#00F5D4" opacity="0">
+        <animate attributeName="cx" values="495.6;361.0" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="218.7;457.3" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="486.6" cy="212.4" r="1.4" fill="#FF2A5F" opacity="0">
-        <animate attributeName="cx" values="486.6;125.2" dur="1.5s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="212.4;390.8" dur="1.5s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.5s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.5s" begin="0.6s" repeatCount="indefinite"/>
+      <circle cx="492.3" cy="218.1" r="1.4" fill="#FF2A5F" opacity="0">
+        <animate attributeName="cx" values="492.3;255.8" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="218.1;440.4" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="483.6" cy="210.8" r="1.4" fill="#A855F7" opacity="0">
-        <animate attributeName="cx" values="483.6;42.0" dur="1.75s" begin="0.8s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="210.8;348.9" dur="1.75s" begin="0.8s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.75s" begin="0.8s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.75s" begin="0.8s" repeatCount="indefinite"/>
+      <circle cx="489.3" cy="217.2" r="1.4" fill="#A855F7" opacity="0">
+        <animate attributeName="cx" values="489.3;160.0" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="217.2;414.7" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="481.5" cy="208.8" r="1.4" fill="#00F5D4" opacity="0">
-        <animate attributeName="cx" values="481.5;-18.2" dur="1.0s" begin="1.0s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="208.8;299.8" dur="1.0s" begin="1.0s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.0s" begin="1.0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.0s" begin="1.0s" repeatCount="indefinite"/>
+      <circle cx="486.7" cy="216.0" r="1.4" fill="#00F5D4" opacity="0">
+        <animate attributeName="cx" values="486.7;77.3" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="216.0;381.1" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="480.3" cy="206.6" r="1.4" fill="#FF2A5F" opacity="0">
-        <animate attributeName="cx" values="480.3;-52.4" dur="1.25s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="206.6;245.9" dur="1.25s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.25s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.25s" begin="1.2s" repeatCount="indefinite"/>
+      <circle cx="484.6" cy="214.6" r="1.4" fill="#FF2A5F" opacity="0">
+        <animate attributeName="cx" values="484.6;10.8" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="214.6;340.9" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="480.0" cy="204.4" r="1.4" fill="#A855F7" opacity="0">
-        <animate attributeName="cx" values="480.0;-59.0" dur="1.5s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="204.4;190.0" dur="1.5s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.5s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.5s" begin="0.0s" repeatCount="indefinite"/>
+      <circle cx="483.0" cy="213.0" r="1.4" fill="#A855F7" opacity="0">
+        <animate attributeName="cx" values="483.0;-36.9" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="213.0;295.7" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="480.8" cy="202.2" r="1.4" fill="#00F5D4" opacity="0">
-        <animate attributeName="cx" values="480.8;-37.5" dur="1.75s" begin="0.2s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="202.2;134.9" dur="1.75s" begin="0.2s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.75s" begin="0.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.75s" begin="0.2s" repeatCount="indefinite"/>
+      <circle cx="482.2" cy="211.3" r="1.4" fill="#00F5D4" opacity="0">
+        <animate attributeName="cx" values="482.2;-63.9" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="211.3;247.2" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="482.5" cy="200.1" r="1.4" fill="#FF2A5F" opacity="0">
-        <animate attributeName="cx" values="482.5;10.9" dur="1.0s" begin="0.4s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="200.1;83.2" dur="1.0s" begin="0.4s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.0s" begin="0.4s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.0s" begin="0.4s" repeatCount="indefinite"/>
+      <circle cx="482.0" cy="209.6" r="1.4" fill="#FF2A5F" opacity="0">
+        <animate attributeName="cx" values="482.0;-69.3" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="209.6;197.3" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="485.1" cy="198.3" r="1.4" fill="#A855F7" opacity="0">
-        <animate attributeName="cx" values="485.1;83.9" dur="1.25s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="198.3;37.7" dur="1.25s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.25s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.25s" begin="0.6s" repeatCount="indefinite"/>
+      <circle cx="482.5" cy="207.8" r="1.4" fill="#A855F7" opacity="0">
+        <animate attributeName="cx" values="482.5;-52.8" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="207.8;147.8" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="488.5" cy="196.8" r="1.4" fill="#00F5D4" opacity="0">
-        <animate attributeName="cx" values="488.5;177.7" dur="1.5s" begin="0.8s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="196.8;0.5" dur="1.5s" begin="0.8s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.5s" begin="0.8s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.5s" begin="0.8s" repeatCount="indefinite"/>
+      <circle cx="483.7" cy="206.1" r="1.4" fill="#00F5D4" opacity="0">
+        <animate attributeName="cx" values="483.7;-15.1" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="206.1;100.8" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="492.4" cy="195.7" r="1.4" fill="#FF2A5F" opacity="0">
-        <animate attributeName="cx" values="492.4;287.7" dur="1.75s" begin="1.0s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="195.7;-26.3" dur="1.75s" begin="1.0s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.75s" begin="1.0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.75s" begin="1.0s" repeatCount="indefinite"/>
+      <circle cx="485.6" cy="204.6" r="1.4" fill="#FF2A5F" opacity="0">
+        <animate attributeName="cx" values="485.6;42.5" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="204.6;57.9" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="496.7" cy="195.1" r="1.4" fill="#A855F7" opacity="0">
-        <animate attributeName="cx" values="496.7;408.4" dur="1.0s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="195.1;-41.6" dur="1.0s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.0s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.0s" begin="1.2s" repeatCount="indefinite"/>
+      <circle cx="487.9" cy="203.3" r="1.4" fill="#A855F7" opacity="0">
+        <animate attributeName="cx" values="487.9;117.6" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="203.3;20.9" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="501.2" cy="195.0" r="1.4" fill="#00F5D4" opacity="0">
-        <animate attributeName="cx" values="501.2;533.6" dur="1.25s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="195.0;-44.6" dur="1.25s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.25s" begin="0.0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.25s" begin="0.0s" repeatCount="indefinite"/>
+      <circle cx="490.8" cy="202.3" r="1.4" fill="#00F5D4" opacity="0">
+        <animate attributeName="cx" values="490.8;207.4" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="202.3;-8.8" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="505.6" cy="195.4" r="1.4" fill="#FF2A5F" opacity="0">
-        <animate attributeName="cx" values="505.6;657.1" dur="1.5s" begin="0.2s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="195.4;-35.0" dur="1.5s" begin="0.2s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.5s" begin="0.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.5s" begin="0.2s" repeatCount="indefinite"/>
+      <circle cx="494.0" cy="201.5" r="1.4" fill="#FF2A5F" opacity="0">
+        <animate attributeName="cx" values="494.0;308.5" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="201.5;-30.2" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="509.7" cy="196.3" r="1.4" fill="#A855F7" opacity="0">
-        <animate attributeName="cx" values="509.7;772.8" dur="1.75s" begin="0.4s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="196.3;-13.3" dur="1.75s" begin="0.4s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.75s" begin="0.4s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.75s" begin="0.4s" repeatCount="indefinite"/>
+      <circle cx="497.4" cy="201.1" r="1.4" fill="#A855F7" opacity="0">
+        <animate attributeName="cx" values="497.4;416.9" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="201.1;-42.3" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="513.4" cy="197.6" r="1.4" fill="#00F5D4" opacity="0">
-        <animate attributeName="cx" values="513.4;874.8" dur="1.0s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="197.6;19.2" dur="1.0s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.0s" begin="0.6s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.0s" begin="0.6s" repeatCount="indefinite"/>
+      <circle cx="500.9" cy="201.0" r="1.4" fill="#00F5D4" opacity="0">
+        <animate attributeName="cx" values="500.9;528.5" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="201.0;-44.7" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="0.95s" begin="0.0s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="516.4" cy="199.2" r="1.4" fill="#FF2A5F" opacity="0">
-        <animate attributeName="cx" values="516.4;958.0" dur="1.25s" begin="0.8s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="199.2;61.1" dur="1.25s" begin="0.8s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.25s" begin="0.8s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.25s" begin="0.8s" repeatCount="indefinite"/>
+      <circle cx="504.4" cy="201.3" r="1.4" fill="#FF2A5F" opacity="0">
+        <animate attributeName="cx" values="504.4;639.0" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="201.3;-37.3" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.19s" begin="0.18s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="518.5" cy="201.2" r="1.4" fill="#A855F7" opacity="0">
-        <animate attributeName="cx" values="518.5;1018.2" dur="1.5s" begin="1.0s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="201.2;110.2" dur="1.5s" begin="1.0s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.5s" begin="1.0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.5s" begin="1.0s" repeatCount="indefinite"/>
+      <circle cx="507.7" cy="201.9" r="1.4" fill="#A855F7" opacity="0">
+        <animate attributeName="cx" values="507.7;744.2" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="201.9;-20.4" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.43s" begin="0.36s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="519.7" cy="203.4" r="1.4" fill="#00F5D4" opacity="0">
-        <animate attributeName="cx" values="519.7;1052.4" dur="1.75s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="203.4;164.1" dur="1.75s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="0.6;3.2" dur="1.75s" begin="1.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.95;0" dur="1.75s" begin="1.2s" repeatCount="indefinite"/>
+      <circle cx="510.7" cy="202.8" r="1.4" fill="#00F5D4" opacity="0">
+        <animate attributeName="cx" values="510.7;840.0" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="202.8;5.3" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.67s" begin="0.54s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="513.3" cy="204.0" r="1.4" fill="#FF2A5F" opacity="0">
+        <animate attributeName="cx" values="513.3;922.7" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="204.0;38.9" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="0.95s" begin="0.72s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="515.4" cy="205.4" r="1.4" fill="#A855F7" opacity="0">
+        <animate attributeName="cx" values="515.4;989.2" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="205.4;79.1" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.19s" begin="0.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="517.0" cy="207.0" r="1.4" fill="#00F5D4" opacity="0">
+        <animate attributeName="cx" values="517.0;1036.9" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="207.0;124.3" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.43s" begin="1.08s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="517.8" cy="208.7" r="1.4" fill="#FF2A5F" opacity="0">
+        <animate attributeName="cx" values="517.8;1063.9" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="208.7;172.8" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="0.6;3.2" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="1.67s" begin="1.26s" repeatCount="indefinite"/>
       </circle></g>
 
     <!-- Volumetric Hologram Cones -->
-    <polygon points="142,0 270,410 14,410" fill="#00F5D4" fill-opacity="0.038"/>
-    <polygon points="874,0 1000,410 748,410" fill="#FF2A5F" fill-opacity="0.038"/>
+    <polygon points="142,0 275,420 9,420" fill="#00F5D4" fill-opacity="0.038"/>
+    <polygon points="874,0 1000,420 745,420" fill="#FF2A5F" fill-opacity="0.038"/>
 
     <!-- Relativistic Horizon Singularity -->
-    <ellipse cx="500" cy="205" rx="400" ry="28" fill="#38BDF8" fill-opacity="0.16" filter="url(#mGlow)"/>
-    <line x1="0" y1="205" x2="1000" y2="205" stroke="url(#mvBorder)" stroke-width="2.8" filter="url(#mGlow)"/>
+    <ellipse cx="500" cy="210" rx="420" ry="28" fill="#38BDF8" fill-opacity="0.16" filter="url(#xGlow)"/>
+    <line x1="0" y1="210" x2="1000" y2="210" stroke="url(#chBorder)" stroke-width="2.8" filter="url(#xGlow)"/>
 
     <!-- Bottom Warp-Speed 3D Perspective Floor -->
-    <g stroke="url(#mvFloor)" stroke-width="1.2">
-      <line x1="500" y1="205" x2="-440" y2="410"/><line x1="500" y1="205" x2="-190" y2="410"/>
-      <line x1="500" y1="205" x2="20" y2="410"/><line x1="500" y1="205" x2="215" y2="410"/>
-      <line x1="500" y1="205" x2="360" y2="410"/><line x1="500" y1="205" x2="500" y2="410"/>
-      <line x1="500" y1="205" x2="640" y2="410"/><line x1="500" y1="205" x2="785" y2="410"/>
-      <line x1="500" y1="205" x2="980" y2="410"/><line x1="500" y1="205" x2="1190" y2="410"/>
-      <line x1="500" y1="205" x2="1440" y2="410"/>
-      <line x1="0" y1="216" x2="1000" y2="216" stroke-opacity="0.35"><animate attributeName="y1" values="206;232" dur="0.48s" repeatCount="indefinite"/><animate attributeName="y2" values="206;232" dur="0.48s" repeatCount="indefinite"/></line>
-      <line x1="0" y1="242" x2="1000" y2="242" stroke-opacity="0.55"><animate attributeName="y1" values="232;270" dur="0.48s" repeatCount="indefinite"/><animate attributeName="y2" values="232;270" dur="0.48s" repeatCount="indefinite"/></line>
-      <line x1="0" y1="280" x2="1000" y2="280" stroke-opacity="0.75"><animate attributeName="y1" values="270;320" dur="0.48s" repeatCount="indefinite"/><animate attributeName="y2" values="270;320" dur="0.48s" repeatCount="indefinite"/></line>
-      <line x1="0" y1="330" x2="1000" y2="330" stroke-opacity="0.9"><animate attributeName="y1" values="320;378" dur="0.48s" repeatCount="indefinite"/><animate attributeName="y2" values="320;378" dur="0.48s" repeatCount="indefinite"/></line>
-      <line x1="0" y1="382" x2="1000" y2="382" stroke-opacity="1"><animate attributeName="y1" values="378;430" dur="0.48s" repeatCount="indefinite"/><animate attributeName="y2" values="378;430" dur="0.48s" repeatCount="indefinite"/></line>
+    <g stroke="url(#chFloor)" stroke-width="1.2">
+      <line x1="500" y1="210" x2="-460" y2="420"/><line x1="500" y1="210" x2="-200" y2="420"/>
+      <line x1="500" y1="210" x2="15" y2="420"/><line x1="500" y1="210" x2="215" y2="420"/>
+      <line x1="500" y1="210" x2="360" y2="420"/><line x1="500" y1="210" x2="500" y2="420"/>
+      <line x1="500" y1="210" x2="640" y2="420"/><line x1="500" y1="210" x2="785" y2="420"/>
+      <line x1="500" y1="210" x2="985" y2="420"/><line x1="500" y1="210" x2="1200" y2="420"/>
+      <line x1="500" y1="210" x2="1460" y2="420"/>
+      <line x1="0" y1="222" x2="1000" y2="222" stroke-opacity="0.35"><animate attributeName="y1" values="211;238" dur="0.45s" repeatCount="indefinite"/><animate attributeName="y2" values="211;238" dur="0.45s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="248" x2="1000" y2="248" stroke-opacity="0.55"><animate attributeName="y1" values="238;278" dur="0.45s" repeatCount="indefinite"/><animate attributeName="y2" values="238;278" dur="0.45s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="288" x2="1000" y2="288" stroke-opacity="0.75"><animate attributeName="y1" values="278;330" dur="0.45s" repeatCount="indefinite"/><animate attributeName="y2" values="278;330" dur="0.45s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="340" x2="1000" y2="340" stroke-opacity="0.9"><animate attributeName="y1" values="330;388" dur="0.45s" repeatCount="indefinite"/><animate attributeName="y2" values="330;388" dur="0.45s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="392" x2="1000" y2="392" stroke-opacity="1"><animate attributeName="y1" values="388;440" dur="0.45s" repeatCount="indefinite"/><animate attributeName="y2" values="388;440" dur="0.45s" repeatCount="indefinite"/></line>
     </g>
 
     <!-- Top Quantum Circuit Bus + Gate Nodes -->
-    <path d="M 45 26 L 230 26 L 258 14 L 742 14 L 770 26 L 955 26" stroke="#1E293B" stroke-width="1.5"/>
-    <circle r="4" fill="#00F5D4" filter="url(#mGlow)"><animateMotion dur="1.5s" repeatCount="indefinite" path="M 45 26 L 230 26 L 258 14 L 742 14 L 770 26 L 955 26"/></circle>
-    <circle r="4" fill="#FF2A5F" filter="url(#mGlow)"><animateMotion dur="1.5s" begin="0.75s" repeatCount="indefinite" path="M 955 26 L 770 26 L 742 14 L 258 14 L 230 26 L 45 26"/></circle>
+    <path d="M 45 26 L 225 26 L 254 14 L 746 14 L 775 26 L 955 26" stroke="#1E293B" stroke-width="1.5"/>
+    <circle r="4" fill="#00F5D4" filter="url(#xGlow)"><animateMotion dur="1.4s" repeatCount="indefinite" path="M 45 26 L 225 26 L 254 14 L 746 14 L 775 26 L 955 26"/></circle>
+    <circle r="4" fill="#FF2A5F" filter="url(#xGlow)"><animateMotion dur="1.4s" begin="0.7s" repeatCount="indefinite" path="M 955 26 L 775 26 L 746 14 L 254 14 L 225 26 L 45 26"/></circle>
     <g font-family="monospace" font-size="8.5" font-weight="800" text-anchor="middle">
-      <rect x="300" y="6" width="52" height="15" rx="3" fill="#041E24" stroke="#00F5D4"/><text x="326" y="16" fill="#00F5D4">TREFOIL</text>
-      <rect x="474" y="6" width="52" height="15" rx="3" fill="#290818" stroke="#FF2A5F"/><text x="500" y="16" fill="#FF2A5F">PRIME-70</text>
-      <rect x="648" y="6" width="52" height="15" rx="3" fill="#172554" stroke="#38BDF8"/><text x="674" y="16" fill="#38BDF8">QUANTUM</text>
+      <rect x="295" y="6" width="54" height="15" rx="3" fill="#041E24" stroke="#00F5D4"/><text x="322" y="16" fill="#00F5D4">LORENZ</text>
+      <rect x="473" y="6" width="54" height="15" rx="3" fill="#290818" stroke="#FF2A5F"/><text x="500" y="16" fill="#FF2A5F">CHAOS-80</text>
+      <rect x="651" y="6" width="54" height="15" rx="3" fill="#172554" stroke="#38BDF8"/><text x="678" y="16" fill="#38BDF8">ATTRACTOR</text>
     </g>
 
-    <!-- LEFT 7-LAYER METAVERSE SINGULARITY REACTOR -->
-    <g transform="translate(142, 204)">
-      <circle cx="0" cy="0" r="112" stroke="#00F5D4" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="3 5"/>
-      <path d="M 0 -112 A 112 112 0 0 1 97 -56" stroke="#00F5D4" stroke-width="3.5" stroke-linecap="round" filter="url(#mGlow)">
-        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="1.6s" repeatCount="indefinite"/>
+    <!-- LEFT 8-LAYER RELATIVISTIC SINGULARITY REACTOR -->
+    <g transform="translate(142, 208)">
+      <circle cx="0" cy="0" r="114" stroke="#00F5D4" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="3 5"/>
+      <path d="M 0 -114 A 114 114 0 0 1 99 -57" stroke="#00F5D4" stroke-width="3.5" stroke-linecap="round" filter="url(#xGlow)">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="1.5s" repeatCount="indefinite"/>
       </path>
-      <ellipse cx="0" cy="0" rx="108" ry="26" stroke="#FBBF24" stroke-width="1.6" transform="rotate(-25)" filter="url(#mGlow)">
-        <animateTransform attributeName="transform" type="rotate" from="-25 0 0" to="335 0 0" dur="4.5s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="0" rx="110" ry="26" stroke="#FBBF24" stroke-width="1.6" transform="rotate(-25)" filter="url(#xGlow)">
+        <animateTransform attributeName="transform" type="rotate" from="-25 0 0" to="335 0 0" dur="4.2s" repeatCount="indefinite"/>
       </ellipse>
-      <ellipse cx="0" cy="0" rx="104" ry="30" stroke="#00F5D4" stroke-width="1.8" transform="rotate(35)" filter="url(#mGlow)">
-        <animateTransform attributeName="transform" type="rotate" from="35 0 0" to="-325 0 0" dur="3.5s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="0" rx="106" ry="30" stroke="#00F5D4" stroke-width="1.8" transform="rotate(35)" filter="url(#xGlow)">
+        <animateTransform attributeName="transform" type="rotate" from="35 0 0" to="-325 0 0" dur="3.2s" repeatCount="indefinite"/>
       </ellipse>
-      <ellipse cx="0" cy="0" rx="30" ry="104" stroke="#FF2A5F" stroke-width="1.5">
-        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="0" rx="30" ry="106" stroke="#FF2A5F" stroke-width="1.5">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="5.5s" repeatCount="indefinite"/>
       </ellipse>
       <circle cx="0" cy="0" r="58" fill="#020510" stroke="#00F5D4" stroke-width="2.5"/>
-      <text x="0" y="-4" text-anchor="middle" fill="#00F5D4" font-family="sans-serif" font-weight="900" font-size="22" letter-spacing="1" filter="url(#mGlow)">AX//100</text>
-      <text x="0" y="14" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="8.5" font-weight="800" letter-spacing="1.6">PRIME_v70.0</text>
+      <text x="0" y="-4" text-anchor="middle" fill="#00F5D4" font-family="sans-serif" font-weight="900" font-size="22" letter-spacing="1" filter="url(#xGlow)">AX//100</text>
+      <text x="0" y="14" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="8.5" font-weight="800" letter-spacing="1.6">CHAOS_v80.0</text>
       <rect x="-26" y="23" width="52" height="2.5" fill="#FF2A5F"/>
     </g>
 
-    <!-- CENTER 3D COMMAND CONSOLE + 40-BAND TELEMETRY ARRAY -->
-    <g transform="translate(262, 72)">
-      <polygon points="0,-16 435,-16 454,-2 435,10 0,10" fill="#061024" stroke="#00F5D4" stroke-width="1.2"/>
+    <!-- CENTER 3D COMMAND CONSOLE + 44-BAND TELEMETRY ARRAY -->
+    <g transform="translate(262, 74)">
+      <polygon points="0,-16 445,-16 464,-2 445,10 0,10" fill="#061024" stroke="#00F5D4" stroke-width="1.2"/>
       <text x="12" y="1" fill="#00F5D4" font-family="monospace" font-size="10.5" font-weight="800" letter-spacing="1.8">
-        // KERNEL_ID: ARNABX-01 <tspan fill="#FF2A5F">[v70.0_METAVERSE_PRIME]</tspan>
+        // KERNEL_ID: ARNABX-01 <tspan fill="#FF2A5F">[v80.0_CHAOS_ATTRACTOR]</tspan>
       </text>
 
       <!-- 3D Anaglyph Chrome Title -->
-      <text x="6" y="66" fill="#FF2A5F" fill-opacity="0.88" font-family="sans-serif" font-weight="900" font-size="59" letter-spacing="1.5">ARNAB DAS</text>
-      <text x="3" y="63" fill="#00F5D4" fill-opacity="0.92" font-family="sans-serif" font-weight="900" font-size="59" letter-spacing="1.5">ARNAB DAS</text>
-      <text x="0" y="60" fill="url(#mvChrome)" font-family="sans-serif" font-weight="900" font-size="59" letter-spacing="1.5">ARNAB DAS</text>
+      <text x="6" y="67" fill="#FF2A5F" fill-opacity="0.88" font-family="sans-serif" font-weight="900" font-size="60" letter-spacing="1.5">ARNAB DAS</text>
+      <text x="3" y="64" fill="#00F5D4" fill-opacity="0.92" font-family="sans-serif" font-weight="900" font-size="60" letter-spacing="1.5">ARNAB DAS</text>
+      <text x="0" y="61" fill="url(#chChrome)" font-family="sans-serif" font-weight="900" font-size="60" letter-spacing="1.5">ARNAB DAS</text>
 
       <!-- Cyber Glass Readout -->
-      <polygon points="0,80 485,80 498,93 498,156 0,156" fill="#020612" fill-opacity="0.92" stroke="#334155" stroke-width="1.2"/>
-      <line x1="0" y1="80" x2="270" y2="80" stroke="#00F5D4" stroke-width="3"/>
-      <text x="14" y="108" fill="#38BDF8" font-family="sans-serif" font-weight="800" font-size="18.5">
+      <polygon points="0,82 485,82 498,95 498,158 0,158" fill="#020612" fill-opacity="0.92" stroke="#334155" stroke-width="1.2"/>
+      <line x1="0" y1="82" x2="290" y2="82" stroke="#00F5D4" stroke-width="3"/>
+      <text x="14" y="110" fill="#38BDF8" font-family="sans-serif" font-weight="800" font-size="18.5">
         Open-Source Architect  <tspan fill="#FF2A5F">//</tspan>  AI, Quantum &amp; Cybersecurity
       </text>
-      <text x="14" y="135" fill="#CBD5E1" font-family="monospace" font-size="12.5">
+      <text x="14" y="137" fill="#CBD5E1" font-family="monospace" font-size="12.5">
         31-Pillar ArnabX Ecosystem • Autonomous DevCLI • 112+ Live Engines
       </text>
 
       <!-- Live Telemetry Pill -->
-      <g transform="translate(0, 174)">
-        <polygon points="0,0 480,0 496,19 480,38 0,38 14,19" fill="#040918" stroke="url(#mvBorder)" stroke-width="1.8"/>
-        <circle cx="30" cy="19" r="5.5" fill="#10B981" filter="url(#mGlow)">
-          <animate attributeName="r" values="4.5;7;4.5" dur="0.8s" repeatCount="indefinite"/>
+      <g transform="translate(0, 176)">
+        <polygon points="0,0 480,0 496,19 480,38 0,38 14,19" fill="#040918" stroke="url(#chBorder)" stroke-width="1.8"/>
+        <circle cx="30" cy="19" r="5.5" fill="#10B981" filter="url(#xGlow)">
+          <animate attributeName="r" values="4.5;7;4.5" dur="0.75s" repeatCount="indefinite"/>
         </circle>
         <text x="48" y="23" fill="#FFFFFF" font-family="monospace" font-size="11.5" font-weight="800" letter-spacing="1.4">
           ONLINE <tspan fill="#00F5D4">//</tspan> 112 LIVE REPOS <tspan fill="#FF2A5F">|</tspan> <tspan fill="#FBBF24">OPEN TO COLLAB</tspan>
         </text>
       </g>
 
-      <!-- Live 40-Band Quantum Telemetry Array -->
-      <g transform="translate(6, 236)">
+      <!-- Live 44-Band Quantum Telemetry Array -->
+      <g transform="translate(6, 240)">
         
-      <rect x="0.0" y="21" width="7.5" height="4" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="4;23;4" dur="0.42s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="21;2;21" dur="0.42s" repeatCount="indefinite"/>
+      <rect x="0.0" y="22" width="6.8" height="4" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="4;24;4" dur="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="22;2;22" dur="0.4s" repeatCount="indefinite"/>
       </rect>
-      <rect x="12.0" y="8" width="7.5" height="17" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="17;16;17" dur="0.53s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="8;9;8" dur="0.53s" repeatCount="indefinite"/>
+      <rect x="10.9" y="9" width="6.8" height="17" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="17;17;17" dur="0.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="9;9;9" dur="0.5s" repeatCount="indefinite"/>
       </rect>
-      <rect x="24.0" y="14" width="7.5" height="11" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="11;9;11" dur="0.64s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="14;16;14" dur="0.64s" repeatCount="indefinite"/>
+      <rect x="21.8" y="16" width="6.8" height="10" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="10;10;10" dur="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="16;16;16" dur="0.6s" repeatCount="indefinite"/>
       </rect>
-      <rect x="36.0" y="20" width="7.5" height="5" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="5;19;5" dur="0.75s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="20;6;20" dur="0.75s" repeatCount="indefinite"/>
+      <rect x="32.7" y="3" width="6.8" height="23" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="23;21;23" dur="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="3;5;3" dur="0.7s" repeatCount="indefinite"/>
       </rect>
-      <rect x="48.0" y="7" width="7.5" height="18" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="18;12;18" dur="0.86s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="7;13;7" dur="0.86s" repeatCount="indefinite"/>
+      <rect x="43.6" y="10" width="6.8" height="16" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="16;14;16" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="10;12;10" dur="0.8s" repeatCount="indefinite"/>
       </rect>
-      <rect x="60.0" y="13" width="7.5" height="12" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="12;22;12" dur="0.97s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="13;3;13" dur="0.97s" repeatCount="indefinite"/>
+      <rect x="54.5" y="17" width="6.8" height="9" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="9;7;9" dur="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="17;19;17" dur="0.9s" repeatCount="indefinite"/>
       </rect>
-      <rect x="72.0" y="19" width="7.5" height="6" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="6;15;6" dur="0.42s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="19;10;19" dur="0.42s" repeatCount="indefinite"/>
+      <rect x="65.4" y="4" width="6.8" height="22" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="22;18;22" dur="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="4;8;4" dur="0.4s" repeatCount="indefinite"/>
       </rect>
-      <rect x="84.0" y="6" width="7.5" height="19" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="19;8;19" dur="0.53s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="6;17;6" dur="0.53s" repeatCount="indefinite"/>
+      <rect x="76.3" y="11" width="6.8" height="15" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="15;11;15" dur="0.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="11;15;11" dur="0.5s" repeatCount="indefinite"/>
       </rect>
-      <rect x="96.0" y="12" width="7.5" height="13" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="13;18;13" dur="0.64s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="12;7;12" dur="0.64s" repeatCount="indefinite"/>
+      <rect x="87.2" y="18" width="6.8" height="8" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="8;22;8" dur="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="18;4;18" dur="0.6s" repeatCount="indefinite"/>
       </rect>
-      <rect x="108.0" y="18" width="7.5" height="7" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="7;11;7" dur="0.75s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="18;14;18" dur="0.75s" repeatCount="indefinite"/>
+      <rect x="98.1" y="5" width="6.8" height="21" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="21;15;21" dur="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="5;11;5" dur="0.7s" repeatCount="indefinite"/>
       </rect>
-      <rect x="120.0" y="5" width="7.5" height="20" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="20;21;20" dur="0.86s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="5;4;5" dur="0.86s" repeatCount="indefinite"/>
+      <rect x="109.0" y="12" width="6.8" height="14" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="14;8;14" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="12;18;12" dur="0.8s" repeatCount="indefinite"/>
       </rect>
-      <rect x="132.0" y="11" width="7.5" height="14" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="14;14;14" dur="0.97s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="11;11;11" dur="0.97s" repeatCount="indefinite"/>
+      <rect x="119.9" y="19" width="6.8" height="7" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="7;19;7" dur="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="19;7;19" dur="0.9s" repeatCount="indefinite"/>
       </rect>
-      <rect x="144.0" y="17" width="7.5" height="8" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="8;7;8" dur="0.42s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="17;18;17" dur="0.42s" repeatCount="indefinite"/>
+      <rect x="130.8" y="6" width="6.8" height="20" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="20;12;20" dur="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="6;14;6" dur="0.4s" repeatCount="indefinite"/>
       </rect>
-      <rect x="156.0" y="4" width="7.5" height="21" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
-        <animate attributeName="height" values="21;17;21" dur="0.53s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="4;8;4" dur="0.53s" repeatCount="indefinite"/>
+      <rect x="141.7" y="13" width="6.8" height="13" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="13;23;13" dur="0.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="13;3;13" dur="0.5s" repeatCount="indefinite"/>
       </rect>
-      <rect x="168.0" y="10" width="7.5" height="15" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="15;10;15" dur="0.64s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="10;15;10" dur="0.64s" repeatCount="indefinite"/>
+      <rect x="152.6" y="20" width="6.8" height="6" rx="1.5" fill="#00F5D4" fill-opacity="0.92">
+        <animate attributeName="height" values="6;16;6" dur="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="20;10;20" dur="0.6s" repeatCount="indefinite"/>
       </rect>
-      <rect x="180.0" y="16" width="7.5" height="9" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="9;20;9" dur="0.75s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="16;5;16" dur="0.75s" repeatCount="indefinite"/>
+      <rect x="163.5" y="7" width="6.8" height="19" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="19;9;19" dur="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="7;17;7" dur="0.7s" repeatCount="indefinite"/>
       </rect>
-      <rect x="192.0" y="3" width="7.5" height="22" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="22;13;22" dur="0.86s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="3;12;3" dur="0.86s" repeatCount="indefinite"/>
+      <rect x="174.4" y="14" width="6.8" height="12" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="12;20;12" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="14;6;14" dur="0.8s" repeatCount="indefinite"/>
       </rect>
-      <rect x="204.0" y="9" width="7.5" height="16" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="16;23;16" dur="0.97s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="9;2;9" dur="0.97s" repeatCount="indefinite"/>
+      <rect x="185.3" y="21" width="6.8" height="5" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="5;13;5" dur="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="21;13;21" dur="0.9s" repeatCount="indefinite"/>
       </rect>
-      <rect x="216.0" y="15" width="7.5" height="10" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="10;16;10" dur="0.42s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="15;9;15" dur="0.42s" repeatCount="indefinite"/>
+      <rect x="196.2" y="8" width="6.8" height="18" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="18;24;18" dur="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="8;2;8" dur="0.4s" repeatCount="indefinite"/>
       </rect>
-      <rect x="228.0" y="21" width="7.5" height="4" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="4;9;4" dur="0.53s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="21;16;21" dur="0.53s" repeatCount="indefinite"/>
+      <rect x="207.1" y="15" width="6.8" height="11" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="11;17;11" dur="0.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="15;9;15" dur="0.5s" repeatCount="indefinite"/>
       </rect>
-      <rect x="240.0" y="8" width="7.5" height="17" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="17;19;17" dur="0.64s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="8;6;8" dur="0.64s" repeatCount="indefinite"/>
+      <rect x="218.0" y="22" width="6.8" height="4" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="4;10;4" dur="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="22;16;22" dur="0.6s" repeatCount="indefinite"/>
       </rect>
-      <rect x="252.0" y="14" width="7.5" height="11" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="11;12;11" dur="0.75s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="14;13;14" dur="0.75s" repeatCount="indefinite"/>
+      <rect x="228.9" y="9" width="6.8" height="17" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="17;21;17" dur="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="9;5;9" dur="0.7s" repeatCount="indefinite"/>
       </rect>
-      <rect x="264.0" y="20" width="7.5" height="5" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="5;22;5" dur="0.86s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="20;3;20" dur="0.86s" repeatCount="indefinite"/>
+      <rect x="239.8" y="16" width="6.8" height="10" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="10;14;10" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="16;12;16" dur="0.8s" repeatCount="indefinite"/>
       </rect>
-      <rect x="276.0" y="7" width="7.5" height="18" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="18;15;18" dur="0.97s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="7;10;7" dur="0.97s" repeatCount="indefinite"/>
+      <rect x="250.7" y="3" width="6.8" height="23" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="23;7;23" dur="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="3;19;3" dur="0.9s" repeatCount="indefinite"/>
       </rect>
-      <rect x="288.0" y="13" width="7.5" height="12" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="12;8;12" dur="0.42s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="13;17;13" dur="0.42s" repeatCount="indefinite"/>
+      <rect x="261.6" y="10" width="6.8" height="16" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="16;18;16" dur="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="10;8;10" dur="0.4s" repeatCount="indefinite"/>
       </rect>
-      <rect x="300.0" y="19" width="7.5" height="6" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="6;18;6" dur="0.53s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="19;7;19" dur="0.53s" repeatCount="indefinite"/>
+      <rect x="272.5" y="17" width="6.8" height="9" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="9;11;9" dur="0.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="17;15;17" dur="0.5s" repeatCount="indefinite"/>
       </rect>
-      <rect x="312.0" y="6" width="7.5" height="19" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
-        <animate attributeName="height" values="19;11;19" dur="0.64s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="6;14;6" dur="0.64s" repeatCount="indefinite"/>
+      <rect x="283.4" y="4" width="6.8" height="22" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="22;22;22" dur="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="4;4;4" dur="0.6s" repeatCount="indefinite"/>
       </rect>
-      <rect x="324.0" y="12" width="7.5" height="13" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="13;21;13" dur="0.75s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="12;4;12" dur="0.75s" repeatCount="indefinite"/>
+      <rect x="294.3" y="11" width="6.8" height="15" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="15;15;15" dur="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="11;11;11" dur="0.7s" repeatCount="indefinite"/>
       </rect>
-      <rect x="336.0" y="18" width="7.5" height="7" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="7;14;7" dur="0.86s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="18;11;18" dur="0.86s" repeatCount="indefinite"/>
+      <rect x="305.2" y="18" width="6.8" height="8" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="8;8;8" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="18;18;18" dur="0.8s" repeatCount="indefinite"/>
       </rect>
-      <rect x="348.0" y="5" width="7.5" height="20" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="20;7;20" dur="0.97s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="5;18;5" dur="0.97s" repeatCount="indefinite"/>
+      <rect x="316.1" y="5" width="6.8" height="21" rx="1.5" fill="#38BDF8" fill-opacity="0.92">
+        <animate attributeName="height" values="21;19;21" dur="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="5;7;5" dur="0.9s" repeatCount="indefinite"/>
       </rect>
-      <rect x="360.0" y="11" width="7.5" height="14" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="14;17;14" dur="0.42s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="11;8;11" dur="0.42s" repeatCount="indefinite"/>
+      <rect x="327.0" y="12" width="6.8" height="14" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="14;12;14" dur="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="12;14;12" dur="0.4s" repeatCount="indefinite"/>
       </rect>
-      <rect x="372.0" y="17" width="7.5" height="8" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="8;10;8" dur="0.53s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="17;15;17" dur="0.53s" repeatCount="indefinite"/>
+      <rect x="337.9" y="19" width="6.8" height="7" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="7;23;7" dur="0.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="19;3;19" dur="0.5s" repeatCount="indefinite"/>
       </rect>
-      <rect x="384.0" y="4" width="7.5" height="21" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="21;20;21" dur="0.64s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="4;5;4" dur="0.64s" repeatCount="indefinite"/>
+      <rect x="348.8" y="6" width="6.8" height="20" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="20;16;20" dur="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="6;10;6" dur="0.6s" repeatCount="indefinite"/>
       </rect>
-      <rect x="396.0" y="10" width="7.5" height="15" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="15;13;15" dur="0.75s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="10;12;10" dur="0.75s" repeatCount="indefinite"/>
+      <rect x="359.7" y="13" width="6.8" height="13" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="13;9;13" dur="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="13;17;13" dur="0.7s" repeatCount="indefinite"/>
       </rect>
-      <rect x="408.0" y="16" width="7.5" height="9" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="9;23;9" dur="0.86s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="16;2;16" dur="0.86s" repeatCount="indefinite"/>
+      <rect x="370.6" y="20" width="6.8" height="6" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="6;20;6" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="20;6;20" dur="0.8s" repeatCount="indefinite"/>
       </rect>
-      <rect x="420.0" y="3" width="7.5" height="22" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="22;16;22" dur="0.97s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="3;9;3" dur="0.97s" repeatCount="indefinite"/>
+      <rect x="381.5" y="7" width="6.8" height="19" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="19;13;19" dur="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="7;13;7" dur="0.9s" repeatCount="indefinite"/>
       </rect>
-      <rect x="432.0" y="9" width="7.5" height="16" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="16;9;16" dur="0.42s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="9;16;9" dur="0.42s" repeatCount="indefinite"/>
+      <rect x="392.4" y="14" width="6.8" height="12" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="12;24;12" dur="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="14;2;14" dur="0.4s" repeatCount="indefinite"/>
       </rect>
-      <rect x="444.0" y="15" width="7.5" height="10" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="10;19;10" dur="0.53s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="15;6;15" dur="0.53s" repeatCount="indefinite"/>
+      <rect x="403.3" y="21" width="6.8" height="5" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="5;17;5" dur="0.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="21;9;21" dur="0.5s" repeatCount="indefinite"/>
       </rect>
-      <rect x="456.0" y="21" width="7.5" height="4" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="4;12;4" dur="0.64s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="21;13;21" dur="0.64s" repeatCount="indefinite"/>
+      <rect x="414.2" y="8" width="6.8" height="18" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="18;10;18" dur="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="8;16;8" dur="0.6s" repeatCount="indefinite"/>
       </rect>
-      <rect x="468.0" y="8" width="7.5" height="17" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
-        <animate attributeName="height" values="17;22;17" dur="0.75s" repeatCount="indefinite"/>
-        <animate attributeName="y" values="8;3;8" dur="0.75s" repeatCount="indefinite"/>
+      <rect x="425.1" y="15" width="6.8" height="11" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="11;21;11" dur="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="15;5;15" dur="0.7s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="436.0" y="22" width="6.8" height="4" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="4;14;4" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="22;12;22" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="446.9" y="9" width="6.8" height="17" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="17;7;17" dur="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="9;19;9" dur="0.9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="457.8" y="16" width="6.8" height="10" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="10;18;10" dur="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="16;8;16" dur="0.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="468.7" y="3" width="6.8" height="23" rx="1.5" fill="#FF2A5F" fill-opacity="0.92">
+        <animate attributeName="height" values="23;11;23" dur="0.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="3;15;3" dur="0.5s" repeatCount="indefinite"/>
       </rect>
       </g>
     </g>
 
-    <!-- RIGHT TRUE 3D ROTATING (2,3) TREFOIL TORUS KNOT -->
-    <g transform="translate(874, 200)">
-      <polygon points="-70,136 70,136 28,86 -28,86" fill="#00F5D4" fill-opacity="0.16"/>
-      <ellipse cx="0" cy="136" rx="72" ry="12" fill="#030814" stroke="#00F5D4" stroke-width="1.6" filter="url(#mGlow)"/>
+    <!-- RIGHT TRUE 3D LORENZ STRANGE ATTRACTOR BUTTERFLY -->
+    <g transform="translate(874, 206)">
+      <polygon points="-72,140 72,140 28,90 -28,90" fill="#00F5D4" fill-opacity="0.16"/>
+      <ellipse cx="0" cy="140" rx="74" ry="12" fill="#030814" stroke="#00F5D4" stroke-width="1.6" filter="url(#xGlow)"/>
 
-      <!-- 3D Projected Trefoil Torus Knot -->
-      <g filter="url(#mGlow)">
+      <!-- 3D Projected Lorenz Chaos Butterfly -->
+      <g filter="url(#xGlow)">
         
-      <line x1="48.0" y1="0.0" x2="41.3" y2="15.0" stroke="#00F5D4" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="48.0;34.6;12.7;-13.2;-37.4;-48.0;-37.4;-13.2;12.7;34.6;48.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="0.0;-7.8;-23.0;-32.9;-25.8;-0.0;25.8;32.9;23.0;7.8;0.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="41.3;24.4;2.4;-20.6;-38.0;-40.4;-25.6;-2.5;20.2;38.0;41.3" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="15.0;3.7;-11.2;-18.4;-10.0;10.3;24.9;22.8;8.0;-9.0;15.0" dur="4s" repeatCount="indefinite"/>
+      <line x1="-20.6" y1="-17.2" x2="-25.2" y2="-12.8" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-20.6;2.6;24.4;34.0;29.7;16.0;-1.9;-19.4;-31.6;-33.2;-20.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-17.2;-17.7;-17.0;-15.7;-14.3;-13.4;-13.2;-13.6;-14.6;-16.0;-17.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-25.2;2.7;29.1;40.3;34.9;18.8;-1.9;-22.2;-36.9;-39.6;-25.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-12.8;-13.2;-12.6;-11.4;-10.3;-9.5;-9.3;-9.6;-10.5;-11.7;-12.8" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="41.3" y1="15.0" x2="28.9" y2="24.3" stroke="#FF2A5F" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="41.3;24.4;2.4;-20.6;-38.0;-40.4;-25.6;-2.5;20.2;38.0;41.3" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="15.0;3.7;-11.2;-18.4;-10.0;10.3;24.9;22.8;8.0;-9.0;15.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="28.9;12.0;-7.0;-24.0;-32.7;-28.0;-12.2;7.1;24.0;34.9;28.9" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="24.3;12.3;0.3;-3.4;4.7;17.0;20.7;11.3;-6.2;-23.0;24.3" dur="4s" repeatCount="indefinite"/>
+      <line x1="-25.2" y1="-12.8" x2="-30.4" y2="-5.3" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-25.2;2.7;29.1;40.3;34.9;18.8;-1.9;-22.2;-36.9;-39.6;-25.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-12.8;-13.2;-12.6;-11.4;-10.3;-9.5;-9.3;-9.6;-10.5;-11.7;-12.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-30.4;1.9;33.0;46.1;40.0;21.9;-1.3;-24.1;-41.3;-45.7;-30.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-5.3;-5.5;-5.2;-4.6;-4.1;-3.8;-3.7;-3.8;-4.2;-4.7;-5.3" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="28.9" y1="24.3" x2="15.5" y2="26.8" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="28.9;12.0;-7.0;-24.0;-32.7;-28.0;-12.2;7.1;24.0;34.9;28.9" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="24.3;12.3;0.3;-3.4;4.7;17.0;20.7;11.3;-6.2;-23.0;24.3" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="15.5;0.7;-13.5;-23.1;-23.9;-15.0;-0.7;13.4;23.5;26.5;15.5" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="26.8;16.7;8.9;8.6;14.8;19.4;14.9;1.1;-16.5;-30.2;26.8" dur="4s" repeatCount="indefinite"/>
+      <line x1="-30.4" y1="-5.3" x2="-35.2" y2="5.3" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-30.4;1.9;33.0;46.1;40.0;21.9;-1.3;-24.1;-41.3;-45.7;-30.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-5.3;-5.5;-5.2;-4.6;-4.1;-3.8;-3.7;-3.8;-4.2;-4.7;-5.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-35.2;-0.6;34.4;49.8;43.9;24.9;0.4;-24.2;-43.5;-49.9;-35.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="5.3;5.6;5.3;4.7;4.1;3.7;3.6;3.7;4.1;4.7;5.3" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="15.5" y1="26.8" x2="4.3" y2="24.5" stroke="#00F5D4" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="15.5;0.7;-13.5;-23.1;-23.9;-15.0;-0.7;13.4;23.5;26.5;15.5" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="26.8;16.7;8.9;8.6;14.8;19.4;14.9;1.1;-16.5;-30.2;26.8" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="4.3;-6.6;-15.0;-17.9;-13.7;-4.2;6.5;14.8;18.4;15.3;4.3" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="24.5;17.6;13.9;15.3;18.5;17.0;7.9;-6.4;-21.0;-29.7;24.5" dur="4s" repeatCount="indefinite"/>
+      <line x1="-35.2" y1="5.3" x2="-38.1" y2="17.0" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-35.2;-0.6;34.4;49.8;43.9;24.9;0.4;-24.2;-43.5;-49.9;-35.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="5.3;5.6;5.3;4.7;4.1;3.7;3.6;3.7;4.1;4.7;5.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-38.1;-5.0;31.3;49.4;45.5;27.5;3.2;-21.7;-41.9;-50.2;-38.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="17.0;18.0;17.4;15.5;13.5;12.2;11.7;12.0;13.1;14.9;17.0" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="4.3" y1="24.5" x2="-3.6" y2="20.5" stroke="#FF2A5F" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="4.3;-6.6;-15.0;-17.9;-13.7;-4.2;6.5;14.8;18.4;15.3;4.3" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="24.5;17.6;13.9;15.3;18.5;17.0;7.9;-6.4;-21.0;-29.7;24.5" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-3.6;-9.0;-11.0;-8.8;-3.1;3.5;8.7;10.8;9.0;3.5;-3.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="20.5;17.4;16.6;17.3;16.0;10.0;-0.3;-11.9;-20.9;-24.4;20.5" dur="4s" repeatCount="indefinite"/>
+      <line x1="-38.1" y1="17.0" x2="-37.8" y2="26.2" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-38.1;-5.0;31.3;49.4;45.5;27.5;3.2;-21.7;-41.9;-50.2;-38.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="17.0;18.0;17.4;15.5;13.5;12.2;11.7;12.0;13.1;14.9;17.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-37.8;-10.6;23.0;43.3;43.5;28.9;7.2;-16.1;-35.8;-45.6;-37.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="26.2;28.0;27.5;25.1;22.2;20.0;19.0;19.3;20.7;23.2;26.2" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-3.6" y1="20.5" x2="-10.0" y2="17.3" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-3.6;-9.0;-11.0;-8.8;-3.1;3.5;8.7;10.8;9.0;3.5;-3.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="20.5;17.4;16.6;17.3;16.0;10.0;-0.3;-11.9;-20.9;-24.4;20.5" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-10.0;-8.1;-3.1;3.0;7.6;9.3;7.6;3.0;-3.1;-8.1;-10.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="17.3;18.3;19.4;17.2;10.3;0.0;-10.3;-17.2;-19.4;-18.3;17.3" dur="4s" repeatCount="indefinite"/>
+      <line x1="-37.8" y1="26.2" x2="-34.1" y2="29.9" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-37.8;-10.6;23.0;43.3;43.5;28.9;7.2;-16.1;-35.8;-45.6;-37.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="26.2;28.0;27.5;25.1;22.2;20.0;19.0;19.3;20.7;23.2;26.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-34.1;-15.3;11.9;32.5;37.5;28.5;11.3;-8.7;-26.5;-37.0;-34.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="29.9;32.1;32.2;30.2;27.4;25.0;23.6;23.5;24.7;27.0;29.9" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-10.0" y1="17.3" x2="-17.6" y2="14.8" stroke="#00F5D4" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-10.0;-8.1;-3.1;3.0;7.6;9.3;7.6;3.0;-3.1;-8.1;-10.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="17.3;18.3;19.4;17.2;10.3;0.0;-10.3;-17.2;-19.4;-18.3;17.3" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-17.6;-7.6;5.5;15.4;18.9;15.8;6.9;-5.3;-15.8;-19.7;-17.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="14.8;20.4;23.5;18.1;5.0;-10.3;-21.4;-23.9;-18.9;-13.5;14.8" dur="4s" repeatCount="indefinite"/>
+      <line x1="-34.1" y1="29.9" x2="-28.2" y2="28.0" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-34.1;-15.3;11.9;32.5;37.5;28.5;11.3;-8.7;-26.5;-37.0;-34.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="29.9;32.1;32.2;30.2;27.4;25.0;23.6;23.5;24.7;27.0;29.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-28.2;-17.4;2.0;20.3;28.9;25.7;14.1;-1.5;-16.7;-27.1;-28.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="28.0;29.9;30.5;29.6;27.6;25.5;24.2;23.7;24.4;25.9;28.0" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-17.6" y1="14.8" x2="-27.8" y2="10.1" stroke="#FF2A5F" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-17.6;-7.6;5.5;15.4;18.9;15.8;6.9;-5.3;-15.8;-19.7;-17.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="14.8;20.4;23.5;18.1;5.0;-10.3;-21.4;-23.9;-18.9;-13.5;14.8" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-27.8;-10.6;11.2;26.3;30.5;24.3;9.4;-10.8;-27.1;-31.3;-27.8" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="10.1;20.6;27.5;20.5;2.3;-18.3;-31.8;-31.2;-19.0;-8.5;10.1" dur="4s" repeatCount="indefinite"/>
+      <line x1="-28.2" y1="28.0" x2="-21.6" y2="22.8" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-28.2;-17.4;2.0;20.3;28.9;25.7;14.1;-1.5;-16.7;-27.1;-28.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="28.0;29.9;30.5;29.6;27.6;25.5;24.2;23.7;24.4;25.9;28.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-21.6;-16.6;-4.1;10.4;19.9;21.1;14.5;3.4;-8.8;-18.3;-21.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="22.8;24.1;24.8;24.5;23.5;22.2;21.1;20.6;20.7;21.5;22.8" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-27.8" y1="10.1" x2="-37.8" y2="0.0" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-27.8;-10.6;11.2;26.3;30.5;24.3;9.4;-10.8;-27.1;-31.3;-27.8" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="10.1;20.6;27.5;20.5;2.3;-18.3;-31.8;-31.2;-19.0;-8.5;10.1" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-37.8;-17.4;12.2;33.7;40.6;34.0;15.4;-11.6;-34.7;-40.8;-37.8" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="0.0;14.0;26.9;22.2;2.1;-22.0;-37.9;-35.4;-16.6;-0.7;0.0" dur="4s" repeatCount="indefinite"/>
+      <line x1="-21.6" y1="22.8" x2="-15.5" y2="16.5" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-21.6;-16.6;-4.1;10.4;19.9;21.1;14.5;3.4;-8.8;-18.3;-21.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="22.8;24.1;24.8;24.5;23.5;22.2;21.1;20.6;20.7;21.5;22.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-15.5;-13.8;-6.3;4.0;12.5;15.7;12.8;5.5;-3.5;-11.5;-15.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="16.5;17.2;17.7;17.8;17.4;16.7;16.0;15.6;15.6;15.9;16.5" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-37.8" y1="0.0" x2="-42.2" y2="-15.4" stroke="#00F5D4" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-37.8;-17.4;12.2;33.7;40.6;34.0;15.4;-11.6;-34.7;-40.8;-37.8" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="0.0;14.0;26.9;22.2;2.1;-22.0;-37.9;-35.4;-16.6;-0.7;0.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-42.2;-24.5;7.7;34.7;45.6;41.2;22.5;-7.4;-35.3;-44.6;-42.2" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-15.4;-1.9;16.9;19.2;2.7;-20.3;-36.0;-31.3;-7.9;11.7;-15.4" dur="4s" repeatCount="indefinite"/>
+      <line x1="-15.5" y1="16.5" x2="-10.5" y2="10.5" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-15.5;-13.8;-6.3;4.0;12.5;15.7;12.8;5.5;-3.5;-11.5;-15.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="16.5;17.2;17.7;17.8;17.4;16.7;16.0;15.6;15.6;15.9;16.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-10.5;-10.4;-6.2;0.7;7.3;10.8;10.1;5.7;-0.6;-6.7;-10.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="10.5;10.8;11.0;11.1;11.0;10.7;10.4;10.2;10.1;10.2;10.5" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-42.2" y1="-15.4" x2="-37.2" y2="-31.2" stroke="#FF2A5F" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-42.2;-24.5;7.7;34.7;45.6;41.2;22.5;-7.4;-35.3;-44.6;-42.2" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-15.4;-1.9;16.9;19.2;2.7;-20.3;-36.0;-31.3;-7.9;11.7;-15.4" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-37.2;-26.6;-0.6;26.4;41.0;40.8;26.6;0.6;-26.4;-38.6;-37.2" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-31.2;-22.9;-2.8;8.7;2.5;-12.7;-23.0;-15.8;7.7;27.0;-31.2" dur="4s" repeatCount="indefinite"/>
+      <line x1="-10.5" y1="10.5" x2="-6.7" y2="5.0" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-10.5;-10.4;-6.2;0.7;7.3;10.8;10.1;5.7;-0.6;-6.7;-10.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="10.5;10.8;11.0;11.1;11.0;10.7;10.4;10.2;10.1;10.2;10.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-6.7;-7.3;-5.1;-0.8;3.8;6.9;7.2;4.8;0.7;-3.6;-6.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="5.0;5.1;5.2;5.2;5.2;5.1;5.0;4.9;4.9;4.9;5.0" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-37.2" y1="-31.2" x2="-24.0" y2="-41.6" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-37.2;-26.6;-0.6;26.4;41.0;40.8;26.6;0.6;-26.4;-38.6;-37.2" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-31.2;-22.9;-2.8;8.7;2.5;-12.7;-23.0;-15.8;7.7;27.0;-31.2" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-24.0;-22.0;-9.2;9.4;24.3;29.6;24.3;9.4;-9.2;-22.0;-24.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-41.6;-39.9;-25.1;-7.6;0.7;-0.0;-0.7;7.6;25.1;39.9;-41.6" dur="4s" repeatCount="indefinite"/>
+      <line x1="-6.7" y1="5.0" x2="-4.0" y2="0.1" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-6.7;-7.3;-5.1;-0.8;3.8;6.9;7.2;4.8;0.7;-3.6;-6.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="5.0;5.1;5.2;5.2;5.2;5.1;5.0;4.9;4.9;4.9;5.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-4.0;-4.8;-3.8;-1.3;1.8;4.1;4.8;3.7;1.2;-1.7;-4.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="0.1;0.1;0.1;0.1;0.1;0.1;0.1;0.1;0.1;0.1;0.1" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-24.0" y1="-41.6" x2="-7.6" y2="-43.3" stroke="#00F5D4" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-24.0;-22.0;-9.2;9.4;24.3;29.6;24.3;9.4;-9.2;-22.0;-24.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-41.6;-39.9;-25.1;-7.6;0.7;-0.0;-0.7;7.6;25.1;39.9;-41.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-7.6;-13.6;-15.0;-9.9;0.0;10.1;16.0;15.7;9.5;-0.0;-7.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-43.3;-46.6;-39.7;-22.1;-1.4;13.9;22.3;28.3;36.1;44.4;-43.3" dur="4s" repeatCount="indefinite"/>
+      <line x1="-4.0" y1="0.1" x2="-2.2" y2="-4.3" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-4.0;-4.8;-3.8;-1.3;1.8;4.1;4.8;3.7;1.2;-1.7;-4.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="0.1;0.1;0.1;0.1;0.1;0.1;0.1;0.1;0.1;0.1;0.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-2.2;-3.1;-2.8;-1.4;0.5;2.2;3.1;2.7;1.4;-0.5;-2.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-4.3;-4.4;-4.4;-4.4;-4.4;-4.4;-4.4;-4.3;-4.3;-4.3;-4.3" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-7.6" y1="-43.3" x2="6.6" y2="-37.2" stroke="#FF2A5F" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-7.6;-13.6;-15.0;-9.9;0.0;10.1;16.0;15.7;9.5;-0.0;-7.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-43.3;-46.6;-39.7;-22.1;-1.4;13.9;22.3;28.3;36.1;44.4;-43.3" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="6.6;-5.3;-17.0;-23.8;-20.9;-8.7;6.4;18.0;22.7;19.0;6.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-37.2;-43.2;-42.7;-28.6;-2.2;23.3;36.5;38.4;37.1;39.0;-37.2" dur="4s" repeatCount="indefinite"/>
+      <line x1="-2.2" y1="-4.3" x2="-1.0" y2="-8.3" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-2.2;-3.1;-2.8;-1.4;0.5;2.2;3.1;2.7;1.4;-0.5;-2.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-4.3;-4.4;-4.4;-4.4;-4.4;-4.4;-4.4;-4.3;-4.3;-4.3;-4.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-1.0;-1.9;-2.0;-1.4;-0.2;1.0;1.9;2.0;1.4;0.2;-1.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-8.3;-8.4;-8.4;-8.4;-8.5;-8.4;-8.4;-8.4;-8.3;-8.3;-8.3" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="6.6" y1="-37.2" x2="15.5" y2="-26.8" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="6.6;-5.3;-17.0;-23.8;-20.9;-8.7;6.4;18.0;22.7;19.0;6.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-37.2;-43.2;-42.7;-28.6;-2.2;23.3;36.5;38.4;37.1;39.0;-37.2" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="15.5;0.8;-15.6;-28.6;-31.0;-19.6;-0.9;16.4;27.4;28.9;15.5" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-26.8;-33.9;-37.1;-27.1;-1.9;25.4;39.0;37.7;30.7;27.7;-26.8" dur="4s" repeatCount="indefinite"/>
+      <line x1="-1.0" y1="-8.3" x2="-0.2" y2="-12.0" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-1.0;-1.9;-2.0;-1.4;-0.2;1.0;1.9;2.0;1.4;0.2;-1.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-8.3;-8.4;-8.4;-8.4;-8.5;-8.4;-8.4;-8.4;-8.3;-8.3;-8.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-0.2;-1.1;-1.6;-1.4;-0.7;0.2;1.1;1.6;1.4;0.7;-0.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-12.0;-12.0;-12.0;-12.1;-12.1;-12.1;-12.1;-12.1;-12.0;-12.0;-12.0" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="15.5" y1="-26.8" x2="19.0" y2="-16.0" stroke="#00F5D4" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="15.5;0.8;-15.6;-28.6;-31.0;-19.6;-0.9;16.4;27.4;28.9;15.5" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-26.8;-33.9;-37.1;-27.1;-1.9;25.4;39.0;37.7;30.7;27.7;-26.8" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="19.0;5.1;-11.2;-25.2;-30.3;-22.5;-5.7;11.7;24.4;29.0;19.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-16.0;-22.9;-27.7;-21.9;-2.5;20.7;32.8;30.7;22.0;16.1;-16.0" dur="4s" repeatCount="indefinite"/>
+      <line x1="-0.2" y1="-12.0" x2="0.3" y2="-15.3" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-0.2;-1.1;-1.6;-1.4;-0.7;0.2;1.1;1.6;1.4;0.7;-0.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-12.0;-12.0;-12.0;-12.1;-12.1;-12.1;-12.1;-12.1;-12.0;-12.0;-12.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="0.3;-0.7;-1.4;-1.5;-1.1;-0.3;0.7;1.4;1.5;1.1;0.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-15.3;-15.3;-15.3;-15.4;-15.5;-15.5;-15.5;-15.4;-15.4;-15.3;-15.3" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="19.0" y1="-16.0" x2="19.6" y2="-7.1" stroke="#FF2A5F" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="19.0;5.1;-11.2;-25.2;-30.3;-22.5;-5.7;11.7;24.4;29.0;19.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-16.0;-22.9;-27.7;-21.9;-2.5;20.7;32.8;30.7;22.0;16.1;-16.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="19.6;9.4;-3.9;-16.6;-23.8;-21.3;-10.2;4.0;16.2;23.0;19.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-7.1;-12.6;-18.4;-17.2;-5.5;11.4;22.3;22.2;15.0;8.1;-7.1" dur="4s" repeatCount="indefinite"/>
+      <line x1="0.3" y1="-15.3" x2="0.6" y2="-18.3" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="0.3;-0.7;-1.4;-1.5;-1.1;-0.3;0.7;1.4;1.5;1.1;0.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-15.3;-15.3;-15.3;-15.4;-15.5;-15.5;-15.5;-15.4;-15.4;-15.3;-15.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="0.6;-0.4;-1.3;-1.7;-1.5;-0.6;0.4;1.4;1.7;1.5;0.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-18.3;-18.3;-18.4;-18.4;-18.5;-18.6;-18.6;-18.5;-18.5;-18.4;-18.3" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="19.6" y1="-7.1" x2="20.0" y2="-0.0" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="19.6;9.4;-3.9;-16.6;-23.8;-21.3;-10.2;4.0;16.2;23.0;19.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-7.1;-12.6;-18.4;-17.2;-5.5;11.4;22.3;22.2;15.0;8.1;-7.1" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="20.0;15.4;5.8;-5.9;-15.9;-20.0;-15.9;-5.9;5.8;15.4;20.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-0.0;-3.5;-10.4;-14.6;-11.0;0.0;11.0;14.6;10.4;3.5;-0.0" dur="4s" repeatCount="indefinite"/>
+      <line x1="0.6" y1="-18.3" x2="0.9" y2="-21.1" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="0.6;-0.4;-1.3;-1.7;-1.5;-0.6;0.4;1.4;1.7;1.5;0.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-18.3;-18.3;-18.4;-18.4;-18.5;-18.6;-18.6;-18.5;-18.5;-18.4;-18.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="0.9;-0.3;-1.5;-2.1;-1.9;-0.9;0.3;1.5;2.1;1.8;0.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-21.1;-21.1;-21.1;-21.2;-21.3;-21.4;-21.4;-21.4;-21.3;-21.2;-21.1" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="20.0" y1="-0.0" x2="21.6" y2="7.9" stroke="#00F5D4" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="20.0;15.4;5.8;-5.9;-15.9;-20.0;-15.9;-5.9;5.8;15.4;20.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-0.0;-3.5;-10.4;-14.6;-11.0;0.0;11.0;14.6;10.4;3.5;-0.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="21.6;22.5;15.6;3.8;-9.6;-19.9;-22.3;-15.7;-3.7;9.2;21.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="7.9;6.0;-3.2;-13.0;-16.6;-10.6;0.7;8.1;6.7;-0.6;7.9" dur="4s" repeatCount="indefinite"/>
+      <line x1="0.9" y1="-21.1" x2="1.2" y2="-23.6" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="0.9;-0.3;-1.5;-2.1;-1.9;-0.9;0.3;1.5;2.1;1.8;0.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-21.1;-21.1;-21.1;-21.2;-21.3;-21.4;-21.4;-21.4;-21.3;-21.2;-21.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="1.2;-0.3;-1.7;-2.5;-2.3;-1.3;0.3;1.8;2.5;2.3;1.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-23.6;-23.5;-23.6;-23.8;-23.9;-24.0;-24.1;-24.0;-23.9;-23.7;-23.6" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="21.6" y1="7.9" x2="22.6" y2="19.0" stroke="#FF2A5F" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="21.6;22.5;15.6;3.8;-9.6;-19.9;-22.3;-15.7;-3.7;9.2;21.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="7.9;6.0;-3.2;-13.0;-16.6;-10.6;0.7;8.1;6.7;-0.6;7.9" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="22.6;27.6;22.3;10.4;-5.0;-19.2;-26.1;-22.3;-10.3;4.8;22.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="19.0;17.3;5.4;-9.3;-18.7;-17.7;-7.9;0.9;0.9;-7.0;19.0" dur="4s" repeatCount="indefinite"/>
+      <line x1="1.2" y1="-23.6" x2="1.6" y2="-25.8" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="1.2;-0.3;-1.7;-2.5;-2.3;-1.3;0.3;1.8;2.5;2.3;1.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-23.6;-23.5;-23.6;-23.8;-23.9;-24.0;-24.1;-24.0;-23.9;-23.7;-23.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="1.6;-0.4;-2.2;-3.2;-3.0;-1.6;0.4;2.2;3.2;2.9;1.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-25.8;-25.8;-25.9;-26.1;-26.3;-26.5;-26.5;-26.4;-26.2;-26.0;-25.8" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="22.6" y1="19.0" x2="18.9" y2="32.7" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="22.6;27.6;22.3;10.4;-5.0;-19.2;-26.1;-22.3;-10.3;4.8;22.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="19.0;17.3;5.4;-9.3;-18.7;-17.7;-7.9;0.9;0.9;-7.0;19.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="18.9;26.5;23.5;13.4;-0.7;-15.0;-23.9;-23.1;-13.5;0.7;18.9" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="32.7;30.2;16.5;-1.1;-14.9;-19.4;-14.8;-8.6;-8.9;-16.7;32.7" dur="4s" repeatCount="indefinite"/>
+      <line x1="1.6" y1="-25.8" x2="2.0" y2="-27.8" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="1.6;-0.4;-2.2;-3.2;-3.0;-1.6;0.4;2.2;3.2;2.9;1.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-25.8;-25.8;-25.9;-26.1;-26.3;-26.5;-26.5;-26.4;-26.2;-26.0;-25.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="2.0;-0.5;-2.8;-4.0;-3.8;-2.1;0.5;2.8;4.1;3.7;2.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-27.8;-27.8;-27.9;-28.1;-28.5;-28.7;-28.8;-28.6;-28.3;-28.0;-27.8" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="18.9" y1="32.7" x2="7.8" y2="44.2" stroke="#00F5D4" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="18.9;26.5;23.5;13.4;-0.7;-15.0;-23.9;-23.1;-13.5;0.7;18.9" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="32.7;30.2;16.5;-1.1;-14.9;-19.4;-14.8;-8.6;-8.9;-16.7;32.7" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="7.8;16.8;18.3;13.5;4.5;-6.0;-14.6;-17.7;-13.8;-4.8;7.8" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="44.2;41.5;28.9;11.4;-5.1;-16.1;-20.0;-20.0;-21.9;-28.3;44.2" dur="4s" repeatCount="indefinite"/>
+      <line x1="2.0" y1="-27.8" x2="2.5" y2="-29.5" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="2.0;-0.5;-2.8;-4.0;-3.8;-2.1;0.5;2.8;4.1;3.7;2.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-27.8;-27.8;-27.9;-28.1;-28.5;-28.7;-28.8;-28.6;-28.3;-28.0;-27.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="2.5;-0.6;-3.6;-5.2;-4.9;-2.6;0.7;3.7;5.3;4.8;2.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-29.5;-29.5;-29.6;-30.0;-30.4;-30.8;-30.8;-30.7;-30.3;-29.8;-29.5" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="7.8" y1="44.2" x2="-8.4" y2="47.8" stroke="#FF2A5F" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="7.8;16.8;18.3;13.5;4.5;-6.0;-14.6;-17.7;-13.8;-4.8;7.8" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="44.2;41.5;28.9;11.4;-5.1;-16.1;-20.0;-20.0;-21.9;-28.3;44.2" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-8.4;-0.0;7.4;11.2;10.8;6.6;0.0;-7.0;-11.7;-12.0;-8.4" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="47.8;47.2;40.0;26.1;8.4;-9.1;-22.9;-31.3;-35.5;-38.7;47.8" dur="4s" repeatCount="indefinite"/>
+      <line x1="2.5" y1="-29.5" x2="3.2" y2="-31.0" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="2.5;-0.6;-3.6;-5.2;-4.9;-2.6;0.7;3.7;5.3;4.8;2.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-29.5;-29.5;-29.6;-30.0;-30.4;-30.8;-30.8;-30.7;-30.3;-29.8;-29.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="3.2;-0.9;-4.7;-6.8;-6.4;-3.4;0.9;4.9;6.9;6.2;3.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-31.0;-30.9;-31.1;-31.6;-32.2;-32.7;-32.8;-32.5;-32.0;-31.4;-31.0" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-8.4" y1="47.8" x2="-24.0" y2="41.6" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-8.4;-0.0;7.4;11.2;10.8;6.6;0.0;-7.0;-11.7;-12.0;-8.4" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="47.8;47.2;40.0;26.1;8.4;-9.1;-22.9;-31.3;-35.5;-38.7;47.8" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-24.0;-19.5;-7.2;6.8;16.7;20.2;16.7;6.8;-7.2;-19.5;-24.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="41.6;44.0;45.8;39.3;22.6;-0.0;-22.6;-39.3;-45.8;-44.0;41.6" dur="4s" repeatCount="indefinite"/>
+      <line x1="3.2" y1="-31.0" x2="4.2" y2="-32.1" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="3.2;-0.9;-4.7;-6.8;-6.4;-3.4;0.9;4.9;6.9;6.2;3.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-31.0;-30.9;-31.1;-31.6;-32.2;-32.7;-32.8;-32.5;-32.0;-31.4;-31.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="4.2;-1.2;-6.2;-8.9;-8.4;-4.5;1.3;6.5;9.1;8.1;4.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-32.1;-31.9;-32.3;-33.0;-33.8;-34.4;-34.6;-34.2;-33.4;-32.6;-32.1" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-24.0" y1="41.6" x2="-33.7" y2="28.2" stroke="#00F5D4" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-24.0;-19.5;-7.2;6.8;16.7;20.2;16.7;6.8;-7.2;-19.5;-24.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="41.6;44.0;45.8;39.3;22.6;-0.0;-22.6;-39.3;-45.8;-44.0;41.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-33.7;-35.4;-22.1;0.5;20.4;31.1;31.5;20.8;-0.5;-24.2;-33.7" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="28.2;32.2;43.1;46.9;34.4;9.7;-18.4;-40.7;-48.5;-40.9;28.2" dur="4s" repeatCount="indefinite"/>
+      <line x1="4.2" y1="-32.1" x2="5.4" y2="-32.7" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="4.2;-1.2;-6.2;-8.9;-8.4;-4.5;1.3;6.5;9.1;8.1;4.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-32.1;-31.9;-32.3;-33.0;-33.8;-34.4;-34.6;-34.2;-33.4;-32.6;-32.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="5.4;-1.6;-8.1;-11.8;-11.1;-5.9;1.8;8.8;12.0;10.6;5.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-32.7;-32.6;-33.0;-34.0;-35.1;-35.9;-36.1;-35.6;-34.6;-33.5;-32.7" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-33.7" y1="28.2" x2="-35.5" y2="12.9" stroke="#FF2A5F" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-33.7;-35.4;-22.1;0.5;20.4;31.1;31.5;20.8;-0.5;-24.2;-33.7" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="28.2;32.2;43.1;46.9;34.4;9.7;-18.4;-40.7;-48.5;-40.9;28.2" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-35.5;-42.9;-32.5;-6.6;19.8;36.2;40.3;31.0;7.1;-23.4;-35.5" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="12.9;15.8;31.8;45.5;40.2;17.9;-10.7;-34.2;-41.2;-29.3;12.9" dur="4s" repeatCount="indefinite"/>
+      <line x1="5.4" y1="-32.7" x2="7.0" y2="-32.8" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="5.4;-1.6;-8.1;-11.8;-11.1;-5.9;1.8;8.8;12.0;10.6;5.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-32.7;-32.6;-33.0;-34.0;-35.1;-35.9;-36.1;-35.6;-34.6;-33.5;-32.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="7.0;-2.2;-10.7;-15.7;-14.9;-8.0;2.5;11.8;16.0;14.0;7.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-32.8;-32.6;-33.2;-34.4;-35.9;-37.1;-37.4;-36.7;-35.3;-33.8;-32.8" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-35.5" y1="12.9" x2="-30.9" y2="0.0" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-35.5;-42.9;-32.5;-6.6;19.8;36.2;40.3;31.0;7.1;-23.4;-35.5" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="12.9;15.8;31.8;45.5;40.2;17.9;-10.7;-34.2;-41.2;-29.3;12.9" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-30.9;-40.8;-34.7;-11.6;15.4;34.0;40.6;33.7;12.2;-17.4;-30.9" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="0.0;0.7;16.6;35.4;37.9;22.0;-2.1;-22.2;-26.9;-14.0;0.0" dur="4s" repeatCount="indefinite"/>
+      <line x1="7.0" y1="-32.8" x2="9.1" y2="-32.0" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="7.0;-2.2;-10.7;-15.7;-14.9;-8.0;2.5;11.8;16.0;14.0;7.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-32.8;-32.6;-33.2;-34.4;-35.9;-37.1;-37.4;-36.7;-35.3;-33.8;-32.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="9.1;-2.9;-14.0;-20.8;-20.0;-10.8;3.4;16.0;21.4;18.4;9.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-32.0;-31.7;-32.5;-34.1;-36.1;-37.8;-38.2;-37.1;-35.2;-33.3;-32.0" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-30.9" y1="0.0" x2="-23.3" y2="-8.5" stroke="#00F5D4" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-30.9;-40.8;-34.7;-11.6;15.4;34.0;40.6;33.7;12.2;-17.4;-30.9" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="0.0;0.7;16.6;35.4;37.9;22.0;-2.1;-22.2;-26.9;-14.0;0.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-23.3;-32.1;-28.6;-11.6;10.2;26.5;33.0;28.3;11.9;-10.9;-23.3" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-8.5;-9.0;3.6;21.3;28.3;19.9;3.5;-10.2;-11.8;-0.7;-8.5" dur="4s" repeatCount="indefinite"/>
+      <line x1="9.1" y1="-32.0" x2="11.8" y2="-30.0" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="9.1;-2.9;-14.0;-20.8;-20.0;-10.8;3.4;16.0;21.4;18.4;9.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-32.0;-31.7;-32.5;-34.1;-36.1;-37.8;-38.2;-37.1;-35.2;-33.3;-32.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="11.8;-3.7;-18.2;-27.3;-26.8;-14.7;4.7;21.7;28.5;24.0;11.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-30.0;-29.6;-30.5;-32.6;-35.2;-37.3;-37.8;-36.4;-33.9;-31.5;-30.0" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-23.3" y1="-8.5" x2="-16.0" y2="-13.4" stroke="#FF2A5F" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-23.3;-32.1;-28.6;-11.6;10.2;26.5;33.0;28.3;11.9;-10.9;-23.3" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-8.5;-9.0;3.6;21.3;28.3;19.9;3.5;-10.2;-11.8;-0.7;-8.5" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-16.0;-20.5;-17.1;-5.9;7.8;17.9;21.3;17.1;5.9;-7.9;-16.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-13.4;-13.4;-4.4;8.2;14.8;11.8;3.7;-2.1;0.0;8.4;-13.4" dur="4s" repeatCount="indefinite"/>
+      <line x1="11.8" y1="-30.0" x2="15.2" y2="-26.1" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="11.8;-3.7;-18.2;-27.3;-26.8;-14.7;4.7;21.7;28.5;24.0;11.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-30.0;-29.6;-30.5;-32.6;-35.2;-37.3;-37.8;-36.4;-33.9;-31.5;-30.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="15.2;-4.5;-23.1;-35.5;-35.8;-20.2;6.2;29.1;37.5;31.1;15.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-26.1;-25.7;-26.7;-29.0;-32.0;-34.7;-35.4;-33.7;-30.6;-27.8;-26.1" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-16.0" y1="-13.4" x2="-10.0" y2="-17.3" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-16.0;-20.5;-17.1;-5.9;7.8;17.9;21.3;17.1;5.9;-7.9;-16.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-13.4;-13.4;-4.4;8.2;14.8;11.8;3.7;-2.1;0.0;8.4;-13.4" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-10.0;-8.5;-3.4;3.4;8.8;10.9;8.8;3.4;-3.4;-8.5;-10.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-17.3;-15.4;-9.2;-2.7;0.3;0.0;-0.3;2.7;9.2;15.4;-17.3" dur="4s" repeatCount="indefinite"/>
+      <line x1="15.2" y1="-26.1" x2="19.2" y2="-19.5" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="15.2;-4.5;-23.1;-35.5;-35.8;-20.2;6.2;29.1;37.5;31.1;15.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-26.1;-25.7;-26.7;-29.0;-32.0;-34.7;-35.4;-33.7;-30.6;-27.8;-26.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="19.2;-5.0;-28.2;-44.8;-46.9;-27.7;7.6;38.2;48.3;39.3;19.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-19.5;-19.1;-20.0;-22.2;-25.3;-28.1;-28.9;-27.1;-24.0;-21.2;-19.5" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-10.0" y1="-17.3" x2="-4.0" y2="-22.7" stroke="#00F5D4" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-10.0;-8.5;-3.4;3.4;8.8;10.9;8.8;3.4;-3.4;-8.5;-10.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-17.3;-15.4;-9.2;-2.7;0.3;0.0;-0.3;2.7;9.2;15.4;-17.3" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="-4.0;3.7;10.1;12.6;10.4;4.2;-3.8;-10.3;-12.4;-9.6;-4.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-22.7;-18.5;-14.5;-13.6;-14.2;-12.2;-4.4;7.7;18.4;22.6;-22.7" dur="4s" repeatCount="indefinite"/>
+      <line x1="19.2" y1="-19.5" x2="23.9" y2="-9.6" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="19.2;-5.0;-28.2;-44.8;-46.9;-27.7;7.6;38.2;48.3;39.3;19.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-19.5;-19.1;-20.0;-22.2;-25.3;-28.1;-28.9;-27.1;-24.0;-21.2;-19.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="23.9;-4.6;-32.3;-53.4;-58.6;-37.0;7.6;47.1;59.4;47.9;23.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-9.6;-9.3;-9.8;-11.0;-12.9;-14.8;-15.5;-14.3;-12.3;-10.6;-9.6" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="-4.0" y1="-22.7" x2="5.1" y2="-29.1" stroke="#FF2A5F" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="-4.0;3.7;10.1;12.6;10.4;4.2;-3.8;-10.3;-12.4;-9.6;-4.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-22.7;-18.5;-14.5;-13.6;-14.2;-12.2;-4.4;7.7;18.4;22.6;-22.7" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="5.1;16.5;21.2;17.9;8.1;-5.3;-17.3;-21.8;-17.2;-7.1;5.1" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-29.1;-23.5;-22.4;-25.8;-28.0;-21.7;-4.4;16.1;28.5;29.7;-29.1" dur="4s" repeatCount="indefinite"/>
+      <line x1="23.9" y1="-9.6" x2="28.8" y2="4.1" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="23.9;-4.6;-32.3;-53.4;-58.6;-37.0;7.6;47.1;59.4;47.9;23.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-9.6;-9.3;-9.8;-11.0;-12.9;-14.8;-15.5;-14.3;-12.3;-10.6;-9.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="28.8;-2.2;-32.9;-57.7;-66.8;-46.3;4.0;51.3;67.0;54.9;28.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="4.1;4.0;4.2;4.7;5.6;6.6;7.1;6.5;5.5;4.6;4.1" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="5.1" y1="-29.1" x2="18.9" y2="-32.7" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="5.1;16.5;21.2;17.9;8.1;-5.3;-17.3;-21.8;-17.2;-7.1;5.1" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-29.1;-23.5;-22.4;-25.8;-28.0;-21.7;-4.4;16.1;28.5;29.7;-29.1" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="18.9;28.9;27.4;16.4;-0.9;-19.6;-31.0;-28.6;-15.6;0.8;18.9" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-32.7;-27.7;-30.7;-37.7;-39.0;-25.4;1.9;27.1;37.1;33.9;-32.7" dur="4s" repeatCount="indefinite"/>
+      <line x1="28.8" y1="4.1" x2="33.3" y2="20.3" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="28.8;-2.2;-32.9;-57.7;-66.8;-46.3;4.0;51.3;67.0;54.9;28.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="4.1;4.0;4.2;4.7;5.6;6.6;7.1;6.5;5.5;4.6;4.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="33.3;3.3;-27.3;-53.1;-65.4;-51.0;-5.7;43.7;65.1;57.2;33.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="20.3;19.3;20.0;22.3;26.4;31.1;33.8;32.0;27.4;23.0;20.3" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="18.9" y1="-32.7" x2="34.4" y2="-28.9" stroke="#00F5D4" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="18.9;28.9;27.4;16.4;-0.9;-19.6;-31.0;-28.6;-15.6;0.8;18.9" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-32.7;-27.7;-30.7;-37.7;-39.0;-25.4;1.9;27.1;37.1;33.9;-32.7" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="34.4;37.5;27.3;8.4;-15.2;-35.7;-41.1;-28.8;-7.9;12.8;34.4" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-28.9;-26.6;-34.8;-44.5;-43.2;-21.6;12.4;36.1;39.9;32.0;-28.9" dur="4s" repeatCount="indefinite"/>
+      <line x1="33.3" y1="20.3" x2="36.0" y2="35.0" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="33.3;3.3;-27.3;-53.1;-65.4;-51.0;-5.7;43.7;65.1;57.2;33.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="20.3;19.3;20.0;22.3;26.4;31.1;33.8;32.0;27.4;23.0;20.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="36.0;12.0;-14.4;-37.9;-52.0;-47.4;-18.5;22.1;48.9;51.3;36.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="35.0;32.7;32.8;35.3;40.0;46.1;50.7;50.4;45.5;39.5;35.0" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="34.4" y1="-28.9" x2="45.6" y2="-16.6" stroke="#FF2A5F" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="34.4;37.5;27.3;8.4;-15.2;-35.7;-41.1;-28.8;-7.9;12.8;34.4" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-28.9;-26.6;-34.8;-44.5;-43.2;-21.6;12.4;36.1;39.9;32.0;-28.9" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="45.6;39.6;21.7;-2.8;-29.2;-46.7;-43.5;-22.9;2.6;25.4;45.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="-16.6;-19.2;-31.9;-42.8;-38.3;-11.8;21.6;38.2;34.8;22.7;-16.6" dur="4s" repeatCount="indefinite"/>
+      <line x1="36.0" y1="35.0" x2="34.4" y2="41.7" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="36.0;12.0;-14.4;-37.9;-52.0;-47.4;-18.5;22.1;48.9;51.3;36.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="35.0;32.7;32.8;35.3;40.0;46.1;50.7;50.4;45.5;39.5;35.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="34.4;20.8;1.9;-17.5;-32.5;-37.3;-26.8;-2.6;23.0;36.5;34.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="41.7;38.6;37.4;38.3;41.0;45.3;49.6;51.7;50.2;46.1;41.7" dur="4.2s" repeatCount="indefinite"/>
       </line>
-      <line x1="45.6" y1="-16.6" x2="48.0" y2="0.0" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.95">
-        <animate attributeName="x1" values="45.6;39.6;21.7;-2.8;-29.2;-46.7;-43.5;-22.9;2.6;25.4;45.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y1" values="-16.6;-19.2;-31.9;-42.8;-38.3;-11.8;21.6;38.2;34.8;22.7;-16.6" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="48.0;34.6;12.7;-13.2;-37.4;-48.0;-37.4;-13.2;12.7;34.6;48.0" dur="4s" repeatCount="indefinite"/>
-        <animate attributeName="y2" values="0.0;-7.8;-23.0;-32.9;-25.8;-0.0;25.8;32.9;23.0;7.8;0.0" dur="4s" repeatCount="indefinite"/>
+      <line x1="34.4" y1="41.7" x2="27.0" y2="37.8" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="34.4;20.8;1.9;-17.5;-32.5;-37.3;-26.8;-2.6;23.0;36.5;34.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="41.7;38.6;37.4;38.3;41.0;45.3;49.6;51.7;50.2;46.1;41.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="27.0;24.9;14.4;-0.3;-14.9;-25.2;-26.9;-17.5;0.4;18.0;27.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="37.8;35.1;33.2;32.6;33.3;35.2;37.9;40.4;41.4;40.3;37.8" dur="4.2s" repeatCount="indefinite"/>
       </line>
-        <circle cx="0" cy="0" r="10" fill="#FBBF24">
-          <animate attributeName="r" values="7;12;7" dur="1.1s" repeatCount="indefinite"/>
+      <line x1="27.0" y1="37.8" x2="16.4" y2="28.0" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="27.0;24.9;14.4;-0.3;-14.9;-25.2;-26.9;-17.5;0.4;18.0;27.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="37.8;35.1;33.2;32.6;33.3;35.2;37.9;40.4;41.4;40.3;37.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="16.4;22.5;19.7;10.2;-2.3;-14.2;-21.7;-21.4;-12.2;2.8;16.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="28.0;26.5;25.0;23.9;23.7;24.2;25.5;27.1;28.4;28.8;28.0" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="16.4" y1="28.0" x2="6.3" y2="18.5" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="16.4;22.5;19.7;10.2;-2.3;-14.2;-21.7;-21.4;-12.2;2.8;16.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="28.0;26.5;25.0;23.9;23.7;24.2;25.5;27.1;28.4;28.8;28.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="6.3;16.8;19.9;15.5;6.0;-5.4;-15.1;-19.8;-17.1;-7.0;6.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="18.5;17.9;17.0;16.2;15.7;15.7;16.2;17.0;17.9;18.5;18.5" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="6.3" y1="18.5" x2="-1.3" y2="11.5" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="6.3;16.8;19.9;15.5;6.0;-5.4;-15.1;-19.8;-17.1;-7.0;6.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="18.5;17.9;17.0;16.2;15.7;15.7;16.2;17.0;17.9;18.5;18.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-1.3;10.8;18.1;17.9;11.3;1.1;-9.4;-17.0;-18.7;-12.9;-1.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="11.5;11.4;10.9;10.4;9.9;9.8;9.9;10.3;10.8;11.3;11.5" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-1.3" y1="11.5" x2="-6.7" y2="6.6" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-1.3;10.8;18.1;17.9;11.3;1.1;-9.4;-17.0;-18.7;-12.9;-1.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="11.5;11.4;10.9;10.4;9.9;9.8;9.9;10.3;10.8;11.3;11.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-6.7;6.2;16.2;19.2;14.9;5.7;-5.3;-14.6;-19.1;-16.4;-6.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="6.6;6.6;6.4;6.1;5.8;5.6;5.6;5.8;6.1;6.4;6.6" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-6.7" y1="6.6" x2="-10.3" y2="3.2" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-6.7;6.2;16.2;19.2;14.9;5.7;-5.3;-14.6;-19.1;-16.4;-6.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="6.6;6.6;6.4;6.1;5.8;5.6;5.6;5.8;6.1;6.4;6.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-10.3;3.0;14.9;20.1;17.4;8.8;-2.5;-13.1;-19.5;-18.8;-10.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="3.2;3.2;3.1;3.0;2.8;2.7;2.7;2.7;2.9;3.0;3.2" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-10.3" y1="3.2" x2="-12.8" y2="0.7" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-10.3;3.0;14.9;20.1;17.4;8.8;-2.5;-13.1;-19.5;-18.8;-10.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="3.2;3.2;3.1;3.0;2.8;2.7;2.7;2.7;2.9;3.0;3.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-12.8;1.0;14.4;21.2;19.4;11.0;-0.9;-12.4;-20.2;-20.8;-12.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="0.7;0.7;0.7;0.6;0.6;0.6;0.6;0.6;0.6;0.6;0.7" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-12.8" y1="0.7" x2="-14.8" y2="-1.1" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-12.8;1.0;14.4;21.2;19.4;11.0;-0.9;-12.4;-20.2;-20.8;-12.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="0.7;0.7;0.7;0.6;0.6;0.6;0.6;0.6;0.6;0.6;0.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-14.8;-0.1;14.6;22.5;21.2;12.6;0.1;-12.4;-21.1;-22.6;-14.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-1.1;-1.1;-1.1;-1.0;-1.0;-0.9;-0.9;-0.9;-1.0;-1.0;-1.1" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-14.8" y1="-1.1" x2="-16.5" y2="-2.1" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-14.8;-0.1;14.6;22.5;21.2;12.6;0.1;-12.4;-21.1;-22.6;-14.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-1.1;-1.1;-1.1;-1.0;-1.0;-0.9;-0.9;-0.9;-1.0;-1.0;-1.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-16.5;-0.8;15.3;24.2;23.0;13.9;0.7;-12.8;-22.5;-24.5;-16.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-2.1;-2.2;-2.1;-2.0;-1.9;-1.8;-1.8;-1.8;-1.9;-2.0;-2.1" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-16.5" y1="-2.1" x2="-18.2" y2="-2.5" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-16.5;-0.8;15.3;24.2;23.0;13.9;0.7;-12.8;-22.5;-24.5;-16.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-2.1;-2.2;-2.1;-2.0;-1.9;-1.8;-1.8;-1.8;-1.9;-2.0;-2.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-18.2;-1.2;16.4;26.1;24.9;15.1;1.0;-13.5;-24.0;-26.5;-18.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-2.5;-2.6;-2.5;-2.4;-2.2;-2.1;-2.0;-2.1;-2.2;-2.3;-2.5" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-18.2" y1="-2.5" x2="-19.9" y2="-2.1" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-18.2;-1.2;16.4;26.1;24.9;15.1;1.0;-13.5;-24.0;-26.5;-18.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-2.5;-2.6;-2.5;-2.4;-2.2;-2.1;-2.0;-2.1;-2.2;-2.3;-2.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-19.9;-1.5;17.6;28.1;26.8;16.3;1.2;-14.3;-25.8;-28.7;-19.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-2.1;-2.2;-2.1;-2.0;-1.8;-1.7;-1.7;-1.7;-1.8;-2.0;-2.1" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-19.9" y1="-2.1" x2="-21.6" y2="-0.9" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-19.9;-1.5;17.6;28.1;26.8;16.3;1.2;-14.3;-25.8;-28.7;-19.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-2.1;-2.2;-2.1;-2.0;-1.8;-1.7;-1.7;-1.7;-1.8;-2.0;-2.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-21.6;-1.9;18.9;30.2;28.8;17.6;1.4;-15.1;-27.4;-30.8;-21.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-0.9;-1.0;-0.9;-0.9;-0.8;-0.8;-0.7;-0.8;-0.8;-0.9;-0.9" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-21.6" y1="-0.9" x2="-23.4" y2="1.0" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-21.6;-1.9;18.9;30.2;28.8;17.6;1.4;-15.1;-27.4;-30.8;-21.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-0.9;-1.0;-0.9;-0.9;-0.8;-0.8;-0.7;-0.8;-0.8;-0.9;-0.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-23.4;-2.4;19.8;32.0;30.5;18.8;1.8;-15.6;-28.8;-32.8;-23.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="1.0;1.0;1.0;0.9;0.9;0.8;0.8;0.8;0.8;0.9;1.0" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-23.4" y1="1.0" x2="-24.9" y2="3.5" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-23.4;-2.4;19.8;32.0;30.5;18.8;1.8;-15.6;-28.8;-32.8;-23.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="1.0;1.0;1.0;0.9;0.9;0.8;0.8;0.8;0.8;0.9;1.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-24.9;-3.2;20.3;33.3;32.0;19.9;2.4;-15.7;-29.7;-34.2;-24.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="3.5;3.7;3.6;3.3;3.0;2.8;2.7;2.8;3.0;3.3;3.5" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-24.9" y1="3.5" x2="-26.1" y2="6.4" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-24.9;-3.2;20.3;33.3;32.0;19.9;2.4;-15.7;-29.7;-34.2;-24.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="3.5;3.7;3.6;3.3;3.0;2.8;2.7;2.8;3.0;3.3;3.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-26.1;-4.3;19.9;33.7;32.9;20.9;3.2;-15.3;-29.8;-35.0;-26.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="6.4;6.7;6.6;6.1;5.6;5.1;5.0;5.1;5.4;5.9;6.4" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-26.1" y1="6.4" x2="-26.7" y2="9.2" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-26.1;-4.3;19.9;33.7;32.9;20.9;3.2;-15.3;-29.8;-35.0;-26.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="6.4;6.7;6.6;6.1;5.6;5.1;5.0;5.1;5.4;5.9;6.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-26.7;-5.5;18.7;33.1;33.0;21.5;4.1;-14.3;-29.0;-34.7;-26.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="9.2;9.7;9.5;8.8;8.0;7.5;7.2;7.3;7.7;8.5;9.2" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-26.7" y1="9.2" x2="-26.6" y2="11.5" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-26.7;-5.5;18.7;33.1;33.0;21.5;4.1;-14.3;-29.0;-34.7;-26.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="9.2;9.7;9.5;8.8;8.0;7.5;7.2;7.3;7.7;8.5;9.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-26.6;-6.8;16.6;31.4;32.2;21.7;5.1;-12.8;-27.4;-33.5;-26.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="11.5;12.0;11.9;11.1;10.1;9.4;9.0;9.1;9.7;10.5;11.5" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-26.6" y1="11.5" x2="-25.7" y2="12.7" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-26.6;-6.8;16.6;31.4;32.2;21.7;5.1;-12.8;-27.4;-33.5;-26.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="11.5;12.0;11.9;11.1;10.1;9.4;9.0;9.1;9.7;10.5;11.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-25.7;-7.8;14.1;28.8;30.6;21.5;6.0;-11.0;-25.1;-31.4;-25.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="12.7;13.4;13.2;12.5;11.5;10.6;10.2;10.3;10.8;11.7;12.7" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-25.7" y1="12.7" x2="-24.2" y2="12.9" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-25.7;-7.8;14.1;28.8;30.6;21.5;6.0;-11.0;-25.1;-31.4;-25.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="12.7;13.4;13.2;12.5;11.5;10.6;10.2;10.3;10.8;11.7;12.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-24.2;-8.4;11.6;25.8;28.5;20.7;6.6;-9.2;-22.5;-28.9;-24.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="12.9;13.5;13.4;12.7;11.8;11.0;10.6;10.6;11.1;11.9;12.9" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-24.2" y1="12.9" x2="-22.4" y2="12.0" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-24.2;-8.4;11.6;25.8;28.5;20.7;6.6;-9.2;-22.5;-28.9;-24.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="12.9;13.5;13.4;12.7;11.8;11.0;10.6;10.6;11.1;11.9;12.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-22.4;-8.5;9.6;22.9;26.0;19.5;6.9;-7.7;-20.1;-26.2;-22.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="12.0;12.5;12.5;11.9;11.1;10.4;10.0;10.1;10.5;11.2;12.0" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-22.4" y1="12.0" x2="-20.4" y2="10.2" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-22.4;-8.5;9.6;22.9;26.0;19.5;6.9;-7.7;-20.1;-26.2;-22.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="12.0;12.5;12.5;11.9;11.1;10.4;10.0;10.1;10.5;11.2;12.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-20.4;-8.1;8.1;20.4;23.7;18.1;6.7;-6.7;-18.1;-23.7;-20.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="10.2;10.7;10.7;10.2;9.6;9.1;8.8;8.8;9.1;9.6;10.2" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-20.4" y1="10.2" x2="-18.6" y2="8.0" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-20.4;-8.1;8.1;20.4;23.7;18.1;6.7;-6.7;-18.1;-23.7;-20.4" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="10.2;10.7;10.7;10.2;9.6;9.1;8.8;8.8;9.1;9.6;10.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-18.6;-7.3;7.4;18.6;21.7;16.6;6.1;-6.2;-16.6;-21.7;-18.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="8.0;8.3;8.3;8.0;7.5;7.1;6.9;6.9;7.1;7.5;8.0" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-18.6" y1="8.0" x2="-17.0" y2="5.5" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-18.6;-7.3;7.4;18.6;21.7;16.6;6.1;-6.2;-16.6;-21.7;-18.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="8.0;8.3;8.3;8.0;7.5;7.1;6.9;6.9;7.1;7.5;8.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-17.0;-6.4;7.3;17.5;20.2;15.3;5.4;-6.2;-15.8;-20.3;-17.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="5.5;5.7;5.7;5.5;5.2;4.9;4.8;4.8;4.9;5.2;5.5" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-17.0" y1="5.5" x2="-15.9" y2="2.9" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-17.0;-6.4;7.3;17.5;20.2;15.3;5.4;-6.2;-15.8;-20.3;-17.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="5.5;5.7;5.7;5.5;5.2;4.9;4.8;4.8;4.9;5.2;5.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-15.9;-5.3;7.7;17.2;19.3;14.3;4.5;-6.6;-15.7;-19.5;-15.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="2.9;3.0;3.0;2.9;2.8;2.6;2.6;2.6;2.7;2.8;2.9" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-15.9" y1="2.9" x2="-15.2" y2="0.5" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-15.9;-5.3;7.7;17.2;19.3;14.3;4.5;-6.6;-15.7;-19.5;-15.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="2.9;3.0;3.0;2.9;2.8;2.6;2.6;2.6;2.7;2.8;2.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-15.2;-4.3;8.5;17.5;19.0;13.6;3.7;-7.3;-16.1;-19.4;-15.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="0.5;0.5;0.5;0.5;0.5;0.5;0.4;0.5;0.5;0.5;0.5" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-15.2" y1="0.5" x2="-14.9" y2="-1.7" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-15.2;-4.3;8.5;17.5;19.0;13.6;3.7;-7.3;-16.1;-19.4;-15.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="0.5;0.5;0.5;0.5;0.5;0.5;0.4;0.5;0.5;0.5;0.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-14.9;-3.5;9.7;18.3;19.3;13.2;2.9;-8.3;-16.9;-19.8;-14.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-1.7;-1.7;-1.7;-1.6;-1.6;-1.5;-1.5;-1.5;-1.5;-1.6;-1.7" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-14.9" y1="-1.7" x2="-15.2" y2="-3.5" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-14.9;-3.5;9.7;18.3;19.3;13.2;2.9;-8.3;-16.9;-19.8;-14.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-1.7;-1.7;-1.7;-1.6;-1.6;-1.5;-1.5;-1.5;-1.5;-1.6;-1.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-15.2;-2.7;11.1;19.7;20.1;13.3;2.2;-9.4;-18.2;-20.8;-15.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-3.5;-3.6;-3.6;-3.4;-3.2;-3.1;-3.0;-3.1;-3.2;-3.4;-3.5" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-15.2" y1="-3.5" x2="-15.8" y2="-4.9" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-15.2;-2.7;11.1;19.7;20.1;13.3;2.2;-9.4;-18.2;-20.8;-15.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-3.5;-3.6;-3.6;-3.4;-3.2;-3.1;-3.0;-3.1;-3.2;-3.4;-3.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-15.8;-2.1;12.7;21.5;21.4;13.7;1.7;-10.7;-19.9;-22.4;-15.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-4.9;-5.0;-5.0;-4.7;-4.5;-4.2;-4.2;-4.2;-4.4;-4.7;-4.9" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-15.8" y1="-4.9" x2="-16.9" y2="-5.7" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-15.8;-2.1;12.7;21.5;21.4;13.7;1.7;-10.7;-19.9;-22.4;-15.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-4.9;-5.0;-5.0;-4.7;-4.5;-4.2;-4.2;-4.2;-4.4;-4.7;-4.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-16.9;-1.6;14.6;23.8;23.1;14.4;1.3;-12.2;-22.0;-24.4;-16.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-5.7;-5.9;-5.8;-5.5;-5.1;-4.8;-4.7;-4.8;-5.1;-5.4;-5.7" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-16.9" y1="-5.7" x2="-18.5" y2="-5.8" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-16.9;-1.6;14.6;23.8;23.1;14.4;1.3;-12.2;-22.0;-24.4;-16.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-5.7;-5.9;-5.8;-5.5;-5.1;-4.8;-4.7;-4.8;-5.1;-5.4;-5.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-18.5;-1.3;16.6;26.4;25.2;15.3;1.0;-13.6;-24.3;-26.9;-18.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-5.8;-6.0;-5.8;-5.5;-5.1;-4.8;-4.7;-4.8;-5.1;-5.4;-5.8" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-18.5" y1="-5.8" x2="-20.3" y2="-5.0" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-18.5;-1.3;16.6;26.4;25.2;15.3;1.0;-13.6;-24.3;-26.9;-18.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-5.8;-6.0;-5.8;-5.5;-5.1;-4.8;-4.7;-4.8;-5.1;-5.4;-5.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-20.3;-1.1;18.7;29.2;27.6;16.6;0.9;-15.0;-26.8;-29.6;-20.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-5.0;-5.1;-5.0;-4.7;-4.3;-4.1;-4.0;-4.0;-4.3;-4.6;-5.0" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-20.3" y1="-5.0" x2="-22.5" y2="-3.1" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-20.3;-1.1;18.7;29.2;27.6;16.6;0.9;-15.0;-26.8;-29.6;-20.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-5.0;-5.1;-5.0;-4.7;-4.3;-4.1;-4.0;-4.0;-4.3;-4.6;-5.0" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-22.5;-1.3;20.6;32.1;30.1;18.0;1.0;-16.3;-29.1;-32.5;-22.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-3.1;-3.2;-3.1;-2.9;-2.7;-2.5;-2.4;-2.5;-2.6;-2.9;-3.1" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-22.5" y1="-3.1" x2="-24.7" y2="-0.2" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-22.5;-1.3;20.6;32.1;30.1;18.0;1.0;-16.3;-29.1;-32.5;-22.5" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-3.1;-3.2;-3.1;-2.9;-2.7;-2.5;-2.4;-2.5;-2.6;-2.9;-3.1" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-24.7;-1.8;22.1;34.6;32.4;19.5;1.4;-17.1;-31.1;-35.1;-24.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="-0.2;-0.2;-0.2;-0.2;-0.2;-0.2;-0.2;-0.2;-0.2;-0.2;-0.2" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-24.7" y1="-0.2" x2="-26.8" y2="3.6" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-24.7;-1.8;22.1;34.6;32.4;19.5;1.4;-17.1;-31.1;-35.1;-24.7" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="-0.2;-0.2;-0.2;-0.2;-0.2;-0.2;-0.2;-0.2;-0.2;-0.2;-0.2" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-26.8;-2.9;22.7;36.3;34.3;20.9;2.1;-17.3;-32.2;-37.1;-26.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="3.6;3.8;3.7;3.4;3.0;2.8;2.7;2.8;3.0;3.3;3.6" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-26.8" y1="3.6" x2="-28.3" y2="7.9" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-26.8;-2.9;22.7;36.3;34.3;20.9;2.1;-17.3;-32.2;-37.1;-26.8" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="3.6;3.8;3.7;3.4;3.0;2.8;2.7;2.8;3.0;3.3;3.6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-28.3;-4.4;22.0;36.7;35.3;22.1;3.1;-16.6;-32.2;-37.9;-28.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="7.9;8.3;8.1;7.4;6.7;6.2;6.0;6.1;6.5;7.2;7.9" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="-28.3" y1="7.9" x2="-28.9" y2="11.9" stroke="#FF2A5F" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.95">
+        <animate attributeName="x1" values="-28.3;-4.4;22.0;36.7;35.3;22.1;3.1;-16.6;-32.2;-37.9;-28.3" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y1" values="7.9;8.3;8.1;7.4;6.7;6.2;6.0;6.1;6.5;7.2;7.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-28.9;-6.2;19.9;35.4;35.2;22.9;4.5;-15.0;-30.8;-37.2;-28.9" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="11.9;12.5;12.2;11.3;10.2;9.4;9.1;9.2;9.8;10.8;11.9" dur="4.2s" repeatCount="indefinite"/>
+      </line>
+        <circle cx="0" cy="0" r="8" fill="#FBBF24">
+          <animate attributeName="r" values="6;10;6" dur="1s" repeatCount="indefinite"/>
         </circle>
       </g>
 
       <!-- Orbiting Plasma Satellites -->
-      <ellipse cx="0" cy="0" rx="76" ry="20" stroke="#38BDF8" stroke-width="1" stroke-dasharray="4 4"/>
-      <circle cx="76" cy="0" r="4.2" fill="#00F5D4" filter="url(#mGlow)">
-        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="2.2s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="0" rx="78" ry="20" stroke="#38BDF8" stroke-width="1" stroke-dasharray="4 4"/>
+      <circle cx="78" cy="0" r="4.2" fill="#00F5D4" filter="url(#xGlow)">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="2s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="-76" cy="0" r="4.2" fill="#FF2A5F" filter="url(#mGlow)">
-        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="-360 0 0" dur="2.6s" repeatCount="indefinite"/>
+      <circle cx="-78" cy="0" r="4.2" fill="#FF2A5F" filter="url(#xGlow)">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="-360 0 0" dur="2.4s" repeatCount="indefinite"/>
       </circle>
 
-      <text x="0" y="162" text-anchor="middle" fill="#00F5D4" font-family="monospace" font-size="9.5" font-weight="800" letter-spacing="1.5">TORUS_KNOT // 4D</text>
+      <text x="0" y="166" text-anchor="middle" fill="#00F5D4" font-family="monospace" font-size="9.5" font-weight="800" letter-spacing="1.5">LORENZ_CHAOS // 4D</text>
     </g>
 
     <!-- Laser Sweep -->
-    <rect x="0" y="0" width="1000" height="3.5" fill="#00F5D4" fill-opacity="0.25" filter="url(#mGlow)">
-      <animate attributeName="y" values="0;410;0" dur="3.2s" repeatCount="indefinite"/>
+    <rect x="0" y="0" width="1000" height="3.5" fill="#00F5D4" fill-opacity="0.25" filter="url(#xGlow)">
+      <animate attributeName="y" values="0;420;0" dur="3s" repeatCount="indefinite"/>
     </rect>
   </g>
 
   <!-- Heavy Tactical Outer Frame -->
-  <polygon points="42,6 958,6 994,42 994,368 958,404 42,404 6,368 6,42" stroke="url(#mvBorder)" stroke-width="3"/>
-  <path d="M 6 105 L 6 42 L 42 6 L 125 6" stroke="#00F5D4" stroke-width="4.5" filter="url(#mGlow)"/>
-  <path d="M 994 305 L 994 368 L 958 404 L 875 404" stroke="#FF2A5F" stroke-width="4.5" filter="url(#mGlow)"/>
+  <polygon points="44,6 956,6 994,44 994,376 956,414 44,414 6,376 6,44" stroke="url(#chBorder)" stroke-width="3"/>
+  <path d="M 6 110 L 6 44 L 44 6 L 130 6" stroke="#00F5D4" stroke-width="4.5" filter="url(#xGlow)"/>
+  <path d="M 994 310 L 994 376 L 956 414 L 870 414" stroke="#FF2A5F" stroke-width="4.5" filter="url(#xGlow)"/>
 </svg>
