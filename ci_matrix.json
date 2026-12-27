@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T12:50:13.904648+00:00",
-  "kernel_version": "v16.0",
+  "generated_at": "2026-12-27T12:50:45.533320+00:00",
+  "kernel_version": "v17.0",
   "release_tag": "v1.0.0-mesh",
   "total_ci_nodes": 97,
   "ci_coverage": "100% VERIFIED",
