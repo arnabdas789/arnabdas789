@@ -1,0 +1,10 @@
+<svg width="900" height="175" viewBox="0 0 900 175" fill="none" xmlns="http://w3.org">
+  <rect x="4" y="4" width="892" height="167" rx="14" fill="#060D1C" stroke="#1E3A5F" stroke-width="2"/>
+  <path d="M4 28H896" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="24" y="21" fill="#22C55E" font-family="monospace" font-size="11" font-weight="bold">// ABOUT_ME.SYS</text>
+  <text x="24" y="56" fill="#38BDF8" font-family="system-ui,sans-serif" font-size="20" font-weight="800">Full-Stack Systems Architect &amp; AI/Security Developer</text>
+  <text x="24" y="84" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="13.5">Architecting zero-backend browser engines, autonomous Python CLI automation, and interactive simulations</text>
+  <text x="24" y="105" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="13.5">across Cryptography (AES-256, RSA), Quantum State Vectors, Machine Learning, and Distributed Systems.</text>
+  <rect x="24" y="122" width="852" height="34" rx="8" fill="#09152B" stroke="#00F0FF" stroke-width="1"/>
+  <text x="40" y="144" fill="#38BDF8" font-family="monospace" font-size="13" font-weight="bold">⚡ Live Ecosystem: arnabdas789.github.io/arnabdas789/  •  Super-Lab: /lab/</text>
+</svg>

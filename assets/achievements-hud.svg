@@ -1,0 +1,13 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://w3.org">
+  <rect x="4" y="4" width="892" height="222" rx="16" fill="#060B17" stroke="#F59E0B" stroke-width="2"/>
+  <text x="450" y="42" text-anchor="middle" fill="#FBBF24" font-family="system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="2">🏆 MY SYSTEM ACHIEVEMENTS</text>
+  <text x="450" y="62" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="12">Milestones &amp; Autonomous Architecture Telemetry</text>
+  <rect x="40" y="80" width="820" height="30" rx="6" fill="#0F172A" stroke="#334155"/>
+  <text x="60" y="100" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="13.5" font-weight="600">🥇 Deployed 87+ Live Open-Source Repositories &amp; GitHub Pages Web Apps</text>
+  <rect x="40" y="116" width="820" height="30" rx="6" fill="#0F172A" stroke="#334155"/>
+  <text x="60" y="136" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="13.5" font-weight="600">⚡ Built 15-Engine Hard CS, Quantum, AES-256 Crypto &amp; Physics Super-Lab</text>
+  <rect x="40" y="152" width="820" height="30" rx="6" fill="#0F172A" stroke="#334155"/>
+  <text x="60" y="172" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="13.5" font-weight="600">🛰️ Engineered ArnabX Ops Tower &amp; 6-Hourly Autonomous CI/CD Self-Healing CLI</text>
+  <rect x="40" y="188" width="820" height="30" rx="6" fill="#0F172A" stroke="#334155"/>
+  <text x="60" y="208" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="13.5" font-weight="600">⭐ Earned 55+ Community Stars Across 31-Pillar Open-Source Architecture</text>
+</svg>
