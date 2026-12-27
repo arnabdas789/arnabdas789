@@ -42,7 +42,7 @@ inp.addEventListener('keydown', e => {
   else if(cmd === 'ast') log(`AST Nodes: ${topo.fleet_nodes} | Functions: ${topo.total_ast_functions} | Classes: ${topo.total_ast_classes} | Merkle: ${topo.merkle_root}`);
   else if(cmd === 'bench') log((tel.benchmarks?.engines || []).map(x=>`• ${x.engine}: ${x.metric} (${x.time_ms}ms)`).join('\n') || 'No benchmark data');
   else if(cmd === 'top') log((topo.nodes || []).slice(0,8).map(n=>`• ${n.id.padEnd(28)} LOC:${String(n.loc).padEnd(5)} Entropy:${n.entropy}`).join('\n'));
-  else if(cmd === 'portal') window.open('https://github.io', '_blank');
+  else if(cmd === 'portal') window.open('https://github.io/arnabx-ecosystem-hub/'', '_blank');
   else if(cmd === 'clear') out.innerHTML = '';
   else log('Unknown command. Type "help".');
 });
