@@ -1,29 +1,64 @@
-<svg width="900" height="275" viewBox="0 0 900 275" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="4" y="4" width="892" height="267" rx="18" fill="#050914" stroke="#F59E0B" stroke-width="2.6"/>
-  <text x="450" y="44" text-anchor="middle" fill="#FBBF24" font-family="sans-serif" font-size="24" font-weight="900" letter-spacing="1">SYSTEM MILESTONES &amp; TELEMETRY</text>
-  <text x="450" y="68" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="13.5" font-weight="bold">VERIFIED AUTONOMOUS ARCHITECTURE ACHIEVEMENTS</text>
+<svg width="1000" height="270" viewBox="0 0 1000 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgM" x1="0" y1="0" x2="1000" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#04060E"/>
+      <stop offset="50%" stop-color="#0B0F1D"/>
+      <stop offset="100%" stop-color="#04060E"/>
+    </linearGradient>
+    <linearGradient id="goldBorder" x1="0" y1="0" x2="1000" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FF2A5F"/>
+      <stop offset="100%" stop-color="#00F5D4"/>
+    </linearGradient>
+    <filter id="glowM" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
 
-  <rect x="26" y="88" width="414" height="76" rx="14" fill="#0B1326" stroke="#00F0FF" stroke-width="1.8"/>
-  <circle cx="64" cy="126" r="22" fill="#082F49" stroke="#00F0FF" stroke-width="1.8"/>
-  <text x="64" y="132" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="14" font-weight="bold">112+</text>
-  <text x="98" y="119" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">112+ Live Repos &amp; Pages</text>
-  <text x="98" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="14">Zero-backend web apps via CI/CD</text>
+  <polygon points="22,6 978,6 994,22 994,248 978,264 22,264 6,248 6,22" fill="url(#bgM)" stroke="url(#goldBorder)" stroke-width="2.2"/>
+  
+  <!-- Header -->
+  <text x="500" y="36" text-anchor="middle" fill="#FBBF24" font-family="sans-serif" font-weight="900" font-size="18" letter-spacing="2.5" filter="url(#glowM)">SYSTEM MILESTONES &amp; 3D TELEMETRY</text>
+  <text x="500" y="54" text-anchor="middle" fill="#64748B" font-family="monospace" font-size="10.5" letter-spacing="2">VERIFIED AUTONOMOUS ARCHITECTURE ACHIEVEMENTS</text>
 
-  <rect x="460" y="88" width="414" height="76" rx="14" fill="#0B1326" stroke="#A855F7" stroke-width="1.8"/>
-  <circle cx="498" cy="126" r="22" fill="#2E1065" stroke="#A855F7" stroke-width="1.8"/>
-  <text x="498" y="132" text-anchor="middle" fill="#E879F9" font-family="monospace" font-size="14" font-weight="bold">90X</text>
-  <text x="532" y="119" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">90+ Super-Lab Engines</text>
-  <text x="532" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="14">Quantum, AI Core, AES-256 &amp; ZKP</text>
+  <!-- Card 1 (Top Left - Cyan) -->
+  <g transform="translate(32, 72)">
+    <rect x="4" y="4" width="454" height="76" rx="10" fill="#00F5D4" fill-opacity="0.12"/>
+    <rect x="0" y="0" width="454" height="76" rx="10" fill="#070D1C" stroke="#00F5D4" stroke-width="1.5"/>
+    <circle cx="42" cy="38" r="22" fill="#041E24" stroke="#00F5D4" stroke-width="2" filter="url(#glowM)"/>
+    <text x="42" y="43" text-anchor="middle" fill="#00F5D4" font-family="monospace" font-weight="900" font-size="13">112+</text>
+    <text x="78" y="33" fill="#F8FAFC" font-family="sans-serif" font-weight="800" font-size="15.5">112+ Live Repositories &amp; Web Engines</text>
+    <text x="78" y="54" fill="#94A3B8" font-family="monospace" font-size="11.5">Zero-backend apps deployed via autonomous CI/CD</text>
+  </g>
 
-  <rect x="26" y="178" width="414" height="76" rx="14" fill="#0B1326" stroke="#22C55E" stroke-width="1.8"/>
-  <circle cx="64" cy="216" r="22" fill="#052E16" stroke="#22C55E" stroke-width="1.8"/>
-  <text x="64" y="222" text-anchor="middle" fill="#4ADE80" font-family="monospace" font-size="14" font-weight="bold">OPS</text>
-  <text x="98" y="209" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">Autonomous Ops Tower</text>
-  <text x="98" y="233" fill="#CBD5E1" font-family="sans-serif" font-size="14">6-hourly self-healing Actions sync</text>
+  <!-- Card 2 (Top Right - Purple/Pink) -->
+  <g transform="translate(510, 72)">
+    <rect x="4" y="4" width="454" height="76" rx="10" fill="#A855F7" fill-opacity="0.12"/>
+    <rect x="0" y="0" width="454" height="76" rx="10" fill="#070D1C" stroke="#A855F7" stroke-width="1.5"/>
+    <circle cx="42" cy="38" r="22" fill="#1E0B36" stroke="#C084FC" stroke-width="2" filter="url(#glowM)"/>
+    <text x="42" y="43" text-anchor="middle" fill="#E879F9" font-family="monospace" font-weight="900" font-size="13">90+</text>
+    <text x="78" y="33" fill="#F8FAFC" font-family="sans-serif" font-weight="800" font-size="15.5">90+ Super-Lab Interactive Engines</text>
+    <text x="78" y="54" fill="#94A3B8" font-family="monospace" font-size="11.5">Quantum Bloch, AI Core, AES-256 Crypto &amp; DSP</text>
+  </g>
 
-  <rect x="460" y="178" width="414" height="76" rx="14" fill="#0B1326" stroke="#F59E0B" stroke-width="1.8"/>
-  <circle cx="498" cy="216" r="22" fill="#451A03" stroke="#F59E0B" stroke-width="1.8"/>
-  <text x="498" y="222" text-anchor="middle" fill="#FBBF24" font-family="monospace" font-size="14" font-weight="bold">55+</text>
-  <text x="532" y="209" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">55+ Community Stars</text>
-  <text x="532" y="233" fill="#CBD5E1" font-family="sans-serif" font-size="14">31-Pillar modular architecture</text>
+  <!-- Card 3 (Bottom Left - Emerald) -->
+  <g transform="translate(32, 164)">
+    <rect x="4" y="4" width="454" height="76" rx="10" fill="#10B981" fill-opacity="0.12"/>
+    <rect x="0" y="0" width="454" height="76" rx="10" fill="#070D1C" stroke="#10B981" stroke-width="1.5"/>
+    <circle cx="42" cy="38" r="22" fill="#05241B" stroke="#10B981" stroke-width="2" filter="url(#glowM)"/>
+    <text x="42" y="43" text-anchor="middle" fill="#34D399" font-family="monospace" font-weight="900" font-size="13">OPS</text>
+    <text x="78" y="33" fill="#F8FAFC" font-family="sans-serif" font-weight="800" font-size="15.5">Autonomous Ops Tower &amp; DevCLI</text>
+    <text x="78" y="54" fill="#94A3B8" font-family="monospace" font-size="11.5">6-hourly self-healing GitHub Actions mesh sync</text>
+  </g>
+
+  <!-- Card 4 (Bottom Right - Gold) -->
+  <g transform="translate(510, 164)">
+    <rect x="4" y="4" width="454" height="76" rx="10" fill="#F59E0B" fill-opacity="0.12"/>
+    <rect x="0" y="0" width="454" height="76" rx="10" fill="#070D1C" stroke="#F59E0B" stroke-width="1.5"/>
+    <circle cx="42" cy="38" r="22" fill="#291A04" stroke="#FBBF24" stroke-width="2" filter="url(#glowM)"/>
+    <text x="42" y="43" text-anchor="middle" fill="#FBBF24" font-family="monospace" font-weight="900" font-size="13">31x</text>
+    <text x="78" y="33" fill="#F8FAFC" font-family="sans-serif" font-weight="800" font-size="15.5">31-Pillar Modular Ecosystem</text>
+    <text x="78" y="54" fill="#94A3B8" font-family="monospace" font-size="11.5">55+ Open-Source Stars • Unified App Store Matrix</text>
+  </g>
 </svg>

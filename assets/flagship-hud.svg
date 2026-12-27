@@ -1,29 +1,67 @@
-<svg width="900" height="275" viewBox="0 0 900 275" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="4" y="4" width="892" height="267" rx="18" fill="#050914" stroke="#00F0FF" stroke-width="2.6"/>
-  <text x="450" y="44" text-anchor="middle" fill="#38BDF8" font-family="sans-serif" font-size="24" font-weight="900" letter-spacing="1">FLAGSHIP SYSTEMS &amp; NEURAL ENGINES</text>
-  <text x="450" y="68" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="13.5" font-weight="bold">ZERO-DEPENDENCY CORE INFRASTRUCTURE // ARNABDAS789</text>
+<svg width="1000" height="220" viewBox="0 0 1000 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgF" x1="0" y1="0" x2="1000" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#03050B"/>
+      <stop offset="50%" stop-color="#091126"/>
+      <stop offset="100%" stop-color="#03050B"/>
+    </linearGradient>
+    <linearGradient id="borderF" x1="0" y1="0" x2="1000" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF2A5F"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#00F5D4"/>
+    </linearGradient>
+    <filter id="glowF" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
 
-  <rect x="26" y="88" width="414" height="76" rx="14" fill="#0B1326" stroke="#F59E0B" stroke-width="1.8"/>
-  <circle cx="64" cy="126" r="22" fill="#451A03" stroke="#F59E0B" stroke-width="1.8"/>
-  <text x="64" y="132" text-anchor="middle" fill="#FBBF24" font-family="monospace" font-size="13" font-weight="bold">LAG</text>
-  <text x="98" y="119" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">arnab-x-lag &amp; arnab-x-kv</text>
-  <text x="98" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="14">5-Node Raft Consensus &amp; LSM Storage</text>
+  <polygon points="20,6 980,6 994,20 994,200 980,214 20,214 6,200 6,20" fill="url(#bgF)" stroke="url(#borderF)" stroke-width="2.2"/>
+  <text x="500" y="34" text-anchor="middle" fill="#00F5D4" font-family="monospace" font-weight="800" font-size="14" letter-spacing="2.2" filter="url(#glowF)">FLAGSHIP DISTRIBUTED &amp; SWARM ENGINES // LIVE MESH</text>
 
-  <rect x="460" y="88" width="414" height="76" rx="14" fill="#0B1326" stroke="#00F0FF" stroke-width="1.8"/>
-  <circle cx="498" cy="126" r="22" fill="#082F49" stroke="#00F0FF" stroke-width="1.8"/>
-  <text x="498" y="132" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="13" font-weight="bold">VM</text>
-  <text x="532" y="119" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">arnab-x-wasm &amp; arnab-x-vm</text>
-  <text x="532" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="14">Bytecode Emitter &amp; Mark-Sweep GC</text>
+  <!-- Animated Swarm Bus Line -->
+  <line x1="140" y1="115" x2="860" y2="115" stroke="#1E293B" stroke-width="3"/>
+  <line x1="140" y1="115" x2="860" y2="115" stroke="#00F5D4" stroke-width="2" stroke-dasharray="18 24">
+    <animate attributeName="stroke-dashoffset" from="84" to="0" dur="1.5s" repeatCount="indefinite"/>
+  </line>
 
-  <rect x="26" y="178" width="414" height="76" rx="14" fill="#0B1326" stroke="#22C55E" stroke-width="1.8"/>
-  <circle cx="64" cy="216" r="22" fill="#052E16" stroke="#22C55E" stroke-width="1.8"/>
-  <text x="64" y="222" text-anchor="middle" fill="#4ADE80" font-family="monospace" font-size="13" font-weight="bold">ZKP</text>
-  <text x="98" y="209" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">arnab-x-zkp &amp; arnab-x-sql</text>
-  <text x="98" y="233" fill="#CBD5E1" font-family="sans-serif" font-size="14">secp256k1 Schnorr ZKP &amp; MVCC B+Tree</text>
+  <!-- Node 1 -->
+  <g transform="translate(40, 62)">
+    <rect x="0" y="0" width="210" height="115" rx="10" fill="#060C1A" stroke="#00F5D4" stroke-width="1.5"/>
+    <text x="105" y="28" text-anchor="middle" fill="#00F5D4" font-family="monospace" font-weight="800" font-size="13">arnab-x-zkp</text>
+    <text x="105" y="50" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-weight="700" font-size="12">Zero-Knowledge Proofs</text>
+    <text x="105" y="70" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">secp256k1 Schnorr + Pedersen</text>
+    <rect x="45" y="84" width="120" height="18" rx="9" fill="#042F2E"/>
+    <text x="105" y="96" text-anchor="middle" fill="#2DD4BF" font-family="monospace" font-size="9.5" font-weight="700">CRYPTO_CORE // OK</text>
+  </g>
 
-  <rect x="460" y="178" width="414" height="76" rx="14" fill="#0B1326" stroke="#A855F7" stroke-width="1.8"/>
-  <circle cx="498" cy="216" r="22" fill="#2E1065" stroke="#A855F7" stroke-width="1.8"/>
-  <text x="498" y="222" text-anchor="middle" fill="#E879F9" font-family="monospace" font-size="13" font-weight="bold">NN</text>
-  <text x="532" y="209" fill="#FFFFFF" font-family="sans-serif" font-size="16.5" font-weight="800">arnab-x-nn &amp; das-x-arnab</text>
-  <text x="532" y="233" fill="#CBD5E1" font-family="sans-serif" font-size="14">Reverse-Mode Autograd &amp; Swarm AST</text>
+  <!-- Node 2 -->
+  <g transform="translate(276, 62)">
+    <rect x="0" y="0" width="210" height="115" rx="10" fill="#060C1A" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="105" y="28" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-weight="800" font-size="13">arnab-x-lag</text>
+    <text x="105" y="50" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-weight="700" font-size="12">5-Node Raft Consensus</text>
+    <text x="105" y="70" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">CRC32 WAL + Leader Election</text>
+    <rect x="45" y="84" width="120" height="18" rx="9" fill="#172554"/>
+    <text x="105" y="96" text-anchor="middle" fill="#60A5FA" font-family="monospace" font-size="9.5" font-weight="700">SWARM_RAFT // SYNC</text>
+  </g>
+
+  <!-- Node 3 -->
+  <g transform="translate(512, 62)">
+    <rect x="0" y="0" width="210" height="115" rx="10" fill="#060C1A" stroke="#A855F7" stroke-width="1.5"/>
+    <text x="105" y="28" text-anchor="middle" fill="#C084FC" font-family="monospace" font-weight="800" font-size="13">das-x-arnab</text>
+    <text x="105" y="50" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-weight="700" font-size="12">AST Blast-Radius Engine</text>
+    <text x="105" y="70" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">Static Graph + JIT VM Runtime</text>
+    <rect x="45" y="84" width="120" height="18" rx="9" fill="#3B0764"/>
+    <text x="105" y="96" text-anchor="middle" fill="#E879F9" font-family="monospace" font-size="9.5" font-weight="700">AST_ENGINE // LIVE</text>
+  </g>
+
+  <!-- Node 4 -->
+  <g transform="translate(748, 62)">
+    <rect x="0" y="0" width="210" height="115" rx="10" fill="#060C1A" stroke="#FF2A5F" stroke-width="1.5"/>
+    <text x="105" y="28" text-anchor="middle" fill="#FF2A5F" font-family="monospace" font-weight="800" font-size="13">quantum-bloch</text>
+    <text x="105" y="50" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-weight="700" font-size="12">Qubit &amp; Chaos Simulator</text>
+    <text x="105" y="70" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">Bloch Sphere + N-Body Gravity</text>
+    <rect x="45" y="84" width="120" height="18" rx="9" fill="#4C0519"/>
+    <text x="105" y="96" text-anchor="middle" fill="#FB7185" font-family="monospace" font-size="9.5" font-weight="700">QUBIT_SIM // ACTIVE</text>
+  </g>
 </svg>

@@ -1,36 +1,70 @@
-<svg width="900" height="225" viewBox="0 0 900 225" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1000" height="250" viewBox="0 0 1000 250" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgAbout" x1="0" y1="0" x2="900" y2="225" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#050B18"/>
-      <stop offset="100%" stop-color="#0A1428"/>
+    <linearGradient id="bgA" x1="0" y1="0" x2="1000" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#03050C"/>
+      <stop offset="50%" stop-color="#080F24"/>
+      <stop offset="100%" stop-color="#040712"/>
     </linearGradient>
-    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#A855F7"/>
-      <stop offset="100%" stop-color="#00F0FF"/>
+    <linearGradient id="borderA" x1="0" y1="0" x2="1000" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#00F5D4"/>
     </linearGradient>
+    <filter id="glowA" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
-  <rect x="4" y="4" width="892" height="217" rx="18" fill="url(#bgAbout)" stroke="url(#borderGrad)" stroke-width="2.6"/>
-  <path d="M4 38H896" stroke="#1E3A5F" stroke-width="1.5"/>
-  <circle cx="24" cy="21" r="5" fill="#EF4444"/><circle cx="42" cy="21" r="5" fill="#F59E0B"/><circle cx="60" cy="21" r="5" fill="#22C55E"/>
-  <text x="80" y="26" fill="#38BDF8" font-family="monospace" font-size="14" font-weight="bold" letter-spacing="0.8">~/arnabdas789/ABOUT_ME.SYS — NEURAL PROFILE</text>
 
-  <text x="28" y="74" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="900">Full-Stack Systems Architect &amp; AI / Security Engineer</text>
-  <text x="28" y="108" fill="#E2E8F0" font-family="sans-serif" font-size="16" font-weight="500">Building zero-backend browser engines, autonomous Python DevOps,</text>
-  <text x="28" y="134" fill="#E2E8F0" font-family="sans-serif" font-size="16" font-weight="500">and interactive simulations across Cryptography, Quantum, ML &amp; Systems.</text>
+  <polygon points="22,6 978,6 994,22 994,228 978,244 22,244 6,228 6,22" fill="url(#bgA)" stroke="url(#borderA)" stroke-width="2.2"/>
+  <polygon points="27,13 973,13 987,27 987,223 973,237 27,237 13,223 13,27" stroke="#1E293B" stroke-width="1" stroke-dasharray="10 5"/>
 
-  <rect x="28" y="156" width="690" height="44" rx="12" fill="#081630" stroke="#A855F7" stroke-width="1.8"/>
-  <text x="46" y="184" fill="#38BDF8" font-family="monospace" font-size="15.5" font-weight="bold">🌐 arnabdas789.github.io/arnabdas789/   ⚡ Super-Lab: /lab/</text>
+  <!-- Top Window Dots & System Path -->
+  <circle cx="34" cy="30" r="4.5" fill="#FF2A5F"/>
+  <circle cx="50" cy="30" r="4.5" fill="#F59E0B"/>
+  <circle cx="66" cy="30" r="4.5" fill="#10B981"/>
+  <text x="86" y="34" fill="#38BDF8" font-family="monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">arnabdas789/ABOUT_ME.SYS — 3D NEURAL PROFILE</text>
 
-  <g transform="translate(740, 52)">
-    <rect x="0" y="0" width="136" height="148" rx="18" fill="#070E1F" stroke="#A855F7" stroke-width="2.4"/>
-    <path d="M26 60 C24 22, 112 22, 110 60 L116 86 L96 68 L84 84 L68 64 L52 84 L40 68 L20 86 Z" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
-    <path d="M42 56 L42 76 Q68 102 94 76 L94 56 Z" fill="#FDE68A"/>
-    <path d="M35 62 C43 37, 93 37, 101 62 L87 52 L74 63 L68 48 L60 63 L47 52 Z" fill="#090D16"/>
-    <rect x="43" y="62" width="50" height="16" rx="8" fill="#020617" stroke="#00F0FF" stroke-width="2.2"/>
-    <rect x="49" y="67" width="14" height="6" rx="3" fill="#00F0FF"/>
-    <rect x="73" y="67" width="14" height="6" rx="3" fill="#00F0FF"/>
-    <path d="M28 144 L38 102 L68 116 L98 102 L108 144 Z" fill="#1E1B4B" stroke="#00F0FF" stroke-width="2"/>
-    <text x="68" y="136" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="11.5" font-weight="bold">ARNAB//AI</text>
+  <!-- Main Title & Bio -->
+  <text x="32" y="72" fill="#F8FAFC" font-family="sans-serif" font-weight="800" font-size="23">Full-Stack Systems Architect &amp; AI / Security Engineer</text>
+  <text x="32" y="102" fill="#94A3B8" font-family="sans-serif" font-size="14.5">Architecting zero-backend browser engines, autonomous Python DevOps pipelines,</text>
+  <text x="32" y="124" fill="#94A3B8" font-family="sans-serif" font-size="14.5">and interactive 3D simulations across Cryptography, Quantum, ML &amp; Distributed VMs.</text>
+
+  <!-- 3D Recessed Terminal Command Bar -->
+  <g transform="translate(32, 148)">
+    <polygon points="0,0 715,0 726,11 726,56 0,56" fill="#040814" stroke="#00F5D4" stroke-width="1.3"/>
+    <text x="16" y="23" fill="#00F5D4" font-family="monospace" font-size="12" font-weight="700">
+      &gt; PORTAL: <tspan fill="#E2E8F0">arnabdas789.github.io/arnabdas789/</tspan>  <tspan fill="#FF2A5F">|</tspan>  SUPER-LAB: <tspan fill="#FBBF24">/lab/</tspan>
+    </text>
+    <text x="16" y="43" fill="#64748B" font-family="monospace" font-size="11">
+      STATUS: <tspan fill="#10B981">AUTONOMOUS_SYNC_ACTIVE</tspan> • ZERO_SERVER_LATENCY <tspan fill="#00F5D4">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan>
+    </text>
+  </g>
+
+  <!-- Right 3D Holographic Cyber-Architect Avatar Pod -->
+  <g transform="translate(875, 128)">
+    <ellipse cx="0" cy="78" rx="58" ry="12" fill="#00F5D4" fill-opacity="0.15" filter="url(#glowA)"/>
+    <ellipse cx="0" cy="78" rx="46" ry="8" fill="#050B18" stroke="#00F5D4" stroke-width="1.5"/>
+
+    <!-- Floating Avatar -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-5; 0,5; 0,-5" dur="3s" repeatCount="indefinite"/>
+      <!-- Outer Hex Shield -->
+      <polygon points="0,-64 55,-32 55,32 0,64 -55,32 -55,-32" fill="#081226" stroke="#3B82F6" stroke-width="2" filter="url(#glowA)"/>
+      <!-- Cyber Hood -->
+      <path d="M -32 22 C -32 -28, 32 -28, 32 22 L 24 34 L -24 34 Z" fill="#0F172A" stroke="#00F5D4" stroke-width="2"/>
+      <!-- Visor -->
+      <rect x="-22" y="-6" width="44" height="14" rx="4" fill="#020617" stroke="#FF2A5F" stroke-width="1.5"/>
+      <!-- Glowing Cyber Eyes -->
+      <rect x="-15" y="-2" width="10" height="5" rx="2" fill="#00F5D4" filter="url(#glowA)">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="5" y="-2" width="10" height="5" rx="2" fill="#00F5D4" filter="url(#glowA)">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite"/>
+      </rect>
+      <!-- Chest Core -->
+      <polygon points="0,18 10,26 0,34 -10,26" fill="#FF2A5F" filter="url(#glowA)"/>
+    </g>
+    <text x="0" y="98" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="9" font-weight="700" letter-spacing="1.4">AVATAR // v3.0</text>
   </g>
 </svg>
