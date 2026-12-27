@@ -1,8 +1,8 @@
-import urllib.request, json, datetime, re
+import os, urllib.request, json, datetime, re
 
 user = "arnabdas789"
 api_url = "https://" + "api.github." + f"com/users/{user}/repos?per_page=100&sort=updated"
-req = urllib.request.Request(api_url, headers={"User-Agent": "ArnabX-Ecosystem-Bot"})
+req = urllib.request.Request(api_url, headers={"User-Agent": "ArnabX-Ecosystem-Bot", "Authorization": f"Bearer {os.environ.get('GITHUB_TOKEN', '')}"})
 repos = [r for r in json.loads(urllib.request.urlopen(req).read().decode()) if not r["fork"] and r["name"] != user]
 
 total_repos = len(repos)

@@ -13,6 +13,8 @@ jobs:
       - name: Verify Python Script
         run: python3 -m py_compile scripts/sync_ecosystem.py
       - name: Sync README, SVG Stats & Live Portfolio
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/sync_ecosystem.py
       - name: Commit & Deploy Updates
         run: |
