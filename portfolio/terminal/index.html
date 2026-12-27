@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ArnabX Neural Web Terminal • Interactive OS Console</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#02050e;color:#e2e8f0;font-family:'JetBrains Mono',monospace;display:flex;flex-direction:column;height:100vh}
+.top{background:#060d1f;border-bottom:1.5px solid #00f0ff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.top h1{margin:0;font-size:1.05rem;color:#38bdf8}
+.nav a{background:#1e293b;color:#38bdf8;text-decoration:none;padding:6px 11px;border-radius:8px;font-size:.8rem;font-weight:700;margin-left:6px}
+#out{flex:1;overflow-y:auto;padding:16px;font-size:.9rem;line-height:1.55;white-space:pre-wrap}
+.prompt{display:flex;align-items:center;background:#060d1f;border-top:1px solid #1e293b;padding:12px 16px}
+.prompt span{color:#22c55e;font-weight:bold;margin-right:8px}
+input{flex:1;background:transparent;border:none;color:#f8fafc;font-family:inherit;font-size:.95rem;outline:none}
+.c-cyan{color:#00f0ff}.c-purp{color:#c084fc}.c-green{color:#4ade80}.c-warn{color:#fbbf24}
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>💻 ArnabX Neural Web Terminal v6.0 (100 Live Repos)</h1>
+  <div class="nav">
+    <a href="../">🏠 App Store</a>
+    <a href="../nexus-3d/">🌐 3D Nexus</a>
+    <a href="../lab/">⚡ Lab v1</a>
+    <a href="../lab-v2/">🚀 Visual v2</a>
+  </div>
+</div>
+<div id="out"></div>
+<div class="prompt"><span>arnabx@cloud:~$</span><input id="cmd" autofocus placeholder="Type 'help' and press Enter..." onkeydown="if(event.key==='Enter')exec()"/></div>
+<script>
+const out=document.getElementById("out"),inp=document.getElementById("cmd");
+let repoList=[];
+fetch("https://api."+"github.com").then(r=>r.json()).then(d=>{repoList=d.filter(x=>!x.fork).map(x=>x.name)});
+function log(html){out.innerHTML+=html+"\n";out.scrollTop=out.scrollHeight;}
+log(`<span class="c-cyan">╔══════════════════════════════════════════════════════════╗
+║   ARNABX NEURAL OS TERMINAL v6.0 • 100 LIVE ENGINES      ║
+╚══════════════════════════════════════════════════════════╝</span>
+Type <span class="c-green">help</span> to view available commands.\n`);
+
+async function exec(){
+  const raw=inp.value.trim(); if(!raw)return; inp.value="";
+  log(`<span class="c-green">arnabx@cloud:~$</span> ${raw}`);
+  const [c,...args]=raw.split(" "), arg=args.join(" ");
+  if(c==="help"){
+    log(`<span class="c-cyan">Available Commands:</span>
+  <span class="c-green">repos [filter]</span>   - List/search all 100 live repositories
+  <span class="c-green">launch &lt;repo&gt;</span>    - Open any live GitHub Pages app in new tab
+  <span class="c-green">sha256 &lt;text&gt;</span>    - Compute WebCrypto SHA-256 hash
+  <span class="c-green">rsa &lt;number&gt;</span>     - Encrypt integer with RSA (e=17, n=3233)
+  <span class="c-green">prime &lt;number&gt;</span>   - Run Miller-Rabin / deterministic primality test
+  <span class="c-green">quantum</span>          - Simulate Hadamard Qubit superposition collapse
+  <span class="c-green">sysinfo</span>          - Display ArnabX 31-Pillar architecture telemetry
+  <span class="c-green">clear</span>            - Clear terminal output`);
+  } else if(c==="clear"){ out.innerHTML=""; }
+  else if(c==="repos"){
+    const f=(arg||"").toLowerCase(), m=repoList.filter(r=>r.includes(f));
+    log(`<span class="c-purp">Found ${m.length} repositories:</span>\n`+(m.slice(0,30).join("  ")+(m.length>30?`\n...and ${m.length-30} more`:"")));
+  } else if(c==="launch"){
+    if(!arg)return log(`<span class="c-warn">Usage: launch arnabx-raycaster-3d</span>`);
+    const url="https://arnabdas789."+"github.io/"+arg+"/";
+    log(`<span class="c-cyan">🚀 Launching ${url}...</span>`); window.open(url,"_blank");
+  } else if(c==="sha256"){
+    const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(arg||"ArnabX"));
+    const h=Array.from(new Uint8Array(b)).map(x=>x.toString(16).padStart(2,"0")).join("");
+    log(`<span class="c-cyan">SHA-256:</span> ${h}`);
+  } else if(c==="rsa"){
+    const m=BigInt(parseInt(arg)||42)%3233n, enc=(m**17n)%3233n, dec=(enc**2753n)%3233n;
+    log(`<span class="c-purp">RSA-3233:</span> Plain=${m} -> Cipher=${enc} -> Decrypted=${dec}`);
+  } else if(c==="prime"){
+    const n=parseInt(arg)||97; let p=n>1; for(let i=2;i*i<=n;i++)if(n%i===0)p=false;
+    log(`<span class="c-cyan">Primality(${n}):</span> ${p?"PRIME ✅":"COMPOSITE ❌"}`);
+  } else if(c==="quantum"){
+    const a=Math.random(), p0=(a*100).toFixed(2), p1=((1-a)*100).toFixed(2);
+    log(`<span class="c-purp">Hadamard |ψ⟩:</span> |0⟩=${p0}% | |1⟩=${p1}% -> Collapsed to <span class="c-green">${Math.random()<a?"|0⟩":"|1⟩"}</span>`);
+  } else if(c==="sysinfo"){
+    log(`<span class="c-cyan">Architect:</span> Arnab Das (Howrah, WB, India)
+<span class="c-cyan">Ecosystem:</span> 100 Live Repos | 90 Super-Lab Engines | 31 Pillars
+<span class="c-cyan">Subsystems:</span> App Store, 3D Neural Nexus, Lab v1-v4, Ops Tower`);
+  } else { log(`<span class="c-warn">Unknown command '${c}'. Type 'help'.</span>`); }
+}
+</script>
+</body>
+</html>
