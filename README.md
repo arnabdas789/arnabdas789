@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/hero-banner.svg" alt="Arnab Das Cyber HUD Banner" width="100%" />
+  <img src="https://arnabdas789.github.io/arnabdas789/assets/hero-banner.svg" alt="Arnab Das Cyber HUD Banner" width="100%" />
   <br/><br/>
-  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/about-hud.svg" alt="About Me HUD" width="100%" />
+  <img src="https://arnabdas789.github.io/arnabdas789/assets/about-hud.svg" alt="About Me HUD" width="100%" />
   <br/><br/>
-  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/achievements-hud.svg" alt="My System Achievements HUD" width="100%" />
+  <img src="https://arnabdas789.github.io/arnabdas789/assets/achievements-hud.svg" alt="My System Achievements HUD" width="100%" />
 </div>
 
 ### 🧠 Engineering Pillars & Architecture Matrix
@@ -47,11 +47,11 @@
 
 | Repository | Overview | Stars |
 | :--- | :--- | :--- |
+| **[arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub)** | Master Command Portal connecting 31 Verified ArnabX Open-Sou | ⭐ 0 |
 | **[arnabx-lorenz-attractor](https://github.com/arnabdas789/arnabx-lorenz-attractor)** | 🦋 Chaos Theory Lorenz Trajectory | ⭐ 0 |
 | **[arnabx-nand-alu](https://github.com/arnabdas789/arnabx-nand-alu)** | 🔌 4-Bit ALU Carry-Lookahead Adder | ⭐ 0 |
 | **[arnabx-base58-bitcoin](https://github.com/arnabdas789/arnabx-base58-bitcoin)** | 🪙 Cryptographic Base58Check Encoder | ⭐ 0 |
 | **[arnabx-crc32-hardware](https://github.com/arnabdas789/arnabx-crc32-hardware)** | 🛡️ IEEE 802.3 CRC-32 Checksum | ⭐ 0 |
-| **[arnabx-kalman-filter](https://github.com/arnabdas789/arnabx-kalman-filter)** | 📡 1D Kalman Sensor Fusion Filter | ⭐ 0 |
 
 ---
 

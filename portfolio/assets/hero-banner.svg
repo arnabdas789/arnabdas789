@@ -1,0 +1,28 @@
+<svg width="900" height="260" viewBox="0 0 900 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#030712"/><stop offset="50%" stop-color="#0B132B"/><stop offset="100%" stop-color="#050B1A"/>
+    </linearGradient>
+    <linearGradient id="neon1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/><stop offset="50%" stop-color="#A855F7"/><stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="892" height="252" rx="18" fill="url(#bg1)" stroke="url(#neon1)" stroke-width="3"/>
+  <path d="M28 4H110M790 4H872M28 256H110M790 256H872" stroke="#00F0FF" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="135" cy="130" r="82" stroke="#00F0FF" stroke-width="2" stroke-dasharray="12 6"/>
+  <circle cx="135" cy="130" r="70" fill="#091326" stroke="#A855F7" stroke-width="3"/>
+  <text x="135" y="125" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="28" font-weight="bold">AX//100</text>
+  <text x="135" y="148" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="11">CORE ARCHITECT</text>
+  <text x="248" y="54" fill="#00F0FF" font-family="monospace" font-size="11.5" font-weight="bold">// SYSTEM_ARCHITECT_ID: ARNABX-01</text>
+  <text x="248" y="102" fill="#FFFFFF" font-family="sans-serif" font-size="44" font-weight="900">Arnab Das</text>
+  <text x="248" y="136" fill="#38BDF8" font-family="sans-serif" font-size="19.5" font-weight="700">Open-Source Architect | AI, Quantum and Cybersecurity</text>
+  <text x="248" y="166" fill="#94A3B8" font-family="sans-serif" font-size="13.5">31-Pillar ArnabX Ecosystem | Autonomous DevCLI | 100+ Live Web Engines</text>
+  <rect x="248" y="186" width="380" height="34" rx="10" fill="#071326" stroke="#00F0FF" stroke-width="1.5"/>
+  <circle cx="268" cy="203" r="5.5" fill="#22C55E"/>
+  <text x="284" y="208" fill="#F8FAFC" font-family="monospace" font-size="12" font-weight="bold">ONLINE // 100 LIVE REPOS | OPEN TO COLLAB</text>
+  <g transform="translate(765, 62)">
+    <rect x="0" y="30" width="8" height="80" rx="4" fill="#00F0FF"/><rect x="16" y="10" width="8" height="120" rx="4" fill="#A855F7"/>
+    <rect x="32" y="45" width="8" height="50" rx="4" fill="#38BDF8"/><rect x="48" y="20" width="8" height="100" rx="4" fill="#F59E0B"/>
+    <rect x="64" y="38" width="8" height="64" rx="4" fill="#22C55E"/><rect x="80" y="15" width="8" height="110" rx="4" fill="#00F0FF"/>
+  </g>
+</svg>

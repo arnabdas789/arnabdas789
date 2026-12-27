@@ -1,0 +1,22 @@
+<svg width="900" height="190" viewBox="0 0 900 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="892" height="182" rx="16" fill="#060D1C" stroke="#38BDF8" stroke-width="2.2"/>
+  <path d="M4 32H896" stroke="#1E3A5F" stroke-width="1.2"/>
+  <circle cx="22" cy="18" r="4" fill="#EF4444"/><circle cx="36" cy="18" r="4" fill="#F59E0B"/><circle cx="50" cy="18" r="4" fill="#22C55E"/>
+  <text x="68" y="22" fill="#38BDF8" font-family="monospace" font-size="11.5" font-weight="bold">~/arnabdas789/ABOUT_ME.SYS — NEURAL PROFILE</text>
+  <text x="26" y="62" fill="#FFFFFF" font-family="sans-serif" font-size="21" font-weight="800">Full-Stack Systems Architect and AI / Security Engineer</text>
+  <text x="26" y="90" fill="#CBD5E1" font-family="sans-serif" font-size="13.5">Building zero-backend browser engines, autonomous Python DevOps automation,</text>
+  <text x="26" y="112" fill="#CBD5E1" font-family="sans-serif" font-size="13.5">and interactive simulations across Cryptography, Quantum, ML and Systems.</text>
+  <rect x="26" y="134" width="685" height="36" rx="10" fill="#08142B" stroke="#A855F7" stroke-width="1.5"/>
+  <text x="42" y="157" fill="#38BDF8" font-family="monospace" font-size="12.5" font-weight="bold">App Store: arnabdas789.github.io/arnabdas789/ | Super-Lab: /lab/</text>
+  <g transform="translate(738, 40)">
+    <rect x="0" y="0" width="136" height="134" rx="18" fill="#070E1F" stroke="#A855F7" stroke-width="2.2"/>
+    <path d="M26 58 C24 22, 112 22, 110 58 L116 84 L96 66 L84 82 L68 62 L52 82 L40 66 L20 84 Z" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M42 54 L42 74 Q68 100 94 74 L94 54 Z" fill="#FDE68A"/>
+    <path d="M35 60 C43 35, 93 35, 101 60 L87 50 L74 61 L68 46 L60 61 L47 50 Z" fill="#090D16"/>
+    <rect x="43" y="60" width="50" height="15" rx="7" fill="#020617" stroke="#00F0FF" stroke-width="2"/>
+    <rect x="49" y="65" width="14" height="5" rx="2.5" fill="#00F0FF"/>
+    <rect x="73" y="65" width="14" height="5" rx="2.5" fill="#00F0FF"/>
+    <path d="M28 132 L38 96 L68 110 L98 96 L108 132 Z" fill="#1E1B4B" stroke="#00F0FF" stroke-width="1.8"/>
+    <text x="68" y="126" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="9.5" font-weight="bold">ARNAB//AI</text>
+  </g>
+</svg>
