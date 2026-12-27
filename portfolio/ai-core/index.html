@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ArnabX Neural AI Core v7.0 • Live Backprop & Tensor Studio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#030712;color:#f8fafc;font-family:system-ui,sans-serif;padding:18px;background-image:linear-gradient(rgba(30,41,59,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(30,41,59,.35) 1px,transparent 1px);background-size:30px 30px}
+.wrap{max-width:1180px;margin:auto}
+.hud{background:linear-gradient(135deg,#060d1f,#0f172a);border:1.5px solid #00f0ff;border-radius:18px;padding:18px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.hud h1{margin:0;font-size:1.45rem;color:#38bdf8}
+.nav{display:flex;gap:8px;flex-wrap:wrap}
+.nav a,.btn{background:#1e293b;color:#38bdf8;text-decoration:none;padding:8px 13px;border-radius:10px;font-size:.84rem;font-weight:700;border:1px solid #334155;cursor:pointer}
+.btn.act{background:#7c3aed;color:#fff;border-color:#a855f7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.card{background:rgba(15,23,42,.92);border:1px solid #1e293b;border-radius:16px;padding:16px}
+.card h3{margin:0 0 10px;color:#38bdf8;font-size:1.05rem}
+canvas{width:100%;height:230px;background:#020617;border-radius:12px;border:1px solid #1e293b;display:block}
+pre{background:#020617;padding:12px;border-radius:10px;border:1px solid #1e293b;color:#a5f3fc;font-size:.84rem;overflow-x:auto;margin:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hud">
+    <div>
+      <h1>🧠 ArnabX Neural AI Core v7.0 • Real-Time Backpropagation Studio</h1>
+      <div style="color:#94a3b8;font-size:.88rem;margin-top:4px">Live Multi-Layer Perceptron Decision Boundary &amp; Gradient Descent Engine</div>
+    </div>
+    <div class="nav">
+      <a href="../">🏠 App Store (100)</a>
+      <a href="../terminal/">💻 Terminal</a>
+      <a href="../nexus-3d/">🌐 3D Nexus</a>
+      <a href="../telemetry/">📊 Telemetry</a>
+      <button class="btn act" onclick="resetNet()">🔄 Reset Weights</button>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h3>1. 🎯 Live MLP Decision Boundary (2-6-1 Neural Net)</h3>
+      <canvas id="cBound" width="320" height="230"></canvas>
+    </div>
+    <div class="card">
+      <h3>2. 📉 Real-Time Cross-Entropy Loss &amp; Gradient Curve</h3>
+      <canvas id="cLoss" width="320" height="230"></canvas>
+    </div>
+    <div class="card">
+      <h3>3. 🧬 Live Synaptic Weights &amp; Epoch Telemetry</h3>
+      <pre id="stats">Initializing tensors...</pre>
+    </div>
+  </div>
+</div>
+<script>
+const H=6;
+let W1,b1,W2,b2,epoch=0,lossHist=[];
+const data=[{x:-.7,y:-.7,t:0},{x:.7,y:.7,t:0},{x:-.7,y:.7,t:1},{x:.7,y:-.7,t:1},{x:0,y:0,t:1},{x:-.4,y:.4,t:1},{x:.4,y:-.4,t:1},{x:-.4,y:-.4,t:0},{x:.4,y:.4,t:0}];
+function sig(x){return 1/(1+Math.exp(-x))}
+function resetNet(){
+  W1=Array.from({length:H},()=>[Math.random()*2-1,Math.random()*2-1]);
+  b1=Array.from({length:H},()=>0);
+  W2=Array.from({length:H},()=>Math.random()*2-1);
+  b2=0; epoch=0; lossHist=[];
+}
+resetNet();
+
+function forward(x,y){
+  const h=W1.map((w,i)=>sig(w[0]*x+w[1]*y+b1[i]));
+  const o=sig(h.reduce((s,v,i)=>s+v*W2[i],b2));
+  return {h,o};
+}
+
+function trainStep(){
+  const lr=0.35; let loss=0;
+  for(let step=0;step<8;step++){
+    for(const d of data){
+      const {h,o}=forward(d.x,d.y);
+      const err=o-d.t; loss+=err*err;
+      const dO=err*o*(1-o);
+      for(let i=0;i<H;i++){
+        const dH=dO*W2[i]*h[i]*(1-h[i]);
+        W2[i]-=lr*dO*h[i];
+        W1[i][0]-=lr*dH*d.x;
+        W1[i][1]-=lr*dH*d.y;
+        b1[i]-=lr*dH;
+      }
+      b2-=lr*dO;
+    }
+    epoch++;
+  }
+  lossHist.push(loss/data.length);
+  if(lossHist.length>140)lossHist.shift();
+}
+
+function render(){
+  trainStep();
+  const xb=cBound.getContext("2d"),img=xb.createImageData(320,230);
+  for(let px=0;px<320;px+=4)for(let py=0;py<230;py+=4){
+    const x=(px/160)-1,y=(py/115)-1,p=forward(x,y).o;
+    for(let dx=0;dx<4;dx++)for(let dy=0;dy<4;dy++){
+      const k=((py+dy)*320+(px+dx))*4;
+      img.data[k]=p*168; img.data[k+1]=(1-p)*220; img.data[k+2]=255; img.data[k+3]=255;
+    }
+  }
+  xb.putImageData(img,0,0);
+  data.forEach(d=>{
+    xb.fillStyle=d.t?"#facc15":"#020617"; xb.strokeStyle="#fff"; xb.lineWidth=2;
+    xb.beginPath(); xb.arc((d.x+1)*160,(d.y+1)*115,6,0,6.28); xb.fill(); xb.stroke();
+  });
+
+  const xl=cLoss.getContext("2d"); xl.fillStyle="#020617"; xl.fillRect(0,0,320,230);
+  xl.strokeStyle="#00f0ff"; xl.lineWidth=2.5; xl.beginPath();
+  lossHist.forEach((v,i)=>{const px=i*(320/140),py=220-Math.min(200,v*550);i?xl.lineTo(px,py):xl.moveTo(px,py)});
+  xl.stroke();
+
+  const curLoss=lossHist[lossHist.length-1]||0;
+  stats.textContent=`Epoch          : ${epoch}\nMSE Loss       : ${curLoss.toFixed(6)}\nHidden Neurons : ${H} (Sigmoid)\nOutput Bias b2 : ${b2.toFixed(4)}\nW2[0..2]       : [${W2.slice(0,3).map(v=>v.toFixed(3)).join(", ")}]\nStatus         : CONVERGING AT 60 FPS ⚡`;
+  requestAnimationFrame(render);
+}
+render();
+</script>
+</body>
+</html>

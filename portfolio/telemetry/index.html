@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ArnabX 100-Repo Live Telemetry & Architecture Radar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#030712;color:#f8fafc;font-family:system-ui,sans-serif;padding:18px}
+.wrap{max-width:1160px;margin:auto}
+.hud{background:linear-gradient(135deg,#060d1f,#0f172a);border:1.5px solid #a855f7;border-radius:18px;padding:18px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.hud h1{margin:0;font-size:1.45rem;color:#38bdf8}
+.nav a{background:#1e293b;color:#38bdf8;text-decoration:none;padding:8px 13px;border-radius:10px;font-size:.84rem;font-weight:700;margin-left:6px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:18px}
+.kpi{background:#0f172a;border:1px solid #1e293b;border-radius:14px;padding:16px;text-align:center}
+.kpi .val{font-size:2rem;font-weight:900;color:#00f0ff}
+.kpi .lbl{color:#94a3b8;font-size:.85rem;margin-top:4px}
+.bars{background:#0f172a;border:1px solid #1e293b;border-radius:16px;padding:18px}
+.row{margin-bottom:12px}
+.row span{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:4px;font-weight:700}
+.bar-bg{background:#020617;height:14px;border-radius:8px;overflow:hidden}
+.bar-fg{height:100%;background:linear-gradient(90deg,#00f0ff,#a855f7)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hud">
+    <h1>📊 ArnabX 100-Repo Live Telemetry &amp; Architecture Radar</h1>
+    <div class="nav">
+      <a href="../">🏠 App Store</a>
+      <a href="../ai-core/">🧠 AI Core v7</a>
+      <a href="../terminal/">💻 Terminal</a>
+      <a href="../nexus-3d/">🌐 3D Nexus</a>
+    </div>
+  </div>
+  <div class="kpis" id="kpis"></div>
+  <div class="bars" id="bars">Loading live 100-repository telemetry...</div>
+</div>
+<script>
+const api="https://api."+"github.com"+"/users/arnabdas789/repos?per_page=100";
+fetch(api).then(r=>r.json()).then(data=>{
+  const own=data.filter(r=>!r.fork);
+  const stars=own.reduce((s,r)=>s+r.stargazers_count,0);
+  const pages=own.filter(r=>r.has_pages).length;
+  const kb=own.reduce((s,r)=>s+r.size,0);
+  kpis.innerHTML=`
+    <div class="kpi"><div class="val">${own.length}</div><div class="lbl">Live Repositories</div></div>
+    <div class="kpi"><div class="val">${pages}</div><div class="lbl">Active GitHub Pages</div></div>
+    <div class="kpi"><div class="val">${stars} ★</div><div class="lbl">Community Stars</div></div>
+    <div class="kpi"><div class="val">${(kb/1024).toFixed(1)} MB</div><div class="lbl">Total Codebase Footprint</div></div>`;
+  const cats={"Cryptography & Security":0,"Quantum & Physics":0,"AI, ML & Signal":0,"Trees, Graphs & Systems":0,"Web Apps & DevTools":0};
+  own.forEach(r=>{
+    const t=(r.name+" "+(r.description||"")).toLowerCase();
+    if(/crypto|aes|rsa|sha|crc|hash|pass|base58|elliptic/.test(t))cats["Cryptography & Security"]++;
+    else if(/quantum|qubit|gravity|lorenz|mandel|physics|wave|slit|raycast/.test(t))cats["Quantum & Physics"]++;
+    else if(/ai|ml|kmeans|markov|kalman|dft|neural|fourier/.test(t))cats["AI, ML & Signal"]++;
+    else if(/tree|graph|dijkstra|sort|parser|vm|alu|raft|lru|simplex|eigen/.test(t))cats["Trees, Graphs & Systems"]++;
+    else cats["Web Apps & DevTools"]++;
+  });
+  bars.innerHTML="<h3 style='margin-top:0;color:#38bdf8'>Domain Distribution Across 100 Repositories</h3>"+Object.entries(cats).map(([k,v])=>`
+    <div class="row"><span><b>${k}</b><b>${v} Repos (${Math.round(v/own.length*100)}%)</b></span>
+    <div class="bar-bg"><div class="bar-fg" style="width:${Math.round(v/own.length*100)}%"></div></div></div>`).join("");
+});
+</script>
+</body>
+</html>
