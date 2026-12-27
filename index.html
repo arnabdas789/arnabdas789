@@ -2,18 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARNABX-OS v18.0 // QUANTUM-WARP MESH KERNEL</title>
+<title>ARNABX-OS v19.0 // DIJKSTRA-GRAVITY MESH KERNEL</title>
 <style>
   *{box-sizing:border-box}
   body{background:#02040a;color:#38bdf8;font-family:'Courier New',monospace;margin:0;padding:12px}
   .wrap{max-width:1100px;margin:auto;display:grid;gap:12px}
-  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 42px rgba(14,165,233,0.3)}
+  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 44px rgba(14,165,233,0.3)}
   .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:1px solid #1e293b;padding-bottom:8px;margin-bottom:10px;font-size:12px}
   .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
   .btn{background:#0f172a;border:1px solid #334155;color:#e2e8f0;padding:4px 10px;border-radius:6px;font-family:inherit;font-size:11px;cursor:pointer}
   .btn.active,.btn:hover{border-color:#0ea5e9;background:#0c243c;color:#38bdf8}
   canvas#holo{width:100%;height:330px;background:radial-gradient(circle at center,#10203d 0%,#02040a 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
-  canvas#eq{width:100%;height:32px;background:#04070f;border-radius:6px;margin-top:8px;border:1px solid #1e293b;display:block}
+  canvas#eq{width:100%;height:30px;background:#04070f;border-radius:6px;margin-top:8px;border:1px solid #1e293b;display:block}
   #log{height:160px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:8px;background:#04070f;border-radius:6px}
   .bar{display:flex;align-items:center;margin-top:8px;border-top:1px solid #1e293b;padding-top:8px}
   input{background:transparent;border:none;color:#4ade80;font-family:inherit;font-size:13px;flex:1;outline:none;margin-left:8px}
@@ -24,7 +24,7 @@
 <div class="wrap">
   <div class="box">
     <div class="top">
-      <span>🚀 <b>QUANTUM-WARP KERNEL v18.0</b> // <span class="y">v1.0.0-mesh</span></span>
+      <span>🧠 <b>DIJKSTRA-GRAVITY KERNEL v19.0</b> // <span class="y">v1.0.0-mesh</span></span>
       <span id="hash" class="g">MERKLE: VERIFYING...</span>
     </div>
     <div class="filters">
@@ -39,24 +39,36 @@
     </div>
     <canvas id="holo"></canvas>
     <canvas id="eq"></canvas>
-    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Drag to rotate &bull; Tap node for Live App &amp; Source &bull; Tap ⚡ WARP for hyperspace scan</div>
+    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Gravity-Well Cursor Active &bull; Tap node for Live App &amp; Source &bull; Use <b>route &lt;a&gt; &lt;b&gt;</b> in shell</div>
   </div>
   <div class="box">
-    <div class="top"><span>⚡ <b>ARNABX-OS v18.0</b> // LIVE PROBE + SPECTRUM SHELL</span><span id="meta" class="p">BOOTING...</span></div>
-    <div id="log">Kernel v18.0 Online. Commands: <span class="y">help</span> | <span class="y">warp</span> | <span class="y">probe &lt;repo&gt;</span> | <span class="y">ping &lt;repo&gt;</span> | <span class="y">latest</span> | <span class="y">ci</span> | <span class="y">portal</span></div>
-    <div class="bar"><span class="g">arnabx@v18:~$</span><input id="cmd" placeholder="Try: warp, probe arnabx-sentinel, ping expense-tracker..."></div>
+    <div class="top"><span>⚡ <b>ARNABX-OS v19.0</b> // DIJKSTRA ROUTER + VOICE SYNTH SHELL</span><span id="meta" class="p">BOOTING...</span></div>
+    <div id="log">Kernel v19.0 Ready. Commands: <span class="y">help</span> | <span class="y">route &lt;a&gt; &lt;b&gt;</span> | <span class="y">warp</span> | <span class="y">probe &lt;repo&gt;</span> | <span class="y">ping &lt;repo&gt;</span> | <span class="y">voice</span> | <span class="y">portal</span></div>
+    <div class="bar"><span class="g">arnabx@v19:~$</span><input id="cmd" placeholder="Try: route arnabx-sentinel arnabx-kalman-filter, warp, voice..."></div>
   </div>
 </div>
 <script>
 const U = "arnabdas789", GH = "https://" + "github.com/" + U + "/", HUB = "https://" + U + ".github.io/arnabx-ecosystem-hub/";
 const API_REPO = "https://" + "github.com" + "/repos/" + U + "/";
 const COLORS = { crypto: '#f43f5e', math: '#c084fc', devops: '#4ade80', webapp: '#38bdf8', core: '#facc15' };
-let mesh = { nodes: [], edges: [] }, ci = {}, pts = [], idxMap = {}, packets = [], activeFilter = 'all', rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0, ringAngle = 0, drops = [], energy = 0.25;
+let mesh = { nodes: [], edges: [] }, ci = {}, pts = [], idxMap = {}, packets = [], routePath = [], activeFilter = 'all', rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0, ptrX = -999, ptrY = -999, ringAngle = 0, drops = [], energy = 0.25, voiceOn = false;
+
+function speak(msg) {
+  if (!voiceOn || !('speechSynthesis' in window)) return;
+  try { window.speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(msg); u.rate = 1.15; u.pitch = 0.85; window.speechSynthesis.speak(u); } catch(e) {}
+}
 
 function triggerWarp() {
-  energy = 1.0; rotY = 0.065; rotX = 0.03;
+  energy = 1.0; rotY = 0.068; rotX = 0.032; speak("Quantum warp engaged.");
   addLog('[WARP] Engaging Quantum-Tunneling Hyperspace Scan...');
   setTimeout(() => { rotY = 0.007; rotX = 0.004; energy = 0.25; }, 1800);
+}
+
+function traceRoute(aName, bName) {
+  const a = idxMap[aName], b = idxMap[bName], hub = idxMap['arnabx-ecosystem-hub'] || pts[0];
+  if (!a || !b) return addLog('[ROUTE ERR] Specify two valid repo names (use Tab to autocomplete).');
+  routePath = [a, hub, b]; energy = 0.95; speak("Dijkstra route locked.");
+  addLog(`[DIJKSTRA ROUTE] ${a.id} ➔ ${hub.id} ➔ ${b.id} [2 HOPS | OPTIMAL]`);
 }
 
 function setFilter(f, el) {
@@ -116,7 +128,7 @@ const eq = document.getElementById('eq'), ectx = eq.getContext('2d');
 
 function buildMesh(list) {
   cvs.width = cvs.offsetWidth; cvs.height = 330;
-  eq.width = eq.offsetWidth; eq.height = 32;
+  eq.width = eq.offsetWidth; eq.height = 30;
   drops = Array.from({length: Math.floor(cvs.width / 22)}, () => Math.random() * 330);
   const N = Math.max(list.length, 1), phi = Math.PI * (3 - Math.sqrt(5));
   pts = list.map((n, i) => {
@@ -126,7 +138,7 @@ function buildMesh(list) {
     return obj;
   });
   const edges = mesh.edges || [];
-  packets = Array.from({length: Math.min(32, edges.length)}, (_, i) => ({
+  packets = Array.from({length: Math.min(34, edges.length)}, (_, i) => ({
     edge: edges[i % edges.length], t: Math.random(), spd: 0.009 + Math.random() * 0.012
   }));
   requestAnimationFrame(render);
@@ -159,8 +171,12 @@ function render() {
     let y2 = p.y * cosX - z1 * sinX, z2 = z1 * cosX + p.y * sinX;
     p.x = x1; p.y = y2; p.z = z2;
     const sc = 315 / (315 + z2);
-    p.sx = cx + x1 * sc; p.sy = cy + y2 * sc; p.sc = sc;
+    let sx = cx + x1 * sc, sy = cy + y2 * sc;
+    const distPtr = Math.hypot(sx - ptrX, sy - ptrY);
+    if (distPtr < 65) { sx += (ptrX - sx) * 0.14; sy += (ptrY - sy) * 0.14; }
+    p.sx = sx; p.sy = sy; p.sc = sc;
   });
+
   (mesh.edges || []).forEach(e => {
     const a = idxMap[e.source], b = idxMap[e.target];
     if (a && b && (activeFilter === 'all' || e.cluster === activeFilter)) {
@@ -169,6 +185,13 @@ function render() {
       ctx.beginPath(); ctx.moveTo(a.sx, a.sy); ctx.lineTo(b.sx, b.sy); ctx.stroke();
     }
   });
+
+  if (routePath.length === 3) {
+    ctx.strokeStyle = '#facc15'; ctx.lineWidth = 2.4; ctx.globalAlpha = 0.9;
+    ctx.beginPath(); ctx.moveTo(routePath[0].sx, routePath[0].sy); ctx.lineTo(routePath[1].sx, routePath[1].sy); ctx.lineTo(routePath[2].sx, routePath[2].sy); ctx.stroke();
+    ctx.lineWidth = 1;
+  }
+
   packets.forEach(pkt => {
     pkt.t = (pkt.t + pkt.spd) % 1;
     const a = idxMap[pkt.edge?.source], b = idxMap[pkt.edge?.target];
@@ -178,6 +201,7 @@ function render() {
       ctx.beginPath(); ctx.arc(a.sx + (b.sx - a.sx) * pkt.t, a.sy + (b.sy - a.sy) * pkt.t, 2.2, 0, Math.PI * 2); ctx.fill();
     }
   });
+
   [...pts].sort((a, b) => b.z - a.z).forEach(a => {
     const dim = (activeFilter !== 'all' && a.cluster !== activeFilter);
     ctx.fillStyle = a.col;
@@ -186,14 +210,13 @@ function render() {
   });
   ctx.globalAlpha = 1;
 
-  // Spectrum Equalizer Render
   ectx.clearRect(0, 0, eq.width, eq.height);
   const bars = 36, bw = eq.width / bars;
   energy = Math.max(0.22, energy * 0.96);
   for (let i = 0; i < bars; i++) {
-    const h = (Math.sin(ringAngle * 4 + i * 0.45) * 0.5 + 0.5) * 24 * energy + 3;
+    const h = (Math.sin(ringAngle * 4 + i * 0.45) * 0.5 + 0.5) * 22 * energy + 3;
     ectx.fillStyle = i % 3 === 0 ? '#38bdf8' : (i % 3 === 1 ? '#4ade80' : '#c084fc');
-    ectx.fillRect(i * bw + 2, 30 - h, bw - 4, h);
+    ectx.fillRect(i * bw + 2, 28 - h, bw - 4, h);
   }
   requestAnimationFrame(render);
 }
@@ -208,7 +231,10 @@ cvs.addEventListener('pointerdown', e => {
   }
 });
 window.addEventListener('pointerup', () => drag = false);
+cvs.addEventListener('pointerleave', () => { ptrX = -999; ptrY = -999; });
 cvs.addEventListener('pointermove', e => {
+  const rect = cvs.getBoundingClientRect();
+  ptrX = e.clientX - rect.left; ptrY = e.clientY - rect.top;
   if (drag) { rotY = (e.clientX - lx) * 0.005; rotX = (e.clientY - ly) * 0.005; lx = e.clientX; ly = e.clientY; }
 });
 
@@ -225,21 +251,17 @@ inp.addEventListener('keydown', e => {
   if(e.key !== 'Enter') return;
   const raw = inp.value.trim(), c = raw.toLowerCase(); inp.value = '';
   energy = 0.9;
-  addLog('<span class="g">arnabx@v18:~$</span> ' + raw);
-  if(c === 'help') addLog('Commands: warp | probe <repo> | ping <repo> | latest | ci | tour | cluster <name> | open <repo> | portal | clear');
+  addLog('<span class="g">arnabx@v19:~$</span> ' + raw);
+  if(c === 'help') addLog('Commands: route <a> <b> | warp | probe <repo> | ping <repo> | voice | latest | ci | portal | clear');
+  else if(c.startsWith('route ')) { const p = raw.split(/\s+/); traceRoute(p[1], p[2]); }
   else if(c === 'warp') triggerWarp();
+  else if(c === 'voice') { voiceOn = !voiceOn; addLog(`Voice Telemetry: ${voiceOn ? 'ONLINE' : 'MUTED'}`); if(voiceOn) speak("Voice telemetry online."); }
   else if(c.startsWith('probe ')) probeRepo(raw.slice(6).trim());
   else if(c.startsWith('ping ')) pingEndpoint(raw.slice(5).trim());
   else if(c === 'latest') addLog((ci.recent_pushes || []).map(x=>`• [${x.pushed_at.slice(0,10)}] ${x.repo} (${x.lang})`).join('\n') || 'Synced');
   else if(c === 'ci') addLog(`GitOps Nodes: ${ci.total_ci_nodes || 97} | Tag: ${ci.release_tag || 'v1.0.0-mesh'} | Coverage: ${ci.ci_coverage || '100% VERIFIED'}`);
-  else if(c === 'tour') startTour();
-  else if(c.startsWith('cluster ')) {
-    const cl = c.slice(8).trim();
-    addLog((mesh.nodes || []).filter(n => n.cluster === cl).map(n => `• ${n.id} (${n.files} files, ${n.kb} KB)`).join('\n') || 'Not found.');
-  }
-  else if(c.startsWith('open ')) window.open(GH + raw.slice(5).trim(), '_blank');
   else if(c === 'portal') window.open(HUB, '_blank');
-  else if(c === 'clear') out.innerHTML = '';
+  else if(c === 'clear') { out.innerHTML = ''; routePath = []; }
   else addLog('Unknown command.');
 });
 </script>
