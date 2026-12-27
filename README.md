@@ -20,7 +20,7 @@
 <p>
   <a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/App_Store-Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-67-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-97-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://github.com/arnabdas789?tab=stars"><img src="https://img.shields.io/badge/Stars-55-F59E0B?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
@@ -47,7 +47,11 @@
 
 | Repository | Overview | Stars |
 | :--- | :--- | :--- |
-| **arnabx-devcli** | Python CLI & Automation | ⭐ 1 |
+| **[arnabx-crc32-hardware](https://github.com/arnabdas789/arnabx-crc32-hardware)** | 🛡️ IEEE 802.3 CRC-32 Checksum | ⭐ 0 |
+| **[arnabx-kalman-filter](https://github.com/arnabdas789/arnabx-kalman-filter)** | 📡 1D Kalman Sensor Fusion Filter | ⭐ 0 |
+| **[arnabx-eigen-power](https://github.com/arnabdas789/arnabx-eigen-power)** | 🧮 Matrix Eigenvalue Power Solver | ⭐ 0 |
+| **[arnabx-simplex-solver](https://github.com/arnabdas789/arnabx-simplex-solver)** | 📐 Linear Programming Optimizer | ⭐ 0 |
+| **[arnabx-dijkstra-router](https://github.com/arnabdas789/arnabx-dijkstra-router)** | 🛰️ Dijkstra Graph Shortest-Path | ⭐ 0 |
 
 ---
 
