@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:32:25.008254+00:00",
+  "generated_at": "2026-12-27T12:34:28.198158+00:00",
   "total_nodes": 97,
   "total_edges": 92,
   "clusters": {
@@ -31,8 +31,8 @@
     {
       "id": "arnabdas789",
       "cluster": "core",
-      "files": 32,
-      "kb": 816.0
+      "files": 33,
+      "kb": 834.8
     },
     {
       "id": "arnabdas789.github.io",
@@ -61,8 +61,8 @@
     {
       "id": "arnabx-astar-heuristic",
       "cluster": "math",
-      "files": 3,
-      "kb": 2.7
+      "files": 4,
+      "kb": 3.1
     },
     {
       "id": "arnabx-base-conv",
@@ -73,8 +73,8 @@
     {
       "id": "arnabx-bezier-spline",
       "cluster": "math",
-      "files": 3,
-      "kb": 2.2
+      "files": 4,
+      "kb": 2.5
     },
     {
       "id": "arnabx-bplus-tree",
@@ -97,8 +97,8 @@
     {
       "id": "arnabx-crc32-hardware",
       "cluster": "crypto",
-      "files": 3,
-      "kb": 2.2
+      "files": 4,
+      "kb": 2.6
     },
     {
       "id": "arnabx-cron-architect",
@@ -115,8 +115,8 @@
     {
       "id": "arnabx-crypto-vault",
       "cluster": "crypto",
-      "files": 3,
-      "kb": 3.6
+      "files": 4,
+      "kb": 3.9
     },
     {
       "id": "arnabx-css-alchemy",
@@ -127,8 +127,8 @@
     {
       "id": "arnabx-cyber-vault",
       "cluster": "crypto",
-      "files": 15,
-      "kb": 14.6
+      "files": 16,
+      "kb": 14.9
     },
     {
       "id": "arnabx-data-forge",
@@ -163,14 +163,14 @@
     {
       "id": "arnabx-diffie-hellman",
       "cluster": "crypto",
-      "files": 3,
-      "kb": 2.8
+      "files": 4,
+      "kb": 3.1
     },
     {
       "id": "arnabx-dijkstra-router",
       "cluster": "math",
-      "files": 3,
-      "kb": 2.2
+      "files": 4,
+      "kb": 2.5
     },
     {
       "id": "arnabx-docs",
@@ -187,8 +187,8 @@
     {
       "id": "arnabx-eigen-power",
       "cluster": "math",
-      "files": 3,
-      "kb": 2.2
+      "files": 4,
+      "kb": 2.5
     },
     {
       "id": "arnabx-elliptic-curve",
@@ -235,20 +235,20 @@
     {
       "id": "arnabx-jwt-auditor",
       "cluster": "crypto",
-      "files": 3,
-      "kb": 4.0
+      "files": 4,
+      "kb": 4.3
     },
     {
       "id": "arnabx-jwt-lab",
       "cluster": "crypto",
-      "files": 9,
-      "kb": 9.9
+      "files": 10,
+      "kb": 10.2
     },
     {
       "id": "arnabx-kalman-filter",
       "cluster": "math",
-      "files": 3,
-      "kb": 2.2
+      "files": 4,
+      "kb": 2.5
     },
     {
       "id": "arnabx-lsm-memtable",
@@ -265,14 +265,14 @@
     {
       "id": "arnabx-markov-decision",
       "cluster": "math",
-      "files": 3,
-      "kb": 2.7
+      "files": 4,
+      "kb": 3.1
     },
     {
       "id": "arnabx-math-engine",
       "cluster": "math",
-      "files": 11,
-      "kb": 10.4
+      "files": 12,
+      "kb": 10.7
     },
     {
       "id": "arnabx-md-studio",
@@ -301,8 +301,8 @@
     {
       "id": "arnabx-qr-decomposition",
       "cluster": "math",
-      "files": 3,
-      "kb": 2.8
+      "files": 4,
+      "kb": 3.1
     },
     {
       "id": "arnabx-qr-forge",
@@ -313,8 +313,8 @@
     {
       "id": "arnabx-qubit-bloch",
       "cluster": "math",
-      "files": 3,
-      "kb": 2.8
+      "files": 4,
+      "kb": 3.1
     },
     {
       "id": "arnabx-raft-consensus",
@@ -325,8 +325,8 @@
     {
       "id": "arnabx-rayleigh-noise",
       "cluster": "math",
-      "files": 3,
-      "kb": 2.2
+      "files": 4,
+      "kb": 2.5
     },
     {
       "id": "arnabx-regex-forge",
@@ -337,14 +337,14 @@
     {
       "id": "arnabx-sentinel",
       "cluster": "crypto",
-      "files": 18,
-      "kb": 21.2
+      "files": 19,
+      "kb": 21.6
     },
     {
       "id": "arnabx-simplex-solver",
       "cluster": "math",
-      "files": 3,
-      "kb": 2.1
+      "files": 4,
+      "kb": 2.5
     },
     {
       "id": "arnabx-skip-list",
@@ -403,8 +403,8 @@
     {
       "id": "arnabx-zero-knowledge",
       "cluster": "crypto",
-      "files": 3,
-      "kb": 2.8
+      "files": 4,
+      "kb": 3.1
     },
     {
       "id": "awesome-github-profile-templates",
@@ -1055,5 +1055,5 @@
       "cluster": "crypto"
     }
   ],
-  "mesh_hash": "832BBC085A2227511C03"
+  "mesh_hash": "59D54BA0A2D0D4179FF2"
 }
