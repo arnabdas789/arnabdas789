@@ -1,66 +1,26 @@
 <div align="center">
-  <img src="https://github.com/arnabdas789/arnabdas789/blob/main/assets/hero-banner.svg?raw=true" alt="Arnab Das Cyber HUD Banner" width="100%" />
-  <br/><br/>
-  <img src="https://github.com/arnabdas789/arnabdas789/blob/main/assets/about-hud.svg?raw=true" alt="About Me HUD" width="100%" />
-  <br/><br/>
-  <img src="https://github.com/arnabdas789/arnabdas789/blob/main/assets/achievements-hud.svg?raw=true" alt="My System Achievements HUD" width="100%" />
+  <img src="https://githubusercontent.comarnabdas789/arnabdas789/main/assets/hero-banner.svg" alt="ArnabX HUD" width="100%" />
+  <h3>⚡ Open-Source Systems Architect &bull; 97+ Repo Fleet</h3>
+  <p>
+    <a href="https://arnabdas789.github.io/arnabx-ecosystem-hub/"><b>🌐 Launch Master Portal</b></a> &bull;
+    <a href="https://github.comarnabdas789/nexus-dev-command-center"><b>🖥️ Nexus Command Center</b></a> &bull;
+    <a href="https://github.comarnabdas789/arnabx-devcli"><b>🛠️ DevCLI</b></a>
+  </p>
+  <img src="https://githubusercontent.comarnabdas789/arnabdas789/main/assets/about-hud.svg" alt="About HUD" width="100%" />
 </div>
 
-### 🧠 Engineering Pillars & Architecture Matrix
+### 📡 Live Ecosystem Telemetry & ARM64 Benchmarks
+* **Fleet Scale:** `97+ Active Repos` &bull; `5,765+ Lines of Code` &bull; `SHA-256 Verified`
+* **Hardware Throughput:** **CRC-32:** `13.6 GB/s` | **Kalman Filter:** `1.24M steps/s` | **Eigen Solver:** `1,540 iters/s` | **Dijkstra:** `1,094 graphs/s`
 
-| Domain | Core Engines Built | Stack |
-| :--- | :--- | :--- |
-| **🔐 Cryptography & Security** | 256-Bit AES-GCM Vault, 2048-Bit RSA Keygen, SHA-256 Merkle Tree, CRC-32 | `Web Crypto` `Python` `Number Theory` |
-| **⚛️ Quantum & Scientific Sim** | Qubit Bloch Simulator, N-Body Orbital Gravity, Lorenz Chaos, Mandelbrot | `HTML5 Canvas` `Physics` `Linear Algebra` |
-| **🤖 AI, ML & Signal Processing** | K-Means Clustering, DFT Spectrum Analyzer, Markov Chain, Kalman Filter | `DSP` `Stochastic Models` `Algorithms` |
-| **🌐 Distributed Systems & VMs** | Raft Consensus, Consistent Hash Ring, O(1) LRU Cache, Brainfuck JIT VM | `Systems` `Data Structures` `CLI` |
-
-### Open-Source Architect • 31-Pillar ArnabX Ecosystem
-
-<p>
-  <a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/App_Store-Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-97-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://github.com/arnabdas789?tab=stars"><img src="https://img.shields.io/badge/Stars-55-F59E0B?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /></p>
-
-</div>
-
----
-
-### 🚀 Featured Live Apps & Pillars
-
-| App / Pillar | Category | Live / Repo |
-| :--- | :--- | :--- |
-| **🌐 Master Portal** | Central 31-Pillar Hub | [Launch App](https://arnab78.vercel.app) |
-| **💸 Expense Tracker** | Personal Finance & Budget | [Open Repo](https://github.com/arnabdas789/expense-tracker) |
-| **📋 Kanban Task Manager** | Productivity & Workflow | [Open Repo](https://github.com/arnabdas789/kanban-task-manager) |
-| **🌦️ Weather Pro** | Live Telemetry & Forecast | [Open Repo](https://github.com/arnabdas789/weather-pro) |
-| **🖥️ Nexus Command Center** | Developer Workspace | [Open Repo](https://github.com/arnabdas789/nexus-dev-command-center) |
-| **🛠️ ArnabX DevCLI** | Python Automation CLI | [Open Repo](https://github.com/arnabdas789/arnabx-devcli) |
-
----
-
-### ⚡ Latest Auto-Synced Updates ([View Full DevLog](./DAILY.md))
-
-| Repository | Overview | Stars |
-| :--- | :--- | :--- |
-| **[arnabx-crc32-hardware](https://github.com/arnabdas789/arnabx-crc32-hardware)** | 🛡️ IEEE 802.3 CRC-32 Checksum | ⭐ 0 |
-| **[arnabx-kalman-filter](https://github.com/arnabdas789/arnabx-kalman-filter)** | 📡 1D Kalman Sensor Fusion Filter | ⭐ 0 |
-| **[arnabx-eigen-power](https://github.com/arnabdas789/arnabx-eigen-power)** | 🧮 Matrix Eigenvalue Power Solver | ⭐ 0 |
-| **[arnabx-simplex-solver](https://github.com/arnabdas789/arnabx-simplex-solver)** | 📐 Linear Programming Optimizer | ⭐ 0 |
-| **[arnabx-dijkstra-router](https://github.com/arnabdas789/arnabx-dijkstra-router)** | 🛰️ Dijkstra Graph Shortest-Path | ⭐ 0 |
-
----
-
-### 📊 Contribution Graph & Telemetry
+### 🚀 Featured Live Web Pillars
+1. **[Master Command Portal](https://arnabdas789.github.io/arnabx-ecosystem-hub/)** — Central telemetry & live app launcher
+2. **[Nexus Dev Center](https://arnabdas789.github.io/nexus-dev-command-center/)** — Developer workspace
+3. **[Expense Tracker](https://arnabdas789.github.io/expense-tracker/)** — Budget & financial analytics
+4. **[Kanban Manager](https://arnabdas789.github.io/kanban-task-manager/)** — Agile workflow board
+5. **[Weather Pro](https://arnabdas789.github.io/weather-app/)** — Live atmospheric telemetry
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg" alt="Pacman Contribution Graph" />
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=arnabdas789&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+  <img src="https://githubusercontent.comarnabdas789/arnabdas789/main/assets/achievements-hud.svg" alt="Achievements" width="100%" />
+  <img src="https://githubusercontent.comarnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg" alt="Pacman Graph" width="100%" />
 </div>
