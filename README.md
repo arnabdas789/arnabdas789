@@ -10,8 +10,9 @@
 </div>
 
 ### 📡 Live Ecosystem Telemetry & ARM64 Benchmarks
-* **Fleet Scale:** `97+ Active Repos` &bull; `5,765+ Lines of Code` &bull; `SHA-256 Verified`
-* **Hardware Throughput:** **CRC-32:** `13.6 GB/s` | **Kalman Filter:** `1.24M steps/s` | **Eigen Solver:** `1,540 iters/s` | **Dijkstra:** `1,094 graphs/s`
+<div align="center">
+  <img src="https://raw.githubusercontent.comarnabdas789/arnabdas789/main/assets/live-telemetry.svg" alt="Live Telemetry HUD" width="100%" />
+</div>
 
 ### 🚀 Featured Live Web Pillars
 1. **[Master Command Portal](https://arnabdas789.github.io/arnabx-ecosystem-hub/)** — Central telemetry & live app launcher

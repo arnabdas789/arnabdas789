@@ -1,0 +1,21 @@
+name: Render Dynamic Telemetry HUD SVG
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render-hud:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/render_hud_svg.py
+      - run: |
+          git config user.name "arnabx-hud-bot"
+          git config user.email "hud@arnabx.dev"
+          git add assets/live-telemetry.svg
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(hud): auto-render live telemetry SVG" && git push)
