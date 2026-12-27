@@ -1,30 +1,66 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/hero-banner.svg" alt="ArnabX Cyber HUD" width="100%" />
-
-  <p>
-    <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/3D_Neural_Kernel-ONLINE-0ea5e9?style=for-the-badge&logo=webgl&logoColor=white" /></a>
-    <a href="https://arnabdas789.github.io/arnabx-ecosystem-hub/"><img src="https://img.shields.io/badge/Master_Portal-97+_REPOS-10b981?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-    <a href="https://github.com/arnabdas789/arnabx-devcli"><img src="https://img.shields.io/badge/ArnabX_DevCLI-PYTHON-8b5cf6?style=for-the-badge&logo=python&logoColor=white" /></a>
-    <br/>
-    <a href="https://arnabdas789.github.io/arnabx-ecosystem-hub/telemetry.json"><img src="https://img.shields.io/badge/Integrity-SHA256_VERIFIED-f59e0b?style=for-the-badge&logo=shield&logoColor=white" /></a>
-    <a href="https://github.com/arnabdas789/arnabx-crc32-hardware"><img src="https://img.shields.io/badge/Benchmark-13.6_GB%2Fs_CRC32-ec4899?style=for-the-badge&logo=arm&logoColor=white" /></a>
-    <a href="https://arnabdas789.github.io/arnabdas789/mesh_graph.json"><img src="https://img.shields.io/badge/GitOps_Mesh-AUTONOMOUS-06b6d4?style=for-the-badge&logo=githubactions&logoColor=white" /></a>
-  </p>
-
-  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/live-telemetry.svg" alt="Live Telemetry Radar" width="100%" />
+  <img src="https://github.com/arnabdas789/arnabdas789/blob/main/assets/hero-banner.svg?raw=true" alt="Arnab Das Cyber HUD Banner" width="100%" />
+  <br/><br/>
+  <img src="https://github.com/arnabdas789/arnabdas789/blob/main/assets/about-hud.svg?raw=true" alt="About Me HUD" width="100%" />
+  <br/><br/>
+  <img src="https://github.com/arnabdas789/arnabdas789/blob/main/assets/achievements-hud.svg?raw=true" alt="My System Achievements HUD" width="100%" />
 </div>
 
-### ⚡ Core Systems & Interactive Architecture
+### 🧠 Engineering Pillars & Architecture Matrix
 
-| Pillar Module | Architecture & Role | Live Endpoint |
+| Domain | Core Engines Built | Stack |
 | :--- | :--- | :--- |
-| **🌌 3D Neural Mesh Kernel** | Interactive 3D Fibonacci Sphere & AST Shell (`v21.0`) | [Launch 3D Shell](https://arnabdas789.github.io/arnabdas789/) |
-| **🌐 Master Command Portal** | Central Fleet Telemetry & SHA-256 Verifier | [Open Portal](https://arnabdas789.github.io/arnabx-ecosystem-hub/) |
-| **🖥️ Nexus Command Center** | Browser-Native Developer Workspace & Orchestrator | [Open Workspace](https://arnabdas789.github.io/nexus-dev-command-center/) |
-| **🛠️ ArnabX DevCLI** | Multi-Threaded Python CLI for Parallel Fleet Sync | [View Source](https://github.com/arnabdas789/arnabx-devcli) |
-| **💸 Expense & 📋 Kanban Suite** | Full-Stack Finance Analytics & Agile Task Board | [Expense](https://arnabdas789.github.io/expense-tracker/) • [Kanban](https://arnabdas789.github.io/kanban-task-manager/) |
+| **🔐 Cryptography & Security** | 256-Bit AES-GCM Vault, 2048-Bit RSA Keygen, SHA-256 Merkle Tree, CRC-32 | `Web Crypto` `Python` `Number Theory` |
+| **⚛️ Quantum & Scientific Sim** | Qubit Bloch Simulator, N-Body Orbital Gravity, Lorenz Chaos, Mandelbrot | `HTML5 Canvas` `Physics` `Linear Algebra` |
+| **🤖 AI, ML & Signal Processing** | K-Means Clustering, DFT Spectrum Analyzer, Markov Chain, Kalman Filter | `DSP` `Stochastic Models` `Algorithms` |
+| **🌐 Distributed Systems & VMs** | Raft Consensus, Consistent Hash Ring, O(1) LRU Cache, Brainfuck JIT VM | `Systems` `Data Structures` `CLI` |
+
+### Open-Source Architect • 31-Pillar ArnabX Ecosystem
+
+<p>
+  <a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/App_Store-Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://img.shields.io/badge/Repos-97-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/arnabdas789?tab=stars"><img src="https://img.shields.io/badge/Stars-55-F59E0B?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /></p>
+
+</div>
+
+---
+
+### 🚀 Featured Live Apps & Pillars
+
+| App / Pillar | Category | Live / Repo |
+| :--- | :--- | :--- |
+| **🌐 Master Portal** | Central 31-Pillar Hub | [Launch App](https://arnab78.vercel.app) |
+| **💸 Expense Tracker** | Personal Finance & Budget | [Open Repo](https://github.com/arnabdas789/expense-tracker) |
+| **📋 Kanban Task Manager** | Productivity & Workflow | [Open Repo](https://github.com/arnabdas789/kanban-task-manager) |
+| **🌦️ Weather Pro** | Live Telemetry & Forecast | [Open Repo](https://github.com/arnabdas789/weather-pro) |
+| **🖥️ Nexus Command Center** | Developer Workspace | [Open Repo](https://github.com/arnabdas789/nexus-dev-command-center) |
+| **🛠️ ArnabX DevCLI** | Python Automation CLI | [Open Repo](https://github.com/arnabdas789/arnabx-devcli) |
+
+---
+
+### ⚡ Latest Auto-Synced Updates ([View Full DevLog](./DAILY.md))
+
+| Repository | Overview | Stars |
+| :--- | :--- | :--- |
+| **[arnabx-crc32-hardware](https://github.com/arnabdas789/arnabx-crc32-hardware)** | 🛡️ IEEE 802.3 CRC-32 Checksum | ⭐ 0 |
+| **[arnabx-kalman-filter](https://github.com/arnabdas789/arnabx-kalman-filter)** | 📡 1D Kalman Sensor Fusion Filter | ⭐ 0 |
+| **[arnabx-eigen-power](https://github.com/arnabdas789/arnabx-eigen-power)** | 🧮 Matrix Eigenvalue Power Solver | ⭐ 0 |
+| **[arnabx-simplex-solver](https://github.com/arnabdas789/arnabx-simplex-solver)** | 📐 Linear Programming Optimizer | ⭐ 0 |
+| **[arnabx-dijkstra-router](https://github.com/arnabdas789/arnabx-dijkstra-router)** | 🛰️ Dijkstra Graph Shortest-Path | ⭐ 0 |
+
+---
+
+### 📊 Contribution Graph & Telemetry
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/achievements-hud.svg" alt="Achievements HUD" width="100%" />
-  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg" alt="Pacman Contribution Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg" alt="Pacman Contribution Graph" />
+</div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=arnabdas789&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 </div>
