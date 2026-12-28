@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/">
-    <img src="assets/v8000-apex-hero.svg" alt="Arnab Das V8000 Apex Cybernetic Command Hero" width="100%" />
+    <img src="assets/v9000-titan-command.svg" alt="Arnab Das V9000 Titan Command Center" width="100%" />
   </a>
 </p>
 
@@ -8,6 +8,12 @@
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v8-btn-portfolio.svg" width="32%" alt="Launch 3D Portfolio" /></a>
   <a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+"><img src="assets/v8-btn-guestbook.svg" width="32%" alt="Post Live Comment" /></a>
   <a href="https://github.com/arnabdas789?tab=repositories"><img src="assets/v8-btn-repos.svg" width="32%" alt="Explore 112+ Repos" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/arnabdas789?tab=repositories">
+    <img src="assets/v9000-flagship-grid.svg" alt="ArnabX Top Starred Production Repositories" width="100%" />
+  </a>
 </p>
 
 <p align="center">
