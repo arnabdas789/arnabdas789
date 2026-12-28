@@ -9,9 +9,9 @@ except Exception:
     commits = "410+"
 
 all_repos = []
-for page in (1, 2):
+for page in range(1, 10):
     try:
-        url = f"https://github.com{user}/repos?per_page=100&page={page}&sort=updated"
+        url = f"https://api.github.com/users/{user}/repos?per_page=100&page={page}&sort=updated"
         req = urllib.request.Request(url, headers={"User-Agent": "ArnabX-Swarm-Sync"})
         chunk = json.loads(urllib.request.urlopen(req, timeout=10).read().decode())
         if isinstance(chunk, list):
@@ -38,7 +38,7 @@ rows = [
 ]
 for idx, r in enumerate(all_repos[:120], 1):
     name = r.get("name", "")
-    html_url = r.get("html_url", f"https://github.com{user}/{name}")
+    html_url = r.get("html_url", f"https://github.com/{user}/{name}")
     lang = r.get("language") or "Multi-Lang"
     st = r.get("stargazers_count", 0)
     upd = (r.get("updated_at") or "")[:10]
