@@ -7,6 +7,13 @@
   <a href="https://github.comarnabdas789/arnabdas789/blob/main/DAILY.md"><img src="https://github.comarnabdas789/arnabdas789/raw/main/assets/btn-devlog.svg" width="24%" alt="Live DevLog"/></a>
 </p>
 
+<p align="center">
+  <a href="https://github.comarnab-x-zkp"><img src="https://github.comcard-zkp.svg" width="24%" alt="ZKP"/></a>
+  <a href="https://github.comarnab-x-wasm"><img src="https://github.comcard-wasm.svg" width="24%" alt="WASM"/></a>
+  <a href="https://github.comarnab-x-lag"><img src="https://github.comcard-raft.svg" width="24%" alt="RAFT"/></a>
+  <a href="https://github.comarnab-x-sql"><img src="https://github.comcard-sql.svg" width="24%" alt="SQL"/></a>
+</p>
+
 ![Live Contribution Telemetry](https://githubusercontent.comarnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg)
 
 <details>
