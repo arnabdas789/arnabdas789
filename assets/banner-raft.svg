@@ -1,0 +1,11 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://w3.org">
+  <rect width="1200" height="240" rx="16" fill="#030B1E" stroke="#A855F7" stroke-width="2"/>
+  <circle cx="1100" cy="120" r="78" stroke="#A855F7" stroke-width="1.2" stroke-dasharray="6 6"/>
+  <circle cx="1100" cy="120" r="46" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="1100" cy="120" r="8" fill="#A855F7"><animate attributeName="r" values="6;11;6" dur="1.4s" repeatCount="indefinite"/></circle>
+  <text x="44" y="64" fill="#A855F7" font-family="monospace" font-size="12" font-weight="900" letter-spacing="2">ARNABX 31-PILLAR CORE ARCHITECTURE // VERIFIED</text>
+  <text x="44" y="116" fill="#FFFFFF" font-family="sans-serif" font-size="28" font-weight="900">ARNAB-X-LAG // 5-NODE RAFT CONSENSUS ENGINE</text>
+  <text x="44" y="152" fill="#94A3B8" font-family="monospace" font-size="14">Leader Election • Log Replication • Crash-Safe Write-Ahead Log</text>
+  <rect x="44" y="176" width="290" height="36" rx="8" fill="#A855F7" fill-opacity="0.16" stroke="#A855F7"/>
+  <text x="189" y="199" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="900">LAUNCH 4D MASTER PORTAL ↗</text>
+</svg>
