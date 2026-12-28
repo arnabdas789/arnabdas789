@@ -1,0 +1,23 @@
+name: Autonomous HUD Telemetry Pulse
+on:
+  push:
+    branches: [ main ]
+    paths-ignore:
+      - 'assets/velocity-hud.svg'
+permissions:
+  contents: write
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Update Live Commit Counter in SVG HUD
+        run: python3 scripts/update_telemetry.py
+      - name: Commit Updated Telemetry HUD
+        run: |
+          git config user.name "arnabx-bot"
+          git config user.email "bot@arnabx.dev"
+          git add assets/velocity-hud.svg
+          git diff --staged --quiet || (git commit -m "chore(telemetry): auto-sync commit pulse [skip ci]" && git push)
