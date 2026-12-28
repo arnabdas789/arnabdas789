@@ -77,13 +77,11 @@
 
 ![Neural Velocity Radar HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/velocity-hud.svg)
 
+![Quantum Holographic Core HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/quantum-core-hud.svg)
 
-![Quantum Holographic Core HUD]
 ![Neural Synapse and DFT Spectrum HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/neural-hud.svg)
-(https://github.com/arnabdas789/arnabdas789/raw/main/assets/quantum-core-hud.svg)
 
 ![ArnabX Swarm Topology HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/topology-hud.svg)
-
 
 ![Omega Cryptographic Ledger HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/omega-hud.svg)
 
