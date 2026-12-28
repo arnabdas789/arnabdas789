@@ -1,11 +1,562 @@
 {
-  "architecture": "31-Pillar Autonomous Command Center",
-  "core_engines": [
-    "arnab-x-zkp",
-    "arnab-x-wasm",
-    "arnab-x-lag",
-    "arnab-x-sql"
-  ],
-  "propagated_modules": 12,
-  "merkle_root": "99977236CA65644777330C29"
+  "version": "v17000.0",
+  "generated_at": "2026-12-28 10:05 UTC",
+  "total_nodes": 110,
+  "tiers": {
+    "Core Engines": 8,
+    "AI & Security": 8,
+    "DevTools & Web": 94
+  },
+  "nodes": [
+    {
+      "id": "age-calculator",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "ai-chatbot",
+      "tier": "AI & Security",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnab-x-crdt",
+      "tier": "Core Engines",
+      "lang": "JavaScript"
+    },
+    {
+      "id": "arnab-x-kv",
+      "tier": "Core Engines",
+      "lang": "JavaScript"
+    },
+    {
+      "id": "arnab-x-lag",
+      "tier": "Core Engines",
+      "lang": "JavaScript"
+    },
+    {
+      "id": "arnab-x-sql",
+      "tier": "Core Engines",
+      "lang": "JavaScript"
+    },
+    {
+      "id": "arnab-x-vm",
+      "tier": "Core Engines",
+      "lang": "JavaScript"
+    },
+    {
+      "id": "arnab-x-wasm",
+      "tier": "Core Engines",
+      "lang": "JavaScript"
+    },
+    {
+      "id": "arnab-x-zkp",
+      "tier": "Core Engines",
+      "lang": "JavaScript"
+    },
+    {
+      "id": "arnab78",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabdas789",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabdas789.github.io",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-ai-studio",
+      "tier": "AI & Security",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-algo-lab",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-arch-lab",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-astar-heuristic",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-base-conv",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-base58-bitcoin",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-bezier-spline",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-bplus-tree",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-cloud-studio",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-color-studio",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-crc32-hardware",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-cron-architect",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-cron-studio",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-crypto-vault",
+      "tier": "AI & Security",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-css-alchemy",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-cyber-vault",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-data-forge",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-devcli",
+      "tier": "DevTools & Web",
+      "lang": "Python"
+    },
+    {
+      "id": "arnabx-devlog",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-devops-cockpit",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-devtools",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-diffie-hellman",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-dijkstra-router",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-docs",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-ecosystem-hub",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-eigen-power",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-elliptic-curve",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-git-graph",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-hamming-ecc",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-http-client",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-huffman-tree",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-ip-subnet",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-json-studio",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-jwt-auditor",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-jwt-lab",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-kalman-filter",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-lorenz-attractor",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-lsm-memtable",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-markdown-studio",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-markov-decision",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-math-engine",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-md-studio",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-nand-alu",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-nexus",
+      "tier": "AI & Security",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-parser-lab",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-perf-lab",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-pr-sentinel",
+      "tier": "AI & Security",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-qr-decomposition",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-qr-forge",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-qubit-bloch",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-raft-consensus",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-rayleigh-noise",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-regex-forge",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-sentinel",
+      "tier": "AI & Security",
+      "lang": "Python"
+    },
+    {
+      "id": "arnabx-simplex-solver",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-skip-list",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-sql-sandbox",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-svg-forge",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-time-zone",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-token-bucket",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-ui-kit",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-uuid-lab",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-webhook-lab",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-yaml-json",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-zero-knowledge",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "arnabx-zk-vault-notes",
+      "tier": "AI & Security",
+      "lang": "JavaScript"
+    },
+    {
+      "id": "awesome-github-profile-templates",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "bmi-calculator",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "calculator",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "code-editor-pro",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "color-picker",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "das-x-arnab",
+      "tier": "Core Engines",
+      "lang": "JavaScript"
+    },
+    {
+      "id": "dice-roller",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "digital-clock",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "expense-dashboard",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "expense-tracker",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "file-converter",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "github-readme-generator",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "image-editor",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "kanban-task-manager",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "markdown-editor-pro",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "music-player",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "nexus-dev-command-center",
+      "tier": "AI & Security",
+      "lang": "HTML"
+    },
+    {
+      "id": "notes-app",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "password-generator",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "password-manager",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "pomodoro-timer",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "qr-code-generator",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "quiz-app",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "quote-generator",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "rock-paper-scissors",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "snake-game",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "stopwatch",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "tic-tac-toe",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "todo-app",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "typing-speed-test",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "unit-converter",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    },
+    {
+      "id": "weather-app",
+      "tier": "DevTools & Web",
+      "lang": "HTML"
+    }
+  ]
 }

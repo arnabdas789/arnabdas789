@@ -1,0 +1,20 @@
+name: ArnabX v17000 Autonomous Mesh Audit
+on:
+  push:
+    branches: [ main ]
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+jobs:
+  audit-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Core Telemetry & Manifests
+        run: |
+          test -f assets/live-telemetry.svg
+          test -f ci_matrix.json
+          test -f topology.json
+          test -f mesh_graph.json
+          python3 -c 'import json; json.load(open("ci_matrix.json")); json.load(open("topology.json")); print("ALL MESH JSONS VALID")'
