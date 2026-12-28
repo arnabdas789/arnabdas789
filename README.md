@@ -78,7 +78,6 @@
 | **[arnab-x-kv](https://github.com/arnabdas789/arnab-x-kv)** | ARNAB × KV — Log-Structured Merge-Tree (LSM) Storage Engine  | ⭐ 0 |
 | **[das-x-arnab](https://github.com/arnabdas789/das-x-arnab)** | ArnabX Ecosystem Module | ⭐ 0 |
 
-
 ---
 
 ## ◈ CONTRIBUTION TELEMETRY

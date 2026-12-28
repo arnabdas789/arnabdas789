@@ -1,0 +1,165 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgR" cx="50%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#0B224D"/>
+      <stop offset="55%" stop-color="#040D21"/>
+      <stop offset="100%" stop-color="#020612"/>
+    </radialGradient>
+    <linearGradient id="neonB" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="700" rx="16" fill="url(#bgR)" stroke="url(#neonB)" stroke-width="2.5"/>
+
+  <!-- TOP NAVBAR -->
+  <rect x="16" y="14" width="1168" height="44" rx="8" fill="#051129" stroke="#1E3A6E" stroke-width="1.2"/>
+  <circle cx="38" cy="36" r="7" fill="#00E5FF" filter="url(#glow)"/>
+  <text x="56" y="40" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="15" letter-spacing="1.5">ARNABX DEV SUITE <tspan fill="#38BDF8" font-size="11" font-weight="700">// MULTI-AGENT &amp; 112-ENGINE ENVIRONMENT</tspan></text>
+  <g font-family="monospace" font-size="11" font-weight="800" text-anchor="middle">
+    <rect x="530" y="23" width="96" height="26" rx="5" fill="#00E5FF" fill-opacity="0.18" stroke="#00E5FF"/><text x="578" y="40" fill="#00E5FF">DASHBOARD</text>
+    <text x="680" y="40" fill="#94A3B8">PROJECTS</text>
+    <text x="765" y="40" fill="#94A3B8">AGENTS</text>
+    <text x="845" y="40" fill="#94A3B8">QUANTUM</text>
+    <rect x="1030" y="23" width="138" height="26" rx="13" fill="#07193B" stroke="#38BDF8"/><text x="1099" y="40" fill="#FFFFFF">ARNAB DAS ●</text>
+  </g>
+
+  <!-- LEFT PANEL 1: PROJECT OVERVIEW -->
+  <rect x="16" y="70" width="218" height="265" rx="10" fill="#05122B" stroke="#1D4ED8" stroke-width="1.4"/>
+  <text x="30" y="94" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">PROJECT OVERVIEW</text>
+  <text x="30" y="112" fill="#94A3B8" font-family="monospace" font-size="9.5">ArnabX 31-Pillar OS</text>
+  <circle cx="125" cy="175" r="44" stroke="#0F2954" stroke-width="8"/>
+  <circle cx="125" cy="175" r="44" stroke="#00E5FF" stroke-width="8" stroke-dasharray="245 280" stroke-linecap="round" filter="url(#glow)"/>
+  <text x="125" y="180" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="20">98%</text>
+  <text x="30" y="248" fill="#CBD5E1" font-family="monospace" font-size="10">● 112+ Live Repositories</text>
+  <text x="30" y="268" fill="#CBD5E1" font-family="monospace" font-size="10">● 386+ Verified Commits</text>
+  <rect x="30" y="288" width="190" height="30" rx="6" fill="#00E5FF" fill-opacity="0.16" stroke="#00E5FF"/>
+  <text x="125" y="307" text-anchor="middle" fill="#00E5FF" font-family="monospace" font-size="10.5" font-weight="900">4D PORTAL ACTIVE</text>
+
+  <!-- LEFT PANEL 2: SYSTEM STATUS -->
+  <rect x="16" y="347" width="218" height="205" rx="10" fill="#05122B" stroke="#1D4ED8" stroke-width="1.4"/>
+  <text x="30" y="371" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">SYSTEM STATUS</text>
+  <text x="30" y="398" fill="#94A3B8" font-family="monospace" font-size="9.5">ZKP CRYPTO ENGINE</text>
+  <rect x="30" y="405" width="190" height="6" rx="3" fill="#0F2954"/>
+  <rect x="30" y="405" width="168" height="6" rx="3" fill="#00E5FF" filter="url(#glow)"><animate attributeName="width" values="150;182;168" dur="2.2s" repeatCount="indefinite"/></rect>
+  <text x="30" y="434" fill="#94A3B8" font-family="monospace" font-size="9.5">RAFT CONSENSUS WAL</text>
+  <rect x="30" y="441" width="190" height="6" rx="3" fill="#0F2954"/>
+  <rect x="30" y="441" width="154" height="6" rx="3" fill="#38BDF8" filter="url(#glow)"><animate attributeName="width" values="172;140;154" dur="1.9s" repeatCount="indefinite"/></rect>
+  <text x="30" y="470" fill="#94A3B8" font-family="monospace" font-size="9.5">WASM &amp; QUANTUM SIM</text>
+  <rect x="30" y="477" width="190" height="6" rx="3" fill="#0F2954"/>
+  <rect x="30" y="477" width="176" height="6" rx="3" fill="#8B5CF6" filter="url(#glow)"><animate attributeName="width" values="160;186;176" dur="2.5s" repeatCount="indefinite"/></rect>
+  <text x="30" y="518" fill="#10B981" font-family="monospace" font-size="10" font-weight="800">● ALL NODES SYNCHRONIZED</text>
+
+  <!-- CENTER TOP: AI AGENTS TEAM -->
+  <rect x="242" y="70" width="716" height="144" rx="10" fill="#040F24" stroke="#1E40AF" stroke-width="1.3"/>
+  
+    <rect x="248" y="82" width="110" height="122" rx="8" fill="#06142E" stroke="#00E5FF" stroke-width="1.3"/>
+    <circle cx="303" cy="118" r="16" fill="#0A254D" stroke="#00E5FF" stroke-width="1.5"/>
+    <path d="M 283 152 Q 303 136 323 152" fill="#0A254D" stroke="#00E5FF" stroke-width="1.5"/>
+    <text x="303" y="174" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="900">ARCHITECT</text>
+    <text x="303" y="190" text-anchor="middle" fill="#00E5FF" font-family="monospace" font-size="8">System Design</text>
+    <rect x="366" y="82" width="110" height="122" rx="8" fill="#06142E" stroke="#38BDF8" stroke-width="1.3"/>
+    <circle cx="421" cy="118" r="16" fill="#0A254D" stroke="#38BDF8" stroke-width="1.5"/>
+    <path d="M 401 152 Q 421 136 441 152" fill="#0A254D" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="421" y="174" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="900">CRYPTO-ZKP</text>
+    <text x="421" y="190" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="8">secp256k1 Math</text>
+    <rect x="484" y="82" width="110" height="122" rx="8" fill="#06142E" stroke="#818CF8" stroke-width="1.3"/>
+    <circle cx="539" cy="118" r="16" fill="#0A254D" stroke="#818CF8" stroke-width="1.5"/>
+    <path d="M 519 152 Q 539 136 559 152" fill="#0A254D" stroke="#818CF8" stroke-width="1.5"/>
+    <text x="539" y="174" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="900">QUANTUM-AI</text>
+    <text x="539" y="190" text-anchor="middle" fill="#818CF8" font-family="monospace" font-size="8">Bloch & DSP</text>
+    <rect x="602" y="82" width="110" height="122" rx="8" fill="#06142E" stroke="#A855F7" stroke-width="1.3"/>
+    <circle cx="657" cy="118" r="16" fill="#0A254D" stroke="#A855F7" stroke-width="1.5"/>
+    <path d="M 637 152 Q 657 136 677 152" fill="#0A254D" stroke="#A855F7" stroke-width="1.5"/>
+    <text x="657" y="174" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="900">RAFT-MESH</text>
+    <text x="657" y="190" text-anchor="middle" fill="#A855F7" font-family="monospace" font-size="8">5-Node WAL</text>
+    <rect x="720" y="82" width="110" height="122" rx="8" fill="#06142E" stroke="#38BDF8" stroke-width="1.3"/>
+    <circle cx="775" cy="118" r="16" fill="#0A254D" stroke="#38BDF8" stroke-width="1.5"/>
+    <path d="M 755 152 Q 775 136 795 152" fill="#0A254D" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="775" y="174" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="900">WASM-VM</text>
+    <text x="775" y="190" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="8">Binary Emitter</text>
+    <rect x="838" y="82" width="110" height="122" rx="8" fill="#06142E" stroke="#00E5FF" stroke-width="1.3"/>
+    <circle cx="893" cy="118" r="16" fill="#0A254D" stroke="#00E5FF" stroke-width="1.5"/>
+    <path d="M 873 152 Q 893 136 913 152" fill="#0A254D" stroke="#00E5FF" stroke-width="1.5"/>
+    <text x="893" y="174" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="900">DEVCLI-BOT</text>
+    <text x="893" y="190" text-anchor="middle" fill="#00E5FF" font-family="monospace" font-size="8">Auto-Sync CI</text>
+
+  <!-- CENTER MAIN: LIVE CODE EDITOR + AI SUGGESTIONS -->
+  <rect x="242" y="224" width="490" height="328" rx="10" fill="#030B1C" stroke="#00E5FF" stroke-width="1.5"/>
+  <text x="258" y="246" fill="#00E5FF" font-family="monospace" font-size="10.5" font-weight="900">LIVE KERNEL EDITOR // arnabx_orchestrator.py</text>
+  <line x1="242" y1="256" x2="732" y2="256" stroke="#1E3A6E"/>
+  <g font-family="monospace" font-size="11">
+    <text x="258" y="280" fill="#818CF8">import <tspan fill="#FFFFFF">asyncio, hashlib</tspan></text>
+    <text x="258" y="302" fill="#38BDF8">class <tspan fill="#00E5FF" font-weight="800">ArnabXSingularity</tspan><tspan fill="#FFFFFF">:</tspan></text>
+    <text x="274" y="324" fill="#94A3B8">"""Autonomous 31-Pillar Swarm Kernel"""</text>
+    <text x="274" y="346" fill="#38BDF8">def <tspan fill="#FBBF24">__init__</tspan><tspan fill="#FFFFFF">(self, engines=112):</tspan></text>
+    <text x="290" y="368" fill="#CBD5E1">self.pillars = <tspan fill="#00E5FF">31</tspan></text>
+    <text x="290" y="390" fill="#CBD5E1">self.zkp_curve = <tspan fill="#10B981">"secp256k1"</tspan></text>
+    <text x="274" y="418" fill="#38BDF8">async def <tspan fill="#FBBF24">boot_mesh</tspan><tspan fill="#FFFFFF">(self):</tspan></text>
+    <text x="290" y="440" fill="#CBD5E1">await self.verify_merkle_root()</text>
+    <text x="290" y="462" fill="#CBD5E1">return <tspan fill="#00E5FF">"ONLINE // 0.42ms LATENCY"</tspan> <tspan fill="#00E5FF">█<animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></tspan></text>
+  </g>
+  <rect x="258" y="492" width="458" height="44" rx="6" fill="#061533" stroke="#1E3A6E"/>
+  <text x="272" y="518" fill="#38BDF8" font-family="monospace" font-size="10.5">&gt; arnabx deploy --suite=all --pillars=31 <tspan fill="#10B981">[VERIFIED ✓]</tspan></text>
+
+  <!-- CENTER RIGHT: AI SUGGESTIONS -->
+  <rect x="742" y="224" width="216" height="328" rx="10" fill="#05122B" stroke="#1D4ED8" stroke-width="1.4"/>
+  <text x="756" y="246" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">AI DIAGNOSTICS</text>
+  <rect x="756" y="262" width="188" height="72" rx="6" fill="#081B3E" stroke="#38BDF8" stroke-width="1"/>
+  <text x="766" y="282" fill="#00E5FF" font-family="monospace" font-size="10" font-weight="800">⚡ ZKP Proof Verified</text>
+  <text x="766" y="300" fill="#CBD5E1" font-family="monospace" font-size="9">Schnorr signature batch</text>
+  <text x="766" y="315" fill="#CBD5E1" font-family="monospace" font-size="9">time reduced by 42%.</text>
+
+  <rect x="756" y="346" width="188" height="72" rx="6" fill="#081B3E" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="766" y="366" fill="#A855F7" font-family="monospace" font-size="10" font-weight="800">⚛️ Qubit Coherence</text>
+  <text x="766" y="384" fill="#CBD5E1" font-family="monospace" font-size="9">Bloch state fidelity</text>
+  <text x="766" y="399" fill="#CBD5E1" font-family="monospace" font-size="9">locked at 99.94%.</text>
+
+  <rect x="756" y="492" width="188" height="44" rx="6" fill="#00E5FF" fill-opacity="0.2" stroke="#00E5FF" stroke-width="1.5"/>
+  <text x="850" y="518" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="900">CTRL+K NEURAL SEARCH</text>
+
+  <!-- RIGHT PANEL 1: DEPLOYMENT GLOBE -->
+  <rect x="968" y="70" width="216" height="265" rx="10" fill="#05122B" stroke="#1D4ED8" stroke-width="1.4"/>
+  <text x="982" y="94" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">DEPLOYMENT STATUS</text>
+  <circle cx="1076" cy="182" r="56" stroke="#00E5FF" stroke-width="1.5" fill="#071D42" filter="url(#glow)"/>
+  <ellipse cx="1076" cy="182" rx="56" ry="18" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <ellipse cx="1076" cy="182" rx="22" ry="56" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <circle cx="1096" cy="164" r="4" fill="#00E5FF"><animate attributeName="r" values="3;6;3" dur="1s" repeatCount="indefinite"/></circle>
+  <rect x="984" y="286" width="184" height="32" rx="6" fill="#06283D" stroke="#00E5FF"/>
+  <text x="1076" y="306" text-anchor="middle" fill="#00E5FF" font-family="monospace" font-size="10.5" font-weight="900">GITHUB PAGES // LIVE</text>
+
+  <!-- RIGHT PANEL 2: SWARM NODES -->
+  <rect x="968" y="347" width="216" height="205" rx="10" fill="#05122B" stroke="#1D4ED8" stroke-width="1.4"/>
+  <text x="982" y="371" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">ACTIVE SWARM NODES</text>
+  <g font-family="monospace" font-size="10.5" fill="#E2E8F0">
+    <text x="984" y="402">● <tspan fill="#00E5FF" font-weight="800">arnab-x-zkp</tspan> [OK]</text>
+    <text x="984" y="430">● <tspan fill="#38BDF8" font-weight="800">arnab-x-wasm</tspan> [OK]</text>
+    <text x="984" y="458">● <tspan fill="#818CF8" font-weight="800">arnab-x-lag</tspan> [RAFT]</text>
+    <text x="984" y="486">● <tspan fill="#A855F7" font-weight="800">arnab-x-sql</tspan> [MVCC]</text>
+    <text x="984" y="514">● <tspan fill="#10B981" font-weight="800">das-x-arnab</tspan> [AST]</text>
+  </g>
+
+  <!-- BOTTOM HOLOGRAPHIC TELEMETRY DECK -->
+  <g transform="translate(16, 566)">
+    <rect x="0" y="0" width="376" height="118" rx="10" fill="#061736" stroke="#00E5FF" stroke-width="1.6" filter="url(#glow)"/>
+    <text x="18" y="26" fill="#00E5FF" font-family="monospace" font-size="11" font-weight="900">SYSTEM THROUGHPUT // REAL-TIME</text>
+    <text x="18" y="64" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="28">0.42ms <tspan fill="#38BDF8" font-size="13">EDGE SYNC</tspan></text>
+    <text x="18" y="96" fill="#94A3B8" font-family="monospace" font-size="10">UPTIME: 99.98%  •  ZERO-DEPENDENCY KERNEL</text>
+
+    <rect x="396" y="0" width="376" height="118" rx="10" fill="#061736" stroke="#38BDF8" stroke-width="1.6"/>
+    <text x="414" y="26" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">AUTONOMOUS COMMIT VELOCITY</text>
+    <polyline points="414,88 468,74 522,84 576,54 630,72 684,48 748,42" fill="none" stroke="#00E5FF" stroke-width="2.5" filter="url(#glow)"/>
+    <circle cx="748" cy="42" r="4.5" fill="#00E5FF"/>
+
+    <rect x="792" y="0" width="376" height="118" rx="10" fill="#061736" stroke="#8B5CF6" stroke-width="1.6"/>
+    <text x="810" y="26" fill="#A855F7" font-family="monospace" font-size="11" font-weight="900">4D POLYTOPE &amp; MESH MATRIX</text>
+    <text x="810" y="58" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="800">24-CELL + TESSERACT LATTICE</text>
+    <text x="810" y="84" fill="#00E5FF" font-family="monospace" font-size="10.5">CLICK TO LAUNCH INTERACTIVE 4D PORTAL ↗</text>
+  </g>
+</svg>
