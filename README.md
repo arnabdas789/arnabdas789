@@ -10,7 +10,6 @@
   <img src="./assets/flagship-hud.svg" alt="Flagship Distributed and Swarm Engines HUD" width="100%" />
 </div>
 
-
 ![Autonomous Kernel Telemetry HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/kernel-hud.svg)
 
 ### 🧠 Engineering Pillars & Architecture Matrix
@@ -76,9 +75,8 @@
 
 ---
 
-
 ![Neural Velocity Radar HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/velocity-hud.svg)
 
-![ArnabX Quantum Closing Deck](https://github.com/arnabdas789/arnabdas789/raw/main/assets/footer-hud.svg)
-
 ![ArnabX Swarm Topology HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/topology-hud.svg)
+
+![ArnabX Quantum Closing Deck](https://github.com/arnabdas789/arnabdas789/raw/main/assets/footer-hud.svg)
