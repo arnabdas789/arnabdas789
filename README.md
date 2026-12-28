@@ -82,4 +82,7 @@
 
 ![ArnabX Swarm Topology HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/topology-hud.svg)
 
+
+![Omega Cryptographic Ledger HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/omega-hud.svg)
+
 ![ArnabX Quantum Closing Deck](https://github.com/arnabdas789/arnabdas789/raw/main/assets/footer-hud.svg)

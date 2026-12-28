@@ -1,0 +1,47 @@
+<svg width="1000" height="210" viewBox="0 0 1000 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="oBg" x1="0" y1="0" x2="1000" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02050E"/>
+      <stop offset="50%" stop-color="#0A142D"/>
+      <stop offset="100%" stop-color="#02050E"/>
+    </linearGradient>
+    <linearGradient id="oBrd" x1="0" y1="0" x2="1000" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="50%" stop-color="#00F5D4"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <filter id="oGlw" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <polygon points="18,6 982,6 994,18 994,192 982,204 18,204 6,192 6,18" fill="url(#oBg)" stroke="url(#oBrd)" stroke-width="2"/>
+
+  <!-- Left: Rotating Elliptic Curve & ZKP Shield -->
+  <g transform="translate(145, 105)">
+    <polygon points="0,-72 62,-36 62,36 0,72 -62,36 -62,-36" stroke="#00F5D4" stroke-width="1.8" fill="#041824" filter="url(#oGlw)">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="12s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,-52 45,-26 45,26 0,52 -45,26 -45,-26" stroke="#FBBF24" stroke-width="1.5" fill="none">
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="8s" repeatCount="indefinite"/>
+    </polygon>
+    <text x="0" y="-4" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="900">ZKP</text>
+    <text x="0" y="13" text-anchor="middle" fill="#00F5D4" font-family="monospace" font-size="9" font-weight="800">secp256k1</text>
+  </g>
+
+  <!-- Right: Cryptographic Ledger & Consensus Telemetry -->
+  <g transform="translate(310, 34)">
+    <text x="0" y="12" fill="#FBBF24" font-family="monospace" font-size="13" font-weight="900" letter-spacing="2">OMEGA CRYPTOGRAPHIC &amp; CONSENSUS LEDGER [v1000.0]</text>
+    <text x="0" y="34" fill="#94A3B8" font-family="monospace" font-size="11">CURVE: <tspan fill="#00F5D4" font-weight="800">secp256k1 Schnorr</tspan>  •  COMMITMENT: <tspan fill="#A855F7" font-weight="800">Pedersen</tspan>  •  WAL: <tspan fill="#10B981" font-weight="800">CRC32 + Raft</tspan></text>
+
+    <rect x="0" y="50" width="650" height="58" rx="8" fill="#040918" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="16" y="74" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="800">MERKLE_ROOT_HASH: <tspan fill="#CBD5E1" font-weight="400">0x9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08</tspan></text>
+    <text x="16" y="94" fill="#10B981" font-family="monospace" font-size="11" font-weight="800">CONSENSUS_QUORUM: <tspan fill="#FFFFFF">5/5 NODES SYNCHRONIZED</tspan>  <tspan fill="#FF2A5F">// ZERO-KNOWLEDGE PROOF VERIFIED ✓</tspan></text>
+
+    <g transform="translate(0, 124)" font-family="monospace" font-size="10.5" font-weight="800">
+      <rect x="0" y="0" width="206" height="24" rx="4" fill="#042420" stroke="#00F5D4"/><text x="103" y="16" text-anchor="middle" fill="#00F5D4">AES-256-GCM // HARDWARE</text>
+      <rect x="222" y="0" width="206" height="24" rx="4" fill="#241905" stroke="#FBBF24"/><text x="325" y="16" text-anchor="middle" fill="#FBBF24">MVCC SQL // SNAPSHOT</text>
+      <rect x="444" y="0" width="206" height="24" rx="4" fill="#1E1035" stroke="#A855F7"/><text x="547" y="16" text-anchor="middle" fill="#A855F7">LSM-TREE KV // COMPACTED</text>
+    </g>
+  </g>
+</svg>
