@@ -18,6 +18,8 @@
 
 ![ArnabX Ecosystem Radar](https://github.com/arnabdas789/arnabdas789/raw/main/assets/ecosystem-radar-hud.svg)
 
+![Hard Engineering Issues Solved](https://github.com/arnabdas789/arnabdas789/raw/main/assets/hard-issues-hud.svg)
+
 ![Live Contribution Telemetry](https://githubusercontent.comarnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg)
 
 <details>
