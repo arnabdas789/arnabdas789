@@ -1,6 +1,6 @@
-[![ArnabX AI Dev Suite Workstation](https://github.comai-dev-suite-hud.svg)](https://github.io)
+[![ArnabX AI Dev Suite Workstation](https://github.comai-dev-suite-hud.svg)](https://arnabdas789.github.io/arnabdas789/)
 
-[![Launch 4D Master Portal](https://github.comportal-dock.svg)](https://github.io)
+[![Launch 4D Master Portal](https://github.comportal-dock.svg)](https://arnabdas789.github.io/arnabdas789/)
 
 <details>
 <summary><b>⚡ EXPAND FULL 15-HUD TELEMETRY &amp; ARCHITECTURE ARCHIVE</b></summary>
