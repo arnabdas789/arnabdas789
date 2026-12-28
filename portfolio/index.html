@@ -816,7 +816,7 @@ function flt(){
   const loadFeed=async()=>{
     if(!feed)return;
     try{
-      const r=await fetch('https://github.comarnabdas789/arnabdas789/issues?state=all&per_page=6');
+      const r=await fetch('https://github.com');
       const raw=await r.json();const items=raw.items||raw;
       if(!Array.isArray(items)||!items.length){
         feed.innerHTML='<div class="v6-msg"><div class="v6-msg-body">No public messages yet. Click <b>+ POST COMMENT</b> to be the first!</div></div>';
