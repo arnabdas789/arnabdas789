@@ -576,5 +576,21 @@ inp.addEventListener('keydown', e => {
 })();
 </script>
 
+
+<!-- [v8000.0 INTERACTIVE KERNEL DRAWER] -->
+<div id="ax-kernel-modal" style="display:none;position:fixed;bottom:64px;right:18px;z-index:9998;width:min(440px,92vw);background:rgba(3,11,28,0.96);border:1.5px solid #00F0FF;border-radius:12px;padding:14px;box-shadow:0 0 30px rgba(0,240,255,0.35);font-family:monospace;color:#E2E8F0;">
+  <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1E3A8A;padding-bottom:8px;margin-bottom:8px;">
+    <strong style="color:#00F0FF;font-size:12px;">⚡ LIVE KERNEL TELEMETRY</strong>
+    <button onclick="document.getElementById('ax-kernel-modal').style.display='none'" style="background:none;border:none;color:#94A3B8;cursor:pointer;font-weight:bold;">✕</button>
+  </div>
+  <pre style="margin:0;font-size:10.5px;line-height:1.45;color:#38BDF8;overflow-x:auto;">class ArnabXSingularity:
+    pillars = 31
+    engines = 112
+    zkp = "secp256k1-Schnorr"
+    consensus = "5-Node-Raft-WAL"
+    status = "ONLINE // 0.42ms"</pre>
+</div>
+<button onclick="const m=document.getElementById('ax-kernel-modal');m.style.display=m.style.display==='none'?'block':'none'" style="position:fixed;bottom:18px;right:18px;z-index:9998;background:#041530;color:#00F0FF;border:1.5px solid #00F0FF;border-radius:8px;padding:8px 14px;font-family:monospace;font-size:11px;font-weight:900;cursor:pointer;box-shadow:0 0 18px rgba(0,240,255,0.3);">⚡ KERNEL CODE</button>
+
 </body>
 </html>

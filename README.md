@@ -14,6 +14,8 @@
   <a href="https://github.com/arnabdas789/arnab-x-sql"><img src="https://github.com/arnabdas789/arnabdas789/raw/main/assets/card-sql.svg" width="24%" alt="SQL"/></a>
 </p>
 
+![ArnabX 31-Pillar Matrix](https://github.com/arnabdas789/arnabdas789/raw/main/assets/tech-matrix-hud.svg)
+
 ![Live Contribution Telemetry](https://githubusercontent.comarnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg)
 
 <details>
