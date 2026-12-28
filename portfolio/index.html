@@ -879,6 +879,7 @@ function flt(){
       <h3 style="margin:0;color:#e879f9;font-family:monospace;letter-spacing:.14em">⚡ V7000 LIVE REPOSITORY SEARCH ENGINE (112+ REPOS)</h3>
       <input id="v7-search" type="text" placeholder="Search any ArnabX repo (e.g. ai, zkp, tracker, game)..." style="padding:9px 14px;border-radius:10px;border:1px solid #38bdf8;background:#040a17;color:#fff;min-width:260px;font-family:monospace"/>
     </div>
+    <div id="V20000-FILTERS" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><button onclick="document.getElementById('v7-search').value='';document.getElementById('v7-search').dispatchEvent(new Event('input'))" style="padding:6px 12px;border-radius:8px;border:1px solid #22d3ee;background:#071a33;color:#67e8f9;font-family:monospace;cursor:pointer">ALL (112)</button><button onclick="document.getElementById('v7-search').value='ai';document.getElementById('v7-search').dispatchEvent(new Event('input'))" style="padding:6px 12px;border-radius:8px;border:1px solid #c084fc;background:#16092b;color:#e879f9;font-family:monospace;cursor:pointer">AI & AGENTS</button><button onclick="document.getElementById('v7-search').value='tracker';document.getElementById('v7-search').dispatchEvent(new Event('input'))" style="padding:6px 12px;border-radius:8px;border:1px solid #34d399;background:#06211a;color:#6ee7b7;font-family:monospace;cursor:pointer">TRACKERS & APPS</button></div>
     <div id="v7-results" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px"></div>
   </section>
   <script>
