@@ -45,6 +45,8 @@
 
 ---
 
+![Live Autonomous DevLog HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/devlog-hud.svg)
+
 ### ⚡ Latest Auto-Synced Updates ([View Full DevLog](./DAILY.md))
 
 | Repository & Overview | Stars |
