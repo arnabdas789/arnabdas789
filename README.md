@@ -1,3 +1,5 @@
+<p align="center"><img src="https://githubusercontent.com" alt="ArnabX Live Benchmark Telemetry" width="100%"/></p>
+
 [![ArnabX AI Dev Suite 3D Workstation](https://github.comarnabdas789/arnabdas789/raw/main/assets/ai-dev-suite-hud.svg)](https://arnabdas789.github.io/arnabdas789/)
 
 <p align="center">
