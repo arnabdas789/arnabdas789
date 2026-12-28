@@ -1,7 +1,8 @@
 {
-  "version": "v13000.0",
-  "updated_at": "2026-12-28 09:45 UTC",
+  "version": "v15000.0",
+  "updated_at": "2026-12-28 09:59 UTC",
   "total_repos": 112,
+  "engines_benchmarked": 8,
   "benchmarks_250k": [
     {
       "repo": "arnab-x-sql",
@@ -26,6 +27,30 @@
       "suite": "secp256k1 Scalar Guard",
       "ops_per_sec": 7305447,
       "latency_ms": 34.22
+    },
+    {
+      "repo": "arnab-x-vm",
+      "suite": "Bytecode Register Dispatch",
+      "ops_per_sec": 75962583,
+      "latency_ms": 3.29
+    },
+    {
+      "repo": "arnab-x-crdt",
+      "suite": "LWW-Element-Set Vector Merge",
+      "ops_per_sec": 49870646,
+      "latency_ms": 5.01
+    },
+    {
+      "repo": "arnab-x-kv",
+      "suite": "LSM MemTable Ring Hash",
+      "ops_per_sec": 82848614,
+      "latency_ms": 3.02
+    },
+    {
+      "repo": "das-x-arnab",
+      "suite": "Quantum State Vector Gate",
+      "ops_per_sec": 41779820,
+      "latency_ms": 5.98
     }
   ]
 }
