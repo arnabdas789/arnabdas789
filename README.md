@@ -1,5 +1,7 @@
 <div align="center">
   <img src="https://arnabdas789.github.io/arnabdas789/assets/hero-banner.svg" alt="Arnab Das Cyber HUD Banner" width="100%" />
+> **[🚀 LAUNCH INTERACTIVE 4D MASTER PORTAL (`arnabdas789.github.io/arnabdas789/`)](https://github.io)** • Press `Ctrl+K` inside portal for instant Neural Engine Search across 112+ repos!
+
   <br/><br/>
   <img src="https://arnabdas789.github.io/arnabdas789/assets/about-hud.svg" alt="About Me HUD" width="100%" />
   <br/><br/>
