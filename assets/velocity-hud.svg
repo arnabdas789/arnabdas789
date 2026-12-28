@@ -39,7 +39,7 @@
   <!-- Right: Commit Velocity Pulse &amp; Stack Matrix -->
   <g transform="translate(330, 32)">
     <text x="0" y="14" fill="#00F5D4" font-family="monospace" font-size="13" font-weight="900" letter-spacing="2">NEURAL VELOCITY &amp; ARCHITECTURE TELEMETRY [v700.0]</text>
-    <text x="0" y="36" fill="#94A3B8" font-family="monospace" font-size="11">COMMITS: <tspan fill="#FFFFFF" font-weight="800">504+</tspan>  •  ECOSYSTEM REPOS: <tspan fill="#38BDF8" font-weight="800">112+</tspan>  •  PILLARS: <tspan fill="#A855F7" font-weight="800">31</tspan>  •  UPTIME: <tspan fill="#10B981" font-weight="800">99.98%</tspan></text>
+    <text x="0" y="36" fill="#94A3B8" font-family="monospace" font-size="11">COMMITS: <tspan fill="#FFFFFF" font-weight="800">506+</tspan>  •  ECOSYSTEM REPOS: <tspan fill="#38BDF8" font-weight="800">112+</tspan>  •  PILLARS: <tspan fill="#A855F7" font-weight="800">31</tspan>  •  UPTIME: <tspan fill="#10B981" font-weight="800">99.98%</tspan></text>
     
     <rect x="0" y="50" width="630" height="72" rx="8" fill="#040918" stroke="#1E293B" stroke-width="1.2"/>
     <polyline points="14,96 68,88 122,102 176,68 230,90 284,60 338,84 392,58 446,82 500,62 554,78 614,56" fill="none" stroke="#00F5D4" stroke-width="2.4" filter="url(#vGlw)"/>
