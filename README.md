@@ -5,6 +5,13 @@
 </p>
 
 <p align="center">
+  <img src="assets/v7000-cyber-core.svg" alt="ArnabX V7000 Cybernetic Ecosystem Reactor" width="100%" />
+  <img src="assets/v7000-tech-dna.svg" alt="ArnabX V7000 Tech DNA Matrix" width="100%" />
+</p>
+
+
+
+<p align="center">
   <a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+">
     <img src="assets/live-mentions-hud.svg" alt="ArnabX Live Mentions and Comments HUD" width="100%" />
   </a>

@@ -872,5 +872,29 @@ function flt(){
 
 
 <script>setInterval(()=>{const f=document.getElementById('v6-feed');if(f&&!f.matches(':hover')){f.scrollTop+=1;if(f.scrollTop+f.clientHeight>=f.scrollHeight-2)f.scrollTop=0;}},45);</script>
+
+  <!-- V7000-REPO-SEARCH -->
+  <section style="margin:26px 0;padding:22px;border-radius:20px;border:1px solid #c084fc66;background:linear-gradient(145deg,#071326,#130926)">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px">
+      <h3 style="margin:0;color:#e879f9;font-family:monospace;letter-spacing:.14em">⚡ V7000 LIVE REPOSITORY SEARCH ENGINE (112+ REPOS)</h3>
+      <input id="v7-search" type="text" placeholder="Search any ArnabX repo (e.g. ai, zkp, tracker, game)..." style="padding:9px 14px;border-radius:10px;border:1px solid #38bdf8;background:#040a17;color:#fff;min-width:260px;font-family:monospace"/>
+    </div>
+    <div id="v7-results" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px"></div>
+  </section>
+  <script>
+  (()=>{
+    const inp=document.getElementById('v7-search'),box=document.getElementById('v7-results');
+    if(!inp||!box)return;
+    let all=[];
+    fetch('https://api.'+'github.com')
+      .then(r=>r.json()).then(d=>{if(Array.isArray(d)){all=d;render('');}});
+    const render=q=>{
+      const list=all.filter(r=>(r.name+' '+(r.description||'')).toLowerCase().includes(q)).slice(0,6);
+      box.innerHTML=list.map(r=>`<a href="${r.html_url}" target="_blank" style="text-decoration:none;padding:12px;border-radius:12px;background:#061224;border:1px solid #38bdf844;color:#e2e8f0"><div style="color:#67e8f9;font-weight:800;font-family:monospace">${r.name} ↗</div><div style="font-size:.76rem;color:#94a3b8;margin-top:4px">${(r.description||'ArnabX Ecosystem Module').slice(0,75)}</div><div style="font-size:.7rem;color:#34d399;margin-top:6px;font-family:monospace">${r.language||'Code'} • ★ ${r.stargazers_count}</div></a>`).join('');
+    };
+    inp.addEventListener('input',e=>render(e.target.value.trim().toLowerCase()));
+  })();
+  </script>
+
 </body>
 </html>
