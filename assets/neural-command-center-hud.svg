@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#030817"/><stop offset=".5" stop-color="#101a38"/><stop offset="1" stop-color="#080b1b"/>
+  </linearGradient>
+  <linearGradient id="edge" x2="1" y2="1">
+    <stop stop-color="#00f5d4"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#d946ef"/>
+  </linearGradient>
+  <radialGradient id="core">
+    <stop stop-color="#e0ffff"/><stop offset=".18" stop-color="#00e5ff"/><stop offset=".48" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#38bdf8" stroke-opacity=".09"/>
+  </pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+  <style>
+    text{font-family:Arial,sans-serif}
+    .white{fill:#f4f8ff}.muted{fill:#8da5c7}.cyan{fill:#38eaff}
+    .small{font-size:13px;letter-spacing:2px}.line{stroke:#38eaff;stroke-opacity:.48;fill:none}
+    .panel{fill:#0b1730;stroke:#31527b;stroke-opacity:.8}
+  </style>
+</defs>
+<rect width="1200" height="760" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="760" rx="28" fill="url(#grid)"/>
+<rect x="10" y="10" width="1180" height="740" rx="23" fill="none" stroke="url(#edge)" stroke-width="2"/>
+<path d="M35 110H1165M35 650H1165" stroke="#38eaff" stroke-opacity=".25"/>
+<text x="60" y="62" class="cyan small">ARNABX / NEXT-GENERATION ECOSYSTEM</text>
+<text x="60" y="103" class="white" font-size="35" font-weight="700">NEURAL COMMAND CENTER</text>
+<text x="1140" y="65" text-anchor="end" class="muted small">V2300 • SYSTEM OVERVIEW</text>
+
+<rect x="55" y="145" width="275" height="145" rx="16" class="panel"/>
+<text x="80" y="180" class="cyan small">01 / INTELLIGENCE</text>
+<text x="80" y="220" class="white" font-size="23" font-weight="700">NEURAL SYSTEMS</text>
+<text x="80" y="252" class="muted" font-size="14">Ideas • Models • Automation</text>
+<path d="M80 270H295" stroke="#00e5ff" stroke-opacity=".4"/>
+
+<rect x="870" y="145" width="275" height="145" rx="16" class="panel"/>
+<text x="895" y="180" fill="#c4a5ff" class="small">02 / DISTRIBUTED</text>
+<text x="895" y="220" class="white" font-size="23" font-weight="700">SWARM NETWORK</text>
+<text x="895" y="252" class="muted" font-size="14">Modules • Nodes • Services</text>
+<path d="M895 270H1110" stroke="#a855f7" stroke-opacity=".5"/>
+
+<rect x="55" y="485" width="275" height="130" rx="16" class="panel"/>
+<text x="80" y="520" fill="#4ade80" class="small">03 / ENGINEERING</text>
+<text x="80" y="558" class="white" font-size="23" font-weight="700">BUILD ENGINE</text>
+<text x="80" y="585" class="muted" font-size="14">Code • Ship • Improve</text>
+
+<rect x="870" y="485" width="275" height="130" rx="16" class="panel"/>
+<text x="895" y="520" fill="#f0abfc" class="small">04 / CONNECTIVITY</text>
+<text x="895" y="558" class="white" font-size="23" font-weight="700">SYNC ENGINE</text>
+<text x="895" y="585" class="muted" font-size="14">Connect • Integrate • Evolve</text>
+
+<!-- Neural connections -->
+<g class="line" stroke-width="2">
+ <path d="M330 215L440 300L500 350M870 215L760 300L700 350"/>
+ <path d="M330 545L440 460L500 410M870 545L760 460L700 410"/>
+ <path d="M600 220V290M600 470V535"/>
+ <path d="M440 300L440 460M760 300L760 460"/>
+</g>
+<g fill="#38eaff" filter="url(#glow)">
+ <circle cx="440" cy="300" r="5"/><circle cx="760" cy="300" r="5"/>
+ <circle cx="440" cy="460" r="5"/><circle cx="760" cy="460" r="5"/>
+</g>
+
+<!-- Central neural core -->
+<circle cx="600" cy="380" r="145" fill="#2563eb" opacity=".12" filter="url(#soft)"/>
+<circle cx="600" cy="380" r="112" fill="none" stroke="#38eaff" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="5 9"/>
+<circle cx="600" cy="380" r="88" fill="none" stroke="#a855f7" stroke-opacity=".7" stroke-width="2"/>
+<circle cx="600" cy="380" r="70" fill="url(#core)" filter="url(#glow)"/>
+<g fill="none" stroke="#d7fbff" stroke-width="2" opacity=".9">
+ <path d="M555 380L575 345L600 360L625 330L650 380L625 420L600 400L575 425Z"/>
+ <path d="M575 345L625 420M625 330L575 425M555 380H650"/>
+</g>
+<g fill="#fff" filter="url(#glow)">
+ <circle cx="555" cy="380" r="5"/><circle cx="575" cy="345" r="5"/>
+ <circle cx="600" cy="360" r="5"/><circle cx="625" cy="330" r="5"/>
+ <circle cx="650" cy="380" r="5"/><circle cx="625" cy="420" r="5"/>
+ <circle cx="600" cy="400" r="5"/><circle cx="575" cy="425" r="5"/>
+</g>
+<text x="600" y="470" text-anchor="middle" class="white" font-size="17" font-weight="700">ARNABX CORE</text>
+
+<rect x="380" y="670" width="440" height="45" rx="22" fill="#101f3d" stroke="#31527b"/>
+<text x="600" y="698" text-anchor="middle" class="cyan" font-size="15" letter-spacing="3">31 PILLARS • ONE CONNECTED ECOSYSTEM</text>
+<text x="60" y="710" class="muted" font-size="12">DESIGNED &amp; ENGINEERED BY ARNAB DAS</text>
+<text x="1140" y="710" text-anchor="end" class="muted" font-size="12">BUILD / CONNECT / AUTOMATE / EVOLVE</text>
+</svg>

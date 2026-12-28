@@ -5,6 +5,10 @@
 
 ## Open-Source Architect | 31-Pillar ArnabX Ecosystem
 
+<div align="center">
+  <img src="./assets/neural-command-center-hud.svg" alt="ArnabX V2300 Neural Command Center" width="100%" />
+</div>
+
 <p>
   <a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/App_Store-Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
