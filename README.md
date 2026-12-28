@@ -14,12 +14,10 @@
 <p align="center"><a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+"><img src="assets/live-mentions-hud.svg" width="100%"/></a></p>
 
 <!-- MENTIONS-DIR-START -->
-### 💬 All Live Stream Comments &amp; Open-Source Replies (3 Recent Messages)
+### 💬 All Live Stream Comments &amp; Open-Source Replies (1 Recent Messages)
 | User &amp; Project | Full Comment / Reply |
 | :--- | :--- |
-| <a href="https://github.com/BuiThanhNghiaDTU19122004"><img src="https://github.com/BuiThanhNghiaDTU19122004.png?size=32" width="22" height="22" valign="middle"/> <b>@BuiThanhNghiaDTU19122004</b></a><br/><sub><a href="https://github.com/VN-Vtuber-Phrolova/waifu-agent-office">VN-Vtuber-Phrolova/waifu-agent-office</a> • 2026-12-27</sub> | ok feel free to do that for me |
-| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/VN-Vtuber-Phrolova/waifu-agent-office">VN-Vtuber-Phrolova/waifu-agent-office</a> • 2026-12-27</sub> | Hi! I would like to work on this issue. |
-| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/VN-Vtuber-Phrolova/waifu-agent-office">VN-Vtuber-Phrolova/waifu-agent-office</a> • 2026-12-27</sub> | Hi! I would like to work on this issue. |
+| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/arnabdas789/arnabdas789">arnabdas789/arnabdas789</a> • 2026-12-28</sub> | Stream Chat Online! Tap below to post a live comment or @arnabdas789 mention. |
 <!-- MENTIONS-DIR-END -->
 
 <!-- LEGACY-HUDS-COLLAPSED -->
