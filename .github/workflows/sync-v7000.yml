@@ -23,7 +23,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python scripts/titan_omega_build.py && python scripts/omni_v12000.py
+          python scripts/v14000_week_overhaul.py
           python scripts/build_v10000_part2.py
           python scripts/build_v9000.py
           python scripts/sync_v7000.py

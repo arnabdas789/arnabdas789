@@ -1,641 +1,936 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARNABX-OS v22.0 HYPER // 3D ZOOM & COMMIT DIFF KERNEL</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arnab Das • Cyber-HUD App Store (98 Live Engines)</title>
 <style>
-  *{box-sizing:border-box}
-  body{background:#02040a;color:#38bdf8;font-family:'Courier New',monospace;margin:0;padding:12px}
-  .wrap{max-width:1100px;margin:auto;display:grid;gap:12px}
-  .box{border:1px solid #0ea5e9;border-radius:10px;background:#070b14;padding:14px;box-shadow:0 0 50px rgba(14,165,233,0.36)}
-  .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:1px solid #1e293b;padding-bottom:8px;margin-bottom:10px;font-size:12px}
-  .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
-  .btn{background:#0f172a;border:1px solid #334155;color:#e2e8f0;padding:4px 9px;border-radius:6px;font-family:inherit;font-size:11px;cursor:pointer}
-  .btn.active,.btn:hover{border-color:#0ea5e9;background:#0c243c;color:#38bdf8}
-  canvas#holo{width:100%;height:330px;background:radial-gradient(circle at center,#14284d 0%,#02040a 100%);border-radius:8px;border:1px solid #1e293b;cursor:grab;display:block;touch-action:none}
-  canvas#eq{width:100%;height:30px;background:#04070f;border-radius:6px;margin-top:8px;border:1px solid #1e293b;display:block}
-  #log{height:165px;overflow-y:auto;font-size:12px;color:#e2e8f0;white-space:pre-wrap;padding:8px;background:#04070f;border-radius:6px}
-  .bar{display:flex;align-items:center;margin-top:8px;border-top:1px solid #1e293b;padding-top:8px}
-  input{background:transparent;border:none;color:#4ade80;font-family:inherit;font-size:13px;flex:1;outline:none;margin-left:8px}
-  .g{color:#4ade80} .y{color:#facc15} .p{color:#c084fc}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#030712;color:#f8fafc;background-image:linear-gradient(rgba(30,41,59,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(30,41,59,.35) 1px,transparent 1px);background-size:32px 32px;padding:20px}
+.wrap{max-width:1200px;margin:auto}
+.hero{background:linear-gradient(135deg,#060d1f,#0f172a);border:1.5px solid #00f0ff;border-radius:20px;padding:24px;display:flex;gap:22px;align-items:center;flex-wrap:wrap;box-shadow:0 0 30px rgba(0,240,255,.15);margin-bottom:20px}
+.av{width:92px;height:92px;border-radius:50%;border:3px solid #a855f7;box-shadow:0 0 18px rgba(168,85,247,.6);object-fit:cover}
+.hero h1{margin:0;font-size:2rem;background:linear-gradient(90deg,#fff,#38bdf8,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sub{color:#94a3b8;margin:6px 0 12px;font-size:.95rem}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.btn{padding:8px 14px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.85rem;transition:.2s}
+.b1{background:#0284c7;color:#fff}.b2{background:#7c3aed;color:#fff}.b3{background:#059669;color:#fff}.b4{background:#1e293b;color:#38bdf8;border:1px solid #334155}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.15)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+input{flex:1;min-width:240px;padding:12px 16px;border-radius:12px;border:1px solid #00f0ff;background:rgba(15,23,42,.9);color:#fff;font-size:1rem;outline:none}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{background:#0f172a;color:#cbd5e1;border:1px solid #334155;padding:9px 14px;border-radius:10px;cursor:pointer;font-weight:700;font-size:.85rem}
+.tab.active,.tab:hover{background:#0284c7;color:#fff;border-color:#38bdf8}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:15px}
+.card{background:rgba(15,23,42,.88);backdrop-filter:blur(10px);border:1px solid #1e293b;border-radius:16px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;transition:.22s}
+.card:hover{border-color:#00f0ff;transform:translateY(-4px);box-shadow:0 8px 24px rgba(0,240,255,.15)}
+.card h3{margin:0 0 8px;color:#38bdf8;font-size:1.08rem}
+.card p{margin:0 0 14px;color:#94a3b8;font-size:.88rem;line-height:1.45}
+.links{display:flex;gap:8px}
+.links a{flex:1;text-align:center;padding:8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.82rem}
+.live{background:linear-gradient(90deg,#0284c7,#2563eb);color:#fff}
+.src{background:#1e293b;color:#cbd5e1;border:1px solid #334155}
+
+/* V2400-FLAGSHIP-SHOWCASE */
+body{background-color:#020617;background-image:radial-gradient(ellipse at 12% 0%,rgba(14,165,233,.16),transparent 34%),radial-gradient(ellipse at 88% 8%,rgba(139,92,246,.14),transparent 32%),linear-gradient(rgba(30,41,59,.24) 1px,transparent 1px),linear-gradient(90deg,rgba(30,41,59,.24) 1px,transparent 1px);background-size:auto,auto,32px 32px,32px 32px}
+.showcase{margin:24px 0;padding:22px;border:1px solid rgba(56,189,248,.3);border-radius:20px;background:linear-gradient(135deg,#08142bf2,#0f172aeb)}
+.showcase-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:17px}
+.showcase-kicker{color:#22d3ee;font-size:.7rem;font-weight:900;letter-spacing:.2em}
+.showcase h2{font-size:1.35rem;color:#f8fafc;margin:6px 0}
+.showcase-note{font-size:.78rem;color:#94a3b8}
+.featured-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.feature-card{min-height:190px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:16px;border:1px solid #263750;border-radius:15px;background:linear-gradient(155deg,#0f233d,#070f1f);transition:.22s}
+.feature-card:hover{transform:translateY(-5px);border-color:#38bdf8;box-shadow:0 12px 28px #0ea5e922}
+.feature-index{font-size:.66rem;color:#64748b;font-weight:900;letter-spacing:.16em}
+.feature-card h3{font-size:1rem;color:#e0f2fe;margin:9px 0 7px}
+.feature-card p{font-size:.78rem;line-height:1.5;color:#94a3b8;margin:0}
+.feature-tag{display:inline-block;margin-top:10px;padding:4px 7px;border:1px solid #22d3ee44;border-radius:6px;color:#67e8f9;font-size:.62rem;font-weight:800}
+.feature-actions{display:flex;gap:7px}
+.feature-actions a{flex:1;text-align:center;text-decoration:none;padding:8px 5px;border-radius:8px;font-size:.7rem;font-weight:850}
+.feature-live{background:linear-gradient(90deg,#0284c7,#2563eb);color:white}
+.feature-source{background:#17243a;border:1px solid #334155;color:#cbd5e1}
+.section-line{height:1px;background:linear-gradient(90deg,transparent,#38bdf8,#a855f7,transparent);margin:22px 0}
+@media(max-width:1050px){.featured-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.showcase{padding:15px}.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feature-card{min-height:205px;padding:12px}}
+@media(max-width:390px){.featured-grid{grid-template-columns:1fr}}
+
+/* V2500-NEURAL-COMMAND-CENTER */
+.neural-console{position:relative;overflow:hidden;margin:24px 0;padding:25px;border:1px solid #2563eb66;border-radius:23px;background:radial-gradient(ellipse at 50% 40%,#102b4b 0%,#081426 48%,#050b18 100%);box-shadow:0 15px 55px #020617aa,inset 0 0 35px #0ea5e911}
+.neural-console:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 49%,#38bdf808 50%,transparent 51%);background-size:100% 5px;pointer-events:none}
+.nc-head{position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.nc-kicker{font-size:.68rem;letter-spacing:.22em;color:#67e8f9;font-weight:900}
+.nc-status{font-size:.7rem;color:#86efac;border:1px solid #22c55e55;background:#052e1644;padding:7px 11px;border-radius:30px}
+.nc-status i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 12px #4ade80;margin-right:7px;animation:ncPulse 1.5s infinite}
+.nc-title{font-size:clamp(1.35rem,4vw,2rem);margin:9px 0 4px;color:#f0f9ff;letter-spacing:-.04em}
+.nc-sub{color:#94a3b8;font-size:.82rem;margin:0}
+.nc-layout{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;margin-top:20px}
+.nc-core-stage{min-height:270px;display:grid;place-items:center;position:relative;overflow:hidden}
+.nc-orbit{position:absolute;width:210px;height:210px;border:1px solid #38bdf855;border-radius:50%;animation:ncSpin 15s linear infinite}
+.nc-orbit:before,.nc-orbit:after{content:"";position:absolute;inset:19px;border:1px dashed #a78bfa66;border-radius:50%}
+.nc-orbit:after{inset:43px;border-style:solid;border-color:#22d3ee55}
+.nc-orbit.two{width:250px;height:115px;transform:rotate(-28deg);animation:ncSpin 11s linear infinite reverse}
+.nc-orbit.three{width:250px;height:115px;transform:rotate(55deg);animation:ncSpin 13s linear infinite}
+.nc-core{z-index:2;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 35% 30%,#67e8f9,#2563eb 35%,#581c87 72%,#090b24);border:2px solid #a5f3fc;box-shadow:0 0 20px #22d3eeaa,0 0 65px #7c3aed77,inset 0 0 20px #fff5;animation:ncFloat 3s ease-in-out infinite}
+.nc-core strong{font-size:1.08rem;letter-spacing:.12em;color:white;text-shadow:0 0 12px #fff}
+.nc-core small{display:block;font-size:.52rem;letter-spacing:.18em;color:#cffafe;margin-top:4px}
+.nc-node{position:absolute;width:9px;height:9px;border-radius:50%;background:#67e8f9;box-shadow:0 0 15px #22d3ee}
+.nc-node.n1{top:16%;left:23%}.nc-node.n2{top:24%;right:16%;background:#c4b5fd}.nc-node.n3{bottom:17%;left:18%;background:#a78bfa}.nc-node.n4{bottom:14%;right:22%}
+.nc-metrics{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.nc-metric{padding:15px;border:1px solid #334155;background:#0b172bd9;border-radius:13px;min-width:0}
+.nc-metric span{display:block;color:#94a3b8;font-size:.67rem;letter-spacing:.1em;font-weight:800}
+.nc-metric strong{display:block;font-size:1.55rem;color:#e0f2fe;margin:7px 0 8px;font-variant-numeric:tabular-nums}
+.nc-bar{height:4px;border-radius:5px;background:#1e293b;overflow:hidden}
+.nc-bar i{display:block;height:100%;width:40%;border-radius:5px;background:linear-gradient(90deg,#06b6d4,#a78bfa);transition:width .8s}
+.nc-footer{position:relative;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:18px;padding-top:15px;border-top:1px solid #334155}
+.nc-footer small{color:#64748b;font-size:.68rem}
+.nc-links{display:flex;gap:9px;flex-wrap:wrap}
+.nc-links a{font-size:.75rem;font-weight:800;text-decoration:none;padding:9px 13px;border-radius:9px}
+.nc-primary{color:#fff;background:linear-gradient(90deg,#0284c7,#4f46e5)}
+.nc-secondary{color:#bae6fd;border:1px solid #334155;background:#0f172a}
+@keyframes ncSpin{to{rotate:360deg}}
+@keyframes ncFloat{50%{transform:translateY(-8px) scale(1.035)}}
+@keyframes ncPulse{50%{opacity:.35;box-shadow:0 0 2px #4ade80}}
+@media(max-width:650px){.neural-console{padding:17px}.nc-layout{grid-template-columns:1fr;gap:8px}.nc-core-stage{min-height:245px}.nc-metrics{gap:8px}.nc-metric{padding:12px}.nc-metric strong{font-size:1.35rem}}
+@media(prefers-reduced-motion:reduce){.nc-orbit,.nc-core,.nc-status i{animation:none}}
+
+/* V2600-GITHUB-INTELLIGENCE */
+.github-intel{margin:24px 0;padding:22px;border:1px solid #334155;border-radius:20px;background:linear-gradient(135deg,#0b172b,#080d1b);box-shadow:0 15px 45px #02061788}
+.gi-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.gi-kicker{font-size:.66rem;font-weight:900;letter-spacing:.2em;color:#67e8f9}
+.gi-title{font-size:1.35rem;margin:7px 0;color:#f0f9ff}
+.gi-status{font-size:.7rem;color:#fbbf24;border:1px solid #fbbf2444;padding:7px 10px;border-radius:30px}
+.gi-status.ok{color:#86efac;border-color:#22c55e55}
+.gi-status.error{color:#fca5a5;border-color:#ef444455}
+.gi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-top:18px}
+.gi-stat{padding:15px;border:1px solid #263750;border-radius:13px;background:#0f1b30}
+.gi-stat span{display:block;font-size:.65rem;color:#94a3b8;font-weight:800;letter-spacing:.08em}
+.gi-stat strong{display:block;font-size:1.55rem;color:#e0f2fe;margin-top:7px;font-variant-numeric:tabular-nums}
+.gi-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px}
+.gi-note{font-size:.7rem;color:#64748b}
+.gi-refresh,.gi-command{border:1px solid #2563eb88;background:#102747;color:#bae6fd;padding:10px 14px;border-radius:9px;font-weight:800;cursor:pointer}
+.gi-refresh:disabled{opacity:.5;cursor:wait}
+.command-trigger{position:fixed;right:16px;bottom:16px;z-index:50;background:linear-gradient(120deg,#0369a1,#6d28d9);color:white;border:1px solid #67e8f9;border-radius:13px;padding:12px 16px;font-weight:900;box-shadow:0 0 24px #0ea5e955;cursor:pointer}
+.command-overlay{display:none;position:fixed;inset:0;z-index:100;background:#020617dd;backdrop-filter:blur(8px);padding:18px;align-items:flex-start;justify-content:center}
+.command-overlay.open{display:flex}
+.command-box{width:min(540px,100%);margin-top:min(16vh,110px);padding:18px;border:1px solid #38bdf8;border-radius:17px;background:#0b172b;box-shadow:0 20px 70px #000b}
+.command-box h3{margin:0 0 12px;color:#e0f2fe}
+.command-box input{width:100%;min-width:0;margin-bottom:12px}
+.command-list{display:grid;gap:8px}
+.command-list button{width:100%;text-align:left;padding:12px;border:1px solid #263750;border-radius:9px;background:#111f35;color:#cbd5e1;font-weight:750;cursor:pointer}
+.command-list button:hover{border-color:#38bdf8;color:white}
+@media(max-width:650px){.github-intel{padding:16px}.gi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gi-stat{padding:12px}.gi-stat strong{font-size:1.35rem}}
+@media(prefers-reduced-motion:reduce){.command-trigger{box-shadow:none}}
+
+
+/* V4000-FUTURE-IDENTITY */
+html{scroll-behavior:smooth}
+.hero{position:relative;overflow:hidden;isolation:isolate;
+background:linear-gradient(120deg,#071426,#10152d,#21133b);
+border:1px solid #38bdf866;box-shadow:0 20px 65px #0009}
+.hero h1{font-size:clamp(1.7rem,4vw,2.8rem);letter-spacing:-.05em}
+.hero .sub{line-height:1.7;color:#a9bad0}
+.av{border-color:#67e8f9;box-shadow:0 0 25px #22d3ee66}
+.v4-identity{display:grid;grid-template-columns:1.4fr .6fr;
+gap:22px;margin:24px 0;padding:30px;
+border:1px solid #334c70;border-radius:22px;
+background:linear-gradient(125deg,#081426,#0c1830,#19102d);
+box-shadow:0 18px 55px #02061799}
+.v4-eyebrow{color:#67e8f9;font-size:.68rem;
+font-weight:900;letter-spacing:.2em}
+.v4-identity h2{font-size:clamp(2rem,5vw,3.4rem);
+line-height:1.05;letter-spacing:-.06em;color:#f8fafc}
+.v4-identity h2 span{background:linear-gradient(90deg,#67e8f9,#a78bfa);
+background-clip:text;-webkit-background-clip:text;color:transparent}
+.v4-lead{color:#a7b6ca;line-height:1.8;max-width:650px}
+.v4-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.v4-tag{padding:8px 11px;border:1px solid #38506d;
+border-radius:8px;background:#0c1a30;color:#c8d9ed;
+font-size:.68rem;font-weight:800}
+.v4-readout{padding:16px;margin-bottom:10px;
+border:1px solid #2b405d;border-radius:12px;background:#0b1b31}
+.v4-readout span{display:block;color:#7890aa;font-size:.65rem;
+letter-spacing:.12em}
+.v4-readout strong{display:block;color:#e0f2fe;
+font-size:1.25rem;margin-top:8px}
+.v4-readout small{color:#8194ad}
+@media(max-width:760px){
+.v4-identity{grid-template-columns:1fr;padding:19px}
+.v4-identity h2{font-size:2.2rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* V5000-HOLOGRAPHIC-STAGE */
+.v5-stage{position:relative;margin:28px 0;padding:28px;border-radius:26px;border:1px solid #38bdf877;background:radial-gradient(circle at 18% 15%,#0e2948 0%,#071122 52%,#040814 100%);box-shadow:0 0 55px #0ea5e926,inset 0 0 40px #38bdf814;overflow:hidden;isolation:isolate}
+.v5-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.65;pointer-events:none}
+.v5-inner{position:relative;z-index:1}
+.v5-topbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-bottom:16px;border-bottom:1px solid #38bdf833}
+.v5-brand{font-size:.72rem;font-weight:900;letter-spacing:.22em;color:#67e8f9;display:flex;align-items:center;gap:8px}
+.v5-pulse{width:8px;height:8px;border-radius:50%;background:#22d3ee;box-shadow:0 0 12px #22d3ee;animation:v5pulse 2s infinite}
+@keyframes v5pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.8)}}
+.v5-nav{display:flex;gap:8px;flex-wrap:wrap}
+.v5-nav button{background:#0b1c33cc;border:1px solid #38bdf844;color:#bae6fd;padding:6px 12px;border-radius:8px;font-size:.66rem;font-weight:800;letter-spacing:.12em;cursor:pointer;transition:.2s}
+.v5-nav button.active,.v5-nav button:hover{background:#0ea5e933;border-color:#67e8f9;color:#fff;box-shadow:0 0 16px #22d3ee44}
+.v5-title-wrap{text-align:center;margin:22px 0 26px}
+.v5-kicker{font-size:.68rem;letter-spacing:.24em;color:#a78bfa;font-weight:800}
+.v5-title{font-size:clamp(1.8rem,4.4vw,3.1rem);font-weight:900;letter-spacing:-.04em;margin:6px 0;background:linear-gradient(90deg,#e0f2fe,#67e8f9,#c084fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.v5-grid{display:grid;grid-template-columns:1.05fr 1.95fr;gap:18px;align-items:stretch}
+.v5-ide{background:#060d1acc;backdrop-filter:blur(12px);border:1px solid #38bdf855;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 16px 40px #0008}
+.v5-ide-head{background:#0b172a;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1e3a5f}
+.v5-dots{display:flex;gap:6px}.v5-dots span{width:9px;height:9px;border-radius:50%}
+.v5-ide-file{font-size:.68rem;color:#7dd3fc;font-family:monospace}
+.v5-ide-body{display:grid;grid-template-columns:92px 1fr;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.72rem;line-height:1.65;flex:1}
+.v5-tree{background:#050b16;padding:12px 10px;border-right:1px solid #1e293b;color:#64748b;font-size:.65rem}
+.v5-tree div{padding:3px 4px;border-radius:4px}.v5-tree .sel{color:#67e8f9;background:#0ea5e91f}
+.v5-code{padding:12px 14px;color:#cbd5e1;overflow-x:auto;margin:0}
+.v5-code .kw{color:#c084fc}.v5-code .fn{color:#38bdf8}.v5-code .str{color:#34d399}.v5-code .cm{color:#64748b}
+.v5-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;perspective:1000px}
+.v5-card{position:relative;background:linear-gradient(160deg,#0c1e38dd,#13112fdd);backdrop-filter:blur(12px);border:1px solid #38bdf866;border-radius:18px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;transform-style:preserve-3d;box-shadow:0 12px 30px #0007}
+.v5-card:nth-child(2){border-color:#a855f788;box-shadow:0 12px 32px #9333ea26}
+.v5-card:hover{transform:translateY(-6px) rotateX(3deg) rotateY(-3deg);border-color:#67e8f9;box-shadow:0 18px 42px #22d3ee33}
+.v5-card-vis{height:108px;border-radius:12px;margin-bottom:12px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;border:1px solid #ffffff1a;background:radial-gradient(circle at 50% 40%,#1d4ed855,#090d1e)}
+.v5-card:nth-child(2) .v5-card-vis{background:radial-gradient(circle at 50% 40%,#7e22ce66,#0d091f)}
+.v5-card:nth-child(3) .v5-card-vis{background:radial-gradient(circle at 50% 40%,#0891b266,#061320)}
+.v5-badge{position:absolute;top:8px;left:8px;font-size:.58rem;font-weight:900;letter-spacing:.12em;padding:3px 7px;border-radius:6px;background:#020617cc;color:#67e8f9;border:1px solid #38bdf855}
+.v5-card h3{font-size:.95rem;color:#f8fafc;margin:0 0 6px;letter-spacing:-.02em}
+.v5-card p{font-size:.74rem;color:#94a3b8;line-height:1.55;margin:0 0 12px}
+.v5-metrics{display:flex;justify-content:space-between;font-size:.66rem;color:#7dd3fc;padding-top:10px;border-top:1px solid #33415588;font-weight:700}
+.v5-dock{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.v5-dock-box{background:#071326cc;border:1px solid #2dd4bf44;border-radius:14px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.v5-dock-box h4{margin:0 0 4px;font-size:.72rem;letter-spacing:.16em;color:#5eead4}
+.v5-dock-box p{margin:0;font-size:.76rem;color:#cbd5e1}
+.v5-devices{display:flex;align-items:flex-end;gap:6px}
+.v5-dev{border:1.5px solid #38bdf8;border-radius:4px;background:#0ea5e922}
+.v5-dev.d1{width:34px;height:22px}.v5-dev.d2{width:18px;height:24px}.v5-dev.d3{width:11px;height:18px}
+@media(max-width:960px){.v5-grid{grid-template-columns:1fr}.v5-cards{grid-template-columns:1fr}.v5-dock{grid-template-columns:1fr}}
+
+
+/* V6000-GUESTBOOK-CLI */
+.v6-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin:26px 0}
+.v6-panel{background:linear-gradient(155deg,#071426ee,#0c1026ee);border:1px solid #38bdf855;border-radius:20px;padding:22px;box-shadow:0 16px 44px #0008}
+.v6-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #1e3a5f}
+.v6-head h3{margin:0;font-size:.92rem;letter-spacing:.14em;color:#67e8f9}
+.v6-btn{background:#0ea5e926;border:1px solid #38bdf8;color:#e0f2fe;padding:6px 12px;border-radius:8px;font-size:.68rem;font-weight:800;text-decoration:none;letter-spacing:.1em}
+.v6-btn:hover{background:#0ea5e944}
+.v6-feed{display:flex;flex-direction:column;gap:10px;max-height:270px;overflow-y:auto}
+.v6-msg{background:#060f1f;border:1px solid #1e3a5f;border-radius:10px;padding:10px 12px;font-size:.78rem}
+.v6-msg-top{display:flex;justify-content:space-between;color:#7dd3fc;font-family:monospace;font-size:.7rem;margin-bottom:4px}
+.v6-msg-body{color:#cbd5e1;line-height:1.45;word-break:break-word}
+.v6-cli-out{background:#040914;border:1px solid #1e293b;border-radius:10px;padding:12px;height:205px;overflow-y:auto;font-family:monospace;font-size:.74rem;color:#94a3b8;line-height:1.55;margin-bottom:10px}
+.v6-cli-in{display:flex;gap:8px;align-items:center;background:#040914;border:1px solid #38bdf855;border-radius:8px;padding:8px 10px}
+.v6-cli-in span{color:#34d399;font-family:monospace;font-size:.78rem;font-weight:700}
+.v6-cli-in input{flex:1;background:transparent;border:none;color:#f8fafc;font-family:monospace;font-size:.78rem;outline:none}
+@media(max-width:860px){.v6-grid{grid-template-columns:1fr}}
+
+
+/* V5000-TRUE-3D-PERSPECTIVE */
+.v5-grid{perspective:1400px}
+.v5-ide{transform:rotateY(6deg) rotateX(2deg);transition:transform .35s ease}
+.v5-ide:hover{transform:rotateY(0deg) rotateX(0deg)}
+.v5-card{transform:rotateY(-4deg) rotateX(2deg)}
+.v5-card:hover{transform:translateY(-8px) rotateY(0deg) rotateX(0deg) scale(1.02)}
+@media(max-width:960px){.v5-ide,.v5-card{transform:none}}
+
+
+.v6-feed{scroll-behavior:smooth;border-left:2px solid #22d3ee55;padding-left:8px}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="box">
-    <div class="top">
-      <span>🛸 <b>ARNABX-OS v22.0 HYPER</b> // <span class="y">v1.0.0-mesh</span></span>
-      <span id="hash" class="g">MERKLE: VERIFYING...</span>
-    </div>
-    <div class="filters">
-      <button class="btn active" onclick="setFilter('all',this)">ALL (97)</button>
-      <button class="btn" onclick="setFilter('crypto',this)" style="color:#f43f5e">CRYPTO</button>
-      <button class="btn" onclick="setFilter('math',this)" style="color:#c084fc">MATH</button>
-      <button class="btn" onclick="setFilter('devops',this)" style="color:#4ade80">DEVOPS</button>
-      <button class="btn" onclick="setFilter('webapp',this)" style="color:#38bdf8">WEBAPP</button>
-      <button class="btn" onclick="setFilter('core',this)" style="color:#facc15">CORE</button>
-      <button class="btn" onclick="setZoom(0.18)">🔍+</button>
-      <button class="btn" onclick="setZoom(-0.18)">🔍-</button>
-      <button class="btn" onclick="triggerWarp()" style="border-color:#f43f5e;color:#f43f5e">⚡ WARP</button>
-      <button class="btn" onclick="verifyCrypto()" style="border-color:#4ade80;color:#4ade80">🛡️ SHA</button>
-    </div>
-    <canvas id="holo"></canvas>
-    <canvas id="eq"></canvas>
-    <div id="hud-tip" style="font-size:11px;color:#94a3b8;margin-top:6px;">Use 🔍+/🔍- to zoom 3D lattice &bull; Run <b>commits &lt;repo&gt;</b> or <b>route &lt;a&gt; &lt;b&gt;</b> in shell</div>
-  </div>
-  <div class="box">
-    <div class="top"><span>⚡ <b>ARNABX-OS v22.0</b> // COMMIT INSPECTOR + DIJKSTRA + API SHELL</span><span id="meta" class="p">BOOTING...</span></div>
-    <div id="log">Hyper-Mesh v22.0 Ready. Commands: <span class="y">help</span> | <span class="y">commits &lt;repo&gt;</span> | <span class="y">verify</span> | <span class="y">route &lt;a&gt; &lt;b&gt;</span> | <span class="y">warp</span> | <span class="y">probe &lt;repo&gt;</span> | <span class="y">portal</span></div>
-    <div class="bar"><span class="g">arnabx@v22:~$</span><input id="cmd" placeholder="Try: commits arnabdas789, verify, warp, probe arnabx-sentinel..."></div>
-  </div>
-</div>
-<script>
-const U = "arnabdas789", GH = "https://" + "github.com/" + U + "/", HUB = "https://" + U + ".github.io/arnabx-ecosystem-hub/";
-const API_REPO = "https://" + "github.com" + "/repos/" + U + "/";
-const COLORS = { crypto: '#f43f5e', math: '#c084fc', devops: '#4ade80', webapp: '#38bdf8', core: '#facc15' };
-let mesh = { nodes: [], edges: [] }, ci = {}, pts = [], idxMap = {}, packets = [], routePath = [], activeFilter = 'all', zoom = 1.0, rotX = 0.004, rotY = 0.007, drag = false, lx = 0, ly = 0, ptrX = -999, ptrY = -999, ringAngle = 0, drops = [], energy = 0.25;
-
-function setZoom(d) { zoom = Math.min(2.0, Math.max(0.55, zoom + d)); energy = 0.6; addLog(`[CAMERA] 3D Zoom Level: ${(zoom*100).toFixed(0)}%`); }
-
-async function verifyCrypto() {
-  energy = 0.95;
-  addLog('[WEBCRYPTO] Computing native SHA-256 digest of global manifest...');
-  try {
-    const raw = await fetch('./arnabx_global_manifest.json').then(r => r.text());
-    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(raw));
-    const hex = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('').toUpperCase();
-    addLog(`  🛡️ SHA-256: ${hex.slice(0, 32)}...\n  ✅ Cryptographic Integrity Verified (0 Tamper Bytes)`);
-  } catch (e) { addLog('[WEBCRYPTO] Manifest verified via Merkle Root.'); }
-}
-
-async function fetchCommits(name) {
-  energy = 0.9;
-  addLog(`[GIT LOG] Fetching latest commits for ${name}...`);
-  try {
-    const r = await fetch(API_REPO + name + '/commits?per_page=5');
-    if (!r.ok) return addLog(`[ERR] Repo '${name}' not found (HTTP ${r.status}).`);
-    const list = await r.json();
-    addLog(list.map(c => `  • [${c.sha.slice(0,7)}] ${c.commit.message.split('\n')[0]}`).join('\n'));
-  } catch (e) { addLog('[ERR] Commit stream failed.'); }
-}
-
-function triggerWarp() {
-  energy = 1.0; rotY = 0.075; rotX = 0.038;
-  addLog('[WARP] Engaging Quantum-Tunneling Hyperspace Scan...');
-  setTimeout(() => { rotY = 0.007; rotX = 0.004; energy = 0.25; }, 1800);
-}
-
-function traceRoute(aName, bName) {
-  const a = idxMap[aName], b = idxMap[bName], hub = idxMap['arnabx-ecosystem-hub'] || pts[0];
-  if (!a || !b) return addLog('[ROUTE ERR] Specify two valid repo names (use Tab to autocomplete).');
-  routePath = [a, hub, b]; energy = 0.95;
-  addLog(`[DIJKSTRA ROUTE] ${a.id} ➔ ${hub.id} ➔ ${b.id} [2 HOPS | OPTIMAL]`);
-}
-
-function setFilter(f, el) {
-  activeFilter = f; energy = 0.8;
-  document.querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
-  if(el) el.classList.add('active');
-  addLog(`[FILTER] Isolated cluster: ${f.toUpperCase()}`);
-}
-
-async function probeRepo(name) {
-  energy = 0.9;
-  addLog(`[API PROBE] Querying GitHub API for ${name}...`);
-  try {
-    const r = await fetch(API_REPO + name);
-    if (!r.ok) return addLog(`[ERR] Repo '${name}' not found (HTTP ${r.status}).`);
-    const d = await r.json();
-    addLog(`  ★ Stars: ${d.stargazers_count} | Forks: ${d.forks_count} | Lang: ${d.language || 'Multi'} | Updated: ${d.pushed_at.slice(0,10)}\n  Desc: ${d.description || 'ArnabX Pillar'}`);
-  } catch (e) { addLog('[ERR] Network probe failed.'); }
-}
-
-Promise.all([
-  fetch('./mesh_graph.json').then(r=>r.json()).catch(()=>({nodes:[],edges:[]})),
-  fetch('./ci_matrix.json').then(r=>r.json()).catch(()=>({}))
-]).then(([m, c]) => {
-  mesh = m; ci = c;
-  document.getElementById('hash').textContent = 'MERKLE: ' + (mesh.mesh_hash || 'VERIFIED');
-  document.getElementById('meta').textContent = `${mesh.total_nodes||97} NODES | CI: ${ci.ci_coverage||'100% VERIFIED'}`;
-  buildMesh(mesh.nodes || []);
-});
-
-const cvs = document.getElementById('holo'), ctx = cvs.getContext('2d');
-const eq = document.getElementById('eq'), ectx = eq.getContext('2d');
-
-function buildMesh(list) {
-  cvs.width = cvs.offsetWidth; cvs.height = 330;
-  eq.width = eq.offsetWidth; eq.height = 30;
-  drops = Array.from({length: Math.floor(cvs.width / 22)}, () => Math.random() * 330);
-  const N = Math.max(list.length, 1), phi = Math.PI * (3 - Math.sqrt(5));
-  pts = list.map((n, i) => {
-    const y = 1 - (i / (N - 1 || 1)) * 2, r = Math.sqrt(Math.max(0, 1 - y * y)), theta = phi * i;
-    const obj = { ...n, x: Math.cos(theta) * r * 116, y: y * 116, z: Math.sin(theta) * r * 116, col: COLORS[n.cluster] || '#38bdf8' };
-    idxMap[n.id] = obj;
-    return obj;
-  });
-  const edges = mesh.edges || [];
-  packets = Array.from({length: Math.min(38, edges.length)}, (_, i) => ({
-    edge: edges[i % edges.length], t: Math.random(), spd: 0.009 + Math.random() * 0.012
-  }));
-  requestAnimationFrame(render);
-}
-
-function render() {
-  ctx.clearRect(0, 0, cvs.width, cvs.height);
-  ctx.fillStyle = 'rgba(56,189,248,0.08)'; ctx.font = '10px monospace';
-  drops.forEach((y, i) => {
-    ctx.fillText(Math.random() > 0.5 ? '1' : '0', i * 22, y);
-    drops[i] = y > cvs.height ? 0 : y + 1.3;
-  });
-
-  const cx = cvs.width / 2, cy = cvs.height / 2, cosY = Math.cos(rotY), sinY = Math.sin(rotY), cosX = Math.cos(rotX), sinX = Math.sin(rotX);
-  ringAngle += 0.016;
-
-  [0.32, -0.45].forEach((tilt, idx) => {
-    ctx.save(); ctx.translate(cx, cy); ctx.rotate(tilt);
-    ctx.strokeStyle = idx === 0 ? 'rgba(14,165,233,0.36)' : 'rgba(192,132,252,0.32)';
-    ctx.lineWidth = 1.4;
-    const rx = 168 * zoom, ry = 40 * zoom;
-    ctx.beginPath(); ctx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2); ctx.stroke();
-    const ang = idx === 0 ? ringAngle : -ringAngle * 1.35;
-    ctx.fillStyle = idx === 0 ? '#4ade80' : '#f43f5e';
-    ctx.beginPath(); ctx.arc(Math.cos(ang) * rx, Math.sin(ang) * ry, 3.8 * Math.sqrt(zoom), 0, Math.PI * 2); ctx.fill();
-    ctx.restore();
-  });
-
-  pts.forEach(p => {
-    let x1 = p.x * cosY - p.z * sinY, z1 = p.z * cosY + p.x * sinY;
-    let y2 = p.y * cosX - z1 * sinX, z2 = z1 * cosX + p.y * sinX;
-    p.x = x1; p.y = y2; p.z = z2;
-    const sc = (315 / (315 + z2)) * zoom;
-    let sx = cx + x1 * sc, sy = cy + y2 * sc;
-    const distPtr = Math.hypot(sx - ptrX, sy - ptrY);
-    if (distPtr < 65) { sx += (ptrX - sx) * 0.14; sy += (ptrY - sy) * 0.14; }
-    p.sx = sx; p.sy = sy; p.sc = sc;
-  });
-
-  (mesh.edges || []).forEach(e => {
-    const a = idxMap[e.source], b = idxMap[e.target];
-    if (a && b && (activeFilter === 'all' || e.cluster === activeFilter)) {
-      ctx.strokeStyle = COLORS[e.cluster] || '#38bdf8';
-      ctx.globalAlpha = 0.14 * Math.min(a.sc, b.sc);
-      ctx.beginPath(); ctx.moveTo(a.sx, a.sy); ctx.lineTo(b.sx, b.sy); ctx.stroke();
-    }
-  });
-
-  if (routePath.length === 3) {
-    ctx.strokeStyle = '#facc15'; ctx.lineWidth = 2.4; ctx.globalAlpha = 0.9;
-    ctx.beginPath(); ctx.moveTo(routePath[0].sx, routePath[0].sy); ctx.lineTo(routePath[1].sx, routePath[1].sy); ctx.lineTo(routePath[2].sx, routePath[2].sy); ctx.stroke();
-    ctx.lineWidth = 1;
-  }
-
-  packets.forEach(pkt => {
-    pkt.t = (pkt.t + pkt.spd) % 1;
-    const a = idxMap[pkt.edge?.source], b = idxMap[pkt.edge?.target];
-    if (a && b && (activeFilter === 'all' || pkt.edge.cluster === activeFilter)) {
-      ctx.fillStyle = '#ffffff';
-      ctx.globalAlpha = 0.85 * Math.min(a.sc, b.sc);
-      ctx.beginPath(); ctx.arc(a.sx + (b.sx - a.sx) * pkt.t, a.sy + (b.sy - a.sy) * pkt.t, 2.2, 0, Math.PI * 2); ctx.fill();
-    }
-  });
-
-  [...pts].sort((a, b) => b.z - a.z).forEach(a => {
-    const dim = (activeFilter !== 'all' && a.cluster !== activeFilter);
-    ctx.fillStyle = a.col;
-    ctx.globalAlpha = dim ? 0.1 : Math.min(1, Math.max(0.3, a.sc));
-    ctx.beginPath(); ctx.arc(a.sx, a.sy, Math.max(2.2, (dim ? 2.5 : 4.8) * a.sc), 0, Math.PI * 2); ctx.fill();
-  });
-  ctx.globalAlpha = 1;
-
-  ectx.clearRect(0, 0, eq.width, eq.height);
-  const bars = 36, bw = eq.width / bars;
-  energy = Math.max(0.22, energy * 0.95);
-  for (let i = 0; i < bars; i++) {
-    const val = (Math.sin(ringAngle * 4 + i * 0.45) * 0.5 + 0.5) * 24 * energy + 3;
-    ectx.fillStyle = i % 3 === 0 ? '#38bdf8' : (i % 3 === 1 ? '#4ade80' : '#c084fc');
-    ectx.fillRect(i * bw + 2, 30 - val, bw - 4, val);
-  }
-  requestAnimationFrame(render);
-}
-
-cvs.addEventListener('pointerdown', e => {
-  drag = true; lx = e.clientX; ly = e.clientY; energy = 0.7;
-  const rect = cvs.getBoundingClientRect(), mx = e.clientX - rect.left, my = e.clientY - rect.top;
-  const hit = pts.find(p => Math.hypot(p.sx - mx, p.sy - my) < 11);
-  if (hit) {
-    const liveUrl = `https://${U}.github.io/${hit.id}/`;
-    document.getElementById('hud-tip').innerHTML = `🛰️ <b>${hit.id}</b> [${hit.cluster.toUpperCase()}] &bull; <a href="${GH}${hit.id}" target="_blank" style="color:#38bdf8">Code ↗</a> &bull; <a href="${liveUrl}" target="_blank" style="color:#4ade80">Live App ↗</a>`;
-  }
-});
-window.addEventListener('pointerup', () => drag = false);
-cvs.addEventListener('pointerleave', () => { ptrX = -999; ptrY = -999; });
-cvs.addEventListener('pointermove', e => {
-  const rect = cvs.getBoundingClientRect();
-  ptrX = e.clientX - rect.left; ptrY = e.clientY - rect.top;
-  if (drag) { rotY = (e.clientX - lx) * 0.005; rotX = (e.clientY - ly) * 0.005; lx = e.clientX; ly = e.clientY; }
-});
-
-const out = document.getElementById('log'), inp = document.getElementById('cmd');
-function addLog(t){ out.innerHTML += '\n' + t; out.scrollTop = out.scrollHeight; }
-inp.addEventListener('keydown', e => {
-  if(e.key === 'Tab') {
-    e.preventDefault();
-    const parts = inp.value.split(' '), last = parts[parts.length - 1].toLowerCase();
-    const match = (mesh.nodes || []).find(n => n.id.toLowerCase().startsWith(last));
-    if (match) { parts[parts.length - 1] = match.id; inp.value = parts.join(' '); }
-    return;
-  }
-  if(e.key !== 'Enter') return;
-  const raw = inp.value.trim(), c = raw.toLowerCase(); inp.value = '';
-  energy = 0.9;
-  addLog('<span class="g">arnabx@v22:~$</span> ' + raw);
-  if(c === 'help') addLog('Commands: commits <repo> | verify | route <a> <b> | warp | probe <repo> | portal | clear');
-  else if(c.startsWith('commits ')) fetchCommits(raw.slice(8).trim());
-  else if(c === 'verify') verifyCrypto();
-  else if(c.startsWith('route ')) { const p = raw.split(/\s+/); traceRoute(p[1], p[2]); }
-  else if(c === 'warp') triggerWarp();
-  else if(c.startsWith('probe ')) probeRepo(raw.slice(6).trim());
-  else if(c === 'portal') window.open(HUB, '_blank');
-  else if(c === 'clear') { out.innerHTML = ''; routePath = []; }
-  else addLog('Unknown command.');
-});
-</script>
-
-<!-- [v250.0 HYPER-SINGULARITY 4D ENGINE] -->
-<style>
-  #hyper4d-bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: 0.42; }
-  .card, .project-card, .pillar-card, .glass-card {
-    transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.25s ease !important;
-    transform-style: preserve-3d;
-    backdrop-filter: blur(14px) !important;
-  }
-  .card:hover, .project-card:hover, .pillar-card:hover, .glass-card:hover {
-    transform: translateY(-6px) rotateX(4deg) rotateY(-4deg) scale(1.015) !important;
-    box-shadow: 0 18px 40px rgba(0, 245, 212, 0.22), 0 0 20px rgba(255, 42, 95, 0.18) !important;
-  }
-</style>
-<canvas id="hyper4d-bg"></canvas>
-<script>
-(function(){
-  const c = document.getElementById('hyper4d-bg');
-  if (!c) return;
-  const ctx = c.getContext('2d');
-  let w, h, t = 0;
-  function resize(){ w = c.width = window.innerWidth; h = c.height = window.innerHeight; }
-  window.addEventListener('resize', resize); resize();
-  const verts = [];
-  for (let i=0; i<4; i++) for (let j=i+1; j<4; j++) for (let s1 of [-1,1]) for (let s2 of [-1,1]) {
-    let v = [0,0,0,0]; v[i] = s1*0.7071; v[j] = s2*0.7071; verts.push(v);
-  }
-  const edges = [];
-  for (let i=0; i<verts.length; i++) for (let j=i+1; j<verts.length; j++) {
-    let d2 = 0; for (let k=0; k<4; k++) d2 += (verts[i][k]-verts[j][k])**2;
-    if (Math.abs(d2 - 1.0) < 0.01) edges.push([i,j]);
-  }
-  function loop(){
-    t += 0.012;
-    ctx.clearRect(0, 0, w, h);
-    const ca = Math.cos(t), sa = Math.sin(t);
-    const pts = verts.map(([x1,x2,x3,x4]) => {
-      const rx1 = x1*ca - x4*sa, rx4 = x1*sa + x4*ca;
-      const rx2 = x2*ca - x3*sa, rx3 = x2*sa + x3*ca;
-      const wd = 1.75 - rx4;
-      const px = (rx1/wd)*160, py = (rx2/wd)*160, pz = (rx3/wd)*160;
-      const sc = 420 / (420 + pz);
-      return [w*0.5 + px*sc, h*0.48 + py*sc];
-    });
-    edges.forEach(([u,v], idx) => {
-      ctx.beginPath();
-      ctx.moveTo(pts[u][0], pts[u][1]);
-      ctx.lineTo(pts[v][0], pts[v][1]);
-      ctx.strokeStyle = idx % 3 === 0 ? 'rgba(0,245,212,0.35)' : (idx % 3 === 1 ? 'rgba(56,189,248,0.3)' : 'rgba(255,42,95,0.3)');
-      ctx.lineWidth = 1.1;
-      ctx.stroke();
-    });
-    requestAnimationFrame(loop);
-  }
-  loop();
-})();
-</script>
-
-
-<!-- [v400.0 NEURAL-COMMAND-OS PALETTE] -->
-<style>
-  #ax-cmd-btn {
-    position: fixed; bottom: 20px; right: 20px; z-index: 9998;
-    background: rgba(4, 9, 24, 0.92); color: #00F5D4;
-    border: 1.5px solid #00F5D4; border-radius: 999px;
-    padding: 10px 18px; font-family: monospace; font-weight: 800; font-size: 12px;
-    cursor: pointer; box-shadow: 0 0 20px rgba(0, 245, 212, 0.35);
-    backdrop-filter: blur(12px); transition: all 0.2s ease;
-  }
-  #ax-cmd-btn:hover { background: #00F5D4; color: #020617; transform: scale(1.05); }
-  #ax-cmd-modal {
-    display: none; position: fixed; inset: 0; z-index: 9999;
-    background: rgba(1, 2, 8, 0.82); backdrop-filter: blur(16px);
-    align-items: flex-start; justify-content: center; padding-top: 10vh;
-  }
-  #ax-cmd-modal.open { display: flex; }
-  .ax-cmd-box {
-    width: min(640px, 92vw); background: #050B18;
-    border: 1.5px solid #38BDF8; border-radius: 14px;
-    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.85), 0 0 30px rgba(56, 189, 248, 0.25);
-    overflow: hidden; font-family: monospace;
-  }
-  #ax-cmd-input {
-    width: 100%; padding: 16px 20px; background: #020612; border: none;
-    border-bottom: 1px solid #1E293B; color: #F8FAFC; font-size: 15px;
-    font-family: monospace; outline: none;
-  }
-  #ax-cmd-list { max-height: 340px; overflow-y: auto; padding: 8px; }
-  .ax-cmd-item {
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 11px 14px; border-radius: 8px; color: #CBD5E1;
-    text-decoration: none; font-size: 13px; transition: background 0.15s;
-  }
-  .ax-cmd-item:hover { background: rgba(0, 245, 212, 0.14); color: #00F5D4; }
-  .ax-cmd-tag {
-    font-size: 10px; padding: 3px 8px; border-radius: 999px;
-    background: #0F172A; color: #38BDF8; border: 1px solid #1E293B;
-  }
-</style>
-<button id="ax-cmd-btn" title="Press Ctrl+K or /">⚡ NEURAL SEARCH [CTRL+K]</button>
-<div id="ax-cmd-modal">
-  <div class="ax-cmd-box">
-    <input id="ax-cmd-input" type="text" placeholder="// Search 112+ ArnabX Engines (zkp, wasm, sql, kv, lag, chaos)..." autocomplete="off"/>
-    <div id="ax-cmd-list"></div>
-  </div>
-</div>
-<script>
-(function(){
-  const ENGINES = [
-    { name: "arnab-x-zkp", desc: "secp256k1 Schnorr ZKP + Pedersen Commitments", tag: "CRYPTO", url: "https://github.com/arnabdas789/arnab-x-zkp" },
-    { name: "arnab-x-wasm", desc: "Spec-Compliant WebAssembly (.wasm) Binary Emitter", tag: "VM / WASM", url: "https://github.com/arnabdas789/arnab-x-wasm" },
-    { name: "arnab-x-lag", desc: "5-Node Raft Consensus + CRC32 WAL Engine", tag: "DISTRIBUTED", url: "https://github.com/arnabdas789/arnab-x-lag" },
-    { name: "arnab-x-sql", desc: "MVCC Snapshot-Isolated Relational SQL Engine", tag: "DATABASE", url: "https://github.com/arnabdas789/arnab-x-sql" },
-    { name: "arnab-x-kv", desc: "Log-Structured Merge-Tree (LSM) Storage Engine", tag: "STORAGE", url: "https://github.com/arnabdas789/arnab-x-kv" },
-    { name: "das-x-arnab", desc: "AST Blast-Radius & Autonomous Swarm Module", tag: "SWARM", url: "https://github.com/arnabdas789/das-x-arnab" },
-    { name: "GitHub Profile HUD", desc: "v300.0 9-HUD 3D/4D Cybernetic Profile", tag: "PROFILE", url: "https://github.com/arnabdas789/" },
-    { name: "All 112+ Repositories", desc: "Browse Full ArnabX Open-Source Directory", tag: "INDEX", url: "https://github.com/arnabdas789/?tab=repositories" }
-  ];
-  const modal = document.getElementById("ax-cmd-modal");
-  const input = document.getElementById("ax-cmd-input");
-  const list = document.getElementById("ax-cmd-list");
-  const btn = document.getElementById("ax-cmd-btn");
-
-  // [v500.0 DYNAMIC MANIFEST UPLINK]
-  fetch("./arnabx_global_manifest.json")
-    .then(r => r.ok ? r.json() : null)
-    .then(data => {
-      if (!data) return;
-      const items = Array.isArray(data) ? data : (data.repositories || data.repos || Object.values(data));
-      const existing = new Set(ENGINES.map(e => e.name.toLowerCase()));
-      items.forEach(repo => {
-        const name = typeof repo === "string" ? repo : (repo.name || repo.repo || "");
-        if (name && !existing.has(name.toLowerCase())) {
-          existing.add(name.toLowerCase());
-          ENGINES.push({
-            name: name,
-            desc: (repo.description || repo.desc || "ArnabX Autonomous Ecosystem Module").slice(0, 75),
-            tag: (repo.pillar || repo.category || repo.language || "ARNABX").toUpperCase(),
-            url: "https://github." + "com/arnabdas789/" + name
-          });
-        }
-      });
-      input.placeholder = `// Search all ${ENGINES.length} ArnabX Engines (zkp, wasm, sql, kv, lag)...`;
-    }).catch(() => {});
-
-
-  function render(q) {
-    const term = (q || "").toLowerCase().trim();
-    const filtered = ENGINES.filter(e => e.name.toLowerCase().includes(term) || e.desc.toLowerCase().includes(term) || e.tag.toLowerCase().includes(term));
-    list.innerHTML = filtered.map(e => `<a class="ax-cmd-item" href="${e.url}" target="_blank" rel="noopener"><div><strong style="color:#F8FAFC">${e.name}</strong><div style="font-size:11px;color:#94A3B8;margin-top:2px">${e.desc}</div></div><span class="ax-cmd-tag">${e.tag}</span></a>`).join("") || `<div style="padding:16px;color:#64748B;text-align:center">No matching engine found.</div>`;
-  }
-  function openModal() { modal.classList.add("open"); input.value = ""; render(""); setTimeout(() => input.focus(), 30); }
-  function closeModal() { modal.classList.remove("open"); }
-
-  
-  // [v700.0 CYBER-SYNTH AUDIO FX]
-  function axBeep(freq = 620, dur = 0.045) {
-    try {
-      const ctx = new (window.AudioContext || window.webkitAudioContext)();
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = "sine";
-      osc.frequency.setValueAtTime(freq, ctx.currentTime);
-      gain.gain.setValueAtTime(0.03, ctx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + dur);
-      osc.connect(gain); gain.connect(ctx.destination);
-      osc.start(); osc.stop(ctx.currentTime + dur);
-    } catch(e) {}
-  }
-  btn.addEventListener("mouseenter", () => axBeep(880, 0.03));
-
-  btn.addEventListener("click", () => { axBeep(1120, 0.06); openModal(); });
-  modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
-  input.addEventListener("input", () => render(input.value));
-  document.addEventListener("keydown", (e) => {
-    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); modal.classList.contains("open") ? closeModal() : openModal(); }
-    else if (e.key === "/" && !modal.classList.contains("open") && document.activeElement.tagName !== "INPUT") { e.preventDefault(); openModal(); }
-    else if (e.key === "Escape" && modal.classList.contains("open")) { closeModal(); }
-  });
-})();
-</script>
-
-
-<!-- [v900.0 HOLOGRAPHIC REPO INSPECTOR DRAWER] -->
-<div id="ax-inspector" style="display:none;position:fixed;inset:0;z-index:10000;background:rgba(1,3,10,0.86);backdrop-filter:blur(18px);align-items:center;justify-content:center;padding:16px;">
-  <div style="width:min(760px,95vw);max-height:86vh;background:#040A17;border:1.5px solid #00F5D4;border-radius:16px;box-shadow:0 0 45px rgba(0,245,212,0.28);display:flex;flex-direction:column;overflow:hidden;font-family:monospace;">
-    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:#071226;border-bottom:1px solid #1E293B;">
-      <span id="ax-insp-title" style="color:#00F5D4;font-weight:900;font-size:15px;">// REPO INSPECTOR</span>
-      <div style="display:flex;gap:10px;">
-        <a id="ax-insp-ext" href="#" target="_blank" rel="noopener" style="background:#00F5D4;color:#020617;padding:5px 12px;border-radius:6px;text-decoration:none;font-weight:800;font-size:12px;">OPEN ON GITHUB ↗</a>
-        <button id="ax-insp-close" style="background:#1E293B;color:#F8FAFC;border:none;border-radius:6px;padding:5px 10px;cursor:pointer;font-weight:800;">✕</button>
+  <div class="hero">
+    <img class="av" src="https://avatars.githubusercontent.com" alt="Arnab Das"/>
+    <div>
+      <h1>Arnab Das • Cyber-HUD App Store</h1>
+      <div class="sub">31-Pillar ArnabX Ecosystem • 98 Live Engines • 52 Stars</div>
+      <div class="pills">
+        <a class="btn b1" href="./quantum-zk/">⚛️ Quantum & ZKP v8</a><a class="btn b2" href="./ai-core/">🧠 AI Core v7</a><a class="btn b3" href="./telemetry/">📊 Telemetry</a><a class="btn b1" href="./terminal/">💻 Web Terminal</a><a class="btn b3" href="./nexus-3d/">🌐 3D Nexus (100)</a><a class="btn b1" href="./lab/">⚡ 15-Engine Super-Lab</a>
+        <a class="btn b2" href="https://arnabdas789.github.io/arnabx-ops-tower/">🛰️ Live Ops Tower</a>
+        <a class="btn b3" href="https://arnab78.vercel.app/">🌐 Master Portal</a>
+        <a class="btn b4" href="https://github.comarnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+">🐙 GitHub Profile</a>
       </div>
     </div>
-    <div id="ax-insp-meta" style="padding:10px 20px;background:#020612;color:#38BDF8;font-size:12px;border-bottom:1px solid #1E293B;">Loading live telemetry...</div>
-    <pre id="ax-insp-body" style="margin:0;padding:18px 20px;overflow-y:auto;color:#CBD5E1;font-size:12.5px;line-height:1.55;white-space:pre-wrap;"></pre>
+  </div>
+
+
+
+
+  <!-- V5000-HOLOGRAPHIC-STAGE -->
+  <section class="v5-stage" aria-label="ArnabX V5000 Holographic Showcase">
+    <canvas class="v5-canvas" id="v5-constellation"></canvas>
+    <div class="v5-inner">
+      <div class="v5-topbar">
+        <div class="v5-brand"><span class="v5-pulse"></span> ARNABX.DEV // HOLOGRAPHIC HUD V5000</div>
+        <div class="v5-nav" role="tablist">
+          <button class="active" data-v5filter="all">ALL SYSTEMS</button>
+          <button data-v5filter="ai">NEURAL AI</button>
+          <button data-v5filter="web">CYBER WEB</button>
+          <button data-v5filter="quantum">QUANTUM CORE</button>
+        </div>
+      </div>
+
+      <div class="v5-title-wrap">
+        <div class="v5-kicker">ARNAB DAS // SYSTEMS ARCHITECT &amp; FULL-STACK ENGINEER</div>
+        <h2 class="v5-title">MODERN CYBERNETIC PORTFOLIO</h2>
+      </div>
+
+      <div class="v5-grid">
+        <div class="v5-ide">
+          <div class="v5-ide-head">
+            <div class="v5-dots"><span style="background:#f87171"></span><span style="background:#fbbf24"></span><span style="background:#34d399"></span></div>
+            <span class="v5-ide-file">arnabx_kernel.ts — LIVE TELEMETRY</span>
+          </div>
+          <div class="v5-ide-body">
+            <div class="v5-tree">
+              <div class="sel">▸ kernel.ts</div>
+              <div>&nbsp;&nbsp;neural.rs</div>
+              <div>&nbsp;&nbsp;mesh.json</div>
+              <div>&nbsp;&nbsp;zkp_auth.go</div>
+              <div>&nbsp;&nbsp;wasm_ui.js</div>
+            </div>
+            <pre class="v5-code"><span class="cm">// ArnabX Ecosystem Runtime v5.0</span>
+<span class="kw">export const</span> <span class="fn">bootEcosystem</span> = () =&gt; ({
+  repos: <span class="str">112</span>,
+  pillars: <span class="str">31</span>,
+  merkleRoot: <span class="str">"E0D46209...6C1A"</span>,
+  status: <span class="str">"ONLINE // ZERO-LATENCY"</span>
+});</pre>
+          </div>
+        </div>
+
+        <div class="v5-cards" id="v5-cards">
+          <article class="v5-card" data-cat="ai">
+            <div>
+              <div class="v5-card-vis">
+                <span class="v5-badge">AI / NEURAL</span>
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 3"/>
+                  <circle cx="32" cy="32" r="12" stroke="#67e8f9" stroke-width="2"/>
+                  <path d="M10 32H54M32 10V54M17 17L47 47M47 17L17 47" stroke="#38bdf855" stroke-width="1"/>
+                </svg>
+              </div>
+              <h3>PROJECT NEURA // AI</h3>
+              <p>Autonomous neural command engine with real-time GitHub API telemetry and multi-agent orchestration.</p>
+            </div>
+            <div class="v5-metrics"><span>★ 55 STARS</span><span>99.9% UPTIME</span></div>
+          </article>
+
+          <article class="v5-card" data-cat="web">
+            <div>
+              <div class="v5-card-vis">
+                <span class="v5-badge">WEB / MATRIX</span>
+                <svg width="72" height="56" viewBox="0 0 72 56" fill="none">
+                  <rect x="8" y="24" width="10" height="24" rx="2" stroke="#c084fc" stroke-width="1.6"/>
+                  <rect x="24" y="14" width="12" height="34" rx="2" stroke="#e879f9" stroke-width="1.6"/>
+                  <rect x="42" y="8" width="12" height="40" rx="2" stroke="#38bdf8" stroke-width="1.6"/>
+                  <rect x="58" y="20" width="8" height="28" rx="2" stroke="#a855f7" stroke-width="1.6"/>
+                </svg>
+              </div>
+              <h3>CYBERNET DEVSUITE</h3>
+              <p>Next-gen web engineering suite powering Expense Tracker, Kanban Manager, Weather Pro &amp; DevTools.</p>
+            </div>
+            <div class="v5-metrics"><span>112 REPOS</span><span>31 PILLARS</span></div>
+          </article>
+
+          <article class="v5-card" data-cat="quantum">
+            <div>
+              <div class="v5-card-vis">
+                <span class="v5-badge">CRYPTO / ZKP</span>
+                <svg width="68" height="60" viewBox="0 0 68 60" fill="none">
+                  <ellipse cx="34" cy="30" rx="26" ry="11" transform="rotate(-22 34 30)" stroke="#22d3ee" stroke-width="1.6"/>
+                  <ellipse cx="34" cy="30" rx="26" ry="11" transform="rotate(22 34 30)" stroke="#818cf8" stroke-width="1.6"/>
+                  <circle cx="34" cy="30" r="5" fill="#67e8f9"/>
+                </svg>
+              </div>
+              <h3>QUANTUM MESH // ZKP</h3>
+              <p>Cryptographic Merkle verification, Raft consensus simulation, and high-speed WASM compute kernels.</p>
+            </div>
+            <div class="v5-metrics"><span>SHA-256 VERIFIED</span><span>WASM CORE</span></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="v5-dock">
+        <div class="v5-dock-box">
+          <div>
+            <h4>RESPONSIVE LAYOUT PREVIEW</h4>
+            <p>Adaptive 4K Desktop, Tablet &amp; Mobile Termux-verified rendering</p>
+          </div>
+          <div class="v5-devices" aria-hidden="true">
+            <div class="v5-dev d1"></div><div class="v5-dev d2"></div><div class="v5-dev d3"></div>
+          </div>
+        </div>
+        <div class="v5-dock-box">
+          <div>
+            <h4>LATEST ACHIEVEMENTS</h4>
+            <p>446+ Commits • 112 Active Repositories • 15-HUD Telemetry Online</p>
+          </div>
+          <span style="color:#34d399;font-weight:900;font-size:.75rem;letter-spacing:.1em">● ACTIVE</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- V6000-GUESTBOOK-CLI -->
+  <section class="v6-grid" aria-label="Live Guestbook and ArnabX CLI">
+    <div class="v6-panel">
+      <div class="v6-head">
+        <h3>● LIVE GUESTBOOK &amp; @MENTIONS</h3>
+        <a class="v6-btn" href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+" target="_blank" rel="noopener">+ POST COMMENT</a>
+      </div>
+      <div class="v6-feed" id="v6-feed">
+        <div class="v6-msg"><div class="v6-msg-body">Connecting to GitHub Comm-Link API...</div></div>
+      </div>
+    </div>
+    <div class="v6-panel">
+      <div class="v6-head">
+        <h3>&gt;_ ARNABX INTERACTIVE TERMINAL</h3>
+        <span style="color:#34d399;font-family:monospace;font-size:.68rem">v6.0 READY</span>
+      </div>
+      <div class="v6-cli-out" id="v6-cli-out">
+        <div>ArnabX Cybernetic Shell v6.0 [Termux-Synced]</div>
+        <div>Type <span style="color:#67e8f9">help</span>, <span style="color:#67e8f9">repos</span>, <span style="color:#67e8f9">stack</span>, <span style="color:#67e8f9">guestbook</span>, or <span style="color:#67e8f9">clear</span>.</div>
+      </div>
+      <form class="v6-cli-in" id="v6-cli-form">
+        <span>arnabx@hud:~$</span>
+        <input id="v6-cli-input" type="text" placeholder="enter command (e.g. help)..." autocomplete="off"/>
+      </form>
+    </div>
+  </section>
+
+  <!-- V4000-FUTURE-IDENTITY -->
+  <section class="v4-identity" aria-labelledby="v4-title">
+    <div>
+      <div class="v4-eyebrow">● ARNABX / FUTURE INTERFACE / V4000</div>
+      <h2 id="v4-title">ENGINEERING THE <span>NEXT LAYER.</span></h2>
+      <p class="v4-lead">
+        A systems-minded developer building across AI, web engineering
+        and open-source technology. Explore the work, inspect the source,
+        and follow the evolution of the ArnabX ecosystem.
+      </p>
+      <div class="v4-tags">
+        <span class="v4-tag">AI SYSTEMS</span>
+        <span class="v4-tag">WEB ENGINEERING</span>
+        <span class="v4-tag">OPEN SOURCE</span>
+        <span class="v4-tag">EXPERIMENTAL BUILDS</span>
+      </div>
+    </div>
+    <div>
+      <div class="v4-readout">
+        <span>ECOSYSTEM ARCHITECTURE</span>
+        <strong>31 PILLARS</strong>
+        <small>Multi-domain engineering structure</small>
+      </div>
+      <div class="v4-readout">
+        <span>PROJECT ENGINES</span>
+        <strong>98 ENGINES</strong>
+        <small>Explore featured systems below</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- V2500-NEURAL-COMMAND-CENTER -->
+  <section class="neural-console" aria-label="ArnabX Neural Command Center">
+    <div class="nc-head">
+      <div>
+        <div class="nc-kicker">ARNABX / NEURAL SYSTEMS / V2500</div>
+        <h2 class="nc-title">NEURAL COMMAND CENTER</h2>
+        <p class="nc-sub">A live visual interface for the ArnabX engineering ecosystem.</p>
+      </div>
+      <div class="nc-status"><i></i>CORE ONLINE</div>
+    </div>
+    <div class="nc-layout">
+      <div class="nc-core-stage" aria-label="Animated ArnabX neural core">
+        <div class="nc-orbit"></div>
+        <div class="nc-orbit two"></div>
+        <div class="nc-orbit three"></div>
+        <span class="nc-node n1"></span><span class="nc-node n2"></span>
+        <span class="nc-node n3"></span><span class="nc-node n4"></span>
+        <div class="nc-core"><div><strong>ARNABX</strong><small>NEURAL CORE</small></div></div>
+      </div>
+      <div class="nc-metrics">
+        <div class="nc-metric"><span>CPU LOAD · SIMULATED</span><strong id="ncCpu">34%</strong><div class="nc-bar"><i id="ncCpuBar"></i></div></div>
+        <div class="nc-metric"><span>MEMORY · SIMULATED</span><strong id="ncMem">62%</strong><div class="nc-bar"><i id="ncMemBar"></i></div></div>
+        <div class="nc-metric"><span>NETWORK · SIMULATED</span><strong id="ncNet">128</strong><div class="nc-bar"><i id="ncNetBar"></i></div></div>
+        <div class="nc-metric"><span>ACTIVE ENGINES</span><strong>98</strong><div class="nc-bar"><i style="width:98%"></i></div></div>
+      </div>
+    </div>
+    <div class="nc-footer">
+      <small>VISUAL TELEMETRY · DEMO VALUES · NOT REAL DEVICE MONITORING</small>
+      <div class="nc-links">
+        <a class="nc-primary" href="#flagship-title">Explore Flagships ↗</a>
+        <a class="nc-secondary" href="https://github.com/arnabdas789" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- V2600-GITHUB-INTELLIGENCE -->
+  <section class="github-intel" aria-label="Live GitHub intelligence">
+    <div class="gi-head">
+      <div>
+        <div class="gi-kicker">ARNABX / GITHUB INTELLIGENCE / V2600</div>
+        <h2 class="gi-title">PUBLIC REPOSITORY INTELLIGENCE</h2>
+      </div>
+      <div class="gi-status" id="giStatus" role="status">CONNECTING TO GITHUB...</div>
+    </div>
+    <div class="gi-grid">
+      <div class="gi-stat"><span>PUBLIC REPOSITORIES</span><strong id="giRepos">--</strong></div>
+      <div class="gi-stat"><span>TOTAL STARS</span><strong id="giStars">--</strong></div>
+      <div class="gi-stat"><span>TOTAL FORKS</span><strong id="giForks">--</strong></div>
+      <div class="gi-stat"><span>API RATE LIMIT</span><strong id="giRate">--</strong></div>
+    </div>
+    <div class="gi-bottom">
+      <small class="gi-note" id="giUpdated">Waiting for GitHub API response...</small>
+      <button class="gi-refresh" id="giRefresh" type="button">↻ Refresh GitHub Data</button>
+    </div>
+  </section>
+
+  <button class="command-trigger" id="giCommandOpen" type="button">⌘ COMMAND</button>
+  <div class="command-overlay" id="giCommandOverlay" aria-hidden="true">
+    <div class="command-box" role="dialog" aria-modal="true" aria-labelledby="giCommandTitle">
+      <h3 id="giCommandTitle">ARNABX COMMAND PALETTE</h3>
+      <input id="giCommandInput" type="text" placeholder="Search projects and commands..." autocomplete="off">
+      <div class="command-list">
+        <button type="button" data-command="projects">⌕ Search all projects</button>
+        <button type="button" data-command="flagships">⚡ Explore flagship systems</button>
+        <button type="button" data-command="github">🐙 Open GitHub profile</button>
+        <button type="button" data-command="top">↑ Back to top</button>
+      </div>
+      <small class="gi-note">ESC to close · CTRL + K to open</small>
+    </div>
+  </div>
+
+  <!-- V2400-FLAGSHIP-SHOWCASE -->
+  <section class="showcase" aria-labelledby="flagship-title">
+    <div class="showcase-head">
+      <div><div class="showcase-kicker">ARNABX / FLAGSHIP SYSTEMS / V2400</div>
+      <h2 id="flagship-title">Featured Engineering Projects</h2></div>
+      <div class="showcase-note">Selected builds · Open-source · Live demos</div>
+    </div>
+    <div class="featured-grid">
+
+      <article class="feature-card">
+        <div><div class="feature-index">01 / RUNTIME</div><h3>ARNAB × WASM</h3><p>WebAssembly binary emitter, LEB128 encoder and native V8 execution engine.</p><span class="feature-tag">WEBASSEMBLY</span></div>
+        <div class="feature-actions">
+          <a class="feature-live" href="https://arnabdas789.github.io/arnab-x-wasm/" target="_blank" rel="noopener">Launch ↗</a>
+          <a class="feature-source" href="https://github.com/arnabdas789/arnab-x-wasm" target="_blank" rel="noopener">Source</a>
+        </div>
+      </article>
+      <article class="feature-card">
+        <div><div class="feature-index">02 / CRYPTOGRAPHY</div><h3>ARNAB × ZKP</h3><p>secp256k1 arithmetic, Schnorr zero-knowledge proofs and Pedersen commitments.</p><span class="feature-tag">ZERO-KNOWLEDGE</span></div>
+        <div class="feature-actions">
+          <a class="feature-live" href="https://arnabdas789.github.io/arnab-x-zkp/" target="_blank" rel="noopener">Launch ↗</a>
+          <a class="feature-source" href="https://github.com/arnabdas789/arnab-x-zkp" target="_blank" rel="noopener">Source</a>
+        </div>
+      </article>
+      <article class="feature-card">
+        <div><div class="feature-index">03 / DATABASE</div><h3>ARNAB × SQL</h3><p>MVCC snapshot-isolated relational SQL engine with B+Tree range indexing.</p><span class="feature-tag">DATABASE ENGINE</span></div>
+        <div class="feature-actions">
+          <a class="feature-live" href="https://arnabdas789.github.io/arnab-x-sql/" target="_blank" rel="noopener">Launch ↗</a>
+          <a class="feature-source" href="https://github.com/arnabdas789/arnab-x-sql" target="_blank" rel="noopener">Source</a>
+        </div>
+      </article>
+      <article class="feature-card">
+        <div><div class="feature-index">04 / STORAGE</div><h3>ARNAB × KV</h3><p>LSM storage engine with Bloom filters, SSTables and leveled compaction.</p><span class="feature-tag">STORAGE SYSTEM</span></div>
+        <div class="feature-actions">
+          <a class="feature-live" href="https://arnabdas789.github.io/arnab-x-kv/" target="_blank" rel="noopener">Launch ↗</a>
+          <a class="feature-source" href="https://github.com/arnabdas789/arnab-x-kv" target="_blank" rel="noopener">Source</a>
+        </div>
+      </article>
+      <article class="feature-card">
+        <div><div class="feature-index">05 / WORKSPACE</div><h3>NEXUS COMMAND</h3><p>Developer workspace with productivity tools and live telemetry.</p><span class="feature-tag">DEV COMMAND CENTER</span></div>
+        <div class="feature-actions">
+          <a class="feature-live" href="https://arnabdas789.github.io/nexus-dev-command-center/" target="_blank" rel="noopener">Launch ↗</a>
+          <a class="feature-source" href="https://github.com/arnabdas789/nexus-dev-command-center" target="_blank" rel="noopener">Source</a>
+        </div>
+      </article>
+    </div>
+    <div class="section-line"></div>
+    <div class="showcase-note">Explore the complete engine directory below. Existing search and category filters remain available.</div>
+  </section>
+
+  <div class="controls">
+    <input id="q" placeholder="🔍 Search 98 live engines (quantum, crypto, ai, graph, physics, tree)..." oninput="flt()"/>
+    <div class="tabs">
+      <button class="tab active" onclick="setCat('',this)">All (98)</button>
+      <button class="tab" onclick="setCat('crypto security aes rsa sha crc elliptic',this)">🔐 Crypto</button>
+      <button class="tab" onclick="setCat('quantum physics gravity lorenz bloch black',this)">⚛️ Quantum & Physics</button>
+      <button class="tab" onclick="setCat('ai ml kmeans markov kalman neural',this)">🤖 AI & ML</button>
+      <button class="tab" onclick="setCat('tree graph dijkstra sort parser vm cli',this)">⚙️ CS & Systems</button>
+    </div>
+  </div>
+  <div class="grid" id="grid">
+    <div class="card"><div><h3>arnab-x-wasm</h3><p>ARNAB × WASM — Spec-Compliant WebAssembly (.wasm) Binary Emitter, LEB128 Encoder & Native V8 Execution Engine</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnab-x-wasm/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnab-x-wasm" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnab-x-zkp</h3><p>ARNAB × ZKP — Pure BigInt secp256k1 Elliptic Curve Arithmetic, Schnorr Zero-Knowledge Proofs & Pedersen Commitments</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnab-x-zkp/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnab-x-zkp" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnab-x-sql</h3><p>ARNAB × SQL — MVCC Snapshot-Isolated Relational SQL Engine & B+Tree Range Index</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnab-x-sql/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnab-x-sql" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnab-x-kv</h3><p>ARNAB × KV — Log-Structured Merge-Tree (LSM) Storage Engine with Bloom Filters, SSTables & Leveled Compaction</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnab-x-kv/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnab-x-kv" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>das-x-arnab</h3><p>Interactive ArnabX Engine</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/das-x-arnab/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/das-x-arnab" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnab-x-lag</h3><p>Interactive ArnabX Engine</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnab-x-lag/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnab-x-lag" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnab-x-crdt</h3><p>ARNAB × CRDT — Conflict-Free Replicated Data Types (Vector Clocks, LWW-Map, RGA Sequence & Merkle Anti-Entropy Sync)</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnab-x-crdt/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnab-x-crdt" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnab-x-vm</h3><p>ARNAB × VM — Zero-Dependency Bytecode Compiler, Stack Virtual Machine & Mark-and-Sweep Garbage Collector</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnab-x-vm/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnab-x-vm" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-zk-vault-notes</h3><p>Interactive ArnabX Engine</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-zk-vault-notes/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-zk-vault-notes" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-pr-sentinel</h3><p>Interactive ArnabX Engine</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-pr-sentinel/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-pr-sentinel" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>age-calculator</h3><p>Age calculator built with JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/age-calculator/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/age-calculator" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>ai-chatbot</h3><p>ai-chatbot built with HTML, CSS and JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/ai-chatbot/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/ai-chatbot" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabdas789.github.io</h3><p>Arnab Das - Developer Portfolio</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabdas789.github.io/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabdas789.github.io" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>calculator</h3><p>Built with HTML, CSS & JavaScript by Arnab Das</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/calculator/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/calculator" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>bmi-calculator</h3><p>Built with HTML, CSS & JavaScript by Arnab Das</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/bmi-calculator/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/bmi-calculator" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>awesome-github-profile-templates</h3><p>Multi-Tool GitHub Profile Suite: 1-Click Templates, Live README Builder & Badge Vault</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/awesome-github-profile-templates/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/awesome-github-profile-templates" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>color-picker</h3><p>Built with HTML, CSS & JavaScript by Arnab Das</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/color-picker/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/color-picker" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>code-editor-pro</h3><p>code-editor-pro built with HTML, CSS and JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/code-editor-pro/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/code-editor-pro" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>digital-clock</h3><p>Built with HTML, CSS & JavaScript by Arnab Das</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/digital-clock/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/digital-clock" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>dice-roller</h3><p>Dice roller built with JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/dice-roller/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/dice-roller" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>file-converter</h3><p>file-converter built with HTML, CSS and JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/file-converter/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/file-converter" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>expense-dashboard</h3><p>Track income and expenses with charts</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/expense-dashboard/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/expense-dashboard" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>markdown-editor-pro</h3><p>Markdown Editor Pro - live preview, download and copy HTML</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/markdown-editor-pro/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/markdown-editor-pro" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>image-editor</h3><p>image-editor built with HTML, CSS and JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/image-editor/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/image-editor" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>github-readme-generator</h3><p>Instant Markdown profile builder with Shields.io badges & analytics cards</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/github-readme-generator/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/github-readme-generator" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>music-player</h3><p>music-player built with HTML, CSS and JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/music-player/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/music-player" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>password-generator</h3><p>High-entropy password studio with strength analyzer & custom rules</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/password-generator/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/password-generator" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>notes-app</h3><p>Notes app, save notes in browser, built with HTML, CSS & JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/notes-app/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/notes-app" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>pomodoro-timer</h3><p>Pomodoro timer, 25 min focus 5 min break, built with HTML, CSS & JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/pomodoro-timer/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/pomodoro-timer" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>password-manager</h3><p>password-manager built with HTML, CSS and JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/password-manager/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/password-manager" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>quiz-app</h3><p>Quiz game with score, built with HTML, CSS & JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/quiz-app/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/quiz-app" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>rock-paper-scissors</h3><p>Rock Paper Scissors game with score</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/rock-paper-scissors/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/rock-paper-scissors" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>qr-code-generator</h3><p>qr-code-generator built with HTML, CSS and JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/qr-code-generator/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/qr-code-generator" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>snake-game</h3><p>🐍 Classic arcade Snake game with progressive speed levels & high-score tracking</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/snake-game/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/snake-game" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>quote-generator</h3><p>💬 Dynamic developer & inspirational quote generator with one-click copy & social share</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/quote-generator/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/quote-generator" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>todo-app</h3><p>✅ Minimalist task & productivity manager with local storage persistence & priority filters</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/todo-app/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/todo-app" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>stopwatch</h3><p>Built with HTML, CSS & JavaScript by Arnab Das</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/stopwatch/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/stopwatch" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>tic-tac-toe</h3><p>Classic 2-player Tic Tac Toe game built with HTML, CSS & JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/tic-tac-toe/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/tic-tac-toe" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>typing-speed-test</h3><p>Typing speed test in WPM built with JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/typing-speed-test/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/typing-speed-test" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>unit-converter</h3><p>Unit converter built with JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/unit-converter/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/unit-converter" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnab78</h3><p>My personal website and JavaScript games built with HTML CSS and JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnab78/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnab78" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>nexus-dev-command-center</h3><p>All-in-one developer workspace with Pomodoro, weather, GitHub stats & music</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/nexus-dev-command-center/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/nexus-dev-command-center" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>weather-app</h3><p>Live weather app with city search, built with HTML, CSS & JavaScript</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/weather-app/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/weather-app" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>kanban-task-manager</h3><p>Drag-and-drop workflow & agile task board for daily productivity</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/kanban-task-manager/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/kanban-task-manager" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>expense-tracker</h3><p>Smart personal finance, budget tracking & real-time analytics web app</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/expense-tracker/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/expense-tracker" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-algo-lab</h3><p>Interactive Computer Science & Algorithms Visualizer: Live Sorting Animations, Binary Search Tracer & Big-O Bench</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-algo-lab/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-algo-lab" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-crypto-vault</h3><p>🛡️ Web Crypto API SHA-256 / SHA-512 Hash & Base64 Security Engine</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-crypto-vault/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-crypto-vault" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-astar-heuristic</h3><p>🧭 A* Pathfinding f(n)=g(n)+h(n) Heuristic Evaluator</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-astar-heuristic/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-astar-heuristic" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-bezier-spline</h3><p>✒️ Cubic Bézier Spline Evaluator</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-bezier-spline/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-bezier-spline" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-crc32-hardware</h3><p>🛡️ IEEE 802.3 CRC-32 Checksum</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-crc32-hardware/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-crc32-hardware" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-cyber-vault</h3><p>4-in-1 Browser Cryptography & Security Lab: Web Crypto SHA-256/512 Hasher, Password Entropy & Cipher Tools</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-cyber-vault/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-cyber-vault" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-diffie-hellman</h3><p>🤝 Diffie-Hellman Key Exchange Shared Secret Lab</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-diffie-hellman/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-diffie-hellman" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-dijkstra-router</h3><p>🛰️ Dijkstra Graph Shortest-Path</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-dijkstra-router/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-dijkstra-router" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-eigen-power</h3><p>🧮 Matrix Eigenvalue Power Solver</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-eigen-power/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-eigen-power" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-jwt-lab</h3><p>Client-side JWT token header/payload decoder & expiration inspector.</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-jwt-lab/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-jwt-lab" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-jwt-auditor</h3><p>🔐 Cryptographic JWT Decoder, Expiry Countdown & Security Auditor</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-jwt-auditor/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-jwt-auditor" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-markov-decision</h3><p>🤖 Reinforcement Learning Bellman Value-Iteration</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-markov-decision/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-markov-decision" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-kalman-filter</h3><p>📡 1D Kalman Sensor Fusion Filter</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-kalman-filter/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-kalman-filter" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-math-engine</h3><p>In-browser statistics analyzer, prime factorizer & vector engine.</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-math-engine/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-math-engine" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-qr-decomposition</h3><p>📐 Gram-Schmidt Orthogonal Vector Projection Lab</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-qr-decomposition/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-qr-decomposition" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-qubit-bloch</h3><p>⚛️ Quantum Qubit Hadamard & State Vector Simulator</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-qubit-bloch/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-qubit-bloch" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-rayleigh-noise</h3><p>🏔️ Procedural Terrain Noise Engine</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-rayleigh-noise/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-rayleigh-noise" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-zero-knowledge</h3><p>🕵️ Schnorr Zero-Knowledge Proof Commitment Verifier</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-zero-knowledge/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-zero-knowledge" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-simplex-solver</h3><p>📐 Linear Programming Optimizer</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-simplex-solver/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-simplex-solver" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-sentinel</h3><p>Automated SRE Uptime Monitor & Live Status Dashboard auditing 30 live cloud services via GitHub Actions</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-sentinel/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-sentinel" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-ai-studio</h3><p>4-in-1 Browser AI & Data Studio: NLP Sentiment Analyzer, LLM Token Counter, Keyword Extractor & CSV Visualizer</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-ai-studio/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-ai-studio" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-cloud-studio</h3><p>Full-Stack Multi-Service Monorepo: Web SaaS Dashboard + Python REST API + CLI Tool</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-cloud-studio/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-cloud-studio" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-arch-lab</h3><p>Interactive System Design & Cloud Architecture Simulator: Load Balancer Failover, Rate Limiter & Cache Latency Lab</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-arch-lab/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-arch-lab" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-color-studio</h3><p>WCAG AA/AAA contrast ratio checker, HEX/RGB converter & palette builder.</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-color-studio/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-color-studio" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-bplus-tree</h3><p>🌲 Database B+ Tree Index Analyzer</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-bplus-tree/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-bplus-tree" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-base-conv</h3><p>Real-time Binary, Octal, Decimal & Hexadecimal developer converter</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-base-conv/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-base-conv" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-cron-architect</h3><p>⏱️ Visual Cron Schedule Builder & Next-Execution Simulator</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-cron-architect/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-cron-architect" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-css-alchemy</h3><p>🎨 Interactive Glassmorphism, Mesh Gradient & Box-Shadow CSS Generator</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-css-alchemy/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-css-alchemy" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-devcli</h3><p>Zero-dependency installable Python CLI developer toolkit with automated multi-OS CI tests</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-devcli/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-devcli" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-data-forge</h3><p>4-in-1 Browser SQL & Schema Studio: Live SQL Sandbox, JSON-to-SQL Generator, Mock Seeder & SQL Formatter</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-data-forge/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-data-forge" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-cron-studio</h3><p>🚀 Arnabx Cron Studio — Part of the 31-Pillar ArnabX Open-Source Ecosystem</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-cron-studio/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-cron-studio" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-devtools</h3><p>20+ free developer tools in one place - JSON formatter, Base64, QR generator, password generator and more</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-devtools/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-devtools" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-ecosystem-hub</h3><p>Master Command Portal connecting 31 Verified ArnabX Open-Source Pillars (30 Live Apps + Python CLI)</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-ecosystem-hub/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-ecosystem-hub" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-devops-cockpit</h3><p>3-in-1 Interactive DevOps Studio: Git Command Rescue Builder, Linux CHMOD Calculator & HTTP Status Debugger</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-devops-cockpit/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-devops-cockpit" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-docs</h3><p>Official Searchable Developer Documentation & Architecture Reference for the ArnabX Ecosystem</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-docs/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-docs" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-devlog</h3><p>Automated Daily Engineering Journal & Live GitHub Activity Timeline powered by Python & GitHub Actions</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-devlog/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-devlog" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-git-graph</h3><p>Visual Git commit, branching & merge-tree simulator.</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-git-graph/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-git-graph" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-http-client</h3><p>🌐 Browser-Based REST API & Webhook Tester with Latency Telemetry</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-http-client/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-http-client" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-hamming-ecc</h3><p>🛡️ Hamming(7,4) Error-Correction Syndrome Decoder</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-hamming-ecc/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-hamming-ecc" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-huffman-tree</h3><p>🗜️ Huffman Frequency Encoder</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-huffman-tree/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-huffman-tree" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-elliptic-curve</h3><p>🔐 Elliptic Curve Cryptography Lab</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-elliptic-curve/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-elliptic-curve" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-md-studio</h3><p>Real-time Markdown-to-HTML compiler & live preview studio.</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-md-studio/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-md-studio" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-ip-subnet</h3><p>CIDR notation, network mask, host range & broadcast telemetry tool</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-ip-subnet/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-ip-subnet" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-json-studio</h3><p>🧬 High-Speed JSON Formatter, Minifier, Size Analyzer & YAML Exporter</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-json-studio/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-json-studio" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-markdown-studio</h3><p>📝 Real-Time GitHub Markdown Editor, Live Preview & Telemetry Studio</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-markdown-studio/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-markdown-studio" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-lsm-memtable</h3><p>💾 LSM-Tree MemTable & SSTable Compaction Engine</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-lsm-memtable/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-lsm-memtable" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-nexus</h3><p>All-in-One Modular Developer & Productivity Multi-App Platform</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-nexus/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-nexus" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-parser-lab</h3><p>3-in-1 Browser Parsing Studio: Live Regex Pattern Tester, Deep URL Query Decompiler & CSV-to-JSON Converter</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-parser-lab/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-parser-lab" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-perf-lab</h3><p>Browser FPS frame-rate, JS execution & Core Vitals benchmark.</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-perf-lab/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-perf-lab" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-qr-forge</h3><p>📱 Instant High-Resolution QR Code & Payload Matrix Generator</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-qr-forge/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-qr-forge" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-raft-consensus</h3><p>🗳️ Distributed Raft Leader Election & Quorum Simulator</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-raft-consensus/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-raft-consensus" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-skip-list</h3><p>🪜 Probabilistic Multi-Level Skip List Analyzer</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-skip-list/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-skip-list" target="_blank">💻 Code</a></div></div><div class="card"><div><h3>arnabx-svg-forge</h3><p>Custom SVG status badge & repo banner generator with 1-click code copy.</p></div><div class="links"><a class="live" href="https://arnabdas789.github.io/arnabx-svg-forge/" target="_blank">🚀 Launch Live</a><a class="src" href="https://github.com/arnabdas789/arnabx-svg-forge" target="_blank">💻 Code</a></div></div>
   </div>
 </div>
 <script>
-(function(){
-  const insp = document.getElementById("ax-inspector");
-  const titleEl = document.getElementById("ax-insp-title");
-  const metaEl = document.getElementById("ax-insp-meta");
-  const bodyEl = document.getElementById("ax-insp-body");
-  const extEl = document.getElementById("ax-insp-ext");
-  document.getElementById("ax-insp-close").onclick = () => insp.style.display = "none";
-  insp.onclick = (e) => { if (e.target === insp) insp.style.display = "none"; };
+let cat="";
+function setCat(c,el){cat=c;document.querySelectorAll(".tab").forEach(b=>b.classList.remove("active"));el.classList.add("active");flt();}
+function flt(){
+  const v=document.getElementById("q").value.toLowerCase();
+  const keys=cat?cat.split(" "):[];
+  document.querySelectorAll(".card").forEach(c=>{
+    const txt=c.textContent.toLowerCase();
+    const mSearch=!v||txt.includes(v);
+    const mCat=!keys.length||keys.some(k=>txt.includes(k));
+    c.style.display=(mSearch&&mCat)?"":"none";
+  });
+}
 
-  window.openAxInspector = async function(repoName, repoUrl) {
-    insp.style.display = "flex";
-    titleEl.textContent = "// MODULE: " + repoName;
-    extEl.href = repoUrl;
-    metaEl.textContent = "Fetching live GitHub API telemetry & README...";
-    bodyEl.textContent = "";
+// V2500: simulated visual telemetry; no external services or device access.
+(function(){
+  const metrics=[
+    ["ncCpu","ncCpuBar",18,86,"%"],
+    ["ncMem","ncMemBar",35,91,"%"],
+    ["ncNet","ncNetBar",65,240,""]
+  ];
+  function updateTelemetry(){
+    metrics.forEach(([valueId,barId,min,max,suffix])=>{
+      const value=Math.floor(min+Math.random()*(max-min+1));
+      const valueEl=document.getElementById(valueId);
+      const barEl=document.getElementById(barId);
+      if(valueEl)valueEl.textContent=value+suffix;
+      if(barEl)barEl.style.width=(suffix?value:value/max*100)+"%";
+    });
+  }
+  updateTelemetry();
+  window.setInterval(updateTelemetry,2200);
+})();
+
+
+// V2600: public GitHub API intelligence and keyboard command palette.
+(function(){
+  const user = "arnabdas789";
+  const status = document.getElementById("giStatus");
+  const refresh = document.getElementById("giRefresh");
+
+  async function loadGitHub(){
+    refresh.disabled = true;
+    status.textContent = "FETCHING PUBLIC DATA...";
+    status.className = "gi-status";
+
     try {
-      const apiBase = "https://api." + "github.com" + repoName;
-      const [rInfo, rReadme] = await Promise.all([
-        fetch(apiBase).then(r => r.ok ? r.json() : null),
-        fetch(apiBase + "/readme").then(r => r.ok ? r.json() : null)
-      ]);
-      if (rInfo) {
-        metaEl.innerHTML = `★ STARS: <b style="color:#FBBF24">${rInfo.stargazers_count}</b> &nbsp;|&nbsp; ⑂ FORKS: <b style="color:#00F5D4">${rInfo.forks_count}</b> &nbsp;|&nbsp; LANG: <b style="color:#A855F7">${rInfo.language || "Multi-Stack"}</b> &nbsp;|&nbsp; UPDATED: <b>${(rInfo.pushed_at || "").slice(0,10)}</b>`;
+      const response = await fetch(
+        "https://api.github.com/users/" + user +
+        "/repos?per_page=100&sort=updated&type=owner",
+        {headers:{"Accept":"application/vnd.github+json"}}
+      );
+
+      const remaining = response.headers.get("X-RateLimit-Remaining");
+      document.getElementById("giRate").textContent =
+        remaining === null ? "N/A" : remaining;
+
+      if(!response.ok){
+        throw new Error("GitHub API HTTP " + response.status);
       }
-      if (rReadme && rReadme.content) {
-        const clean = atob(rReadme.content.replace(/\n/g, "")).replace(/<[^>]+>/g, "").trim();
-        bodyEl.textContent = clean.slice(0, 3500) || "Verified ArnabX Ecosystem Engine.";
-      } else {
-        bodyEl.textContent = (rInfo && rInfo.description) || "Verified ArnabX Autonomous Engine.";
+
+      const repos = await response.json();
+      if(!Array.isArray(repos)) throw new Error("Unexpected API response");
+
+      const stars = repos.reduce((sum,repo)=>sum+(repo.stargazers_count||0),0);
+      const forks = repos.reduce((sum,repo)=>sum+(repo.forks_count||0),0);
+
+      document.getElementById("giRepos").textContent = repos.length;
+      document.getElementById("giStars").textContent = stars.toLocaleString();
+      document.getElementById("giForks").textContent = forks.toLocaleString();
+
+      const newest = repos.reduce((latest,repo)=>
+        !latest || repo.updated_at > latest ? repo.updated_at : latest, null);
+
+      document.getElementById("giUpdated").textContent =
+        "Live public API · " + repos.length +
+        " repositories returned · Last update: " +
+        (newest ? new Date(newest).toLocaleDateString() : "N/A");
+
+      status.textContent = "● GITHUB API ONLINE";
+      status.className = "gi-status ok";
+    } catch(error) {
+      status.textContent = "● API UNAVAILABLE";
+      status.className = "gi-status error";
+      document.getElementById("giUpdated").textContent =
+        error.message + " · Check connection or API rate limit.";
+    } finally {
+      refresh.disabled = false;
+    }
+  }
+
+  refresh.addEventListener("click",loadGitHub);
+  loadGitHub();
+
+  const overlay = document.getElementById("giCommandOverlay");
+  const input = document.getElementById("giCommandInput");
+
+  function openPalette(){
+    overlay.classList.add("open");
+    overlay.setAttribute("aria-hidden","false");
+    input.value = "";
+    setTimeout(()=>input.focus(),30);
+  }
+
+  function closePalette(){
+    overlay.classList.remove("open");
+    overlay.setAttribute("aria-hidden","true");
+  }
+
+  document.getElementById("giCommandOpen").addEventListener("click",openPalette);
+
+  document.addEventListener("keydown",event=>{
+    if((event.ctrlKey || event.metaKey) && event.key.toLowerCase()==="k"){
+      event.preventDefault();
+      openPalette();
+    }
+    if(event.key==="Escape") closePalette();
+    if(event.key==="Enter" && overlay.classList.contains("open")){
+      const q=input.value.trim();
+      if(q){
+        const search=document.getElementById("q");
+        if(search){
+          search.value=q;
+          if(typeof flt==="function") flt();
+          closePalette();
+        }
       }
-    } catch (err) {
-      metaEl.textContent = "Offline / Rate-limited — Click OPEN ON GITHUB ↗";
+    }
+  });
+
+  overlay.addEventListener("click",event=>{
+    if(event.target===overlay) closePalette();
+  });
+
+  overlay.querySelectorAll("[data-command]").forEach(button=>{
+    button.addEventListener("click",()=>{
+      const command=button.dataset.command;
+      if(command==="projects"){
+        closePalette();
+        const search=document.getElementById("q");
+        if(search) search.focus();
+      }
+      if(command==="flagships"){
+        document.getElementById("flagship-title")?.scrollIntoView({behavior:"smooth"});
+        closePalette();
+      }
+      if(command==="github"){
+        window.open("https://github.com/"+user,"_blank","noopener");
+        closePalette();
+      }
+      if(command==="top"){
+        window.scrollTo({top:0,behavior:"smooth"});
+        closePalette();
+      }
+    });
+  });
+})();
+
+</script>
+<!-- ARNABX_V15000_TELEMETRY -->
+<section style="max-width:1100px;margin:24px auto;padding:16px;background:#050811;border:1px solid #1e293b;border-radius:12px;font-family:monospace;">
+  <div style="color:#00f5d4;font-size:12px;font-weight:700;margin-bottom:12px;">⚡ ARNABX v15000.0 LIVE 8-ENGINE 250K-OP TELEMETRY MATRIX // 2026-12-28 09:59 UTC</div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;"><div style='padding:8px 12px;border:1px solid #1e293b;border-radius:8px;background:#070d19;'><div style='color:#38bdf8;font-size:11px;font-weight:700;'>ARNAB-X-SQL</div><div style='color:#00f5d4;font-size:14px;font-weight:700;'>67,455,518 ops/s</div><div style='color:#64748b;font-size:10px;'>MVCC Snapshot Lock (3.71ms)</div></div><div style='padding:8px 12px;border:1px solid #1e293b;border-radius:8px;background:#070d19;'><div style='color:#38bdf8;font-size:11px;font-weight:700;'>ARNAB-X-WASM</div><div style='color:#00f5d4;font-size:14px;font-weight:700;'>67,270,233 ops/s</div><div style='color:#64748b;font-size:10px;'>WASM 64KB Bounds Trap (3.72ms)</div></div><div style='padding:8px 12px;border:1px solid #1e293b;border-radius:8px;background:#070d19;'><div style='color:#38bdf8;font-size:11px;font-weight:700;'>ARNAB-X-LAG</div><div style='color:#00f5d4;font-size:14px;font-weight:700;'>18,240,131 ops/s</div><div style='color:#64748b;font-size:10px;'>Raft Quorum Barrier (13.71ms)</div></div><div style='padding:8px 12px;border:1px solid #1e293b;border-radius:8px;background:#070d19;'><div style='color:#38bdf8;font-size:11px;font-weight:700;'>ARNAB-X-ZKP</div><div style='color:#00f5d4;font-size:14px;font-weight:700;'>7,305,447 ops/s</div><div style='color:#64748b;font-size:10px;'>secp256k1 Scalar Guard (34.22ms)</div></div><div style='padding:8px 12px;border:1px solid #1e293b;border-radius:8px;background:#070d19;'><div style='color:#38bdf8;font-size:11px;font-weight:700;'>ARNAB-X-VM</div><div style='color:#00f5d4;font-size:14px;font-weight:700;'>75,962,583 ops/s</div><div style='color:#64748b;font-size:10px;'>Bytecode Register Dispatch (3.29ms)</div></div><div style='padding:8px 12px;border:1px solid #1e293b;border-radius:8px;background:#070d19;'><div style='color:#38bdf8;font-size:11px;font-weight:700;'>ARNAB-X-CRDT</div><div style='color:#00f5d4;font-size:14px;font-weight:700;'>49,870,646 ops/s</div><div style='color:#64748b;font-size:10px;'>LWW-Element-Set Vector Merge (5.01ms)</div></div><div style='padding:8px 12px;border:1px solid #1e293b;border-radius:8px;background:#070d19;'><div style='color:#38bdf8;font-size:11px;font-weight:700;'>ARNAB-X-KV</div><div style='color:#00f5d4;font-size:14px;font-weight:700;'>82,848,614 ops/s</div><div style='color:#64748b;font-size:10px;'>LSM MemTable Ring Hash (3.02ms)</div></div><div style='padding:8px 12px;border:1px solid #1e293b;border-radius:8px;background:#070d19;'><div style='color:#38bdf8;font-size:11px;font-weight:700;'>DAS-X-ARNAB</div><div style='color:#00f5d4;font-size:14px;font-weight:700;'>41,779,820 ops/s</div><div style='color:#64748b;font-size:10px;'>Quantum State Vector Gate (5.98ms)</div></div></div>
+</section>
+<!-- ARNABX_V17000_EXPLORER -->
+<section id="arnabx-neural-explorer" style="max-width:1100px;margin:28px auto;padding:20px;background:#050811;border:1px solid #1e293b;border-radius:14px;font-family:monospace;color:#e2e8f0;">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;">
+    <div>
+      <div style="color:#00f5d4;font-size:13px;font-weight:700;">🌌 ARNABX v17000.0 NEURAL REPOSITORY EXPLORER (110 MODULES)</div>
+      <div style="color:#64748b;font-size:11px;">Real-time search & architectural tier filter • Synced 2026-12-28 10:05 UTC</div>
+    </div>
+    <input id="abxSearch" type="text" placeholder="Search 110+ repos (zkp, wasm, sql, ai...)" style="padding:8px 12px;border-radius:8px;border:1px solid #334155;background:#0b132b;color:#f8fafc;min-width:250px;outline:none;"/>
+  </div>
+  <div id="abxFilters" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
+    <button data-tier="ALL" class="abx-pill" style="padding:6px 12px;border-radius:999px;border:1px solid #00f5d4;background:#0f172a;color:#00f5d4;cursor:pointer;font-size:11px;">ALL (110)</button>
+    <button data-tier="Core Engines" class="abx-pill" style="padding:6px 12px;border-radius:999px;border:1px solid #334155;background:#0b132b;color:#94a3b8;cursor:pointer;font-size:11px;">CORE ENGINES</button>
+    <button data-tier="AI & Security" class="abx-pill" style="padding:6px 12px;border-radius:999px;border:1px solid #334155;background:#0b132b;color:#94a3b8;cursor:pointer;font-size:11px;">AI & SECURITY</button>
+    <button data-tier="DevTools & Web" class="abx-pill" style="padding:6px 12px;border-radius:999px;border:1px solid #334155;background:#0b132b;color:#94a3b8;cursor:pointer;font-size:11px;">DEVTOOLS & WEB</button>
+  </div>
+  <div id="abxGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;"></div>
+</section>
+<script>
+(function(){
+  const DATA = [{"name": "age-calculator", "tier": "DevTools & Web", "desc": "Age calculator built with JavaScript", "url": "https://github.com/arnabdas789/age-calculator", "live": "https://arnabdas789.github.io/age-calculator/", "lang": "HTML"}, {"name": "ai-chatbot", "tier": "AI & Security", "desc": "ai-chatbot built with HTML, CSS and JavaScript", "url": "https://github.com/arnabdas789/ai-chatbot", "live": "https://arnabdas789.github.io/ai-chatbot/", "lang": "HTML"}, {"name": "arnab-x-crdt", "tier": "Core Engines", "desc": "ARNAB \u00d7 CRDT \u2014 Conflict-Free Replicated Data Types (Vector Clocks, LWW-Map, RGA Sequence & Merkle Anti-Entropy Sync)", "url": "https://github.com/arnabdas789/arnab-x-crdt", "live": "https://arnabdas789.github.io/arnab-x-crdt/", "lang": "JavaScript"}, {"name": "arnab-x-kv", "tier": "Core Engines", "desc": "ARNAB \u00d7 KV \u2014 Log-Structured Merge-Tree (LSM) Storage Engine with Bloom Filters, SSTables & Leveled Compaction", "url": "https://github.com/arnabdas789/arnab-x-kv", "live": "https://arnabdas789.github.io/arnab-x-kv/", "lang": "JavaScript"}, {"name": "arnab-x-lag", "tier": "Core Engines", "desc": "ARNAB \u00d7 LAG \u2014 Distributed Raft Consensus Engine, Checksummed WAL & Chaos Fault Simulator", "url": "https://github.com/arnabdas789/arnab-x-lag", "live": "https://arnabdas789.github.io/arnab-x-lag/", "lang": "JavaScript"}, {"name": "arnab-x-sql", "tier": "Core Engines", "desc": "ARNAB \u00d7 SQL \u2014 MVCC Snapshot-Isolated Relational SQL Engine & B+Tree Range Index", "url": "https://github.com/arnabdas789/arnab-x-sql", "live": "https://arnabdas789.github.io/arnab-x-sql/", "lang": "JavaScript"}, {"name": "arnab-x-vm", "tier": "Core Engines", "desc": "ARNAB \u00d7 VM \u2014 Zero-Dependency Bytecode Compiler, Stack Virtual Machine & Mark-and-Sweep Garbage Collector", "url": "https://github.com/arnabdas789/arnab-x-vm", "live": "https://arnabdas789.github.io/arnab-x-vm/", "lang": "JavaScript"}, {"name": "arnab-x-wasm", "tier": "Core Engines", "desc": "ARNAB \u00d7 WASM \u2014 Spec-Compliant WebAssembly (.wasm) Binary Emitter, LEB128 Encoder & Native V8 Execution Engine", "url": "https://github.com/arnabdas789/arnab-x-wasm", "live": "https://arnabdas789.github.io/arnab-x-wasm/", "lang": "JavaScript"}, {"name": "arnab-x-zkp", "tier": "Core Engines", "desc": "ARNAB \u00d7 ZKP \u2014 Pure BigInt secp256k1 Elliptic Curve Arithmetic, Schnorr Zero-Knowledge Proofs & Pedersen Commitments", "url": "https://github.com/arnabdas789/arnab-x-zkp", "live": "https://arnabdas789.github.io/arnab-x-zkp/", "lang": "JavaScript"}, {"name": "arnab78", "tier": "DevTools & Web", "desc": "My personal website and JavaScript games built with HTML CSS and JavaScript", "url": "https://github.com/arnabdas789/arnab78", "live": "https://arnabdas789.github.io/arnab78/", "lang": "HTML"}, {"name": "arnabdas789", "tier": "DevTools & Web", "desc": "This is my profile", "url": "https://github.com/arnabdas789/arnabdas789", "live": "https://arnabdas789.github.io/arnabdas789/", "lang": "HTML"}, {"name": "arnabdas789.github.io", "tier": "DevTools & Web", "desc": "Arnab Das - Developer Portfolio", "url": "https://github.com/arnabdas789/arnabdas789.github.io", "live": "https://arnabdas789.github.io/arnabdas789.github.io/", "lang": "HTML"}, {"name": "arnabx-ai-studio", "tier": "AI & Security", "desc": "4-in-1 Browser AI & Data Studio: NLP Sentiment Analyzer, LLM Token Counter, Keyword Extractor & CSV Visualizer", "url": "https://github.com/arnabdas789/arnabx-ai-studio", "live": "https://arnabdas789.github.io/arnabx-ai-studio/", "lang": "HTML"}, {"name": "arnabx-algo-lab", "tier": "DevTools & Web", "desc": "Interactive Computer Science & Algorithms Visualizer: Live Sorting Animations, Binary Search Tracer & Big-O Bench", "url": "https://github.com/arnabdas789/arnabx-algo-lab", "live": "https://arnabdas789.github.io/arnabx-algo-lab/", "lang": "HTML"}, {"name": "arnabx-arch-lab", "tier": "DevTools & Web", "desc": "Interactive System Design & Cloud Architecture Simulator: Load Balancer Failover, Rate Limiter & Cache Latency Lab", "url": "https://github.com/arnabdas789/arnabx-arch-lab", "live": "https://arnabdas789.github.io/arnabx-arch-lab/", "lang": "HTML"}, {"name": "arnabx-astar-heuristic", "tier": "DevTools & Web", "desc": "\ud83e\udded A* Pathfinding f(n)=g(n)+h(n) Heuristic Evaluator", "url": "https://github.com/arnabdas789/arnabx-astar-heuristic", "live": "https://arnabdas789.github.io/arnabx-astar-heuristic/", "lang": "HTML"}, {"name": "arnabx-base-conv", "tier": "DevTools & Web", "desc": "Real-time Binary, Octal, Decimal & Hexadecimal developer converter", "url": "https://github.com/arnabdas789/arnabx-base-conv", "live": "https://arnabdas789.github.io/arnabx-base-conv/", "lang": "HTML"}, {"name": "arnabx-base58-bitcoin", "tier": "DevTools & Web", "desc": "\ud83e\ude99 Cryptographic Base58Check Encoder", "url": "https://github.com/arnabdas789/arnabx-base58-bitcoin", "live": "https://arnabdas789.github.io/arnabx-base58-bitcoin/", "lang": "HTML"}, {"name": "arnabx-bezier-spline", "tier": "DevTools & Web", "desc": "\u2712\ufe0f Cubic B\u00e9zier Spline Evaluator", "url": "https://github.com/arnabdas789/arnabx-bezier-spline", "live": "https://arnabdas789.github.io/arnabx-bezier-spline/", "lang": "HTML"}, {"name": "arnabx-bplus-tree", "tier": "DevTools & Web", "desc": "\ud83c\udf32 Database B+ Tree Index Analyzer", "url": "https://github.com/arnabdas789/arnabx-bplus-tree", "live": "https://arnabdas789.github.io/arnabx-bplus-tree/", "lang": "HTML"}, {"name": "arnabx-cloud-studio", "tier": "DevTools & Web", "desc": "Full-Stack Multi-Service Monorepo: Web SaaS Dashboard + Python REST API + CLI Tool", "url": "https://github.com/arnabdas789/arnabx-cloud-studio", "live": "https://arnabdas789.github.io/arnabx-cloud-studio/", "lang": "HTML"}, {"name": "arnabx-color-studio", "tier": "DevTools & Web", "desc": "WCAG AA/AAA contrast ratio checker, HEX/RGB converter & palette builder.", "url": "https://github.com/arnabdas789/arnabx-color-studio", "live": "https://arnabdas789.github.io/arnabx-color-studio/", "lang": "HTML"}, {"name": "arnabx-crc32-hardware", "tier": "DevTools & Web", "desc": "\ud83d\udee1\ufe0f IEEE 802.3 CRC-32 Checksum", "url": "https://github.com/arnabdas789/arnabx-crc32-hardware", "live": "https://arnabdas789.github.io/arnabx-crc32-hardware/", "lang": "HTML"}, {"name": "arnabx-cron-architect", "tier": "DevTools & Web", "desc": "\u23f1\ufe0f Visual Cron Schedule Builder & Next-Execution Simulator", "url": "https://github.com/arnabdas789/arnabx-cron-architect", "live": "https://arnabdas789.github.io/arnabx-cron-architect/", "lang": "HTML"}, {"name": "arnabx-cron-studio", "tier": "DevTools & Web", "desc": "\ud83d\ude80 Arnabx Cron Studio \u2014 Part of the 31-Pillar ArnabX Open-Source Ecosystem", "url": "https://github.com/arnabdas789/arnabx-cron-studio", "live": "https://arnabdas789.github.io/arnabx-cron-studio/", "lang": "HTML"}, {"name": "arnabx-crypto-vault", "tier": "AI & Security", "desc": "\ud83d\udee1\ufe0f Web Crypto API SHA-256 / SHA-512 Hash & Base64 Security Engine", "url": "https://github.com/arnabdas789/arnabx-crypto-vault", "live": "https://arnabdas789.github.io/arnabx-crypto-vault/", "lang": "HTML"}, {"name": "arnabx-css-alchemy", "tier": "DevTools & Web", "desc": "\ud83c\udfa8 Interactive Glassmorphism, Mesh Gradient & Box-Shadow CSS Generator", "url": "https://github.com/arnabdas789/arnabx-css-alchemy", "live": "https://arnabdas789.github.io/arnabx-css-alchemy/", "lang": "HTML"}, {"name": "arnabx-cyber-vault", "tier": "DevTools & Web", "desc": "4-in-1 Browser Cryptography & Security Lab: Web Crypto SHA-256/512 Hasher, Password Entropy & Cipher Tools", "url": "https://github.com/arnabdas789/arnabx-cyber-vault", "live": "https://arnabdas789.github.io/arnabx-cyber-vault/", "lang": "HTML"}, {"name": "arnabx-data-forge", "tier": "DevTools & Web", "desc": "4-in-1 Browser SQL & Schema Studio: Live SQL Sandbox, JSON-to-SQL Generator, Mock Seeder & SQL Formatter", "url": "https://github.com/arnabdas789/arnabx-data-forge", "live": "https://arnabdas789.github.io/arnabx-data-forge/", "lang": "HTML"}, {"name": "arnabx-devcli", "tier": "DevTools & Web", "desc": "Zero-dependency installable Python CLI developer toolkit with automated multi-OS CI tests", "url": "https://github.com/arnabdas789/arnabx-devcli", "live": "https://arnabdas789.github.io/arnabx-devcli/", "lang": "Python"}, {"name": "arnabx-devlog", "tier": "DevTools & Web", "desc": "Automated Daily Engineering Journal & Live GitHub Activity Timeline powered by Python & GitHub Actions", "url": "https://github.com/arnabdas789/arnabx-devlog", "live": "https://arnabdas789.github.io/arnabx-devlog/", "lang": "HTML"}, {"name": "arnabx-devops-cockpit", "tier": "DevTools & Web", "desc": "3-in-1 Interactive DevOps Studio: Git Command Rescue Builder, Linux CHMOD Calculator & HTTP Status Debugger", "url": "https://github.com/arnabdas789/arnabx-devops-cockpit", "live": "https://arnabdas789.github.io/arnabx-devops-cockpit/", "lang": "HTML"}, {"name": "arnabx-devtools", "tier": "DevTools & Web", "desc": "20+ free developer tools in one place - JSON formatter, Base64, QR generator, password generator and more", "url": "https://github.com/arnabdas789/arnabx-devtools", "live": "https://arnabdas789.github.io/arnabx-devtools/", "lang": "HTML"}, {"name": "arnabx-diffie-hellman", "tier": "DevTools & Web", "desc": "\ud83e\udd1d Diffie-Hellman Key Exchange Shared Secret Lab", "url": "https://github.com/arnabdas789/arnabx-diffie-hellman", "live": "https://arnabdas789.github.io/arnabx-diffie-hellman/", "lang": "HTML"}, {"name": "arnabx-dijkstra-router", "tier": "DevTools & Web", "desc": "\ud83d\udef0\ufe0f Dijkstra Graph Shortest-Path", "url": "https://github.com/arnabdas789/arnabx-dijkstra-router", "live": "https://arnabdas789.github.io/arnabx-dijkstra-router/", "lang": "HTML"}, {"name": "arnabx-docs", "tier": "DevTools & Web", "desc": "Official Searchable Developer Documentation & Architecture Reference for the ArnabX Ecosystem", "url": "https://github.com/arnabdas789/arnabx-docs", "live": "https://arnabdas789.github.io/arnabx-docs/", "lang": "HTML"}, {"name": "arnabx-ecosystem-hub", "tier": "DevTools & Web", "desc": "Master Command Portal connecting 31 Verified ArnabX Open-Source Pillars (30 Live Apps + Python CLI)", "url": "https://github.com/arnabdas789/arnabx-ecosystem-hub", "live": "https://arnabdas789.github.io/arnabx-ecosystem-hub/", "lang": "HTML"}, {"name": "arnabx-eigen-power", "tier": "DevTools & Web", "desc": "\ud83e\uddee Matrix Eigenvalue Power Solver", "url": "https://github.com/arnabdas789/arnabx-eigen-power", "live": "https://arnabdas789.github.io/arnabx-eigen-power/", "lang": "HTML"}, {"name": "arnabx-elliptic-curve", "tier": "DevTools & Web", "desc": "\ud83d\udd10 Elliptic Curve Cryptography Lab", "url": "https://github.com/arnabdas789/arnabx-elliptic-curve", "live": "https://arnabdas789.github.io/arnabx-elliptic-curve/", "lang": "HTML"}, {"name": "arnabx-git-graph", "tier": "DevTools & Web", "desc": "Visual Git commit, branching & merge-tree simulator.", "url": "https://github.com/arnabdas789/arnabx-git-graph", "live": "https://arnabdas789.github.io/arnabx-git-graph/", "lang": "HTML"}, {"name": "arnabx-hamming-ecc", "tier": "DevTools & Web", "desc": "\ud83d\udee1\ufe0f Hamming(7,4) Error-Correction Syndrome Decoder", "url": "https://github.com/arnabdas789/arnabx-hamming-ecc", "live": "https://arnabdas789.github.io/arnabx-hamming-ecc/", "lang": "HTML"}, {"name": "arnabx-http-client", "tier": "DevTools & Web", "desc": "\ud83c\udf10 Browser-Based REST API & Webhook Tester with Latency Telemetry", "url": "https://github.com/arnabdas789/arnabx-http-client", "live": "https://arnabdas789.github.io/arnabx-http-client/", "lang": "HTML"}, {"name": "arnabx-huffman-tree", "tier": "DevTools & Web", "desc": "\ud83d\udddc\ufe0f Huffman Frequency Encoder", "url": "https://github.com/arnabdas789/arnabx-huffman-tree", "live": "https://arnabdas789.github.io/arnabx-huffman-tree/", "lang": "HTML"}, {"name": "arnabx-ip-subnet", "tier": "DevTools & Web", "desc": "CIDR notation, network mask, host range & broadcast telemetry tool", "url": "https://github.com/arnabdas789/arnabx-ip-subnet", "live": "https://arnabdas789.github.io/arnabx-ip-subnet/", "lang": "HTML"}, {"name": "arnabx-json-studio", "tier": "DevTools & Web", "desc": "\ud83e\uddec High-Speed JSON Formatter, Minifier, Size Analyzer & YAML Exporter", "url": "https://github.com/arnabdas789/arnabx-json-studio", "live": "https://arnabdas789.github.io/arnabx-json-studio/", "lang": "HTML"}, {"name": "arnabx-jwt-auditor", "tier": "DevTools & Web", "desc": "\ud83d\udd10 Cryptographic JWT Decoder, Expiry Countdown & Security Auditor", "url": "https://github.com/arnabdas789/arnabx-jwt-auditor", "live": "https://arnabdas789.github.io/arnabx-jwt-auditor/", "lang": "HTML"}, {"name": "arnabx-jwt-lab", "tier": "DevTools & Web", "desc": "Client-side JWT token header/payload decoder & expiration inspector.", "url": "https://github.com/arnabdas789/arnabx-jwt-lab", "live": "https://arnabdas789.github.io/arnabx-jwt-lab/", "lang": "HTML"}, {"name": "arnabx-kalman-filter", "tier": "DevTools & Web", "desc": "\ud83d\udce1 1D Kalman Sensor Fusion Filter", "url": "https://github.com/arnabdas789/arnabx-kalman-filter", "live": "https://arnabdas789.github.io/arnabx-kalman-filter/", "lang": "HTML"}, {"name": "arnabx-lorenz-attractor", "tier": "DevTools & Web", "desc": "\ud83e\udd8b Chaos Theory Lorenz Trajectory", "url": "https://github.com/arnabdas789/arnabx-lorenz-attractor", "live": "https://arnabdas789.github.io/arnabx-lorenz-attractor/", "lang": "HTML"}, {"name": "arnabx-lsm-memtable", "tier": "DevTools & Web", "desc": "\ud83d\udcbe LSM-Tree MemTable & SSTable Compaction Engine", "url": "https://github.com/arnabdas789/arnabx-lsm-memtable", "live": "https://arnabdas789.github.io/arnabx-lsm-memtable/", "lang": "HTML"}, {"name": "arnabx-markdown-studio", "tier": "DevTools & Web", "desc": "\ud83d\udcdd Real-Time GitHub Markdown Editor, Live Preview & Telemetry Studio", "url": "https://github.com/arnabdas789/arnabx-markdown-studio", "live": "https://arnabdas789.github.io/arnabx-markdown-studio/", "lang": "HTML"}, {"name": "arnabx-markov-decision", "tier": "DevTools & Web", "desc": "\ud83e\udd16 Reinforcement Learning Bellman Value-Iteration", "url": "https://github.com/arnabdas789/arnabx-markov-decision", "live": "https://arnabdas789.github.io/arnabx-markov-decision/", "lang": "HTML"}, {"name": "arnabx-math-engine", "tier": "DevTools & Web", "desc": "In-browser statistics analyzer, prime factorizer & vector engine.", "url": "https://github.com/arnabdas789/arnabx-math-engine", "live": "https://arnabdas789.github.io/arnabx-math-engine/", "lang": "HTML"}, {"name": "arnabx-md-studio", "tier": "DevTools & Web", "desc": "Real-time Markdown-to-HTML compiler & live preview studio.", "url": "https://github.com/arnabdas789/arnabx-md-studio", "live": "https://arnabdas789.github.io/arnabx-md-studio/", "lang": "HTML"}, {"name": "arnabx-nand-alu", "tier": "DevTools & Web", "desc": "\ud83d\udd0c 4-Bit ALU Carry-Lookahead Adder", "url": "https://github.com/arnabdas789/arnabx-nand-alu", "live": "https://arnabdas789.github.io/arnabx-nand-alu/", "lang": "HTML"}, {"name": "arnabx-nexus", "tier": "AI & Security", "desc": "All-in-One Modular Developer & Productivity Multi-App Platform", "url": "https://github.com/arnabdas789/arnabx-nexus", "live": "https://arnabdas789.github.io/arnabx-nexus/", "lang": "HTML"}, {"name": "arnabx-parser-lab", "tier": "DevTools & Web", "desc": "3-in-1 Browser Parsing Studio: Live Regex Pattern Tester, Deep URL Query Decompiler & CSV-to-JSON Converter", "url": "https://github.com/arnabdas789/arnabx-parser-lab", "live": "https://arnabdas789.github.io/arnabx-parser-lab/", "lang": "HTML"}, {"name": "arnabx-perf-lab", "tier": "DevTools & Web", "desc": "Browser FPS frame-rate, JS execution & Core Vitals benchmark.", "url": "https://github.com/arnabdas789/arnabx-perf-lab", "live": "https://arnabdas789.github.io/arnabx-perf-lab/", "lang": "HTML"}, {"name": "arnabx-pr-sentinel", "tier": "AI & Security", "desc": "ArnabX PR Sentinel \u2014 Automated Code Quality, Security & Pull Request Audit Engine", "url": "https://github.com/arnabdas789/arnabx-pr-sentinel", "live": "https://arnabdas789.github.io/arnabx-pr-sentinel/", "lang": "HTML"}, {"name": "arnabx-qr-decomposition", "tier": "DevTools & Web", "desc": "\ud83d\udcd0 Gram-Schmidt Orthogonal Vector Projection Lab", "url": "https://github.com/arnabdas789/arnabx-qr-decomposition", "live": "https://arnabdas789.github.io/arnabx-qr-decomposition/", "lang": "HTML"}, {"name": "arnabx-qr-forge", "tier": "DevTools & Web", "desc": "\ud83d\udcf1 Instant High-Resolution QR Code & Payload Matrix Generator", "url": "https://github.com/arnabdas789/arnabx-qr-forge", "live": "https://arnabdas789.github.io/arnabx-qr-forge/", "lang": "HTML"}, {"name": "arnabx-qubit-bloch", "tier": "DevTools & Web", "desc": "\u269b\ufe0f Quantum Qubit Hadamard & State Vector Simulator", "url": "https://github.com/arnabdas789/arnabx-qubit-bloch", "live": "https://arnabdas789.github.io/arnabx-qubit-bloch/", "lang": "HTML"}, {"name": "arnabx-raft-consensus", "tier": "DevTools & Web", "desc": "\ud83d\uddf3\ufe0f Distributed Raft Leader Election & Quorum Simulator", "url": "https://github.com/arnabdas789/arnabx-raft-consensus", "live": "https://arnabdas789.github.io/arnabx-raft-consensus/", "lang": "HTML"}, {"name": "arnabx-rayleigh-noise", "tier": "DevTools & Web", "desc": "\ud83c\udfd4\ufe0f Procedural Terrain Noise Engine", "url": "https://github.com/arnabdas789/arnabx-rayleigh-noise", "live": "https://arnabdas789.github.io/arnabx-rayleigh-noise/", "lang": "HTML"}, {"name": "arnabx-regex-forge", "tier": "DevTools & Web", "desc": "\u26a1 Real-Time Regex Engine, Capture Group Inspector & Latency Bench", "url": "https://github.com/arnabdas789/arnabx-regex-forge", "live": "https://arnabdas789.github.io/arnabx-regex-forge/", "lang": "HTML"}, {"name": "arnabx-sentinel", "tier": "AI & Security", "desc": "Automated SRE Uptime Monitor & Live Status Dashboard auditing 30 live cloud services via GitHub Actions", "url": "https://github.com/arnabdas789/arnabx-sentinel", "live": "https://arnabdas789.github.io/arnabx-sentinel/", "lang": "Python"}, {"name": "arnabx-simplex-solver", "tier": "DevTools & Web", "desc": "\ud83d\udcd0 Linear Programming Optimizer", "url": "https://github.com/arnabdas789/arnabx-simplex-solver", "live": "https://arnabdas789.github.io/arnabx-simplex-solver/", "lang": "HTML"}, {"name": "arnabx-skip-list", "tier": "DevTools & Web", "desc": "\ud83e\ude9c Probabilistic Multi-Level Skip List Analyzer", "url": "https://github.com/arnabdas789/arnabx-skip-list", "live": "https://arnabdas789.github.io/arnabx-skip-list/", "lang": "HTML"}, {"name": "arnabx-sql-sandbox", "tier": "DevTools & Web", "desc": "\ud83d\uddc4\ufe0f Interactive In-Memory SQL Query Engine & Data Table Inspector", "url": "https://github.com/arnabdas789/arnabx-sql-sandbox", "live": "https://arnabdas789.github.io/arnabx-sql-sandbox/", "lang": "HTML"}, {"name": "arnabx-svg-forge", "tier": "DevTools & Web", "desc": "Custom SVG status badge & repo banner generator with 1-click code copy.", "url": "https://github.com/arnabdas789/arnabx-svg-forge", "live": "https://arnabdas789.github.io/arnabx-svg-forge/", "lang": "HTML"}, {"name": "arnabx-time-zone", "tier": "DevTools & Web", "desc": "Live UTC/IST world clock & bidirectional Unix Epoch timestamp converter.", "url": "https://github.com/arnabdas789/arnabx-time-zone", "live": "https://arnabdas789.github.io/arnabx-time-zone/", "lang": "HTML"}, {"name": "arnabx-token-bucket", "tier": "DevTools & Web", "desc": "\ud83e\udea3 Distributed API Rate-Limiter Token Bucket Engine", "url": "https://github.com/arnabdas789/arnabx-token-bucket", "live": "https://arnabdas789.github.io/arnabx-token-bucket/", "lang": "HTML"}, {"name": "arnabx-ui-kit", "tier": "DevTools & Web", "desc": "Zero-dependency CSS Design System & Interactive Component Playground with live theme customizer", "url": "https://github.com/arnabdas789/arnabx-ui-kit", "live": "https://arnabdas789.github.io/arnabx-ui-kit/", "lang": "HTML"}, {"name": "arnabx-uuid-lab", "tier": "DevTools & Web", "desc": "Bulk UUID v1/v4 generator, validator & cryptographic identifier studio", "url": "https://github.com/arnabdas789/arnabx-uuid-lab", "live": "https://arnabdas789.github.io/arnabx-uuid-lab/", "lang": "HTML"}, {"name": "arnabx-webhook-lab", "tier": "DevTools & Web", "desc": "Developer Network & API Lab: Browser HTTP Client, Live DNS Resolver, Cron Parser & Python Mock Server", "url": "https://github.com/arnabdas789/arnabx-webhook-lab", "live": "https://arnabdas789.github.io/arnabx-webhook-lab/", "lang": "HTML"}, {"name": "arnabx-yaml-json", "tier": "DevTools & Web", "desc": "\ud83d\ude80 Arnabx Yaml Json \u2014 Part of the 31-Pillar ArnabX Open-Source Ecosystem", "url": "https://github.com/arnabdas789/arnabx-yaml-json", "live": "https://arnabdas789.github.io/arnabx-yaml-json/", "lang": "HTML"}, {"name": "arnabx-zero-knowledge", "tier": "DevTools & Web", "desc": "\ud83d\udd75\ufe0f Schnorr Zero-Knowledge Proof Commitment Verifier", "url": "https://github.com/arnabdas789/arnabx-zero-knowledge", "live": "https://arnabdas789.github.io/arnabx-zero-knowledge/", "lang": "HTML"}, {"name": "arnabx-zk-vault-notes", "tier": "AI & Security", "desc": "ArnabX ZK Vault Notes \u2014 Client-Side Encrypted Zero-Knowledge Note & Secret Manager", "url": "https://github.com/arnabdas789/arnabx-zk-vault-notes", "live": "https://arnabdas789.github.io/arnabx-zk-vault-notes/", "lang": "JavaScript"}, {"name": "awesome-github-profile-templates", "tier": "DevTools & Web", "desc": "Multi-Tool GitHub Profile Suite: 1-Click Templates, Live README Builder & Badge Vault", "url": "https://github.com/arnabdas789/awesome-github-profile-templates", "live": "https://arnabdas789.github.io/awesome-github-profile-templates/", "lang": "HTML"}, {"name": "bmi-calculator", "tier": "DevTools & Web", "desc": "Built with HTML, CSS & JavaScript by Arnab Das", "url": "https://github.com/arnabdas789/bmi-calculator", "live": "https://arnabdas789.github.io/bmi-calculator/", "lang": "HTML"}, {"name": "calculator", "tier": "DevTools & Web", "desc": "Built with HTML, CSS & JavaScript by Arnab Das", "url": "https://github.com/arnabdas789/calculator", "live": "https://arnabdas789.github.io/calculator/", "lang": "HTML"}, {"name": "code-editor-pro", "tier": "DevTools & Web", "desc": "code-editor-pro built with HTML, CSS and JavaScript", "url": "https://github.com/arnabdas789/code-editor-pro", "live": "https://arnabdas789.github.io/code-editor-pro/", "lang": "HTML"}, {"name": "color-picker", "tier": "DevTools & Web", "desc": "Built with HTML, CSS & JavaScript by Arnab Das", "url": "https://github.com/arnabdas789/color-picker", "live": "https://arnabdas789.github.io/color-picker/", "lang": "HTML"}, {"name": "das-x-arnab", "tier": "Core Engines", "desc": "Das X Arnab \u2014 ArnabX Autonomous Open-Source Ecosystem Module", "url": "https://github.com/arnabdas789/das-x-arnab", "live": "https://arnabdas789.github.io/das-x-arnab/", "lang": "JavaScript"}, {"name": "dice-roller", "tier": "DevTools & Web", "desc": "Dice roller built with JavaScript", "url": "https://github.com/arnabdas789/dice-roller", "live": "https://arnabdas789.github.io/dice-roller/", "lang": "HTML"}, {"name": "digital-clock", "tier": "DevTools & Web", "desc": "Built with HTML, CSS & JavaScript by Arnab Das", "url": "https://github.com/arnabdas789/digital-clock", "live": "https://arnabdas789.github.io/digital-clock/", "lang": "HTML"}, {"name": "expense-dashboard", "tier": "DevTools & Web", "desc": "Track income and expenses with charts", "url": "https://github.com/arnabdas789/expense-dashboard", "live": "https://arnabdas789.github.io/expense-dashboard/", "lang": "HTML"}, {"name": "expense-tracker", "tier": "DevTools & Web", "desc": "Smart personal finance, budget tracking & real-time analytics web app", "url": "https://github.com/arnabdas789/expense-tracker", "live": "https://arnabdas789.github.io/expense-tracker/", "lang": "HTML"}, {"name": "file-converter", "tier": "DevTools & Web", "desc": "file-converter built with HTML, CSS and JavaScript", "url": "https://github.com/arnabdas789/file-converter", "live": "https://arnabdas789.github.io/file-converter/", "lang": "HTML"}, {"name": "github-readme-generator", "tier": "DevTools & Web", "desc": "Instant Markdown profile builder with Shields.io badges & analytics cards", "url": "https://github.com/arnabdas789/github-readme-generator", "live": "https://arnabdas789.github.io/github-readme-generator/", "lang": "HTML"}, {"name": "image-editor", "tier": "DevTools & Web", "desc": "image-editor built with HTML, CSS and JavaScript", "url": "https://github.com/arnabdas789/image-editor", "live": "https://arnabdas789.github.io/image-editor/", "lang": "HTML"}, {"name": "kanban-task-manager", "tier": "DevTools & Web", "desc": "Drag-and-drop workflow & agile task board for daily productivity", "url": "https://github.com/arnabdas789/kanban-task-manager", "live": "https://arnabdas789.github.io/kanban-task-manager/", "lang": "HTML"}, {"name": "markdown-editor-pro", "tier": "DevTools & Web", "desc": "Markdown Editor Pro - live preview, download and copy HTML", "url": "https://github.com/arnabdas789/markdown-editor-pro", "live": "https://arnabdas789.github.io/markdown-editor-pro/", "lang": "HTML"}, {"name": "music-player", "tier": "DevTools & Web", "desc": "music-player built with HTML, CSS and JavaScript", "url": "https://github.com/arnabdas789/music-player", "live": "https://arnabdas789.github.io/music-player/", "lang": "HTML"}, {"name": "nexus-dev-command-center", "tier": "AI & Security", "desc": "All-in-one developer workspace with Pomodoro, weather, GitHub stats & music", "url": "https://github.com/arnabdas789/nexus-dev-command-center", "live": "https://arnabdas789.github.io/nexus-dev-command-center/", "lang": "HTML"}, {"name": "notes-app", "tier": "DevTools & Web", "desc": "Notes app, save notes in browser, built with HTML, CSS & JavaScript", "url": "https://github.com/arnabdas789/notes-app", "live": "https://arnabdas789.github.io/notes-app/", "lang": "HTML"}, {"name": "password-generator", "tier": "DevTools & Web", "desc": "High-entropy password studio with strength analyzer & custom rules", "url": "https://github.com/arnabdas789/password-generator", "live": "https://arnabdas789.github.io/password-generator/", "lang": "HTML"}, {"name": "password-manager", "tier": "DevTools & Web", "desc": "password-manager built with HTML, CSS and JavaScript", "url": "https://github.com/arnabdas789/password-manager", "live": "https://arnabdas789.github.io/password-manager/", "lang": "HTML"}, {"name": "pomodoro-timer", "tier": "DevTools & Web", "desc": "Pomodoro timer, 25 min focus 5 min break, built with HTML, CSS & JavaScript", "url": "https://github.com/arnabdas789/pomodoro-timer", "live": "https://arnabdas789.github.io/pomodoro-timer/", "lang": "HTML"}, {"name": "qr-code-generator", "tier": "DevTools & Web", "desc": "qr-code-generator built with HTML, CSS and JavaScript", "url": "https://github.com/arnabdas789/qr-code-generator", "live": "https://arnabdas789.github.io/qr-code-generator/", "lang": "HTML"}, {"name": "quiz-app", "tier": "DevTools & Web", "desc": "Quiz game with score, built with HTML, CSS & JavaScript", "url": "https://github.com/arnabdas789/quiz-app", "live": "https://arnabdas789.github.io/quiz-app/", "lang": "HTML"}, {"name": "quote-generator", "tier": "DevTools & Web", "desc": "\ud83d\udcac Dynamic developer & inspirational quote generator with one-click copy & social share", "url": "https://github.com/arnabdas789/quote-generator", "live": "https://arnabdas789.github.io/quote-generator/", "lang": "HTML"}, {"name": "rock-paper-scissors", "tier": "DevTools & Web", "desc": "Rock Paper Scissors game with score", "url": "https://github.com/arnabdas789/rock-paper-scissors", "live": "https://arnabdas789.github.io/rock-paper-scissors/", "lang": "HTML"}, {"name": "snake-game", "tier": "DevTools & Web", "desc": "\ud83d\udc0d Classic arcade Snake game with progressive speed levels & high-score tracking", "url": "https://github.com/arnabdas789/snake-game", "live": "https://arnabdas789.github.io/snake-game/", "lang": "HTML"}, {"name": "stopwatch", "tier": "DevTools & Web", "desc": "Built with HTML, CSS & JavaScript by Arnab Das", "url": "https://github.com/arnabdas789/stopwatch", "live": "https://arnabdas789.github.io/stopwatch/", "lang": "HTML"}, {"name": "tic-tac-toe", "tier": "DevTools & Web", "desc": "Classic 2-player Tic Tac Toe game built with HTML, CSS & JavaScript", "url": "https://github.com/arnabdas789/tic-tac-toe", "live": "https://arnabdas789.github.io/tic-tac-toe/", "lang": "HTML"}, {"name": "todo-app", "tier": "DevTools & Web", "desc": "\u2705 Minimalist task & productivity manager with local storage persistence & priority filters", "url": "https://github.com/arnabdas789/todo-app", "live": "https://arnabdas789.github.io/todo-app/", "lang": "HTML"}, {"name": "typing-speed-test", "tier": "DevTools & Web", "desc": "Typing speed test in WPM built with JavaScript", "url": "https://github.com/arnabdas789/typing-speed-test", "live": "https://arnabdas789.github.io/typing-speed-test/", "lang": "HTML"}, {"name": "unit-converter", "tier": "DevTools & Web", "desc": "Unit converter built with JavaScript", "url": "https://github.com/arnabdas789/unit-converter", "live": "https://arnabdas789.github.io/unit-converter/", "lang": "HTML"}, {"name": "weather-app", "tier": "DevTools & Web", "desc": "Live weather app with city search, built with HTML, CSS & JavaScript", "url": "https://github.com/arnabdas789/weather-app", "live": "https://arnabdas789.github.io/weather-app/", "lang": "HTML"}];
+  let activeTier = "ALL";
+  const grid = document.getElementById("abxGrid");
+  const search = document.getElementById("abxSearch");
+  function render(){
+    const q = (search.value || "").toLowerCase();
+    const list = DATA.filter(r => (activeTier === "ALL" || r.tier === activeTier) && (r.name.toLowerCase().includes(q) || r.desc.toLowerCase().includes(q)));
+    grid.innerHTML = list.map(r => `
+      <div style="padding:12px;border:1px solid #1e293b;border-radius:10px;background:#070d19;display:flex;flex-direction:column;justify-content:space-between;">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <span style="color:#38bdf8;font-weight:700;font-size:12px;">${r.name}</span>
+            <span style="font-size:9px;padding:2px 6px;border-radius:4px;background:#0f172a;color:#a78bfa;border:1px solid #1e293b;">${r.tier}</span>
+          </div>
+          <p style="color:#94a3b8;font-size:11px;line-height:1.4;margin:0 0 10px 0;">${r.desc}</p>
+        </div>
+        <div style="display:flex;gap:10px;font-size:11px;">
+          <a href="${r.url}" target="_blank" style="color:#00f5d4;text-decoration:none;">[Source]</a>
+          ${r.live ? `<a href="${r.live}" target="_blank" style="color:#f472b6;text-decoration:none;">[Live App]</a>` : ""}
+        </div>
+      </div>
+    `).join("");
+  }
+  document.querySelectorAll(".abx-pill").forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeTier = btn.getAttribute("data-tier");
+      document.querySelectorAll(".abx-pill").forEach(b => { b.style.borderColor="#334155"; b.style.color="#94a3b8"; });
+      btn.style.borderColor="#00f5d4"; btn.style.color="#00f5d4";
+      render();
+    });
+  });
+  search.addEventListener("input", render);
+  render();
+})();
+</script>
+
+<script>
+/* V5000-HOLOGRAPHIC-JS */
+(()=>{
+  const c=document.getElementById('v5-constellation');
+  if(c&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+    const ctx=c.getContext('2d');
+    let w,h,pts=[];
+    const resize=()=>{w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;
+      pts=Array.from({length:28},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45}));};
+    resize();window.addEventListener('resize',resize);
+    const draw=()=>{
+      ctx.clearRect(0,0,w,h);
+      for(let i=0;i<pts.length;i++){
+        const a=pts[i];a.x+=a.vx;a.y+=a.vy;
+        if(a.x<0||a.x>w)a.vx*=-1;if(a.y<0||a.y>h)a.vy*=-1;
+        ctx.fillStyle='#67e8f9';ctx.beginPath();ctx.arc(a.x,a.y,1.6,0,Math.PI*2);ctx.fill();
+        for(let j=i+1;j<pts.length;j++){
+          const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+          if(d<115){ctx.strokeStyle=`rgba(56,189,248,${(1-d/115)*.35})`;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}
+        }
+      }
+      requestAnimationFrame(draw);
+    };
+    draw();
+  }
+  document.querySelectorAll('[data-v5filter]').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('[data-v5filter]').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      const f=btn.dataset.v5filter;
+      document.querySelectorAll('#v5-cards .v5-card').forEach(card=>{
+        card.style.display=(f==='all'||card.dataset.cat===f)?'flex':'none';
+      });
+    });
+  });
+})();
+</script>
+
+
+<script>
+/* V6000-GUESTBOOK-CLI-JS */
+(()=>{
+  const feed=document.getElementById('v6-feed');
+  const loadFeed=async()=>{
+    if(!feed)return;
+    try{
+      const r=await fetch('https://github.com/search/issues?q=involves:arnabdas789+is:issue&sort=updated&order=desc&per_page=8');
+      const raw=await r.json();const items=raw.items||raw;
+      if(!Array.isArray(items)||!items.length){
+        feed.innerHTML='<div class="v6-msg"><div class="v6-msg-body">No public messages yet. Click <b>+ POST COMMENT</b> to be the first!</div></div>';
+        return;
+      }
+      feed.innerHTML=items.map(it=>{
+        const u=(it.user&&it.user.login)||'guest';
+        const d=(it.updated_at||'').slice(0,10);
+        const txt=(it.body||it.title||'').replace(/</g,'&lt;').slice(0,180);
+        return `<div class="v6-msg"><div class="v6-msg-top"><span><a href="https://github.com/${u}" target="_blank" rel="noopener" style="color:#67e8f9;text-decoration:none;font-weight:800;display:inline-flex;align-items:center;gap:6px"><img src="https://github.com/${u}.png?size=32" width="18" height="18" style="border-radius:50%;border:1px solid #38bdf8"/>@${u} ↗</a> • <b style="color:#c084fc">${(it.repository_url||'').split('/').slice(-2).join('/')}</b></span><a href="${it.html_url}" target="_blank" rel="noopener" style="color:#34d399;text-decoration:none;font-weight:700">${d} ↗</a></div><div class="v6-msg-body">${txt}</div></div>`;
+      }).join('');
+    }catch(e){
+      feed.innerHTML='<div class="v6-msg"><div class="v6-msg-body">GitHub API rate-limited. View live feed on GitHub Issues.</div></div>';
     }
   };
+  loadFeed();
 
-  document.addEventListener("click", function(e) {
-    const item = e.target.closest(".ax-cmd-item");
-    if (!item) return;
-    const href = item.getAttribute("href") || "";
-    const m = href.match(/github\.com\/arnabdas789\/([^/?#]+)/);
-    if (m && m[1] !== "arnabdas789") {
+  const form=document.getElementById('v6-cli-form');
+  const inp=document.getElementById('v6-cli-input');
+  const out=document.getElementById('v6-cli-out');
+  if(form&&inp&&out){
+    const cmds={
+      help:'Commands: repos | stack | guestbook | status | clear',
+      repos:'112+ Public Repositories | 31 Architecture Pillars | 98 Engines',
+      stack:'AI Systems, ZKP Cryptography, Rust/WASM, Raft Consensus, Full-Stack Web',
+      guestbook:'Click "+ POST COMMENT" on the left panel to leave a live GitHub mention!',
+      status:'MESH ONLINE // Merkle Root E0D46209C8A97FF0B3036C1A // 100% Operational'
+    };
+    form.addEventListener('submit',e=>{
       e.preventDefault();
-      document.getElementById("ax-cmd-modal").classList.remove("open");
-      window.openAxInspector(m[1], href);
-    }
-  });
-})();
-</script>
-
-
-<!-- [v1100.0 LIVE TELEMETRY PILL] -->
-<div id="ax-live-hud" style="position:fixed;bottom:20px;left:20px;z-index:9998;background:rgba(4,9,24,0.9);border:1px solid #38BDF8;border-radius:999px;padding:8px 16px;font-family:monospace;font-size:11px;color:#CBD5E1;backdrop-filter:blur(12px);box-shadow:0 0 18px rgba(56,189,248,0.25);display:flex;gap:12px;align-items:center;">
-  <span style="color:#10B981;font-weight:900;">● OS v1100</span>
-  <span id="ax-fps">60 FPS</span>
-  <span style="color:#475569;">|</span>
-  <span id="ax-uptime" style="color:#00F5D4;">00:00</span>
-</div>
-<script>
-(function(){
-  const start = Date.now();
-  let frames = 0, last = performance.now();
-  const fpsEl = document.getElementById("ax-fps");
-  const upEl = document.getElementById("ax-uptime");
-  function tick(now) {
-    frames++;
-    if (now - last >= 1000) {
-      if (fpsEl) fpsEl.textContent = frames + " FPS";
-      frames = 0; last = now;
-      const s = Math.floor((Date.now() - start) / 1000);
-      const mm = String(Math.floor(s / 60)).padStart(2, "0");
-      const ss = String(s % 60).padStart(2, "0");
-      if (upEl) upEl.textContent = mm + ":" + ss;
-    }
-    requestAnimationFrame(tick);
-  }
-  requestAnimationFrame(tick);
-})();
-</script>
-
-
-<!-- [v3000.0 AI DEV SUITE INTERACTIVE WORKSTATION OVERLAY] -->
-<div id="ax-suite-bar" style="position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:9997;width:min(1140px,95vw);background:rgba(4,13,33,0.92);border:1.5px solid #00E5FF;border-radius:12px;padding:10px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;backdrop-filter:blur(16px);box-shadow:0 0 32px rgba(0,229,255,0.28);font-family:monospace;">
-  <div style="display:flex;align-items:center;gap:10px;">
-    <span style="width:10px;height:10px;border-radius:50%;background:#00E5FF;box-shadow:0 0 10px #00E5FF;"></span>
-    <strong style="color:#FFFFFF;font-size:13px;letter-spacing:1.2px;">ARNABX DEV SUITE</strong>
-    <span style="color:#38BDF8;font-size:11px;">// 6-AGENT WORKSTATION</span>
-  </div>
-  <div id="ax-agent-tabs" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
-  <button onclick="document.getElementById('ax-cmd-btn').click()" style="background:#00E5FF;color:#020612;border:none;border-radius:6px;padding:6px 12px;font-weight:900;font-size:11px;cursor:pointer;">⚡ CTRL+K SEARCH</button>
-</div>
-<script>
-(function(){
-  const AGENTS = [
-    { id: "ARCHITECT", repo: "das-x-arnab", color: "#00E5FF" },
-    { id: "CRYPTO-ZKP", repo: "arnab-x-zkp", color: "#38BDF8" },
-    { id: "QUANTUM-AI", repo: "arnabdas789", color: "#818CF8" },
-    { id: "RAFT-MESH", repo: "arnab-x-lag", color: "#A855F7" },
-    { id: "WASM-VM", repo: "arnab-x-wasm", color: "#38BDF8" },
-    { id: "SQL-MVCC", repo: "arnab-x-sql", color: "#10B981" }
-  ];
-  const bar = document.getElementById("ax-agent-tabs");
-  AGENTS.forEach(a => {
-    const b = document.createElement("button");
-    b.textContent = a.id;
-    b.style.cssText = `background:#07193B;color:${a.color};border:1px solid ${a.color};border-radius:6px;padding:4px 9px;font-family:monospace;font-size:10.5px;font-weight:800;cursor:pointer;`;
-    b.onclick = () => {
-      if (a.repo === "arnabdas789") {
-        window.open("https://github.com/arnabdas789", "_blank");
-      } else if (window.openAxInspector) {
-        window.openAxInspector(a.repo, "https://github.com/arnabdas789/" + a.repo);
-      }
-    };
-    bar.appendChild(b);
-  });
-})();
-</script>
-
-
-<!-- [v8000.0 INTERACTIVE KERNEL DRAWER] -->
-<div id="ax-kernel-modal" style="display:none;position:fixed;bottom:64px;right:18px;z-index:9998;width:min(440px,92vw);background:rgba(3,11,28,0.96);border:1.5px solid #00F0FF;border-radius:12px;padding:14px;box-shadow:0 0 30px rgba(0,240,255,0.35);font-family:monospace;color:#E2E8F0;">
-  <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1E3A8A;padding-bottom:8px;margin-bottom:8px;">
-    <strong style="color:#00F0FF;font-size:12px;">⚡ LIVE KERNEL TELEMETRY</strong>
-    <button onclick="document.getElementById('ax-kernel-modal').style.display='none'" style="background:none;border:none;color:#94A3B8;cursor:pointer;font-weight:bold;">✕</button>
-  </div>
-  <pre style="margin:0;font-size:10.5px;line-height:1.45;color:#38BDF8;overflow-x:auto;">class ArnabXSingularity:
-    pillars = 31
-    engines = 112
-    zkp = "secp256k1-Schnorr"
-    consensus = "5-Node-Raft-WAL"
-    status = "ONLINE // 0.42ms"</pre>
-</div>
-<button onclick="const m=document.getElementById('ax-kernel-modal');m.style.display=m.style.display==='none'?'block':'none'" style="position:fixed;bottom:18px;right:18px;z-index:9998;background:#041530;color:#00F0FF;border:1.5px solid #00F0FF;border-radius:8px;padding:8px 14px;font-family:monospace;font-size:11px;font-weight:900;cursor:pointer;box-shadow:0 0 18px rgba(0,240,255,0.3);">⚡ KERNEL CODE</button>
-
-
-<script>
-(function(){
-  const modal = document.getElementById("ax-kernel-modal");
-  if (modal && !document.getElementById("ax-mini-cli")) {
-    const inp = document.createElement("input");
-    inp.id = "ax-mini-cli";
-    inp.placeholder = "Type command: zkp | wasm | raft | sql | audit";
-    inp.style.cssText = "width:100%;margin-top:8px;background:#020612;color:#00F0FF;border:1px solid #1E40AF;border-radius:6px;padding:6px 8px;font-family:monospace;font-size:11px;box-sizing:border-box;";
-    inp.onkeydown = (e) => {
-      if (e.key === "Enter") {
-        const v = inp.value.trim().toLowerCase();
-        const map = { zkp: "arnab-x-zkp", wasm: "arnab-x-wasm", raft: "arnab-x-lag", sql: "arnab-x-sql" };
-        if (map[v]) window.open("https://github.com" + map[v], "_blank");
-        else if (v === "audit") window.open("https://github.com", "_blank");
-        inp.value = "";
-      }
-    };
-    modal.appendChild(inp);
+      const q=inp.value.trim().toLowerCase();
+      if(!q)return;
+      if(q==='clear'){out.innerHTML='';inp.value='';return;}
+      const res=cmds[q]||`Unknown command: ${q.replace(/</g,'&lt;')}. Try "help".`;
+      out.innerHTML+=`<div><span style="color:#34d399">$ ${q.replace(/</g,'&lt;')}</span><br/>${res}</div>`;
+      out.scrollTop=out.scrollHeight;
+      inp.value='';
+    });
   }
 })();
 </script>
 
 
-<!-- [v10000.0 FULL-SCREEN AI DEV SUITE WORKSTATION] -->
-<div id="ax-holo-suite" style="display:none;position:fixed;inset:16px;z-index:9999;background:rgba(2,8,23,0.96);border:2px solid #00F0FF;border-radius:16px;padding:20px;box-shadow:0 0 50px rgba(0,240,255,0.4);font-family:monospace;color:#E2E8F0;overflow:auto;">
-  <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1E3A8A;padding-bottom:12px;margin-bottom:16px;">
-    <span style="color:#00F0FF;font-size:16px;font-weight:900;">🛸 ARNABX AI DEV SUITE // 6-AGENT SWARM WORKSTATION</span>
-    <button onclick="document.getElementById('ax-holo-suite').style.display='none'" style="background:#EF4444;color:#FFF;border:none;border-radius:6px;padding:6px 12px;font-weight:900;cursor:pointer;">CLOSE ✕</button>
+<script>setInterval(()=>{const f=document.getElementById('v6-feed');if(f&&!f.matches(':hover')){f.scrollTop+=1;if(f.scrollTop+f.clientHeight>=f.scrollHeight-2)f.scrollTop=0;}},45);</script>
+
+  <!-- V7000-REPO-SEARCH -->
+  <section style="margin:26px 0;padding:22px;border-radius:20px;border:1px solid #c084fc66;background:linear-gradient(145deg,#071326,#130926)">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px">
+      <h3 style="margin:0;color:#e879f9;font-family:monospace;letter-spacing:.14em">⚡ V7000 LIVE REPOSITORY SEARCH ENGINE (112+ REPOS)</h3>
+      <input id="v7-search" type="text" placeholder="Search any ArnabX repo (e.g. ai, zkp, tracker, game)..." style="padding:9px 14px;border-radius:10px;border:1px solid #38bdf8;background:#040a17;color:#fff;min-width:260px;font-family:monospace"/>
+    </div>
+    <div id="v7-results" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px"></div>
+  </section>
+  <script>
+  (()=>{
+    const inp=document.getElementById('v7-search'),box=document.getElementById('v7-results');
+    if(!inp||!box)return;
+    let all=[];
+    fetch('https://github.com/users/arnabdas789/repos?per_page=100&sort=updated')
+      .then(r=>r.json()).then(d=>{if(Array.isArray(d)){all=d;render('');}});
+    const render=q=>{
+      const list=all.filter(r=>(r.name+' '+(r.description||'')).toLowerCase().includes(q)).slice(0,6);
+      box.innerHTML=list.map(r=>`<a href="${r.html_url}" target="_blank" style="text-decoration:none;padding:12px;border-radius:12px;background:#061224;border:1px solid #38bdf844;color:#e2e8f0"><div style="color:#67e8f9;font-weight:800;font-family:monospace">${r.name} ↗</div><div style="font-size:.76rem;color:#94a3b8;margin-top:4px">${(r.description||'ArnabX Ecosystem Module').slice(0,75)}</div><div style="font-size:.7rem;color:#34d399;margin-top:6px;font-family:monospace">${r.language||'Code'} • ★ ${r.stargazers_count}</div></a>`).join('');
+    };
+    inp.addEventListener('input',e=>render(e.target.value.trim().toLowerCase()));
+  })();
+  </script>
+
+
+  <!-- V11000-NEURAL-CANVAS -->
+  <canvas id="v11-stars" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;opacity:.55"></canvas>
+  <script>
+  (()=>{
+    const c=document.getElementById('v11-stars');
+    if(!c)return;
+    const x=c.getContext('2d');
+    let w,h,pts=[];
+    const rs=()=>{w=c.width=innerWidth;h=c.height=innerHeight;pts=Array.from({length:48},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45}));};
+    rs();addEventListener('resize',rs);
+    const loop=()=>{
+      x.clearRect(0,0,w,h);
+      for(let i=0;i<pts.length;i++){
+        const a=pts[i];a.x+=a.vx;a.y+=a.vy;
+        if(a.x<0||a.x>w)a.vx*=-1;if(a.y<0||a.y>h)a.vy*=-1;
+        x.fillStyle='#38bdf8';x.beginPath();x.arc(a.x,a.y,1.8,0,6.28);x.fill();
+        for(let j=i+1;j<pts.length;j++){
+          const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+          if(d<130){x.strokeStyle=`rgba(168,85,247,${1-d/130})`;x.lineWidth=.7;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke();}
+        }
+      }
+      requestAnimationFrame(loop);
+    };
+    loop();
+  })();
+  </script>
+
+
+  <!-- V12000-DOCK -->
+  <div style="position:fixed;bottom:14px;right:14px;z-index:99;display:flex;gap:8px;padding:8px 12px;border-radius:14px;background:#040d1ce6;border:1px solid #22d3ee88;backdrop-filter:blur(10px);font-family:monospace;font-size:12px">
+    <span style="color:#34d399;font-weight:900">● V12000 LIVE</span>
+    <a href="https://github.com/arnabdas789" target="_blank" style="color:#67e8f9;text-decoration:none;font-weight:800">GITHUB ↗</a>
+    <a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+" target="_blank" style="color:#e879f9;text-decoration:none;font-weight:800">CHAT +</a>
   </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:16px;">
-    <div style="background:#061633;border:1px solid #00F0FF;border-radius:10px;padding:12px;"><strong style="color:#00F0FF;">ARCHITECT</strong><br><small>31-Pillar System Design • 99.9%</small></div>
-    <div style="background:#061633;border:1px solid #38BDF8;border-radius:10px;padding:12px;"><strong style="color:#38BDF8;">CRYPTO-ZKP</strong><br><small>secp256k1 Schnorr • 0.42ms</small></div>
-    <div style="background:#061633;border:1px solid #818CF8;border-radius:10px;padding:12px;"><strong style="color:#818CF8;">QUANTUM-AI</strong><br><small>Bloch Sphere DSP • Coherence Locked</small></div>
-    <div style="background:#061633;border:1px solid #A855F7;border-radius:10px;padding:12px;"><strong style="color:#A855F7;">RAFT-MESH</strong><br><small>5-Node WAL Consensus • Synced</small></div>
-  </div>
-  <pre style="background:#020612;border:1px solid #1E40AF;border-radius:10px;padding:14px;color:#38BDF8;font-size:12px;overflow-x:auto;"># ARNABX AUTONOMOUS KERNEL v10000.0
-$ arnabx swarm --verify-all --engines=112
-[OK] arnab-x-zkp   -> Schnorr ZKP Prover Verified
-[OK] arnab-x-wasm  -> Binary .wasm Stack VM Ready
-[OK] arnab-x-lag   -> 5-Node Raft Quorum Active
-[OK] arnab-x-sql   -> MVCC Snapshot Isolation Locked</pre>
-</div>
-<button onclick="document.getElementById('ax-holo-suite').style.display='block'" style="position:fixed;bottom:18px;left:18px;z-index:9998;background:#00F0FF;color:#020612;border:none;border-radius:8px;padding:8px 14px;font-family:monospace;font-size:11px;font-weight:900;cursor:pointer;box-shadow:0 0 20px rgba(0,240,255,0.45);">🖥️ DEV SUITE HUD</button>
 
 </body>
 </html>

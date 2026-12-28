@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v12000-sovereign-hud.svg" width="100%"/></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v14000-galaxy-overlord.svg" width="100%"/></a>
 </p>
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v8-btn-portfolio.svg" width="32%"/></a>
