@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#07111f"/>
+    <stop offset=".55" stop-color="#101b35"/>
+    <stop offset="1" stop-color="#080d1b"/>
+  </linearGradient>
+  <linearGradient id="cyan" x2="1" y2="1">
+    <stop stop-color="#00f5ff"/><stop offset="1" stop-color="#2563eb"/>
+  </linearGradient>
+  <linearGradient id="purple" x2="1" y2="1">
+    <stop stop-color="#a855f7"/><stop offset="1" stop-color="#4338ca"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#38bdf8" stroke-opacity=".08"/>
+  </pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    text{font-family:Arial,sans-serif}
+    .muted{fill:#8da5c7}.white{fill:#f3f8ff}
+    .cyan{fill:#36eaff}.green{fill:#45f0ad}
+    .panel{fill:#101e35;stroke:#244665;stroke-width:1.5}
+    .small{font-size:13px;letter-spacing:1.5px}
+    .label{font-size:16px;font-weight:bold;fill:#dceaff}
+    .value{font-size:27px;font-weight:bold;fill:#fff}
+  </style>
+</defs>
+
+<rect width="1200" height="720" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="720" rx="24" fill="url(#grid)"/>
+<rect x="14" y="14" width="1172" height="692" rx="18" fill="none" stroke="#1b7799" stroke-opacity=".65"/>
+
+<text x="48" y="55" class="cyan small">ARNABX / COMMAND INTELLIGENCE</text>
+<text x="48" y="105" class="white" font-size="42" font-weight="bold">3D COMMAND MATRIX</text>
+<text x="50" y="133" class="muted" font-size="16">A unified view of the 31-pillar engineering ecosystem</text>
+<rect x="925" y="42" width="220" height="42" rx="21" fill="#0d302f" stroke="#19d9a2"/>
+<circle cx="950" cy="63" r="6" fill="#45f0ad" filter="url(#glow)"/>
+<text x="967" y="68" class="green small">SYSTEM ONLINE</text>
+
+<rect x="45" y="165" width="1110" height="105" rx="14" class="panel"/>
+<text x="70" y="198" class="muted small">ECOSYSTEM OVERVIEW</text>
+<text x="70" y="244" class="value">31</text>
+<text x="125" y="242" class="muted">PILLARS</text>
+<path d="M270 185V250" stroke="#29435f"/>
+<text x="300" y="198" class="muted small">ARCHITECTURE</text>
+<text x="300" y="238" class="label">MODULAR / DISTRIBUTED</text>
+<path d="M590 185V250" stroke="#29435f"/>
+<text x="620" y="198" class="muted small">AUTOMATION LAYER</text>
+<text x="620" y="238" class="label">SYNC + TELEMETRY</text>
+<path d="M900 185V250" stroke="#29435f"/>
+<text x="930" y="198" class="muted small">CONTROL PLANE</text>
+<text x="930" y="238" class="label">ARNABX CORE</text>
+
+<g>
+<rect x="45" y="295" width="345" height="145" rx="14" class="panel"/>
+<rect x="45" y="295" width="345" height="4" rx="2" fill="url(#cyan)"/>
+<text x="70" y="330" class="cyan small">01 / INTELLIGENCE</text>
+<text x="70" y="365" class="label">NEURAL SYSTEMS</text>
+<text x="70" y="395" class="muted" font-size="14">Signal processing • AI modules</text>
+<circle cx="345" cy="365" r="19" fill="none" stroke="#36eaff" stroke-width="2"/>
+<circle cx="345" cy="365" r="6" fill="#36eaff" filter="url(#glow)"/>
+
+<rect x="428" y="295" width="345" height="145" rx="14" class="panel"/>
+<rect x="428" y="295" width="345" height="4" rx="2" fill="url(#purple)"/>
+<text x="453" y="330" fill="#c4a5ff" class="small">02 / DISTRIBUTION</text>
+<text x="453" y="365" class="label">SWARM NETWORK</text>
+<text x="453" y="395" class="muted" font-size="14">Connected services • Modular flow</text>
+<g stroke="#b48cff" stroke-width="2" fill="none">
+<path d="M725 350L705 370L725 390M705 370H740"/>
+</g>
+<circle cx="725" cy="350" r="5" fill="#b48cff"/>
+<circle cx="705" cy="370" r="5" fill="#b48cff"/>
+<circle cx="725" cy="390" r="5" fill="#b48cff"/>
+<circle cx="740" cy="370" r="5" fill="#b48cff"/>
+
+<rect x="810" y="295" width="345" height="145" rx="14" class="panel"/>
+<rect x="810" y="295" width="345" height="4" rx="2" fill="#45f0ad"/>
+<text x="835" y="330" class="green small">03 / AUTONOMY</text>
+<text x="835" y="365" class="label">SYNC ENGINE</text>
+<text x="835" y="395" class="muted" font-size="14">Workflow • Validation • Updates</text>
+<path d="M1090 350a23 23 0 1 1-7 35" fill="none" stroke="#45f0ad" stroke-width="3"/>
+<path d="M1080 375l3 12 11-5" fill="none" stroke="#45f0ad" stroke-width="3"/>
+</g>
+
+<path d="M217 440V475H600M600 440V475M983 440V475H600" fill="none" stroke="#38d9ff" stroke-opacity=".6" stroke-width="2"/>
+<circle cx="600" cy="475" r="7" fill="#36eaff" filter="url(#glow)"/>
+
+<rect x="45" y="500" width="1110" height="135" rx="14" class="panel"/>
+<text x="70" y="535" class="cyan small">CENTRAL CONTROL / ARNABX CORE</text>
+<text x="70" y="575" class="white" font-size="25" font-weight="bold">BUILD  •  CONNECT  •  AUTOMATE  •  EVOLVE</text>
+<text x="70" y="608" class="muted" font-size="14">One ecosystem. Multiple engineering layers. A continuously evolving architecture.</text>
+<g transform="translate(1010 565)" fill="none" stroke="#36eaff">
+<circle r="43" stroke-opacity=".25" stroke-width="2"/>
+<circle r="30" stroke-width="2"/>
+<circle r="15" fill="#0c526b" stroke-width="2"/>
+<path d="M-52 0H52M0-52V52M-35-35L35 35M35-35L-35 35" stroke-opacity=".5"/>
+<circle r="5" fill="#36eaff" filter="url(#glow)"/>
+</g>
+
+<text x="48" y="675" class="muted small">ARNAB DAS / ARNABX ECOSYSTEM</text>
+<text x="1150" y="675" text-anchor="end" class="cyan small">V2200 • COMMAND MATRIX</text>
+</svg>

@@ -74,4 +74,6 @@
 ![Omega Cryptographic Ledger HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/omega-hud.svg)
 ![ArnabX Quantum Closing Deck](https://github.com/arnabdas789/arnabdas789/raw/main/assets/footer-hud.svg)
 
+![ArnabX 3D Command Matrix HUD](./assets/command-matrix-hud.svg)
+
 </details>
