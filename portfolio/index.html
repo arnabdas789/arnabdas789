@@ -229,6 +229,8 @@ font-size:1.25rem;margin-top:8px}
 .v5-card:hover{transform:translateY(-8px) rotateY(0deg) rotateX(0deg) scale(1.02)}
 @media(max-width:960px){.v5-ide,.v5-card{transform:none}}
 
+
+.v6-feed{scroll-behavior:smooth;border-left:2px solid #22d3ee55;padding-left:8px}
 </style>
 </head>
 <body>
@@ -868,5 +870,7 @@ function flt(){
 })();
 </script>
 
+
+<script>setInterval(()=>{const f=document.getElementById('v6-feed');if(f&&!f.matches(':hover')){f.scrollTop+=1;if(f.scrollTop+f.clientHeight>=f.scrollHeight-2)f.scrollTop=0;}},45);</script>
 </body>
 </html>
