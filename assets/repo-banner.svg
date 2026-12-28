@@ -1,0 +1,26 @@
+<svg width="1000" height="110" viewBox="0 0 1000 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rbBg" x1="0" y1="0" x2="1000" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02050E"/>
+      <stop offset="50%" stop-color="#0A1736"/>
+      <stop offset="100%" stop-color="#02050E"/>
+    </linearGradient>
+    <linearGradient id="rbBrd" x1="0" y1="0" x2="1000" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FF2A5F"/>
+    </linearGradient>
+    <filter id="rbGlw" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <polygon points="16,5 984,5 995,16 995,94 984,105 16,105 5,94 5,16" fill="url(#rbBg)" stroke="url(#rbBrd)" stroke-width="2"/>
+  <circle cx="34" cy="55" r="8" fill="#00F5D4" filter="url(#rbGlw)">
+    <animate attributeName="r" values="6;9.5;6" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="58" y="48" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="18" letter-spacing="1.5">ARNABX ECOSYSTEM <tspan fill="#00F5D4">//</tspan> <tspan fill="#38BDF8">VERIFIED MODULE</tspan></text>
+  <text x="58" y="72" fill="#94A3B8" font-family="monospace" font-size="11.5">ARCHITECTED BY ARNAB DAS  •  31-PILLAR INFRASTRUCTURE  •  112+ LIVE ENGINES</text>
+  <rect x="775" y="34" width="196" height="42" rx="8" fill="#041E24" stroke="#00F5D4" stroke-width="1.5"/>
+  <text x="873" y="59" text-anchor="middle" fill="#00F5D4" font-family="monospace" font-weight="800" font-size="11.5" letter-spacing="1">LAUNCH 4D PORTAL ↗</text>
+</svg>
