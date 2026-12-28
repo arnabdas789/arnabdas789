@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://shields.io" /></a>
-  <a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+"><img src="https://shields.io" /></a>
-  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://shields.io_112_REPOS-10b981?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v8-btn-portfolio.svg" width="32%" alt="Launch 3D Portfolio" /></a>
+  <a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+"><img src="assets/v8-btn-guestbook.svg" width="32%" alt="Post Live Comment" /></a>
+  <a href="https://github.com/arnabdas789?tab=repositories"><img src="assets/v8-btn-repos.svg" width="32%" alt="Explore 112+ Repos" /></a>
 </p>
 
 <p align="center">
