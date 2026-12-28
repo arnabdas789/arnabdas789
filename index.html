@@ -538,5 +538,43 @@ inp.addEventListener('keydown', e => {
 })();
 </script>
 
+
+<!-- [v3000.0 AI DEV SUITE INTERACTIVE WORKSTATION OVERLAY] -->
+<div id="ax-suite-bar" style="position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:9997;width:min(1140px,95vw);background:rgba(4,13,33,0.92);border:1.5px solid #00E5FF;border-radius:12px;padding:10px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;backdrop-filter:blur(16px);box-shadow:0 0 32px rgba(0,229,255,0.28);font-family:monospace;">
+  <div style="display:flex;align-items:center;gap:10px;">
+    <span style="width:10px;height:10px;border-radius:50%;background:#00E5FF;box-shadow:0 0 10px #00E5FF;"></span>
+    <strong style="color:#FFFFFF;font-size:13px;letter-spacing:1.2px;">ARNABX DEV SUITE</strong>
+    <span style="color:#38BDF8;font-size:11px;">// 6-AGENT WORKSTATION</span>
+  </div>
+  <div id="ax-agent-tabs" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+  <button onclick="document.getElementById('ax-cmd-btn').click()" style="background:#00E5FF;color:#020612;border:none;border-radius:6px;padding:6px 12px;font-weight:900;font-size:11px;cursor:pointer;">⚡ CTRL+K SEARCH</button>
+</div>
+<script>
+(function(){
+  const AGENTS = [
+    { id: "ARCHITECT", repo: "das-x-arnab", color: "#00E5FF" },
+    { id: "CRYPTO-ZKP", repo: "arnab-x-zkp", color: "#38BDF8" },
+    { id: "QUANTUM-AI", repo: "arnabdas789", color: "#818CF8" },
+    { id: "RAFT-MESH", repo: "arnab-x-lag", color: "#A855F7" },
+    { id: "WASM-VM", repo: "arnab-x-wasm", color: "#38BDF8" },
+    { id: "SQL-MVCC", repo: "arnab-x-sql", color: "#10B981" }
+  ];
+  const bar = document.getElementById("ax-agent-tabs");
+  AGENTS.forEach(a => {
+    const b = document.createElement("button");
+    b.textContent = a.id;
+    b.style.cssText = `background:#07193B;color:${a.color};border:1px solid ${a.color};border-radius:6px;padding:4px 9px;font-family:monospace;font-size:10.5px;font-weight:800;cursor:pointer;`;
+    b.onclick = () => {
+      if (a.repo === "arnabdas789") {
+        window.open("https://github.com/arnabdas789", "_blank");
+      } else if (window.openAxInspector) {
+        window.openAxInspector(a.repo, "https://github.com/arnabdas789/" + a.repo);
+      }
+    };
+    bar.appendChild(b);
+  });
+})();
+</script>
+
 </body>
 </html>
