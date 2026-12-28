@@ -1,14 +1,5 @@
 <div align="center">
   <img src="https://arnabdas789.github.io/arnabdas789/assets/hero-banner.svg" alt="Arnab Das Cyber HUD Banner" width="100%" />
-> **[🚀 LAUNCH INTERACTIVE 4D MASTER PORTAL (`arnabdas789.github.io/arnabdas789/`)](https://arnabdas789.github.io/arnabdas789/)** • Press `Ctrl+K` inside portal for instant Neural Engine Search across 112+ repos!
-
-  <br/><br/>
-  <img src="https://arnabdas789.github.io/arnabdas789/assets/about-hud.svg" alt="About Me HUD" width="100%" />
-  <br/><br/>
-  <img src="https://arnabdas789.github.io/arnabdas789/assets/achievements-hud.svg" alt="My System Achievements HUD" width="100%" />
-  <br/><br/>
-  <img src="./assets/flagship-hud.svg" alt="Flagship Distributed and Swarm Engines HUD" width="100%" />
-</div>
 
 ![Autonomous Kernel Telemetry HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/kernel-hud.svg)
 
@@ -22,6 +13,8 @@
 | **🌐 Distributed Systems & VMs** | **[arnab-x-lag](https://github.com/arnabdas789/arnab-x-lag)** (5-Node Raft + CRC32 WAL), **[das-x-arnab](https://github.com/arnabdas789/das-x-arnab)** (AST Blast-Radius), JIT VM | `Distributed Systems` `Node.js` `Chaos` |
 
 ### Open-Source Architect • 31-Pillar ArnabX Ecosystem
+
+![Core Architectural Stack HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/arsenal-hud.svg)
 
 <p>
   <a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>

@@ -1,0 +1,28 @@
+<svg width="1000" height="84" viewBox="0 0 1000 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dBg" x1="0" y1="0" x2="1000" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020612"/>
+      <stop offset="50%" stop-color="#0B1938"/>
+      <stop offset="100%" stop-color="#020612"/>
+    </linearGradient>
+    <linearGradient id="dBrd" x1="0" y1="0" x2="1000" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FF2A5F"/>
+    </linearGradient>
+    <filter id="dGlw" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <polygon points="16,4 984,4 996,16 996,68 984,80 16,80 4,68 4,16" fill="url(#dBg)" stroke="url(#dBrd)" stroke-width="2"/>
+  <rect x="18" y="16" width="360" height="52" rx="8" fill="#00F5D4" fill-opacity="0.14" stroke="#00F5D4" stroke-width="1.8" filter="url(#dGlw)"/>
+  <circle cx="42" cy="42" r="5" fill="#00F5D4"><animate attributeName="r" values="4;7;4" dur="0.8s" repeatCount="indefinite"/></circle>
+  <text x="208" y="46" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-weight="900" font-size="13.5" letter-spacing="1.2">🚀 LAUNCH 4D MASTER PORTAL ↗</text>
+
+  <rect x="396" y="16" width="280" height="52" rx="8" fill="#07132B" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="536" y="46" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-weight="800" font-size="12.5" letter-spacing="1">⚡ CTRL+K NEURAL SEARCH</text>
+
+  <rect x="694" y="16" width="288" height="52" rx="8" fill="#240918" stroke="#FF2A5F" stroke-width="1.4"/>
+  <text x="838" y="46" text-anchor="middle" fill="#FF2A5F" font-family="monospace" font-weight="800" font-size="12.5" letter-spacing="1">🛰️ 112+ ENGINES ONLINE</text>
+</svg>
