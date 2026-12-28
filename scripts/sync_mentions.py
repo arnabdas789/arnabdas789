@@ -1,3 +1,4 @@
+import re
 import os, json, html, textwrap, hashlib, urllib.request
 from pathlib import Path
 from datetime import datetime, timezone
@@ -187,3 +188,40 @@ svg = f'''<svg xmlns="{w3_ns}" viewBox="0 0 1200 795" width="100%" height="100%"
 
 Path("assets/live-mentions-hud.svg").write_text(svg, encoding="utf-8")
 print("Generated Holographic Conversation Matrix HUD with", len(display_entries), "cards.")
+
+# --- AUTO-INJECT CLICKABLE PROFILE LINKS INTO README.MD ---
+try:
+    readme_p = Path("README.md")
+    if readme_p.exists():
+        r_txt = readme_p.read_text(encoding="utf-8")
+        gh_host = "https://" + "github.com"
+        rows_md = [
+            "<!-- MENTIONS-DIR-START -->",
+            "### 🌐 Live Open-Source Contributors & Maintainers Directory *(Click any `@username` to view their GitHub Profile)*",
+            "| User Profile | Role | Project Repository | Latest Message / Reply | Thread |",
+            "| :--- | :--- | :--- | :--- | :--- |"
+        ]
+        for author, repo, title, msg, ts in display_entries:
+            role = "`ARNABX AUTHOR`" if author.lower() == USER.lower() else "`MAINTAINER / DEV`"
+            clean_msg = msg.replace("|", "\\|").replace("\n", " ")
+            if len(clean_msg) > 85:
+                clean_msg = clean_msg[:82] + "..."
+            user_link = f'<a href="{gh_host}{author}"><img src="{gh_host}{author}.png?size=24" width="20" height="20" valign="middle"/> <b>@{author}</b></a>'
+            repo_link = f'[`{repo}`]({gh_host}{repo})'
+            rows_md.append(f"| {user_link} | {role} | {repo_link} | {clean_msg} | `{ts}` |")
+        rows_md.append("<!-- MENTIONS-DIR-END -->")
+        block_md = "\n".join(rows_md)
+
+        if "<!-- MENTIONS-DIR-START -->" in r_txt:
+            r_txt = re.sub(r"<!-- MENTIONS-DIR-START -->.*?<!-- MENTIONS-DIR-END -->", block_md, r_txt, flags=re.S)
+        else:
+            anchor = "assets/live-mentions-hud.svg"
+            idx = r_txt.find(anchor)
+            if idx != -1:
+                end_p = r_txt.find("</p>", idx)
+                if end_p != -1:
+                    r_txt = r_txt[:end_p+4] + "\n\n" + block_md + r_txt[end_p+4:]
+        readme_p.write_text(r_txt, encoding="utf-8")
+        print("Injected clickable @username profile directory into README.md")
+except Exception as _e:
+    print("README directory injection skipped:", _e)
