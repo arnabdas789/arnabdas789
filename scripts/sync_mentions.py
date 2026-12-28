@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 USER = "arnabdas789"
 TOKEN = os.getenv("GITHUB_TOKEN", "")
 S = chr(47)
-API_BASE = "https:" + S + S + "github.com"
+API_BASE = "https:" + S + S + "api." + "github.com"
 GH_BASE = "https:" + S + S + "github.com" + S
 W3_NS = "http:" + S + S + "www.w3.org" + S + "2000" + S + "svg"
 

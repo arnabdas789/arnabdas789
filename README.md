@@ -11,10 +11,16 @@
 </p>
 
 <!-- MENTIONS-DIR-START -->
-### 💬 All Live Stream Comments &amp; Open-Source Replies (1 Recent Messages)
+### 💬 All Live Stream Comments &amp; Open-Source Replies (7 Recent Messages)
 | User &amp; Project | Full Comment / Reply |
 | :--- | :--- |
-| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/arnabdas789/arnabdas789">arnabdas789/arnabdas789</a> • 2026-12-28</sub> | Stream Chat Online! Tap below to post a live comment or @arnabdas789 mention. |
+| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/brunnojob/reporelief">brunnojob/reporelief</a> • 2026-12-27</sub> | Hi! I would like to work on this issue. |
+| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/VN-Vtuber-Phrolova/waifu-agent-office">VN-Vtuber-Phrolova/waifu-agent-office</a> • 2026-12-27</sub> | Hi! I would like to work on this issue. |
+| <a href="https://github.com/BuiThanhNghiaDTU19122004"><img src="https://github.com/BuiThanhNghiaDTU19122004.png?size=32" width="22" height="22" valign="middle"/> <b>@BuiThanhNghiaDTU19122004</b></a><br/><sub><a href="https://github.com/VN-Vtuber-Phrolova/waifu-agent-office">VN-Vtuber-Phrolova/waifu-agent-office</a> • 2026-12-27</sub> | ok feel free to do that for me |
+| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/VN-Vtuber-Phrolova/waifu-agent-office">VN-Vtuber-Phrolova/waifu-agent-office</a> • 2026-12-27</sub> | Hi! I would like to work on this issue. |
+| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/VN-Vtuber-Phrolova/waifu-agent-office">VN-Vtuber-Phrolova/waifu-agent-office</a> • 2026-12-27</sub> | Hi! I would like to work on this issue. |
+| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/brunnojob/reporelief">brunnojob/reporelief</a> • 2026-12-27</sub> | Hi! I would like to work on this issue as well. |
+| <a href="https://github.com/lowlevelbtw"><img src="https://github.com/lowlevelbtw.png?size=32" width="22" height="22" valign="middle"/> <b>@lowlevelbtw</b></a><br/><sub><a href="https://github.com/brunnojob/reporelief">brunnojob/reporelief</a> • 2026-12-27</sub> | I can take this. I’d like to add bounded Markdown heading checks using the existing fenced-code and slug conventions, report exact lines, exercise severity and ignore behavior, keep the browser engine in sync, and run the native tests. I’ll disclose AI-assisted implementation and testing in the PR. Does that scope match your intent? |
 <!-- MENTIONS-DIR-END -->
 
 <!-- LEGACY-HUDS-COLLAPSED -->
