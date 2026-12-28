@@ -13,7 +13,7 @@ def get_avatar_b64(username):
     if username in _AVATAR_CACHE:
         return _AVATAR_CACHE[username]
     try:
-        u_img = "https://" + "github.com" + username + ".png?size=64"
+        u_img = "https://github.com/" + username + ".png?size=64"
         req = urllib.request.Request(u_img, headers={"User-Agent": "ArnabX-Avatar-Sync"})
         with urllib.request.urlopen(req, timeout=10) as r:
             ctype = r.headers.get("Content-Type", "image/png")
@@ -213,7 +213,7 @@ try:
     readme_p = Path("README.md")
     if readme_p.exists():
         r_txt = readme_p.read_text(encoding="utf-8")
-        gh_host = "https://" + "github.com"
+        gh_host = "https://github.com/"
         rows_md = [
             "<!-- MENTIONS-DIR-START -->",
             "### 🌐 Live Open-Source Contributors & Maintainers Directory *(Click any `@username` to view their GitHub Profile)*",

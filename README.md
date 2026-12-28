@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com+">
+  <a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+">
     <img src="assets/live-mentions-hud.svg" alt="ArnabX Live Mentions and Comments HUD" width="100%" />
   </a>
 </p>
@@ -14,12 +14,12 @@
 ### 🌐 Live Open-Source Contributors & Maintainers Directory *(Click any `@username` to view their GitHub Profile)*
 | User Profile | Role | Project Repository | Latest Message / Reply | Thread |
 | :--- | :--- | :--- | :--- | :--- |
-| <a href="https://github.comarnabdas789"><img src="https://github.comarnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`brunnojob/reporelief`](https://github.combrunnojob/reporelief) | Hi! I would like to work on this issue. | `2026-12-27` |
-| <a href="https://github.comarnabdas789"><img src="https://github.comarnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`VN-Vtuber-Phrolova/waifu-agent-office`](https://github.comVN-Vtuber-Phrolova/waifu-agent-office) | Hi! I would like to work on this issue. | `2026-12-27` |
-| <a href="https://github.comBuiThanhNghiaDTU19122004"><img src="https://github.comBuiThanhNghiaDTU19122004.png?size=24" width="20" height="20" valign="middle"/> <b>@BuiThanhNghiaDTU19122004</b></a> | `MAINTAINER / DEV` | [`VN-Vtuber-Phrolova/waifu-agent-office`](https://github.comVN-Vtuber-Phrolova/waifu-agent-office) | ok feel free to do that for me | `2026-12-27` |
-| <a href="https://github.comarnabdas789"><img src="https://github.comarnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`VN-Vtuber-Phrolova/waifu-agent-office`](https://github.comVN-Vtuber-Phrolova/waifu-agent-office) | Hi! I would like to work on this issue. | `2026-12-27` |
-| <a href="https://github.comarnabdas789"><img src="https://github.comarnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`VN-Vtuber-Phrolova/waifu-agent-office`](https://github.comVN-Vtuber-Phrolova/waifu-agent-office) | Hi! I would like to work on this issue. | `2026-12-27` |
-| <a href="https://github.comarnabdas789"><img src="https://github.comarnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`brunnojob/reporelief`](https://github.combrunnojob/reporelief) | Hi! I would like to work on this issue as well. | `2026-12-27` |
+| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`brunnojob/reporelief`](https://github.com/brunnojob/reporelief) | Hi! I would like to work on this issue. | `2026-12-27` |
+| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`VN-Vtuber-Phrolova/waifu-agent-office`](https://github.com/VN-Vtuber-Phrolova/waifu-agent-office) | Hi! I would like to work on this issue. | `2026-12-27` |
+| <a href="https://github.com/BuiThanhNghiaDTU19122004"><img src="https://github.com/BuiThanhNghiaDTU19122004.png?size=24" width="20" height="20" valign="middle"/> <b>@BuiThanhNghiaDTU19122004</b></a> | `MAINTAINER / DEV` | [`VN-Vtuber-Phrolova/waifu-agent-office`](https://github.com/VN-Vtuber-Phrolova/waifu-agent-office) | ok feel free to do that for me | `2026-12-27` |
+| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`VN-Vtuber-Phrolova/waifu-agent-office`](https://github.com/VN-Vtuber-Phrolova/waifu-agent-office) | Hi! I would like to work on this issue. | `2026-12-27` |
+| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`VN-Vtuber-Phrolova/waifu-agent-office`](https://github.com/VN-Vtuber-Phrolova/waifu-agent-office) | Hi! I would like to work on this issue. | `2026-12-27` |
+| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`brunnojob/reporelief`](https://github.com/brunnojob/reporelief) | Hi! I would like to work on this issue as well. | `2026-12-27` |
 <!-- MENTIONS-DIR-END -->
 
 [![ArnabX AI Dev Suite 3D Workstation](https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/ai-dev-suite-hud.svg)](https://arnabdas789.github.io/arnabdas789/)
