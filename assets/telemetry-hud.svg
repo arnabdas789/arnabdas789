@@ -1,51 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-    width="1600" height="520" viewBox="0 0 1600 520">
-    <defs>
-      <linearGradient id="bg" x2="1" y2="1">
-        <stop stop-color="#050816"/>
-        <stop offset="1" stop-color="#10294a"/>
-      </linearGradient>
-      <pattern id="grid" width="40" height="40"
-      patternUnits="userSpaceOnUse">
-        <path d="M40 0H0V40" fill="none"
-        stroke="#38bdf8" stroke-opacity=".13"/>
-      </pattern>
-    </defs>
-    <rect width="1600" height="520" rx="22" fill="url(#bg)"/>
-    <rect width="1600" height="520" rx="22" fill="url(#grid)"/>
-    <rect x="24" y="24" width="1552" height="472" rx="18"
-    fill="none" stroke="#38bdf8" stroke-width="2"/>
-    <text x="65" y="90" fill="#38bdf8" font-size="17"
-    font-family="monospace">ARNABX ECOSYSTEM • SYSTEM HUD</text>
-    <text x="65" y="155" fill="#ffffff" font-size="49"
-    font-family="Arial" font-weight="bold">SYSTEM TELEMETRY</text>
-    <text x="67" y="225" fill="#a8bfd9" font-size="21"
-    font-family="Arial">Ecosystem activity • Monitoring • Insights</text>
-    
-        <rect x="60" y="265" width="345" height="145" rx="15"
-        fill="#0b1930" stroke="#38bdf8" stroke-opacity=".7"/>
-        <text x="82" y="310" fill="#38bdf8" font-size="29"
-        font-family="monospace">01</text>
-        <text x="82" y="350" fill="#ffffff" font-size="21"
-        font-family="Arial" font-weight="bold">REPOSITORY DATA</text>
-        <text x="82" y="383" fill="#9bb4d0" font-size="14"
-        font-family="Arial">Projects and source activity</text>
-        <rect x="440" y="265" width="345" height="145" rx="15"
-        fill="#0b1930" stroke="#38bdf8" stroke-opacity=".7"/>
-        <text x="462" y="310" fill="#38bdf8" font-size="29"
-        font-family="monospace">02</text>
-        <text x="462" y="350" fill="#ffffff" font-size="21"
-        font-family="Arial" font-weight="bold">LIVE MONITORING</text>
-        <text x="462" y="383" fill="#9bb4d0" font-size="14"
-        font-family="Arial">System status surfaces</text>
-        <rect x="820" y="265" width="345" height="145" rx="15"
-        fill="#0b1930" stroke="#38bdf8" stroke-opacity=".7"/>
-        <text x="842" y="310" fill="#38bdf8" font-size="29"
-        font-family="monospace">03</text>
-        <text x="842" y="350" fill="#ffffff" font-size="21"
-        font-family="Arial" font-weight="bold">CONTRIBUTIONS</text>
-        <text x="842" y="383" fill="#9bb4d0" font-size="14"
-        font-family="Arial">Development insights</text>
-    <text x="65" y="465" fill="#38bdf8" font-size="14"
-    font-family="monospace">ARNAB DAS • OPEN SOURCE ARCHITECT</text>
-    </svg>
+<svg width="1000" height="150" viewBox="0 0 1000 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tBg" x1="0" y1="0" x2="1000" y2="150" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#03050C"/><stop offset="50%" stop-color="#0B142E"/><stop offset="100%" stop-color="#03050C"/></linearGradient>
+    <linearGradient id="tBrd" x1="0" y1="0" x2="1000" y2="150" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#00F5D4"/><stop offset="50%" stop-color="#FF2A5F"/><stop offset="100%" stop-color="#FBBF24"/></linearGradient>
+    <filter id="tGlw" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <polygon points="18,6 982,6 994,18 994,132 982,144 18,144 6,132 6,18" fill="url(#tBg)" stroke="url(#tBrd)" stroke-width="2"/>
+  <g transform="translate(80, 75)">
+    <circle cx="0" cy="0" r="46" stroke="#00F5D4" stroke-width="1.2" stroke-opacity="0.4"/>
+    <circle cx="0" cy="0" r="28" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="0" y1="0" x2="0" y2="-46" stroke="#00F5D4" stroke-width="2.5" filter="url(#tGlw)"><animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="3s" repeatCount="indefinite"/></line>
+    <circle cx="0" cy="0" r="5" fill="#FF2A5F"/>
+  </g>
+  <text x="165" y="48" fill="#00F5D4" font-family="monospace" font-weight="900" font-size="14" letter-spacing="2" filter="url(#tGlw)">AUTONOMOUS GITHUB ACTIONS MESH &amp; CONTRIBUTION TELEMETRY</text>
+  <text x="165" y="76" fill="#E2E8F0" font-family="sans-serif" font-weight="700" font-size="13.5">6-Hourly Self-Healing Cron Sync • Pacman Contribution Engine • Live Visitor Matrix</text>
+  <text x="165" y="106" fill="#94A3B8" font-family="monospace" font-size="11.5">CI_STATUS: <tspan fill="#10B981" font-weight="800">PASSING (100%)</tspan>  •  HUD_LOCK: <tspan fill="#FBBF24" font-weight="800">ACTIVE_v200.0</tspan>  •  LATENCY: <tspan fill="#38BDF8" font-weight="800">0ms EDGE</tspan></text>
+</svg>
