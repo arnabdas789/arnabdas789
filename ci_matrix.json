@@ -1,12 +1,31 @@
 {
-  "version": "v12000.0",
-  "timestamp": "2026-12-28T09:43:14Z",
-  "merkle_sha256": "99977236CA65644777330C29FAE25B4B46A0C111FE971450C79D06AA4DFA746E",
-  "flagship_benchmarks": {
-    "arnab-x-zkp": "\u26a1 [arnab-x-zkp] secp256k1 Scalar Guard: 7,305,447 ops/sec (34.22ms)",
-    "arnab-x-wasm": "\u26a1 [arnab-x-wasm] WASM 64KB Bounds Trap: 67,270,233 ops/sec (3.72ms)",
-    "arnab-x-lag": "\u26a1 [arnab-x-lag] Raft Quorum Barrier: 18,240,131 ops/sec (13.71ms)",
-    "arnab-x-sql": "\u26a1 [arnab-x-sql] MVCC Snapshot Lock: 67,455,518 ops/sec (3.71ms)"
-  },
-  "status": "ALL_GREEN"
+  "version": "v13000.0",
+  "updated_at": "2026-12-28 09:45 UTC",
+  "total_repos": 112,
+  "benchmarks_250k": [
+    {
+      "repo": "arnab-x-sql",
+      "suite": "MVCC Snapshot Lock",
+      "ops_per_sec": 67455518,
+      "latency_ms": 3.71
+    },
+    {
+      "repo": "arnab-x-wasm",
+      "suite": "WASM 64KB Bounds Trap",
+      "ops_per_sec": 67270233,
+      "latency_ms": 3.72
+    },
+    {
+      "repo": "arnab-x-lag",
+      "suite": "Raft Quorum Barrier",
+      "ops_per_sec": 18240131,
+      "latency_ms": 13.71
+    },
+    {
+      "repo": "arnab-x-zkp",
+      "suite": "secp256k1 Scalar Guard",
+      "ops_per_sec": 7305447,
+      "latency_ms": 34.22
+    }
+  ]
 }
