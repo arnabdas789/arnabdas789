@@ -817,7 +817,7 @@ function flt(){
     if(!feed)return;
     try{
       const r=await fetch('https://github.comarnabdas789/arnabdas789/issues?state=all&per_page=6');
-      const items=await r.json();
+      const raw=await r.json();const items=raw.items||raw;
       if(!Array.isArray(items)||!items.length){
         feed.innerHTML='<div class="v6-msg"><div class="v6-msg-body">No public messages yet. Click <b>+ POST COMMENT</b> to be the first!</div></div>';
         return;
@@ -826,7 +826,7 @@ function flt(){
         const u=(it.user&&it.user.login)||'guest';
         const d=(it.updated_at||'').slice(0,10);
         const txt=(it.body||it.title||'').replace(/</g,'&lt;').slice(0,180);
-        return `<div class="v6-msg"><div class="v6-msg-top"><span>@${u}</span><span>${d}</span></div><div class="v6-msg-body">${txt}</div></div>`;
+        return `<div class="v6-msg"><div class="v6-msg-top"><span>@${u} • <b style="color:#c084fc">${(it.repository_url||'').split('/').slice(-2).join('/')}</b></span><a href="${it.html_url}" target="_blank" rel="noopener" style="color:#34d399;text-decoration:none;font-weight:700">${d} ↗</a></div><div class="v6-msg-body">${txt}</div></div>`;
       }).join('');
     }catch(e){
       feed.innerHTML='<div class="v6-msg"><div class="v6-msg-body">GitHub API rate-limited. View live feed on GitHub Issues.</div></div>';
