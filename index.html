@@ -508,5 +508,35 @@ inp.addEventListener('keydown', e => {
 })();
 </script>
 
+
+<!-- [v1100.0 LIVE TELEMETRY PILL] -->
+<div id="ax-live-hud" style="position:fixed;bottom:20px;left:20px;z-index:9998;background:rgba(4,9,24,0.9);border:1px solid #38BDF8;border-radius:999px;padding:8px 16px;font-family:monospace;font-size:11px;color:#CBD5E1;backdrop-filter:blur(12px);box-shadow:0 0 18px rgba(56,189,248,0.25);display:flex;gap:12px;align-items:center;">
+  <span style="color:#10B981;font-weight:900;">● OS v1100</span>
+  <span id="ax-fps">60 FPS</span>
+  <span style="color:#475569;">|</span>
+  <span id="ax-uptime" style="color:#00F5D4;">00:00</span>
+</div>
+<script>
+(function(){
+  const start = Date.now();
+  let frames = 0, last = performance.now();
+  const fpsEl = document.getElementById("ax-fps");
+  const upEl = document.getElementById("ax-uptime");
+  function tick(now) {
+    frames++;
+    if (now - last >= 1000) {
+      if (fpsEl) fpsEl.textContent = frames + " FPS";
+      frames = 0; last = now;
+      const s = Math.floor((Date.now() - start) / 1000);
+      const mm = String(Math.floor(s / 60)).padStart(2, "0");
+      const ss = String(s % 60).padStart(2, "0");
+      if (upEl) upEl.textContent = mm + ":" + ss;
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+
 </body>
 </html>
