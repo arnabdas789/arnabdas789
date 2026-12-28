@@ -1,6 +1,6 @@
 import json, urllib.request, urllib.parse
 
-BASE = "https://api." + "github.com"
+URL_BASE = "https://api." + "github.com"
 QUERIES = [
     "label:bug state:open language:python stars:>1000 no:assignee",
     "label:\"help wanted\" state:open language:rust stars:>1000 no:assignee",
@@ -9,7 +9,7 @@ QUERIES = [
 
 print("\n🔎 ARNABX LIVE HARD OPEN-SOURCE ISSUE HUNTER\n" + "="*56)
 for q in QUERIES:
-    url = f"{BASE}?q={urllib.parse.quote(q)}&sort=updated&order=desc&per_page=4"
+    url = f"{URL_BASE}?q={urllib.parse.quote(q)}&sort=updated&order=desc&per_page=4"
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "ArnabX-Issue-Hunter"})
         items = json.loads(urllib.request.urlopen(req, timeout=10).read().decode()).get("items", [])
