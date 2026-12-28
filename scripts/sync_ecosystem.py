@@ -64,3 +64,16 @@ if merkle not in prev:
     open(daily_p, "w", encoding="utf-8").write("\n".join(lines[:2]) + "\n" + entry + "\n".join(lines[2:30]) + "\n")
 
 print(f"Synced v10000: {repos_cnt} repos, {stars_cnt} stars, Merkle {merkle}")
+
+
+# --- ARNABX v13000 TELEMETRY PRESERVATION HOOK ---
+try:
+    import datetime as _dt
+    _svg_p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "live-telemetry.svg")
+    if os.path.exists(_svg_p):
+        _s = open(_svg_p, encoding="utf-8").read()
+        _now = _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+        _s = __import__("re").sub(r"SYNC: [^<]+", f"SYNC: {_now}", _s)
+        open(_svg_p, "w", encoding="utf-8").write(_s)
+except Exception:
+    pass
