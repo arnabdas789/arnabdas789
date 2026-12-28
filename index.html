@@ -592,5 +592,28 @@ inp.addEventListener('keydown', e => {
 </div>
 <button onclick="const m=document.getElementById('ax-kernel-modal');m.style.display=m.style.display==='none'?'block':'none'" style="position:fixed;bottom:18px;right:18px;z-index:9998;background:#041530;color:#00F0FF;border:1.5px solid #00F0FF;border-radius:8px;padding:8px 14px;font-family:monospace;font-size:11px;font-weight:900;cursor:pointer;box-shadow:0 0 18px rgba(0,240,255,0.3);">⚡ KERNEL CODE</button>
 
+
+<script>
+(function(){
+  const modal = document.getElementById("ax-kernel-modal");
+  if (modal && !document.getElementById("ax-mini-cli")) {
+    const inp = document.createElement("input");
+    inp.id = "ax-mini-cli";
+    inp.placeholder = "Type command: zkp | wasm | raft | sql | audit";
+    inp.style.cssText = "width:100%;margin-top:8px;background:#020612;color:#00F0FF;border:1px solid #1E40AF;border-radius:6px;padding:6px 8px;font-family:monospace;font-size:11px;box-sizing:border-box;";
+    inp.onkeydown = (e) => {
+      if (e.key === "Enter") {
+        const v = inp.value.trim().toLowerCase();
+        const map = { zkp: "arnab-x-zkp", wasm: "arnab-x-wasm", raft: "arnab-x-lag", sql: "arnab-x-sql" };
+        if (map[v]) window.open("https://github.com" + map[v], "_blank");
+        else if (v === "audit") window.open("https://github.com", "_blank");
+        inp.value = "";
+      }
+    };
+    modal.appendChild(inp);
+  }
+})();
+</script>
+
 </body>
 </html>

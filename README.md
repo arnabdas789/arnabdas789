@@ -16,6 +16,8 @@
 
 ![ArnabX 31-Pillar Matrix](https://github.com/arnabdas789/arnabdas789/raw/main/assets/tech-matrix-hud.svg)
 
+![ArnabX Ecosystem Radar](https://github.com/arnabdas789/arnabdas789/raw/main/assets/ecosystem-radar-hud.svg)
+
 ![Live Contribution Telemetry](https://githubusercontent.comarnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg)
 
 <details>
