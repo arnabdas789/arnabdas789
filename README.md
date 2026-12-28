@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.io">
+    <img src="https://githubusercontent.com" alt="ArnabX Modern Holographic Portfolio HUD" width="100%" />
+  </a>
+</p>
+
 [![ArnabX AI Dev Suite 3D Workstation](https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/ai-dev-suite-hud.svg)](https://arnabdas789.github.io/arnabdas789/)
 
 <p align="center">
