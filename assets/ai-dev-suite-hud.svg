@@ -1,165 +1,305 @@
-<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="740" viewBox="0 0 1200 740" fill="none" xmlns="http://w3.org">
   <defs>
-    <radialGradient id="bgR" cx="50%" cy="45%" r="72%">
-      <stop offset="0%" stop-color="#0B224D"/>
-      <stop offset="55%" stop-color="#040D21"/>
-      <stop offset="100%" stop-color="#020612"/>
+    <radialGradient id="spaceBg" cx="50%" cy="42%" r="75%">
+      <stop offset="0%" stop-color="#0E2A5C"/>
+      <stop offset="50%" stop-color="#040D22"/>
+      <stop offset="100%" stop-color="#01040C"/>
     </radialGradient>
-    <linearGradient id="neonB" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00E5FF"/>
-      <stop offset="50%" stop-color="#3B82F6"/>
-      <stop offset="100%" stop-color="#8B5CF6"/>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#091E45" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#030B1E" stop-opacity="0.96"/>
     </linearGradient>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.5" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <linearGradient id="deckGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B295E" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#04122E" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="rimGlow" x1="0" y1="0" x2="1200" y2="740" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="heavyGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
 
-  <rect width="1200" height="700" rx="16" fill="url(#bgR)" stroke="url(#neonB)" stroke-width="2.5"/>
+  <!-- AMBIENT ROOM & CITYSCAPE BACKDROP -->
+  <rect width="1200" height="740" rx="18" fill="url(#spaceBg)" stroke="url(#rimGlow)" stroke-width="2.5"/>
+  <!-- Perspective Desk Surface -->
+  <polygon points="0,565 1200,565 1200,740 0,740" fill="#020817"/>
+  <line x1="0" y1="565" x2="1200" y2="565" stroke="#00E5FF" stroke-width="1.5" stroke-opacity="0.5"/>
+  <!-- Volumetric Floor Light Beams -->
+  <polygon points="150,565 1050,565 1160,740 40,740" fill="#00E5FF" fill-opacity="0.06"/>
 
-  <!-- TOP NAVBAR -->
-  <rect x="16" y="14" width="1168" height="44" rx="8" fill="#051129" stroke="#1E3A6E" stroke-width="1.2"/>
-  <circle cx="38" cy="36" r="7" fill="#00E5FF" filter="url(#glow)"/>
-  <text x="56" y="40" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="15" letter-spacing="1.5">ARNABX DEV SUITE <tspan fill="#38BDF8" font-size="11" font-weight="700">// MULTI-AGENT &amp; 112-ENGINE ENVIRONMENT</tspan></text>
-  <g font-family="monospace" font-size="11" font-weight="800" text-anchor="middle">
-    <rect x="530" y="23" width="96" height="26" rx="5" fill="#00E5FF" fill-opacity="0.18" stroke="#00E5FF"/><text x="578" y="40" fill="#00E5FF">DASHBOARD</text>
-    <text x="680" y="40" fill="#94A3B8">PROJECTS</text>
-    <text x="765" y="40" fill="#94A3B8">AGENTS</text>
-    <text x="845" y="40" fill="#94A3B8">QUANTUM</text>
-    <rect x="1030" y="23" width="138" height="26" rx="13" fill="#07193B" stroke="#38BDF8"/><text x="1099" y="40" fill="#FFFFFF">ARNAB DAS ●</text>
+  <!-- TOP COMMAND HEADER -->
+  <rect x="18" y="14" width="1164" height="46" rx="10" fill="#041026" stroke="#1E40AF" stroke-width="1.4"/>
+  <polygon points="40,25 50,31 50,43 40,49 30,43 30,31" fill="#00F0FF" fill-opacity="0.25" stroke="#00F0FF" stroke-width="1.8" filter="url(#neonGlow)"/>
+  <text x="62" y="36" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="16" letter-spacing="1.5">AI DEV SUITE <tspan fill="#00F0FF" font-size="11">// ARNABX MULTI-AGENT DEVELOPMENT ENVIRONMENT</tspan></text>
+  <text x="62" y="50" fill="#64748B" font-family="monospace" font-size="9">31-PILLAR AUTONOMOUS ARCHITECTURE  •  112+ LIVE REPOSITORIES  •  ZERO-KNOWLEDGE &amp; QUANTUM KERNEL</text>
+
+  <g font-family="monospace" font-size="10.5" font-weight="800" text-anchor="middle">
+    <rect x="545" y="24" width="88" height="26" rx="5" fill="#00F0FF" fill-opacity="0.2" stroke="#00F0FF" filter="url(#neonGlow)"/><text x="589" y="41" fill="#FFFFFF">DASHBOARD</text>
+    <text x="678" y="41" fill="#94A3B8">PROJECTS</text>
+    <text x="752" y="41" fill="#94A3B8">AGENTS</text>
+    <text x="820" y="41" fill="#94A3B8">TOOLS</text>
+    <text x="890" y="41" fill="#94A3B8">SETTINGS</text>
+    <rect x="1032" y="23" width="136" height="28" rx="14" fill="#071C42" stroke="#38BDF8" stroke-width="1.3"/>
+    <circle cx="1048" cy="37" r="7" fill="#00F0FF"/>
+    <text x="1108" y="41" fill="#FFFFFF" font-size="10">ARNAB DAS</text>
   </g>
 
   <!-- LEFT PANEL 1: PROJECT OVERVIEW -->
-  <rect x="16" y="70" width="218" height="265" rx="10" fill="#05122B" stroke="#1D4ED8" stroke-width="1.4"/>
-  <text x="30" y="94" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">PROJECT OVERVIEW</text>
-  <text x="30" y="112" fill="#94A3B8" font-family="monospace" font-size="9.5">ArnabX 31-Pillar OS</text>
-  <circle cx="125" cy="175" r="44" stroke="#0F2954" stroke-width="8"/>
-  <circle cx="125" cy="175" r="44" stroke="#00E5FF" stroke-width="8" stroke-dasharray="245 280" stroke-linecap="round" filter="url(#glow)"/>
-  <text x="125" y="180" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="20">98%</text>
-  <text x="30" y="248" fill="#CBD5E1" font-family="monospace" font-size="10">● 112+ Live Repositories</text>
-  <text x="30" y="268" fill="#CBD5E1" font-family="monospace" font-size="10">● 386+ Verified Commits</text>
-  <rect x="30" y="288" width="190" height="30" rx="6" fill="#00E5FF" fill-opacity="0.16" stroke="#00E5FF"/>
-  <text x="125" y="307" text-anchor="middle" fill="#00E5FF" font-family="monospace" font-size="10.5" font-weight="900">4D PORTAL ACTIVE</text>
+  <rect x="18" y="72" width="214" height="268" rx="10" fill="url(#cardGrad)" stroke="#1D4ED8" stroke-width="1.5"/>
+  <text x="32" y="95" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">PROJECT OVERVIEW</text>
+  <text x="32" y="112" fill="#94A3B8" font-family="monospace" font-size="9.5">ArnabX Neural OS</text>
+  <circle cx="125" cy="176" r="45" stroke="#0D2652" stroke-width="8"/>
+  <circle cx="125" cy="176" r="45" stroke="#00F0FF" stroke-width="8" stroke-dasharray="250 285" stroke-linecap="round" filter="url(#neonGlow)"/>
+  <text x="125" y="182" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="21">98%</text>
+  <text x="32" y="246" fill="#CBD5E1" font-family="monospace" font-size="9.5">✓ 112+ Autonomous Repos</text>
+  <text x="32" y="264" fill="#CBD5E1" font-family="monospace" font-size="9.5">✓ 393+ Verified Commits</text>
+  <text x="32" y="282" fill="#CBD5E1" font-family="monospace" font-size="9.5">✓ 31-Pillar Mesh Online</text>
+  <rect x="32" y="298" width="186" height="28" rx="6" fill="#00F0FF" fill-opacity="0.18" stroke="#00F0FF"/>
+  <text x="125" y="316" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="10" font-weight="900">VIEW ROADMAP ↗</text>
 
   <!-- LEFT PANEL 2: SYSTEM STATUS -->
-  <rect x="16" y="347" width="218" height="205" rx="10" fill="#05122B" stroke="#1D4ED8" stroke-width="1.4"/>
-  <text x="30" y="371" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">SYSTEM STATUS</text>
-  <text x="30" y="398" fill="#94A3B8" font-family="monospace" font-size="9.5">ZKP CRYPTO ENGINE</text>
-  <rect x="30" y="405" width="190" height="6" rx="3" fill="#0F2954"/>
-  <rect x="30" y="405" width="168" height="6" rx="3" fill="#00E5FF" filter="url(#glow)"><animate attributeName="width" values="150;182;168" dur="2.2s" repeatCount="indefinite"/></rect>
-  <text x="30" y="434" fill="#94A3B8" font-family="monospace" font-size="9.5">RAFT CONSENSUS WAL</text>
-  <rect x="30" y="441" width="190" height="6" rx="3" fill="#0F2954"/>
-  <rect x="30" y="441" width="154" height="6" rx="3" fill="#38BDF8" filter="url(#glow)"><animate attributeName="width" values="172;140;154" dur="1.9s" repeatCount="indefinite"/></rect>
-  <text x="30" y="470" fill="#94A3B8" font-family="monospace" font-size="9.5">WASM &amp; QUANTUM SIM</text>
-  <rect x="30" y="477" width="190" height="6" rx="3" fill="#0F2954"/>
-  <rect x="30" y="477" width="176" height="6" rx="3" fill="#8B5CF6" filter="url(#glow)"><animate attributeName="width" values="160;186;176" dur="2.5s" repeatCount="indefinite"/></rect>
-  <text x="30" y="518" fill="#10B981" font-family="monospace" font-size="10" font-weight="800">● ALL NODES SYNCHRONIZED</text>
+  <rect x="18" y="350" width="214" height="202" rx="10" fill="url(#cardGrad)" stroke="#1D4ED8" stroke-width="1.5"/>
+  <text x="32" y="373" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">SYSTEM STATUS</text>
+  <text x="32" y="398" fill="#CBD5E1" font-family="monospace" font-size="9">● API Gateway <tspan x="182" fill="#10B981">Optimal</tspan></text>
+  <rect x="32" y="405" width="186" height="5" rx="2.5" fill="#0D2652"/>
+  <rect x="32" y="405" width="174" height="5" rx="2.5" fill="#00F0FF" filter="url(#neonGlow)"/>
+  <text x="32" y="432" fill="#CBD5E1" font-family="monospace" font-size="9">● ZKP Prover <tspan x="182" fill="#00F0FF">Active</tspan></text>
+  <rect x="32" y="439" width="186" height="5" rx="2.5" fill="#0D2652"/>
+  <rect x="32" y="439" width="158" height="5" rx="2.5" fill="#38BDF8"/>
+  <text x="32" y="466" fill="#CBD5E1" font-family="monospace" font-size="9">● Raft Quorum <tspan x="182" fill="#A855F7">5/5 OK</tspan></text>
+  <rect x="32" y="473" width="186" height="5" rx="2.5" fill="#0D2652"/>
+  <rect x="32" y="473" width="180" height="5" rx="2.5" fill="#A855F7"/>
+  <rect x="32" y="502" width="186" height="32" rx="6" fill="#041530" stroke="#1E3A8A"/>
+  <text x="125" y="522" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="10" font-weight="800">RUN DIAGNOSTICS</text>
 
-  <!-- CENTER TOP: AI AGENTS TEAM -->
-  <rect x="242" y="70" width="716" height="144" rx="10" fill="#040F24" stroke="#1E40AF" stroke-width="1.3"/>
+  <!-- CENTER TOP: AI AGENTS TEAM (6 HOLOGRAPHIC BUSTS) -->
+  <rect x="240" y="72" width="718" height="152" rx="10" fill="#040E24" stroke="#2563EB" stroke-width="1.5"/>
   
-    <rect x="248" y="82" width="110" height="122" rx="8" fill="#06142E" stroke="#00E5FF" stroke-width="1.3"/>
-    <circle cx="303" cy="118" r="16" fill="#0A254D" stroke="#00E5FF" stroke-width="1.5"/>
-    <path d="M 283 152 Q 303 136 323 152" fill="#0A254D" stroke="#00E5FF" stroke-width="1.5"/>
-    <text x="303" y="174" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="900">ARCHITECT</text>
-    <text x="303" y="190" text-anchor="middle" fill="#00E5FF" font-family="monospace" font-size="8">System Design</text>
-    <rect x="366" y="82" width="110" height="122" rx="8" fill="#06142E" stroke="#38BDF8" stroke-width="1.3"/>
-    <circle cx="421" cy="118" r="16" fill="#0A254D" stroke="#38BDF8" stroke-width="1.5"/>
-    <path d="M 401 152 Q 421 136 441 152" fill="#0A254D" stroke="#38BDF8" stroke-width="1.5"/>
-    <text x="421" y="174" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="900">CRYPTO-ZKP</text>
-    <text x="421" y="190" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="8">secp256k1 Math</text>
-    <rect x="484" y="82" width="110" height="122" rx="8" fill="#06142E" stroke="#818CF8" stroke-width="1.3"/>
-    <circle cx="539" cy="118" r="16" fill="#0A254D" stroke="#818CF8" stroke-width="1.5"/>
-    <path d="M 519 152 Q 539 136 559 152" fill="#0A254D" stroke="#818CF8" stroke-width="1.5"/>
-    <text x="539" y="174" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="900">QUANTUM-AI</text>
-    <text x="539" y="190" text-anchor="middle" fill="#818CF8" font-family="monospace" font-size="8">Bloch & DSP</text>
-    <rect x="602" y="82" width="110" height="122" rx="8" fill="#06142E" stroke="#A855F7" stroke-width="1.3"/>
-    <circle cx="657" cy="118" r="16" fill="#0A254D" stroke="#A855F7" stroke-width="1.5"/>
-    <path d="M 637 152 Q 657 136 677 152" fill="#0A254D" stroke="#A855F7" stroke-width="1.5"/>
-    <text x="657" y="174" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="900">RAFT-MESH</text>
-    <text x="657" y="190" text-anchor="middle" fill="#A855F7" font-family="monospace" font-size="8">5-Node WAL</text>
-    <rect x="720" y="82" width="110" height="122" rx="8" fill="#06142E" stroke="#38BDF8" stroke-width="1.3"/>
-    <circle cx="775" cy="118" r="16" fill="#0A254D" stroke="#38BDF8" stroke-width="1.5"/>
-    <path d="M 755 152 Q 775 136 795 152" fill="#0A254D" stroke="#38BDF8" stroke-width="1.5"/>
-    <text x="775" y="174" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="900">WASM-VM</text>
-    <text x="775" y="190" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="8">Binary Emitter</text>
-    <rect x="838" y="82" width="110" height="122" rx="8" fill="#06142E" stroke="#00E5FF" stroke-width="1.3"/>
-    <circle cx="893" cy="118" r="16" fill="#0A254D" stroke="#00E5FF" stroke-width="1.5"/>
-    <path d="M 873 152 Q 893 136 913 152" fill="#0A254D" stroke="#00E5FF" stroke-width="1.5"/>
-    <text x="893" y="174" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="9.5" font-weight="900">DEVCLI-BOT</text>
-    <text x="893" y="190" text-anchor="middle" fill="#00E5FF" font-family="monospace" font-size="8">Auto-Sync CI</text>
+    <g>
+      <rect x="250" y="86" width="109" height="128" rx="8" fill="url(#cardGrad)" stroke="#00F0FF" stroke-width="1.3"/>
+      <ellipse cx="304.5" cy="132" rx="34" ry="38" fill="#00F0FF" fill-opacity="0.12"/>
+      <!-- Detailed Holographic Bust -->
+      <path d="M 276 162 C 276 142, 290 138, 304.5 138 C 319 138, 333 142, 333 162 Z" fill="#0284C7" fill-opacity="0.45" stroke="#00F0FF" stroke-width="1.4"/>
+      <rect x="298" y="128" width="13" height="12" rx="3" fill="#0284C7" stroke="#00F0FF" stroke-width="1"/>
+      <ellipse cx="304.5" cy="115" rx="14" ry="17" fill="#071D42" stroke="#00F0FF" stroke-width="1.6"/>
+      <!-- Cyber Visor Glow -->
+      <rect x="293" y="111" width="23" height="5" rx="2.5" fill="#00F0FF" filter="url(#neonGlow)"/>
+      <!-- Hologram Scan Line -->
+      <line x1="274" y1="100" x2="335" y2="100" stroke="#00F0FF" stroke-width="1" stroke-opacity="0.7">
+        <animate attributeName="y1" values="96;160;96" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="96;160;96" dur="2.2s" repeatCount="indefinite"/>
+      </line>
+      <rect x="260" y="168" width="89" height="15" rx="3" fill="#030D21" stroke="#00F0FF" stroke-width="0.8"/>
+      <text x="304.5" y="178.5" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="8.8" font-weight="900">ARCHITECT</text>
+      <text x="304.5" y="196" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="7.8">System Design</text>
+      <line x1="274" y1="204" x2="335" y2="204" stroke="#00F0FF" stroke-width="1.5" stroke-dasharray="18 6"/>
+    </g>
+    <g>
+      <rect x="367" y="86" width="109" height="128" rx="8" fill="url(#cardGrad)" stroke="#38BDF8" stroke-width="1.3"/>
+      <ellipse cx="421.5" cy="132" rx="34" ry="38" fill="#38BDF8" fill-opacity="0.12"/>
+      <!-- Detailed Holographic Bust -->
+      <path d="M 393 162 C 393 142, 407 138, 421.5 138 C 436 138, 450 142, 450 162 Z" fill="#2563EB" fill-opacity="0.45" stroke="#38BDF8" stroke-width="1.4"/>
+      <rect x="415" y="128" width="13" height="12" rx="3" fill="#2563EB" stroke="#38BDF8" stroke-width="1"/>
+      <ellipse cx="421.5" cy="115" rx="14" ry="17" fill="#071D42" stroke="#38BDF8" stroke-width="1.6"/>
+      <!-- Cyber Visor Glow -->
+      <rect x="410" y="111" width="23" height="5" rx="2.5" fill="#38BDF8" filter="url(#neonGlow)"/>
+      <!-- Hologram Scan Line -->
+      <line x1="391" y1="100" x2="452" y2="100" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.7">
+        <animate attributeName="y1" values="96;160;96" dur="2.45s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="96;160;96" dur="2.45s" repeatCount="indefinite"/>
+      </line>
+      <rect x="377" y="168" width="89" height="15" rx="3" fill="#030D21" stroke="#38BDF8" stroke-width="0.8"/>
+      <text x="421.5" y="178.5" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="8.8" font-weight="900">CRYPTO-ZKP</text>
+      <text x="421.5" y="196" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="7.8">secp256k1 Math</text>
+      <line x1="391" y1="204" x2="452" y2="204" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="18 6"/>
+    </g>
+    <g>
+      <rect x="484" y="86" width="109" height="128" rx="8" fill="url(#cardGrad)" stroke="#818CF8" stroke-width="1.3"/>
+      <ellipse cx="538.5" cy="132" rx="34" ry="38" fill="#818CF8" fill-opacity="0.12"/>
+      <!-- Detailed Holographic Bust -->
+      <path d="M 510 162 C 510 142, 524 138, 538.5 138 C 553 138, 567 142, 567 162 Z" fill="#4F46E5" fill-opacity="0.45" stroke="#818CF8" stroke-width="1.4"/>
+      <rect x="532" y="128" width="13" height="12" rx="3" fill="#4F46E5" stroke="#818CF8" stroke-width="1"/>
+      <ellipse cx="538.5" cy="115" rx="14" ry="17" fill="#071D42" stroke="#818CF8" stroke-width="1.6"/>
+      <!-- Cyber Visor Glow -->
+      <rect x="527" y="111" width="23" height="5" rx="2.5" fill="#818CF8" filter="url(#neonGlow)"/>
+      <!-- Hologram Scan Line -->
+      <line x1="508" y1="100" x2="569" y2="100" stroke="#818CF8" stroke-width="1" stroke-opacity="0.7">
+        <animate attributeName="y1" values="96;160;96" dur="2.7s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="96;160;96" dur="2.7s" repeatCount="indefinite"/>
+      </line>
+      <rect x="494" y="168" width="89" height="15" rx="3" fill="#030D21" stroke="#818CF8" stroke-width="0.8"/>
+      <text x="538.5" y="178.5" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="8.8" font-weight="900">QUANTUM-AI</text>
+      <text x="538.5" y="196" text-anchor="middle" fill="#818CF8" font-family="monospace" font-size="7.8">Bloch & DSP</text>
+      <line x1="508" y1="204" x2="569" y2="204" stroke="#818CF8" stroke-width="1.5" stroke-dasharray="18 6"/>
+    </g>
+    <g>
+      <rect x="601" y="86" width="109" height="128" rx="8" fill="url(#cardGrad)" stroke="#C084FC" stroke-width="1.3"/>
+      <ellipse cx="655.5" cy="132" rx="34" ry="38" fill="#C084FC" fill-opacity="0.12"/>
+      <!-- Detailed Holographic Bust -->
+      <path d="M 627 162 C 627 142, 641 138, 655.5 138 C 670 138, 684 142, 684 162 Z" fill="#7C3AED" fill-opacity="0.45" stroke="#C084FC" stroke-width="1.4"/>
+      <rect x="649" y="128" width="13" height="12" rx="3" fill="#7C3AED" stroke="#C084FC" stroke-width="1"/>
+      <ellipse cx="655.5" cy="115" rx="14" ry="17" fill="#071D42" stroke="#C084FC" stroke-width="1.6"/>
+      <!-- Cyber Visor Glow -->
+      <rect x="644" y="111" width="23" height="5" rx="2.5" fill="#C084FC" filter="url(#neonGlow)"/>
+      <!-- Hologram Scan Line -->
+      <line x1="625" y1="100" x2="686" y2="100" stroke="#C084FC" stroke-width="1" stroke-opacity="0.7">
+        <animate attributeName="y1" values="96;160;96" dur="2.95s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="96;160;96" dur="2.95s" repeatCount="indefinite"/>
+      </line>
+      <rect x="611" y="168" width="89" height="15" rx="3" fill="#030D21" stroke="#C084FC" stroke-width="0.8"/>
+      <text x="655.5" y="178.5" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="8.8" font-weight="900">TESTER-AI</text>
+      <text x="655.5" y="196" text-anchor="middle" fill="#C084FC" font-family="monospace" font-size="7.8">Auto-Verify</text>
+      <line x1="625" y1="204" x2="686" y2="204" stroke="#C084FC" stroke-width="1.5" stroke-dasharray="18 6"/>
+    </g>
+    <g>
+      <rect x="718" y="86" width="109" height="128" rx="8" fill="url(#cardGrad)" stroke="#38BDF8" stroke-width="1.3"/>
+      <ellipse cx="772.5" cy="132" rx="34" ry="38" fill="#38BDF8" fill-opacity="0.12"/>
+      <!-- Detailed Holographic Bust -->
+      <path d="M 744 162 C 744 142, 758 138, 772.5 138 C 787 138, 801 142, 801 162 Z" fill="#0284C7" fill-opacity="0.45" stroke="#38BDF8" stroke-width="1.4"/>
+      <rect x="766" y="128" width="13" height="12" rx="3" fill="#0284C7" stroke="#38BDF8" stroke-width="1"/>
+      <ellipse cx="772.5" cy="115" rx="14" ry="17" fill="#071D42" stroke="#38BDF8" stroke-width="1.6"/>
+      <!-- Cyber Visor Glow -->
+      <rect x="761" y="111" width="23" height="5" rx="2.5" fill="#38BDF8" filter="url(#neonGlow)"/>
+      <!-- Hologram Scan Line -->
+      <line x1="742" y1="100" x2="803" y2="100" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.7">
+        <animate attributeName="y1" values="96;160;96" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="96;160;96" dur="3.2s" repeatCount="indefinite"/>
+      </line>
+      <rect x="728" y="168" width="89" height="15" rx="3" fill="#030D21" stroke="#38BDF8" stroke-width="0.8"/>
+      <text x="772.5" y="178.5" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="8.8" font-weight="900">RAFT-MESH</text>
+      <text x="772.5" y="196" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="7.8">5-Node WAL</text>
+      <line x1="742" y1="204" x2="803" y2="204" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="18 6"/>
+    </g>
+    <g>
+      <rect x="835" y="86" width="109" height="128" rx="8" fill="url(#cardGrad)" stroke="#00F0FF" stroke-width="1.3"/>
+      <ellipse cx="889.5" cy="132" rx="34" ry="38" fill="#00F0FF" fill-opacity="0.12"/>
+      <!-- Detailed Holographic Bust -->
+      <path d="M 861 162 C 861 142, 875 138, 889.5 138 C 904 138, 918 142, 918 162 Z" fill="#0891B2" fill-opacity="0.45" stroke="#00F0FF" stroke-width="1.4"/>
+      <rect x="883" y="128" width="13" height="12" rx="3" fill="#0891B2" stroke="#00F0FF" stroke-width="1"/>
+      <ellipse cx="889.5" cy="115" rx="14" ry="17" fill="#071D42" stroke="#00F0FF" stroke-width="1.6"/>
+      <!-- Cyber Visor Glow -->
+      <rect x="878" y="111" width="23" height="5" rx="2.5" fill="#00F0FF" filter="url(#neonGlow)"/>
+      <!-- Hologram Scan Line -->
+      <line x1="859" y1="100" x2="920" y2="100" stroke="#00F0FF" stroke-width="1" stroke-opacity="0.7">
+        <animate attributeName="y1" values="96;160;96" dur="3.45s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="96;160;96" dur="3.45s" repeatCount="indefinite"/>
+      </line>
+      <rect x="845" y="168" width="89" height="15" rx="3" fill="#030D21" stroke="#00F0FF" stroke-width="0.8"/>
+      <text x="889.5" y="178.5" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="8.8" font-weight="900">DEPLOYER</text>
+      <text x="889.5" y="196" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="7.8">CI/CD Swarm</text>
+      <line x1="859" y1="204" x2="920" y2="204" stroke="#00F0FF" stroke-width="1.5" stroke-dasharray="18 6"/>
+    </g>
 
-  <!-- CENTER MAIN: LIVE CODE EDITOR + AI SUGGESTIONS -->
-  <rect x="242" y="224" width="490" height="328" rx="10" fill="#030B1C" stroke="#00E5FF" stroke-width="1.5"/>
-  <text x="258" y="246" fill="#00E5FF" font-family="monospace" font-size="10.5" font-weight="900">LIVE KERNEL EDITOR // arnabx_orchestrator.py</text>
-  <line x1="242" y1="256" x2="732" y2="256" stroke="#1E3A6E"/>
-  <g font-family="monospace" font-size="11">
-    <text x="258" y="280" fill="#818CF8">import <tspan fill="#FFFFFF">asyncio, hashlib</tspan></text>
-    <text x="258" y="302" fill="#38BDF8">class <tspan fill="#00E5FF" font-weight="800">ArnabXSingularity</tspan><tspan fill="#FFFFFF">:</tspan></text>
-    <text x="274" y="324" fill="#94A3B8">"""Autonomous 31-Pillar Swarm Kernel"""</text>
-    <text x="274" y="346" fill="#38BDF8">def <tspan fill="#FBBF24">__init__</tspan><tspan fill="#FFFFFF">(self, engines=112):</tspan></text>
-    <text x="290" y="368" fill="#CBD5E1">self.pillars = <tspan fill="#00E5FF">31</tspan></text>
-    <text x="290" y="390" fill="#CBD5E1">self.zkp_curve = <tspan fill="#10B981">"secp256k1"</tspan></text>
-    <text x="274" y="418" fill="#38BDF8">async def <tspan fill="#FBBF24">boot_mesh</tspan><tspan fill="#FFFFFF">(self):</tspan></text>
-    <text x="290" y="440" fill="#CBD5E1">await self.verify_merkle_root()</text>
-    <text x="290" y="462" fill="#CBD5E1">return <tspan fill="#00E5FF">"ONLINE // 0.42ms LATENCY"</tspan> <tspan fill="#00E5FF">█<animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/></tspan></text>
+  <!-- CENTER MAIN: LIVE CODE EDITOR -->
+  <rect x="240" y="232" width="490" height="320" rx="10" fill="#02091A" stroke="#00F0FF" stroke-width="1.8" filter="url(#neonGlow)"/>
+  <text x="256" y="253" fill="#00F0FF" font-family="monospace" font-size="10.5" font-weight="900">LIVE CODE EDITOR // arnabx_autonomous_swarm.py</text>
+  <line x1="240" y1="262" x2="730" y2="262" stroke="#1E3A8A"/>
+  <g font-family="monospace" font-size="10.8">
+    <text x="256" y="284" fill="#818CF8">import <tspan fill="#FFFFFF">asyncio, hashlib</tspan></text>
+    <text x="256" y="304" fill="#38BDF8">from <tspan fill="#FFFFFF">arnabx.core </tspan><tspan fill="#818CF8">import </tspan><tspan fill="#00F0FF">ZeroKnowledgeProver, RaftNode</tspan></text>
+    <text x="256" y="330" fill="#38BDF8">class <tspan fill="#FBBF24" font-weight="800">ArnabXDevSuite</tspan><tspan fill="#FFFFFF">:</tspan></text>
+    <text x="272" y="350" fill="#CBD5E1">def <tspan fill="#00F0FF">__init__</tspan>(self):</text>
+    <text x="288" y="370" fill="#CBD5E1">self.agents = [<tspan fill="#10B981">"Architect"</tspan>, <tspan fill="#10B981">"CryptoZKP"</tspan>, <tspan fill="#10B981">"QuantumAI"</tspan>]</text>
+    <text x="288" y="390" fill="#CBD5E1">self.engines = <tspan fill="#FBBF24">112</tspan></text>
+    <text x="272" y="416" fill="#CBD5E1">async def <tspan fill="#00F0FF">execute_swarm</tspan>(self, task):</text>
+    <text x="288" y="436" fill="#CBD5E1">proof = <tspan fill="#818CF8">await</tspan> ZeroKnowledgeProver.verify(task)</text>
+    <text x="288" y="456" fill="#CBD5E1">return <tspan fill="#00F0FF">f"DEPLOYED: {proof.merkle_root[:16]}"</tspan> <tspan fill="#00F0FF">█<animate attributeName="opacity" values="1;0;1" dur="0.7s" repeatCount="indefinite"/></tspan></text>
   </g>
-  <rect x="258" y="492" width="458" height="44" rx="6" fill="#061533" stroke="#1E3A6E"/>
-  <text x="272" y="518" fill="#38BDF8" font-family="monospace" font-size="10.5">&gt; arnabx deploy --suite=all --pillars=31 <tspan fill="#10B981">[VERIFIED ✓]</tspan></text>
+  <rect x="256" y="488" width="458" height="48" rx="6" fill="#051430" stroke="#1E40AF"/>
+  <text x="270" y="510" fill="#38BDF8" font-family="monospace" font-size="10">&gt; python3 arnabx_autonomous_swarm.py --verify-all</text>
+  <text x="270" y="526" fill="#10B981" font-family="monospace" font-size="10" font-weight="800">[SUCCESS] 112/112 Modules Synced • Latency 0.42ms</text>
 
   <!-- CENTER RIGHT: AI SUGGESTIONS -->
-  <rect x="742" y="224" width="216" height="328" rx="10" fill="#05122B" stroke="#1D4ED8" stroke-width="1.4"/>
-  <text x="756" y="246" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">AI DIAGNOSTICS</text>
-  <rect x="756" y="262" width="188" height="72" rx="6" fill="#081B3E" stroke="#38BDF8" stroke-width="1"/>
-  <text x="766" y="282" fill="#00E5FF" font-family="monospace" font-size="10" font-weight="800">⚡ ZKP Proof Verified</text>
-  <text x="766" y="300" fill="#CBD5E1" font-family="monospace" font-size="9">Schnorr signature batch</text>
-  <text x="766" y="315" fill="#CBD5E1" font-family="monospace" font-size="9">time reduced by 42%.</text>
+  <rect x="738" y="232" width="220" height="320" rx="10" fill="url(#cardGrad)" stroke="#1D4ED8" stroke-width="1.5"/>
+  <text x="752" y="253" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">AI SUGGESTIONS</text>
+  <rect x="752" y="268" width="192" height="68" rx="6" fill="#071A3D" stroke="#00F0FF" stroke-width="1.1"/>
+  <text x="762" y="287" fill="#00F0FF" font-family="monospace" font-size="9.8" font-weight="800">⚡ Performance Optimizer</text>
+  <text x="762" y="304" fill="#CBD5E1" font-family="monospace" font-size="8.8">Schnorr batch verification</text>
+  <text x="762" y="319" fill="#CBD5E1" font-family="monospace" font-size="8.8">reduces latency by 42%.</text>
 
-  <rect x="756" y="346" width="188" height="72" rx="6" fill="#081B3E" stroke="#8B5CF6" stroke-width="1"/>
-  <text x="766" y="366" fill="#A855F7" font-family="monospace" font-size="10" font-weight="800">⚛️ Qubit Coherence</text>
-  <text x="766" y="384" fill="#CBD5E1" font-family="monospace" font-size="9">Bloch state fidelity</text>
-  <text x="766" y="399" fill="#CBD5E1" font-family="monospace" font-size="9">locked at 99.94%.</text>
+  <rect x="752" y="346" width="192" height="68" rx="6" fill="#071A3D" stroke="#818CF8" stroke-width="1.1"/>
+  <text x="762" y="365" fill="#A855F7" font-family="monospace" font-size="9.8" font-weight="800">🛡️ Security Hardening</text>
+  <text x="762" y="382" fill="#CBD5E1" font-family="monospace" font-size="8.8">AES-256-GCM &amp; Merkle</text>
+  <text x="762" y="397" fill="#CBD5E1" font-family="monospace" font-size="8.8">integrity locks verified.</text>
 
-  <rect x="756" y="492" width="188" height="44" rx="6" fill="#00E5FF" fill-opacity="0.2" stroke="#00E5FF" stroke-width="1.5"/>
-  <text x="850" y="518" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="900">CTRL+K NEURAL SEARCH</text>
+  <rect x="752" y="492" width="192" height="44" rx="6" fill="#00F0FF" fill-opacity="0.22" stroke="#00F0FF" stroke-width="1.5" filter="url(#neonGlow)"/>
+  <text x="848" y="518" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="10.5" font-weight="900">LAUNCH 4D PORTAL ↗</text>
 
-  <!-- RIGHT PANEL 1: DEPLOYMENT GLOBE -->
-  <rect x="968" y="70" width="216" height="265" rx="10" fill="#05122B" stroke="#1D4ED8" stroke-width="1.4"/>
-  <text x="982" y="94" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">DEPLOYMENT STATUS</text>
-  <circle cx="1076" cy="182" r="56" stroke="#00E5FF" stroke-width="1.5" fill="#071D42" filter="url(#glow)"/>
-  <ellipse cx="1076" cy="182" rx="56" ry="18" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3"/>
-  <ellipse cx="1076" cy="182" rx="22" ry="56" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3"/>
-  <circle cx="1096" cy="164" r="4" fill="#00E5FF"><animate attributeName="r" values="3;6;3" dur="1s" repeatCount="indefinite"/></circle>
-  <rect x="984" y="286" width="184" height="32" rx="6" fill="#06283D" stroke="#00E5FF"/>
-  <text x="1076" y="306" text-anchor="middle" fill="#00E5FF" font-family="monospace" font-size="10.5" font-weight="900">GITHUB PAGES // LIVE</text>
+  <!-- RIGHT PANEL 1: DEPLOYMENT STATUS & 3D GLOBE -->
+  <rect x="966" y="72" width="216" height="268" rx="10" fill="url(#cardGrad)" stroke="#1D4ED8" stroke-width="1.5"/>
+  <text x="980" y="95" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">DEPLOYMENT STATUS</text>
+  <text x="980" y="112" fill="#10B981" font-family="monospace" font-size="9.5">Production Edge Active</text>
+  <circle cx="1074" cy="184" r="56" fill="#061B40" stroke="#00F0FF" stroke-width="1.8" filter="url(#neonGlow)"/>
+  <ellipse cx="1074" cy="184" rx="56" ry="18" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <ellipse cx="1074" cy="184" rx="22" ry="56" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <ellipse cx="1074" cy="184" rx="42" ry="42" stroke="#00F0FF" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="1096" cy="166" r="4.5" fill="#00F0FF"><animate attributeName="r" values="3;6.5;3" dur="1s" repeatCount="indefinite"/></circle>
+  <rect x="982" y="294" width="184" height="30" rx="6" fill="#072247" stroke="#00F0FF"/>
+  <text x="1074" y="313" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="10" font-weight="900">VIEW DEPLOYMENTS</text>
 
-  <!-- RIGHT PANEL 2: SWARM NODES -->
-  <rect x="968" y="347" width="216" height="205" rx="10" fill="#05122B" stroke="#1D4ED8" stroke-width="1.4"/>
-  <text x="982" y="371" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">ACTIVE SWARM NODES</text>
-  <g font-family="monospace" font-size="10.5" fill="#E2E8F0">
-    <text x="984" y="402">● <tspan fill="#00E5FF" font-weight="800">arnab-x-zkp</tspan> [OK]</text>
-    <text x="984" y="430">● <tspan fill="#38BDF8" font-weight="800">arnab-x-wasm</tspan> [OK]</text>
-    <text x="984" y="458">● <tspan fill="#818CF8" font-weight="800">arnab-x-lag</tspan> [RAFT]</text>
-    <text x="984" y="486">● <tspan fill="#A855F7" font-weight="800">arnab-x-sql</tspan> [MVCC]</text>
-    <text x="984" y="514">● <tspan fill="#10B981" font-weight="800">das-x-arnab</tspan> [AST]</text>
+  <!-- RIGHT PANEL 2: COLLABORATION / ACTIVE NODES -->
+  <rect x="966" y="350" width="216" height="202" rx="10" fill="url(#cardGrad)" stroke="#1D4ED8" stroke-width="1.5"/>
+  <text x="980" y="373" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">ACTIVE ECOSYSTEM</text>
+  <g font-family="monospace" font-size="10" fill="#E2E8F0">
+    <text x="982" y="400">● <tspan fill="#00F0FF" font-weight="800">arnab-x-zkp</tspan> [Online]</text>
+    <text x="982" y="424">● <tspan fill="#38BDF8" font-weight="800">arnab-x-wasm</tspan> [Online]</text>
+    <text x="982" y="448">● <tspan fill="#818CF8" font-weight="800">arnab-x-lag</tspan> [Synced]</text>
+    <text x="982" y="472">● <tspan fill="#A855F7" font-weight="800">arnab-x-sql</tspan> [Active]</text>
+    <text x="982" y="496">● <tspan fill="#10B981" font-weight="800">arnabx-devcli</tspan> [Ready]</text>
+  </g>
+  <rect x="982" y="510" width="184" height="28" rx="6" fill="#041530" stroke="#1E3A8A"/>
+  <text x="1074" y="528" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="9.5" font-weight="800">112+ MODULES INDEXED</text>
+
+  <!-- ======================================================================= -->
+  <!-- 3D PERSPECTIVE HOLOGRAPHIC DESK CONSOLE & GLOWING KEYBOARD              -->
+  <!-- ======================================================================= -->
+  <!-- Left Desk Cyber-Mug -->
+  <g transform="translate(46, 598)">
+    <rect x="0" y="10" width="46" height="52" rx="8" fill="#041129" stroke="#00F0FF" stroke-width="1.6" filter="url(#neonGlow)"/>
+    <path d="M 46 20 Q 62 20 62 36 Q 62 52 46 52" fill="none" stroke="#00F0FF" stroke-width="3"/>
+    <circle cx="23" cy="36" r="10" stroke="#00F0FF" stroke-width="1.8"/>
   </g>
 
-  <!-- BOTTOM HOLOGRAPHIC TELEMETRY DECK -->
-  <g transform="translate(16, 566)">
-    <rect x="0" y="0" width="376" height="118" rx="10" fill="#061736" stroke="#00E5FF" stroke-width="1.6" filter="url(#glow)"/>
-    <text x="18" y="26" fill="#00E5FF" font-family="monospace" font-size="11" font-weight="900">SYSTEM THROUGHPUT // REAL-TIME</text>
-    <text x="18" y="64" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="28">0.42ms <tspan fill="#38BDF8" font-size="13">EDGE SYNC</tspan></text>
-    <text x="18" y="96" fill="#94A3B8" font-family="monospace" font-size="10">UPTIME: 99.98%  •  ZERO-DEPENDENCY KERNEL</text>
+  <!-- Tilted Left Holographic Tray -->
+  <polygon points="168,572 410,572 385,658 122,658" fill="url(#deckGrad)" stroke="#00F0FF" stroke-width="2" filter="url(#neonGlow)"/>
+  <text x="180" y="594" fill="#00F0FF" font-family="monospace" font-size="10" font-weight="900">NEURAL TELEMETRY</text>
+  <line x1="166" y1="612" x2="386" y2="612" stroke="#38BDF8" stroke-width="1.5"/>
+  <line x1="158" y1="628" x2="378" y2="628" stroke="#00F0FF" stroke-width="1.5"/>
+  <line x1="148" y1="644" x2="368" y2="644" stroke="#818CF8" stroke-width="1.5"/>
 
-    <rect x="396" y="0" width="376" height="118" rx="10" fill="#061736" stroke="#38BDF8" stroke-width="1.6"/>
-    <text x="414" y="26" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="900">AUTONOMOUS COMMIT VELOCITY</text>
-    <polyline points="414,88 468,74 522,84 576,54 630,72 684,48 748,42" fill="none" stroke="#00E5FF" stroke-width="2.5" filter="url(#glow)"/>
-    <circle cx="748" cy="42" r="4.5" fill="#00E5FF"/>
+  <!-- Tilted Center Holographic Performance Tray -->
+  <polygon points="424,572 776,572 794,658 406,658" fill="url(#deckGrad)" stroke="#00F0FF" stroke-width="2.2" filter="url(#neonGlow)"/>
+  <text x="442" y="593" fill="#38BDF8" font-family="monospace" font-size="10" font-weight="900">PERFORMANCE METRICS // LIVE</text>
+  <text x="442" y="618" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="18">0.42ms <tspan fill="#00F0FF" font-size="11">LATENCY</tspan></text>
+  <text x="442" y="644" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="18">99.9% <tspan fill="#38BDF8" font-size="11">COHERENCE</tspan></text>
+  <polyline points="615,616 645,602 675,618 705,596 735,612 768,594" fill="none" stroke="#00F0FF" stroke-width="2.2" filter="url(#neonGlow)"/>
+  <polyline points="615,644 645,634 675,646 705,628 735,640 768,626" fill="none" stroke="#A855F7" stroke-width="2"/>
 
-    <rect x="792" y="0" width="376" height="118" rx="10" fill="#061736" stroke="#8B5CF6" stroke-width="1.6"/>
-    <text x="810" y="26" fill="#A855F7" font-family="monospace" font-size="11" font-weight="900">4D POLYTOPE &amp; MESH MATRIX</text>
-    <text x="810" y="58" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="800">24-CELL + TESSERACT LATTICE</text>
-    <text x="810" y="84" fill="#00E5FF" font-family="monospace" font-size="10.5">CLICK TO LAUNCH INTERACTIVE 4D PORTAL ↗</text>
+  <!-- Tilted Right Holographic Brain/Mesh Tray -->
+  <polygon points="790,572 1032,572 1078,658 815,658" fill="url(#deckGrad)" stroke="#00F0FF" stroke-width="2" filter="url(#neonGlow)"/>
+  <text x="808" y="594" fill="#00F0FF" font-family="monospace" font-size="10" font-weight="900">4D NEURAL MESH</text>
+  <circle cx="965" cy="618" r="24" stroke="#00F0FF" stroke-width="1.5" fill="#07214A" filter="url(#neonGlow)"/>
+  <polygon points="965,598 982,618 965,638 948,618" stroke="#A855F7" stroke-width="1.4" fill="none"/>
+  <text x="808" y="620" fill="#CBD5E1" font-family="monospace" font-size="9">● Tesseract 4D</text>
+  <text x="808" y="638" fill="#CBD5E1" font-family="monospace" font-size="9">● 112+ Nodes</text>
+
+  <!-- 3D Glowing Mechanical Cyber-Keyboard -->
+  <polygon points="366,668 834,668 856,716 344,716" fill="#030B1D" stroke="#00F0FF" stroke-width="1.8" filter="url(#neonGlow)"/>
+  <rect x="374" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="406" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="438" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="470" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="502" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="534" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="566" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="598" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="630" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="662" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="694" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="726" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="758" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="790" y="674" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="378" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="410" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="442" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="474" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="506" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="538" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="570" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="602" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="634" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="666" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="698" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="730" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="762" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="794" y="685" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="382" y="696" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="414" y="696" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="446" y="696" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="478" y="696" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="510" y="696" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="542" y="696" width="28" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="574" y="696" width="28" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="606" y="696" width="28" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="638" y="696" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="670" y="696" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="702" y="696" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="734" y="696" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="766" y="696" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/><rect x="798" y="696" width="26" height="8" rx="2" fill="#081C3D" stroke="#00E5FF" stroke-width="0.7" stroke-opacity="0.75"/>
+
+  <!-- Right Desk Holographic Emitter Puck -->
+  <g transform="translate(1098, 616)">
+    <ellipse cx="32" cy="36" rx="30" ry="12" fill="#041530" stroke="#00F0FF" stroke-width="2" filter="url(#neonGlow)"/>
+    <ellipse cx="32" cy="30" rx="22" ry="8" fill="#00F0FF" fill-opacity="0.35"/>
+    <polygon points="14,30 50,30 62,4 2,4" fill="#00F0FF" fill-opacity="0.14"/>
   </g>
 </svg>
