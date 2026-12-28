@@ -29,6 +29,30 @@ input{flex:1;min-width:240px;padding:12px 16px;border-radius:12px;border:1px sol
 .links a{flex:1;text-align:center;padding:8px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.82rem}
 .live{background:linear-gradient(90deg,#0284c7,#2563eb);color:#fff}
 .src{background:#1e293b;color:#cbd5e1;border:1px solid #334155}
+
+/* V2400-FLAGSHIP-SHOWCASE */
+body{background-color:#020617;background-image:radial-gradient(ellipse at 12% 0%,rgba(14,165,233,.16),transparent 34%),radial-gradient(ellipse at 88% 8%,rgba(139,92,246,.14),transparent 32%),linear-gradient(rgba(30,41,59,.24) 1px,transparent 1px),linear-gradient(90deg,rgba(30,41,59,.24) 1px,transparent 1px);background-size:auto,auto,32px 32px,32px 32px}
+.showcase{margin:24px 0;padding:22px;border:1px solid rgba(56,189,248,.3);border-radius:20px;background:linear-gradient(135deg,#08142bf2,#0f172aeb)}
+.showcase-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:17px}
+.showcase-kicker{color:#22d3ee;font-size:.7rem;font-weight:900;letter-spacing:.2em}
+.showcase h2{font-size:1.35rem;color:#f8fafc;margin:6px 0}
+.showcase-note{font-size:.78rem;color:#94a3b8}
+.featured-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.feature-card{min-height:190px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:16px;border:1px solid #263750;border-radius:15px;background:linear-gradient(155deg,#0f233d,#070f1f);transition:.22s}
+.feature-card:hover{transform:translateY(-5px);border-color:#38bdf8;box-shadow:0 12px 28px #0ea5e922}
+.feature-index{font-size:.66rem;color:#64748b;font-weight:900;letter-spacing:.16em}
+.feature-card h3{font-size:1rem;color:#e0f2fe;margin:9px 0 7px}
+.feature-card p{font-size:.78rem;line-height:1.5;color:#94a3b8;margin:0}
+.feature-tag{display:inline-block;margin-top:10px;padding:4px 7px;border:1px solid #22d3ee44;border-radius:6px;color:#67e8f9;font-size:.62rem;font-weight:800}
+.feature-actions{display:flex;gap:7px}
+.feature-actions a{flex:1;text-align:center;text-decoration:none;padding:8px 5px;border-radius:8px;font-size:.7rem;font-weight:850}
+.feature-live{background:linear-gradient(90deg,#0284c7,#2563eb);color:white}
+.feature-source{background:#17243a;border:1px solid #334155;color:#cbd5e1}
+.section-line{height:1px;background:linear-gradient(90deg,transparent,#38bdf8,#a855f7,transparent);margin:22px 0}
+@media(max-width:1050px){.featured-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.showcase{padding:15px}.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feature-card{min-height:205px;padding:12px}}
+@media(max-width:390px){.featured-grid{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -46,6 +70,56 @@ input{flex:1;min-width:240px;padding:12px 16px;border-radius:12px;border:1px sol
       </div>
     </div>
   </div>
+
+  <!-- V2400-FLAGSHIP-SHOWCASE -->
+  <section class="showcase" aria-labelledby="flagship-title">
+    <div class="showcase-head">
+      <div><div class="showcase-kicker">ARNABX / FLAGSHIP SYSTEMS / V2400</div>
+      <h2 id="flagship-title">Featured Engineering Projects</h2></div>
+      <div class="showcase-note">Selected builds · Open-source · Live demos</div>
+    </div>
+    <div class="featured-grid">
+
+      <article class="feature-card">
+        <div><div class="feature-index">01 / RUNTIME</div><h3>ARNAB × WASM</h3><p>WebAssembly binary emitter, LEB128 encoder and native V8 execution engine.</p><span class="feature-tag">WEBASSEMBLY</span></div>
+        <div class="feature-actions">
+          <a class="feature-live" href="https://arnabdas789.github.io/arnab-x-wasm/" target="_blank" rel="noopener">Launch ↗</a>
+          <a class="feature-source" href="https://github.com/arnabdas789/arnab-x-wasm" target="_blank" rel="noopener">Source</a>
+        </div>
+      </article>
+      <article class="feature-card">
+        <div><div class="feature-index">02 / CRYPTOGRAPHY</div><h3>ARNAB × ZKP</h3><p>secp256k1 arithmetic, Schnorr zero-knowledge proofs and Pedersen commitments.</p><span class="feature-tag">ZERO-KNOWLEDGE</span></div>
+        <div class="feature-actions">
+          <a class="feature-live" href="https://arnabdas789.github.io/arnab-x-zkp/" target="_blank" rel="noopener">Launch ↗</a>
+          <a class="feature-source" href="https://github.com/arnabdas789/arnab-x-zkp" target="_blank" rel="noopener">Source</a>
+        </div>
+      </article>
+      <article class="feature-card">
+        <div><div class="feature-index">03 / DATABASE</div><h3>ARNAB × SQL</h3><p>MVCC snapshot-isolated relational SQL engine with B+Tree range indexing.</p><span class="feature-tag">DATABASE ENGINE</span></div>
+        <div class="feature-actions">
+          <a class="feature-live" href="https://arnabdas789.github.io/arnab-x-sql/" target="_blank" rel="noopener">Launch ↗</a>
+          <a class="feature-source" href="https://github.com/arnabdas789/arnab-x-sql" target="_blank" rel="noopener">Source</a>
+        </div>
+      </article>
+      <article class="feature-card">
+        <div><div class="feature-index">04 / STORAGE</div><h3>ARNAB × KV</h3><p>LSM storage engine with Bloom filters, SSTables and leveled compaction.</p><span class="feature-tag">STORAGE SYSTEM</span></div>
+        <div class="feature-actions">
+          <a class="feature-live" href="https://arnabdas789.github.io/arnab-x-kv/" target="_blank" rel="noopener">Launch ↗</a>
+          <a class="feature-source" href="https://github.com/arnabdas789/arnab-x-kv" target="_blank" rel="noopener">Source</a>
+        </div>
+      </article>
+      <article class="feature-card">
+        <div><div class="feature-index">05 / WORKSPACE</div><h3>NEXUS COMMAND</h3><p>Developer workspace with productivity tools and live telemetry.</p><span class="feature-tag">DEV COMMAND CENTER</span></div>
+        <div class="feature-actions">
+          <a class="feature-live" href="https://arnabdas789.github.io/nexus-dev-command-center/" target="_blank" rel="noopener">Launch ↗</a>
+          <a class="feature-source" href="https://github.com/arnabdas789/nexus-dev-command-center" target="_blank" rel="noopener">Source</a>
+        </div>
+      </article>
+    </div>
+    <div class="section-line"></div>
+    <div class="showcase-note">Explore the complete engine directory below. Existing search and category filters remain available.</div>
+  </section>
+
   <div class="controls">
     <input id="q" placeholder="🔍 Search 98 live engines (quantum, crypto, ai, graph, physics, tree)..." oninput="flt()"/>
     <div class="tabs">
