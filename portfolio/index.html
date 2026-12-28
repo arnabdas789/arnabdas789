@@ -886,7 +886,7 @@ function flt(){
     const inp=document.getElementById('v7-search'),box=document.getElementById('v7-results');
     if(!inp||!box)return;
     let all=[];
-    fetch('https://api.'+'github.com')
+    fetch('https://github.com/users/arnabdas789/repos?per_page=100&sort=updated')
       .then(r=>r.json()).then(d=>{if(Array.isArray(d)){all=d;render('');}});
     const render=q=>{
       const list=all.filter(r=>(r.name+' '+(r.description||'')).toLowerCase().includes(q)).slice(0,6);

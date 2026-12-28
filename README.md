@@ -1,6 +1,18 @@
 <p align="center">
-  <a href="https://github.io">
-    <img src="assets/v5000-showcase-hud.svg" alt="ArnabX Modern Holographic Portfolio HUD" width="100%" />
+  <a href="https://arnabdas789.github.io/arnabdas789/">
+    <img src="assets/v8000-apex-hero.svg" alt="Arnab Das V8000 Apex Cybernetic Command Hero" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://shields.io" /></a>
+  <a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+"><img src="https://shields.io" /></a>
+  <a href="https://github.com/arnabdas789?tab=repositories"><img src="https://shields.io_112_REPOS-10b981?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <a href="https://arnabdas789.github.io/arnabdas789/">
+    <img src="assets/v5000-showcase-hud.svg" alt="ArnabX 3D Perspective Holographic Portfolio Stage" width="100%" />
   </a>
 </p>
 
@@ -9,11 +21,9 @@
   <img src="assets/v7000-tech-dna.svg" alt="ArnabX V7000 Tech DNA Matrix" width="100%" />
 </p>
 
-
-
 <p align="center">
   <a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+">
-    <img src="assets/live-mentions-hud.svg" alt="ArnabX Live Mentions and Comments HUD" width="100%" />
+    <img src="assets/live-mentions-hud.svg" alt="ArnabX Live Stream Chat and Mentions" width="100%" />
   </a>
 </p>
 
