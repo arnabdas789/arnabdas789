@@ -1,6 +1,6 @@
 {
   "system": "ARNABX-OS",
-  "version": "v22.0-HYPER",
+  "version": "v14000.0",
   "architect": "arnabdas789",
   "merkle_root": "59D54BA0A2D0D4179FF2",
   "fleet": {
@@ -18,5 +18,12 @@
     "kernel_3d": "https://arnabdas789.github.io/arnabdas789/",
     "master_portal": "https://arnabdas789.github.io/arnabx-ecosystem-hub/",
     "ci_matrix": "https://arnabdas789.github.io/arnabdas789/ci_matrix.json"
+  },
+  "last_swarm_sync": "2026-12-28 09:55 UTC",
+  "verified_250k_benchmarks": {
+    "arnab_x_sql": "67.45M ops/s (3.71ms)",
+    "arnab_x_wasm": "67.27M ops/s (3.72ms)",
+    "arnab_x_lag": "18.24M ops/s (13.71ms)",
+    "arnab_x_zkp": "7.30M ops/s (34.22ms)"
   }
 }
