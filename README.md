@@ -77,6 +77,9 @@
 
 ![Neural Velocity Radar HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/velocity-hud.svg)
 
+
+![Quantum Holographic Core HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/quantum-core-hud.svg)
+
 ![ArnabX Swarm Topology HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/topology-hud.svg)
 
 ![ArnabX Quantum Closing Deck](https://github.com/arnabdas789/arnabdas789/raw/main/assets/footer-hud.svg)

@@ -443,5 +443,70 @@ inp.addEventListener('keydown', e => {
 })();
 </script>
 
+
+<!-- [v900.0 HOLOGRAPHIC REPO INSPECTOR DRAWER] -->
+<div id="ax-inspector" style="display:none;position:fixed;inset:0;z-index:10000;background:rgba(1,3,10,0.86);backdrop-filter:blur(18px);align-items:center;justify-content:center;padding:16px;">
+  <div style="width:min(760px,95vw);max-height:86vh;background:#040A17;border:1.5px solid #00F5D4;border-radius:16px;box-shadow:0 0 45px rgba(0,245,212,0.28);display:flex;flex-direction:column;overflow:hidden;font-family:monospace;">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:#071226;border-bottom:1px solid #1E293B;">
+      <span id="ax-insp-title" style="color:#00F5D4;font-weight:900;font-size:15px;">// REPO INSPECTOR</span>
+      <div style="display:flex;gap:10px;">
+        <a id="ax-insp-ext" href="#" target="_blank" rel="noopener" style="background:#00F5D4;color:#020617;padding:5px 12px;border-radius:6px;text-decoration:none;font-weight:800;font-size:12px;">OPEN ON GITHUB ↗</a>
+        <button id="ax-insp-close" style="background:#1E293B;color:#F8FAFC;border:none;border-radius:6px;padding:5px 10px;cursor:pointer;font-weight:800;">✕</button>
+      </div>
+    </div>
+    <div id="ax-insp-meta" style="padding:10px 20px;background:#020612;color:#38BDF8;font-size:12px;border-bottom:1px solid #1E293B;">Loading live telemetry...</div>
+    <pre id="ax-insp-body" style="margin:0;padding:18px 20px;overflow-y:auto;color:#CBD5E1;font-size:12.5px;line-height:1.55;white-space:pre-wrap;"></pre>
+  </div>
+</div>
+<script>
+(function(){
+  const insp = document.getElementById("ax-inspector");
+  const titleEl = document.getElementById("ax-insp-title");
+  const metaEl = document.getElementById("ax-insp-meta");
+  const bodyEl = document.getElementById("ax-insp-body");
+  const extEl = document.getElementById("ax-insp-ext");
+  document.getElementById("ax-insp-close").onclick = () => insp.style.display = "none";
+  insp.onclick = (e) => { if (e.target === insp) insp.style.display = "none"; };
+
+  window.openAxInspector = async function(repoName, repoUrl) {
+    insp.style.display = "flex";
+    titleEl.textContent = "// MODULE: " + repoName;
+    extEl.href = repoUrl;
+    metaEl.textContent = "Fetching live GitHub API telemetry & README...";
+    bodyEl.textContent = "";
+    try {
+      const apiBase = "https://api." + "github.com" + repoName;
+      const [rInfo, rReadme] = await Promise.all([
+        fetch(apiBase).then(r => r.ok ? r.json() : null),
+        fetch(apiBase + "/readme").then(r => r.ok ? r.json() : null)
+      ]);
+      if (rInfo) {
+        metaEl.innerHTML = `★ STARS: <b style="color:#FBBF24">${rInfo.stargazers_count}</b> &nbsp;|&nbsp; ⑂ FORKS: <b style="color:#00F5D4">${rInfo.forks_count}</b> &nbsp;|&nbsp; LANG: <b style="color:#A855F7">${rInfo.language || "Multi-Stack"}</b> &nbsp;|&nbsp; UPDATED: <b>${(rInfo.pushed_at || "").slice(0,10)}</b>`;
+      }
+      if (rReadme && rReadme.content) {
+        const clean = atob(rReadme.content.replace(/\n/g, "")).replace(/<[^>]+>/g, "").trim();
+        bodyEl.textContent = clean.slice(0, 3500) || "Verified ArnabX Ecosystem Engine.";
+      } else {
+        bodyEl.textContent = (rInfo && rInfo.description) || "Verified ArnabX Autonomous Engine.";
+      }
+    } catch (err) {
+      metaEl.textContent = "Offline / Rate-limited — Click OPEN ON GITHUB ↗";
+    }
+  };
+
+  document.addEventListener("click", function(e) {
+    const item = e.target.closest(".ax-cmd-item");
+    if (!item) return;
+    const href = item.getAttribute("href") || "";
+    const m = href.match(/github\.com\/arnabdas789\/([^/?#]+)/);
+    if (m && m[1] !== "arnabdas789") {
+      e.preventDefault();
+      document.getElementById("ax-cmd-modal").classList.remove("open");
+      window.openAxInspector(m[1], href);
+    }
+  });
+})();
+</script>
+
 </body>
 </html>
