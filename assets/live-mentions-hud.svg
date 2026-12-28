@@ -21,7 +21,7 @@
   </circle>
   <text x="60" y="44" fill="#fca5a5" font-family="monospace" font-weight="900" font-size="16">LIVE</text>
   <text x="158" y="45" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="24" letter-spacing="0.8">ARNABX STREAM CHAT // ALL COMMENTS &amp; REPLIES</text>
-  <text x="1072" y="44" text-anchor="end" fill="#67e8f9" font-family="monospace" font-weight="800" font-size="15">1 MSGS • 19:22 UTC</text>
+  <text x="1072" y="44" text-anchor="end" fill="#67e8f9" font-family="monospace" font-weight="800" font-size="15">7 MSGS • 19:29 UTC</text>
   <line x1="26" y1="72" x2="1074" y2="72" stroke="#1e3a5f" stroke-width="1.8"/>
 
   <!-- Continuous Upward Scrolling Stream Chat -->
@@ -35,10 +35,10 @@
       <text x="82" y="33" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="19">@arnabdas789</text>
       <rect x="415" y="15" width="128" height="23" rx="6" fill="#0ea5e933"/>
       <text x="479" y="31" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="12.5">OWNER</text>
-      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in arnabdas789/arnabdas789</text>
-      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-28</text>
-      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">Stream Chat Online! Tap below to post a live comment or</text>
-      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5">@arnabdas789 mention.</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in brunnojob/reporelief</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">Hi! I would like to work on this issue.</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5"></text>
     </g>
     <g transform="translate(26,118)">
       <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.8"/>
@@ -47,12 +47,156 @@
       <text x="82" y="33" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="19">@arnabdas789</text>
       <rect x="415" y="15" width="128" height="23" rx="6" fill="#0ea5e933"/>
       <text x="479" y="31" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="12.5">OWNER</text>
-      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in arnabdas789/arnabdas789</text>
-      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-28</text>
-      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">Stream Chat Online! Tap below to post a live comment or</text>
-      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5">@arnabdas789 mention.</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in ...Phrolova/waifu-agent-office</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">Hi! I would like to work on this issue.</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5"></text>
     </g>
-      <animateTransform attributeName="transform" type="translate" from="0 96" to="0 -22" dur="18s" repeatCount="indefinite"/>
+    <g transform="translate(26,236)">
+      <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.8"/>
+      <circle cx="44" cy="52" r="24" fill="#030812" stroke="#e879f9" stroke-width="2.4"/>
+      <text x="44" y="58" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="16">BU</text>
+      <text x="82" y="33" fill="#e879f9" font-family="monospace" font-weight="900" font-size="19">@BuiThanhNghiaDTU19122004</text>
+      <rect x="415" y="15" width="128" height="23" rx="6" fill="#d946ef33"/>
+      <text x="479" y="31" text-anchor="middle" fill="#e879f9" font-family="monospace" font-weight="900" font-size="12.5">MAINTAINER</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in ...Phrolova/waifu-agent-office</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">ok feel free to do that for me</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5"></text>
+    </g>
+    <g transform="translate(26,354)">
+      <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.8"/>
+      <circle cx="44" cy="52" r="24" fill="#030812" stroke="#22d3ee" stroke-width="2.4"/>
+      <text x="44" y="58" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="16">AR</text>
+      <text x="82" y="33" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="19">@arnabdas789</text>
+      <rect x="415" y="15" width="128" height="23" rx="6" fill="#0ea5e933"/>
+      <text x="479" y="31" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="12.5">OWNER</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in ...Phrolova/waifu-agent-office</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">Hi! I would like to work on this issue.</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5"></text>
+    </g>
+    <g transform="translate(26,472)">
+      <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.8"/>
+      <circle cx="44" cy="52" r="24" fill="#030812" stroke="#22d3ee" stroke-width="2.4"/>
+      <text x="44" y="58" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="16">AR</text>
+      <text x="82" y="33" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="19">@arnabdas789</text>
+      <rect x="415" y="15" width="128" height="23" rx="6" fill="#0ea5e933"/>
+      <text x="479" y="31" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="12.5">OWNER</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in ...Phrolova/waifu-agent-office</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">Hi! I would like to work on this issue.</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5"></text>
+    </g>
+    <g transform="translate(26,590)">
+      <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.8"/>
+      <circle cx="44" cy="52" r="24" fill="#030812" stroke="#22d3ee" stroke-width="2.4"/>
+      <text x="44" y="58" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="16">AR</text>
+      <text x="82" y="33" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="19">@arnabdas789</text>
+      <rect x="415" y="15" width="128" height="23" rx="6" fill="#0ea5e933"/>
+      <text x="479" y="31" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="12.5">OWNER</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in brunnojob/reporelief</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">Hi! I would like to work on this issue as well.</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5"></text>
+    </g>
+    <g transform="translate(26,708)">
+      <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.8"/>
+      <circle cx="44" cy="52" r="24" fill="#030812" stroke="#e879f9" stroke-width="2.4"/>
+      <text x="44" y="58" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="16">LO</text>
+      <text x="82" y="33" fill="#e879f9" font-family="monospace" font-weight="900" font-size="19">@lowlevelbtw</text>
+      <rect x="415" y="15" width="128" height="23" rx="6" fill="#d946ef33"/>
+      <text x="479" y="31" text-anchor="middle" fill="#e879f9" font-family="monospace" font-weight="900" font-size="12.5">MAINTAINER</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in brunnojob/reporelief</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">I can take this. I’d like to add bounded Markdown heading checks</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5">using the existing fenced-code and slug conventions, report exact</text>
+    </g>
+    <g transform="translate(26,826)">
+      <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.8"/>
+      <circle cx="44" cy="52" r="24" fill="#030812" stroke="#22d3ee" stroke-width="2.4"/>
+      <text x="44" y="58" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="16">AR</text>
+      <text x="82" y="33" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="19">@arnabdas789</text>
+      <rect x="415" y="15" width="128" height="23" rx="6" fill="#0ea5e933"/>
+      <text x="479" y="31" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="12.5">OWNER</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in brunnojob/reporelief</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">Hi! I would like to work on this issue.</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5"></text>
+    </g>
+    <g transform="translate(26,944)">
+      <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.8"/>
+      <circle cx="44" cy="52" r="24" fill="#030812" stroke="#22d3ee" stroke-width="2.4"/>
+      <text x="44" y="58" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="16">AR</text>
+      <text x="82" y="33" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="19">@arnabdas789</text>
+      <rect x="415" y="15" width="128" height="23" rx="6" fill="#0ea5e933"/>
+      <text x="479" y="31" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="12.5">OWNER</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in ...Phrolova/waifu-agent-office</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">Hi! I would like to work on this issue.</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5"></text>
+    </g>
+    <g transform="translate(26,1062)">
+      <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.8"/>
+      <circle cx="44" cy="52" r="24" fill="#030812" stroke="#e879f9" stroke-width="2.4"/>
+      <text x="44" y="58" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="16">BU</text>
+      <text x="82" y="33" fill="#e879f9" font-family="monospace" font-weight="900" font-size="19">@BuiThanhNghiaDTU19122004</text>
+      <rect x="415" y="15" width="128" height="23" rx="6" fill="#d946ef33"/>
+      <text x="479" y="31" text-anchor="middle" fill="#e879f9" font-family="monospace" font-weight="900" font-size="12.5">MAINTAINER</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in ...Phrolova/waifu-agent-office</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">ok feel free to do that for me</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5"></text>
+    </g>
+    <g transform="translate(26,1180)">
+      <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.8"/>
+      <circle cx="44" cy="52" r="24" fill="#030812" stroke="#22d3ee" stroke-width="2.4"/>
+      <text x="44" y="58" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="16">AR</text>
+      <text x="82" y="33" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="19">@arnabdas789</text>
+      <rect x="415" y="15" width="128" height="23" rx="6" fill="#0ea5e933"/>
+      <text x="479" y="31" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="12.5">OWNER</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in ...Phrolova/waifu-agent-office</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">Hi! I would like to work on this issue.</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5"></text>
+    </g>
+    <g transform="translate(26,1298)">
+      <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.8"/>
+      <circle cx="44" cy="52" r="24" fill="#030812" stroke="#22d3ee" stroke-width="2.4"/>
+      <text x="44" y="58" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="16">AR</text>
+      <text x="82" y="33" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="19">@arnabdas789</text>
+      <rect x="415" y="15" width="128" height="23" rx="6" fill="#0ea5e933"/>
+      <text x="479" y="31" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="12.5">OWNER</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in ...Phrolova/waifu-agent-office</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">Hi! I would like to work on this issue.</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5"></text>
+    </g>
+    <g transform="translate(26,1416)">
+      <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.8"/>
+      <circle cx="44" cy="52" r="24" fill="#030812" stroke="#22d3ee" stroke-width="2.4"/>
+      <text x="44" y="58" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="16">AR</text>
+      <text x="82" y="33" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="19">@arnabdas789</text>
+      <rect x="415" y="15" width="128" height="23" rx="6" fill="#0ea5e933"/>
+      <text x="479" y="31" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-weight="900" font-size="12.5">OWNER</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in brunnojob/reporelief</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">Hi! I would like to work on this issue as well.</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5"></text>
+    </g>
+    <g transform="translate(26,1534)">
+      <rect width="1048" height="104" rx="18" fill="#08162b" fill-opacity="0.92" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.8"/>
+      <circle cx="44" cy="52" r="24" fill="#030812" stroke="#e879f9" stroke-width="2.4"/>
+      <text x="44" y="58" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="16">LO</text>
+      <text x="82" y="33" fill="#e879f9" font-family="monospace" font-weight="900" font-size="19">@lowlevelbtw</text>
+      <rect x="415" y="15" width="128" height="23" rx="6" fill="#d946ef33"/>
+      <text x="479" y="31" text-anchor="middle" fill="#e879f9" font-family="monospace" font-weight="900" font-size="12.5">MAINTAINER</text>
+      <text x="560" y="31" fill="#94a3b8" font-family="monospace" font-size="14">in brunnojob/reporelief</text>
+      <text x="1026" y="31" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="700" font-size="14">2026-12-27</text>
+      <text x="82" y="62" fill="#f8fafc" font-family="sans-serif" font-weight="600" font-size="18.5">I can take this. I’d like to add bounded Markdown heading checks</text>
+      <text x="82" y="86" fill="#cbd5e1" font-family="sans-serif" font-size="17.5">using the existing fenced-code and slug conventions, report exact</text>
+    </g>
+      <animateTransform attributeName="transform" type="translate" from="0 96" to="0 -730" dur="21s" repeatCount="indefinite"/>
     </g>
     <rect x="18" y="88" width="1064" height="32" fill="url(#fadeTop)"/>
   </g>
