@@ -22,6 +22,10 @@
 | <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`brunnojob/reporelief`](https://github.com/brunnojob/reporelief) | Hi! I would like to work on this issue as well. | `2026-12-27` |
 <!-- MENTIONS-DIR-END -->
 
+<!-- LEGACY-HUDS-COLLAPSED -->
+<details>
+<summary><b>⚡ EXPAND FULL 15-HUD TELEMETRY, BENCHMARKS &amp; ARCHITECTURE ARCHIVE</b></summary>
+
 [![ArnabX AI Dev Suite 3D Workstation](https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/ai-dev-suite-hud.svg)](https://arnabdas789.github.io/arnabdas789/)
 
 <p align="center">
@@ -80,3 +84,5 @@
 </details>
 
 ![ArnabX Quantum Closing Deck](https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/footer-hud.svg)
+
+</details>

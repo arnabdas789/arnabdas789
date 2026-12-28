@@ -220,6 +220,15 @@ font-size:1.25rem;margin-top:8px}
 .v6-cli-in input{flex:1;background:transparent;border:none;color:#f8fafc;font-family:monospace;font-size:.78rem;outline:none}
 @media(max-width:860px){.v6-grid{grid-template-columns:1fr}}
 
+
+/* V5000-TRUE-3D-PERSPECTIVE */
+.v5-grid{perspective:1400px}
+.v5-ide{transform:rotateY(6deg) rotateX(2deg);transition:transform .35s ease}
+.v5-ide:hover{transform:rotateY(0deg) rotateX(0deg)}
+.v5-card{transform:rotateY(-4deg) rotateX(2deg)}
+.v5-card:hover{transform:translateY(-8px) rotateY(0deg) rotateX(0deg) scale(1.02)}
+@media(max-width:960px){.v5-ide,.v5-card{transform:none}}
+
 </style>
 </head>
 <body>

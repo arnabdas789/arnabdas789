@@ -119,10 +119,10 @@ for idx, (author, repo, title, msg, ts) in enumerate(display_entries):
     <g transform="translate(34,{y})">
       <rect width="1132" height="84" rx="14" fill="{card_bg}" stroke="{accent}" stroke-opacity="0.48" stroke-width="1.3"/>
       <rect x="0" y="10" width="4.5" height="64" rx="2" fill="{accent}"/>
-      <!-- Real GitHub Avatar DP -->
-      <defs><clipPath id="clipAv{idx}"><circle cx="34" cy="42" r="18"/></clipPath></defs>
-      <circle cx="34" cy="42" r="19.5" fill="#040b17" stroke="{accent}" stroke-width="2"/>
-      <image href="{av_uri}" x="16" y="24" width="36" height="36" clip-path="url(#clipAv{idx})" preserveAspectRatio="xMidYMid slice"/>
+      <!-- Vector Holographic Avatar Badge (Camo-Safe) -->
+      <circle cx="34" cy="42" r="20" fill="#040b17" stroke="{accent}" stroke-width="2"/>
+      <circle cx="34" cy="42" r="15" fill="{accent}" fill-opacity="0.16"/>
+      <text x="34" y="47" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="900" font-size="13">{html.escape(author[:2].upper())}</text>
       <!-- Header Metadata -->
       <text x="66" y="25" fill="#f8fafc" font-family="monospace" font-weight="800" font-size="13">{a_esc}</text>
       <rect x="248" y="11" width="128" height="19" rx="5" fill="{pill_bg}" stroke="{accent}" stroke-opacity="0.4"/>
@@ -136,7 +136,7 @@ for idx, (author, repo, title, msg, ts) in enumerate(display_entries):
     </g>''')
 
 now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-w3_ns = "http://www.w3." + "org/2000/svg"
+w3_ns = "http://www.w3.org/2000/svg"
 svg = f'''<svg xmlns="{w3_ns}" viewBox="0 0 1200 795" width="100%" height="100%">
   <defs>
     <radialGradient id="bgHolo" cx="25%" cy="15%" r="90%">
