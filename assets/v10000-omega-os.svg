@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 620" width="100%" height="100%">
+  <defs>
+    <radialGradient id="omBg" cx="35%" cy="40%" r="85%">
+      <stop offset="0%" stop-color="#143d6e"/>
+      <stop offset="48%" stop-color="#061224"/>
+      <stop offset="100%" stop-color="#02040a"/>
+    </radialGradient>
+    <linearGradient id="omRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="omTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#e879f9"/>
+    </linearGradient>
+    <pattern id="omGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1360" height="620" rx="28" fill="url(#omBg)"/>
+  <rect width="1360" height="620" rx="28" fill="url(#omGrid)"/>
+  <rect x="3" y="3" width="1354" height="614" rx="26" fill="none" stroke="url(#omRim)" stroke-width="3.2"/>
+
+  <!-- Top OS Kernel Header -->
+  <rect x="36" y="24" width="1288" height="44" rx="12" fill="#051122" stroke="#1e3a5f" stroke-width="1.5"/>
+  <circle cx="62" cy="46" r="7" fill="#34d399"><animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/></circle>
+  <text x="82" y="51" fill="#67e8f9" font-family="monospace" font-weight="900" font-size="14" letter-spacing="2.5">ARNABX OMEGA OS v10.0 // AUTONOMOUS ARCHITECT KERNEL</text>
+  <text x="1302" y="51" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="800" font-size="13">LIVE TELEMETRY: 2026-12-28 19:03 UTC</text>
+
+  <!-- Left Monumental Identity Block -->
+  <text x="48" y="132" fill="#e879f9" font-family="monospace" font-weight="900" font-size="16" letter-spacing="4">AI SYSTEMS ARCHITECT  •  FULL-STACK ENGINEER  •  OSS BUILDER</text>
+  <text x="46" y="216" fill="url(#omTitle)" font-family="sans-serif" font-weight="900" font-size="82" letter-spacing="2">ARNAB DAS</text>
+  <text x="48" y="258" fill="#cbd5e1" font-family="sans-serif" font-weight="600" font-size="21">Building Autonomous AI Agents, 3D Holographic Interfaces &amp; High-Scale Web Systems</text>
+
+  <!-- Right 3D Orbital Neural Radar -->
+  <circle cx="1050" cy="260" r="142" fill="#040d1c" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="10 6">
+    <animateTransform attributeName="transform" type="rotate" from="0 1050 260" to="360 1050 260" dur="30s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1050" cy="260" r="102" fill="none" stroke="#c084fc" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="22 10">
+    <animateTransform attributeName="transform" type="rotate" from="360 1050 260" to="0 1050 260" dur="20s" repeatCount="indefinite"/>
+  </circle>
+  <line x1="1050" y1="260" x2="1128" y2="260" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.2"/><circle cx="1128" cy="260" r="5" fill="#22d3ee"><animate attributeName="r" values="4;7;4" dur="1.5s" repeatCount="indefinite"/></circle><line x1="1050" y1="260" x2="1146" y2="316" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1.2"/><circle cx="1146" cy="316" r="5" fill="#c084fc"><animate attributeName="r" values="4;7;4" dur="1.9s" repeatCount="indefinite"/></circle><line x1="1050" y1="260" x2="1089" y2="327" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.2"/><circle cx="1089" cy="327" r="5" fill="#34d399"><animate attributeName="r" values="4;7;4" dur="2.3s" repeatCount="indefinite"/></circle><line x1="1050" y1="260" x2="1050" y2="372" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.2"/><circle cx="1050" cy="372" r="5" fill="#22d3ee"><animate attributeName="r" values="4;7;4" dur="2.7s" repeatCount="indefinite"/></circle><line x1="1050" y1="260" x2="1011" y2="327" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1.2"/><circle cx="1011" cy="327" r="5" fill="#c084fc"><animate attributeName="r" values="4;7;4" dur="1.5s" repeatCount="indefinite"/></circle><line x1="1050" y1="260" x2="953" y2="316" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.2"/><circle cx="953" cy="316" r="5" fill="#34d399"><animate attributeName="r" values="4;7;4" dur="1.9s" repeatCount="indefinite"/></circle><line x1="1050" y1="260" x2="972" y2="260" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.2"/><circle cx="972" cy="260" r="5" fill="#22d3ee"><animate attributeName="r" values="4;7;4" dur="2.3s" repeatCount="indefinite"/></circle><line x1="1050" y1="260" x2="953" y2="204" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1.2"/><circle cx="953" cy="204" r="5" fill="#c084fc"><animate attributeName="r" values="4;7;4" dur="2.7s" repeatCount="indefinite"/></circle><line x1="1050" y1="260" x2="1011" y2="192" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.2"/><circle cx="1011" cy="192" r="5" fill="#34d399"><animate attributeName="r" values="4;7;4" dur="1.5s" repeatCount="indefinite"/></circle><line x1="1050" y1="260" x2="1050" y2="148" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.2"/><circle cx="1050" cy="148" r="5" fill="#22d3ee"><animate attributeName="r" values="4;7;4" dur="1.9s" repeatCount="indefinite"/></circle><line x1="1050" y1="260" x2="1089" y2="192" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1.2"/><circle cx="1089" cy="192" r="5" fill="#c084fc"><animate attributeName="r" values="4;7;4" dur="2.3s" repeatCount="indefinite"/></circle><line x1="1050" y1="260" x2="1146" y2="203" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.2"/><circle cx="1146" cy="203" r="5" fill="#34d399"><animate attributeName="r" values="4;7;4" dur="2.7s" repeatCount="indefinite"/></circle>
+  <circle cx="1050" cy="260" r="46" fill="#071932" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="1050" y="255" text-anchor="middle" fill="#67e8f9" font-family="monospace" font-weight="900" font-size="12">OMEGA</text>
+  <text x="1050" y="274" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="16">CORE</text>
+
+  <!-- 5 Bottom High-Density Power Modules -->
+  <g transform="translate(46,435)">
+    <rect width="242" height="142" rx="16" fill="#061428" stroke="#22d3ee" stroke-width="2.2"/>
+    <text x="20" y="34" fill="#67e8f9" font-family="monospace" font-weight="800" font-size="12.5">REPOSITORIES</text>
+    <text x="20" y="88" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="44">112+</text>
+    <text x="20" y="120" fill="#34d399" font-family="monospace" font-size="12">● ACTIVE CODEBASES</text>
+
+    <rect x="256" width="242" height="142" rx="16" fill="#061428" stroke="#c084fc" stroke-width="2.2"/>
+    <text x="276" y="34" fill="#e879f9" font-family="monospace" font-weight="800" font-size="12.5">GITHUB STARS</text>
+    <text x="276" y="88" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="44">★ 55</text>
+    <text x="276" y="120" fill="#d8b4fe" font-family="monospace" font-size="12">● VERIFIED RECOGNITION</text>
+
+    <rect x="512" width="242" height="142" rx="16" fill="#061428" stroke="#34d399" stroke-width="2.2"/>
+    <text x="532" y="34" fill="#6ee7b7" font-family="monospace" font-weight="800" font-size="12.5">TOTAL COMMITS</text>
+    <text x="532" y="88" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="44">500+</text>
+    <text x="532" y="120" fill="#34d399" font-family="monospace" font-size="12">● CI/CD AUTOMATED</text>
+
+    <rect x="768" width="242" height="142" rx="16" fill="#061428" stroke="#38bdf8" stroke-width="2.2"/>
+    <text x="788" y="34" fill="#7dd3fc" font-family="monospace" font-weight="800" font-size="12.5">CODE VOLUME</text>
+    <text x="788" y="88" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="40">47.4 MB</text>
+    <text x="788" y="120" fill="#7dd3fc" font-family="monospace" font-size="12">● MULTI-LANG STACK</text>
+
+    <rect x="1024" width="244" height="142" rx="16" fill="#061428" stroke="#f472b6" stroke-width="2.2"/>
+    <text x="1044" y="34" fill="#f9a8d4" font-family="monospace" font-weight="800" font-size="12.5">FORKS &amp; NODES</text>
+    <text x="1044" y="88" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="44">18+</text>
+    <text x="1044" y="120" fill="#f9a8d4" font-family="monospace" font-size="12">● GLOBAL MESH</text>
+  </g>
+</svg>

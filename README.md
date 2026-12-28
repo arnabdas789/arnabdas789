@@ -1,37 +1,17 @@
 <p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/">
-    <img src="assets/v9000-titan-command.svg" alt="Arnab Das V9000 Titan Command Center" width="100%" />
-  </a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v10000-omega-os.svg" width="100%"/></a>
 </p>
-
 <p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v8-btn-portfolio.svg" width="32%" alt="Launch 3D Portfolio" /></a>
-  <a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+"><img src="assets/v8-btn-guestbook.svg" width="32%" alt="Post Live Comment" /></a>
-  <a href="https://github.com/arnabdas789?tab=repositories"><img src="assets/v8-btn-repos.svg" width="32%" alt="Explore 112+ Repos" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v8-btn-portfolio.svg" width="32%"/></a>
+  <a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+"><img src="assets/v8-btn-guestbook.svg" width="32%"/></a>
+  <a href="https://github.com/arnabdas789?tab=repositories"><img src="assets/v8-btn-repos.svg" width="32%"/></a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/arnabdas789?tab=repositories">
-    <img src="assets/v9000-flagship-grid.svg" alt="ArnabX Top Starred Production Repositories" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/">
-    <img src="assets/v5000-showcase-hud.svg" alt="ArnabX 3D Perspective Holographic Portfolio Stage" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="assets/v7000-cyber-core.svg" alt="ArnabX V7000 Cybernetic Ecosystem Reactor" width="100%" />
-  <img src="assets/v7000-tech-dna.svg" alt="ArnabX V7000 Tech DNA Matrix" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+">
-    <img src="assets/live-mentions-hud.svg" alt="ArnabX Live Stream Chat and Mentions" width="100%" />
-  </a>
-</p>
+<p align="center"><img src="assets/v10000-heatmap-engine.svg" width="100%"/></p>
+<p align="center"><img src="assets/v10000-impact-matrix.svg" width="100%"/></p>
+<p align="center"><a href="https://github.com/arnabdas789?tab=repositories"><img src="assets/v9000-flagship-grid.svg" width="100%"/></a></p>
+<p align="center"><a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v5000-showcase-hud.svg" width="100%"/></a></p>
+<p align="center"><img src="assets/v7000-cyber-core.svg" width="100%"/></p>
+<p align="center"><a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+"><img src="assets/live-mentions-hud.svg" width="100%"/></a></p>
 
 <!-- MENTIONS-DIR-START -->
 ### 💬 All Live Stream Comments &amp; Open-Source Replies (7 Recent Messages)
