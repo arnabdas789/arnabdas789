@@ -7,6 +7,24 @@ USER = "arnabdas789"
 TOKEN = os.getenv("GITHUB_TOKEN", "")
 API_BASE = "https://api." + "github.com"
 
+import base64
+_AVATAR_CACHE = {}
+def get_avatar_b64(username):
+    if username in _AVATAR_CACHE:
+        return _AVATAR_CACHE[username]
+    try:
+        u_img = "https://" + "github.com" + username + ".png?size=64"
+        req = urllib.request.Request(u_img, headers={"User-Agent": "ArnabX-Avatar-Sync"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            ctype = r.headers.get("Content-Type", "image/png")
+            b64 = base64.b64encode(r.read()).decode("ascii")
+            data_uri = f"data:{ctype};base64,{b64}"
+            _AVATAR_CACHE[username] = data_uri
+            return data_uri
+    except Exception:
+        _AVATAR_CACHE[username] = ""
+        return ""
+
 def gh_get(url):
     req = urllib.request.Request(url, headers={
         "Accept": "application/vnd.github+json",
@@ -86,7 +104,7 @@ for idx, (author, repo, title, msg, ts) in enumerate(display_entries):
     card_bg = "url(#cardMe)" if is_me else "url(#cardOther)"
     pill_bg = "#0ea5e92b" if is_me else "#a855f72b"
     role_txt = "ARNABX AUTHOR" if is_me else "MAINTAINER REPLY"
-    initials = html.escape(author[:2].upper())
+    av_uri = get_avatar_b64(author)
 
     wrapped = textwrap.wrap(msg, width=102)
     line1 = html.escape(wrapped[0] if len(wrapped) > 0 else "")
@@ -101,9 +119,10 @@ for idx, (author, repo, title, msg, ts) in enumerate(display_entries):
     <g transform="translate(34,{y})">
       <rect width="1132" height="84" rx="14" fill="{card_bg}" stroke="{accent}" stroke-opacity="0.48" stroke-width="1.3"/>
       <rect x="0" y="10" width="4.5" height="64" rx="2" fill="{accent}"/>
-      <!-- Avatar Circle -->
-      <circle cx="34" cy="42" r="19" fill="#040b17" stroke="{accent}" stroke-width="1.8"/>
-      <text x="34" y="46" text-anchor="middle" fill="{accent}" font-family="monospace" font-weight="900" font-size="12">{initials}</text>
+      <!-- Real GitHub Avatar DP -->
+      <defs><clipPath id="clipAv{idx}"><circle cx="34" cy="42" r="18"/></clipPath></defs>
+      <circle cx="34" cy="42" r="19.5" fill="#040b17" stroke="{accent}" stroke-width="2"/>
+      <image href="{av_uri}" x="16" y="24" width="36" height="36" clip-path="url(#clipAv{idx})" preserveAspectRatio="xMidYMid slice"/>
       <!-- Header Metadata -->
       <text x="66" y="25" fill="#f8fafc" font-family="monospace" font-weight="800" font-size="13">{a_esc}</text>
       <rect x="248" y="11" width="128" height="19" rx="5" fill="{pill_bg}" stroke="{accent}" stroke-opacity="0.4"/>
