@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v10000-omega-os.svg" width="100%"/></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v12000-sovereign-hud.svg" width="100%"/></a>
 </p>
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v8-btn-portfolio.svg" width="32%"/></a>
@@ -14,16 +14,12 @@
 <p align="center"><a href="https://github.com/arnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+"><img src="assets/live-mentions-hud.svg" width="100%"/></a></p>
 
 <!-- MENTIONS-DIR-START -->
-### 💬 All Live Stream Comments &amp; Open-Source Replies (7 Recent Messages)
+### 💬 All Live Stream Comments &amp; Open-Source Replies (3 Recent Messages)
 | User &amp; Project | Full Comment / Reply |
 | :--- | :--- |
-| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/brunnojob/reporelief">brunnojob/reporelief</a> • 2026-12-27</sub> | Hi! I would like to work on this issue. |
-| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/VN-Vtuber-Phrolova/waifu-agent-office">VN-Vtuber-Phrolova/waifu-agent-office</a> • 2026-12-27</sub> | Hi! I would like to work on this issue. |
 | <a href="https://github.com/BuiThanhNghiaDTU19122004"><img src="https://github.com/BuiThanhNghiaDTU19122004.png?size=32" width="22" height="22" valign="middle"/> <b>@BuiThanhNghiaDTU19122004</b></a><br/><sub><a href="https://github.com/VN-Vtuber-Phrolova/waifu-agent-office">VN-Vtuber-Phrolova/waifu-agent-office</a> • 2026-12-27</sub> | ok feel free to do that for me |
 | <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/VN-Vtuber-Phrolova/waifu-agent-office">VN-Vtuber-Phrolova/waifu-agent-office</a> • 2026-12-27</sub> | Hi! I would like to work on this issue. |
 | <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/VN-Vtuber-Phrolova/waifu-agent-office">VN-Vtuber-Phrolova/waifu-agent-office</a> • 2026-12-27</sub> | Hi! I would like to work on this issue. |
-| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/brunnojob/reporelief">brunnojob/reporelief</a> • 2026-12-27</sub> | Hi! I would like to work on this issue as well. |
-| <a href="https://github.com/lowlevelbtw"><img src="https://github.com/lowlevelbtw.png?size=32" width="22" height="22" valign="middle"/> <b>@lowlevelbtw</b></a><br/><sub><a href="https://github.com/brunnojob/reporelief">brunnojob/reporelief</a> • 2026-12-27</sub> | I can take this. I’d like to add bounded Markdown heading checks using the existing fenced-code and slug conventions, report exact lines, exercise severity and ignore behavior, keep the browser engine in sync, and run the native tests. I’ll disclose AI-assisted implementation and testing in the PR. Does that scope match your intent? |
 <!-- MENTIONS-DIR-END -->
 
 <!-- LEGACY-HUDS-COLLAPSED -->
