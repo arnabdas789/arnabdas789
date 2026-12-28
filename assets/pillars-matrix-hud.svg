@@ -1,0 +1,40 @@
+<svg width="1000" height="250" viewBox="0 0 1000 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pmBg" x1="0" y1="0" x2="1000" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02050E"/>
+      <stop offset="50%" stop-color="#08142E"/>
+      <stop offset="100%" stop-color="#02050E"/>
+    </linearGradient>
+    <linearGradient id="pmBrd" x1="0" y1="0" x2="1000" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF2A5F"/>
+    </linearGradient>
+  </defs>
+  <polygon points="16,5 984,5 995,16 995,234 984,245 16,245 5,234 5,16" fill="url(#pmBg)" stroke="url(#pmBrd)" stroke-width="2"/>
+  <text x="500" y="28" text-anchor="middle" fill="#00F5D4" font-family="monospace" font-size="12.5" font-weight="900" letter-spacing="2.2">ENGINEERING PILLARS &amp; 4-QUADRANT ARCHITECTURE MATRIX [v1700.0]</text>
+
+  <!-- Q1: Cryptography -->
+  <rect x="24" y="44" width="466" height="86" rx="8" fill="#041824" stroke="#00F5D4" stroke-width="1.5"/>
+  <text x="42" y="68" fill="#00F5D4" font-family="monospace" font-size="13" font-weight="900">🔐 CRYPTOGRAPHY &amp; ZERO-KNOWLEDGE SECURITY</text>
+  <text x="42" y="90" fill="#F8FAFC" font-family="monospace" font-size="11">arnab-x-zkp (secp256k1 Schnorr + Pedersen) • AES-256-GCM</text>
+  <text x="42" y="112" fill="#94A3B8" font-family="monospace" font-size="10">STACK: Web Crypto API • Pure BigInt • Python Number Theory</text>
+
+  <!-- Q2: Quantum -->
+  <rect x="510" y="44" width="466" height="86" rx="8" fill="#170E2E" stroke="#A855F7" stroke-width="1.5"/>
+  <text x="528" y="68" fill="#A855F7" font-family="monospace" font-size="13" font-weight="900">⚛️ QUANTUM COMPUTING &amp; SCIENTIFIC SIMULATION</text>
+  <text x="528" y="90" fill="#F8FAFC" font-family="monospace" font-size="11">Qubit Bloch Simulator • N-Body Orbital Gravity • Lorenz Chaos</text>
+  <text x="528" y="112" fill="#94A3B8" font-family="monospace" font-size="10">STACK: HTML5 Canvas • 4D Polytope Engine • Linear Algebra</text>
+
+  <!-- Q3: AI & DSP -->
+  <rect x="24" y="144" width="466" height="86" rx="8" fill="#260A18" stroke="#FF2A5F" stroke-width="1.5"/>
+  <text x="42" y="168" fill="#FF2A5F" font-family="monospace" font-size="13" font-weight="900">🤖 AI, MACHINE LEARNING &amp; SIGNAL PROCESSING</text>
+  <text x="42" y="190" fill="#F8FAFC" font-family="monospace" font-size="11">K-Means Clustering • 1024-pt DFT Analyzer • Kalman &amp; Markov</text>
+  <text x="42" y="212" fill="#94A3B8" font-family="monospace" font-size="10">STACK: Real-Time DSP • Stochastic Models • Custom Algorithms</text>
+
+  <!-- Q4: Distributed -->
+  <rect x="510" y="144" width="466" height="86" rx="8" fill="#061630" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="528" y="168" fill="#38BDF8" font-family="monospace" font-size="13" font-weight="900">🌐 DISTRIBUTED SYSTEMS, DATABASES &amp; VMs</text>
+  <text x="528" y="190" fill="#F8FAFC" font-family="monospace" font-size="11">arnab-x-lag (Raft WAL) • arnab-x-sql (MVCC) • arnab-x-wasm</text>
+  <text x="528" y="212" fill="#94A3B8" font-family="monospace" font-size="10">STACK: LSM-Tree Storage • AST Swarm • Binary WebAssembly</text>
+</svg>
