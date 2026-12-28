@@ -1,1059 +1,207 @@
 {
-  "generated_at": "2026-12-27T12:34:28.198158+00:00",
-  "total_nodes": 97,
-  "total_edges": 92,
-  "clusters": {
-    "webapp": 23,
-    "core": 38,
-    "devops": 17,
-    "math": 11,
-    "crypto": 8
-  },
+  "hub": "https://arnabdas789.github.io/arnabdas789/",
+  "total_nodes": 112,
+  "synced_at": "2026-12-28T09:43:14Z",
   "nodes": [
     {
+      "id": "arnab-x-wasm",
+      "lang": "JavaScript",
+      "stars": 0
+    },
+    {
+      "id": "arnab-x-zkp",
+      "lang": "JavaScript",
+      "stars": 0
+    },
+    {
+      "id": "arnab-x-sql",
+      "lang": "JavaScript",
+      "stars": 0
+    },
+    {
+      "id": "arnab-x-kv",
+      "lang": "JavaScript",
+      "stars": 0
+    },
+    {
+      "id": "das-x-arnab",
+      "lang": "JavaScript",
+      "stars": 0
+    },
+    {
+      "id": "arnab-x-lag",
+      "lang": "JavaScript",
+      "stars": 0
+    },
+    {
+      "id": "arnab-x-crdt",
+      "lang": "JavaScript",
+      "stars": 0
+    },
+    {
+      "id": "arnab-x-vm",
+      "lang": "JavaScript",
+      "stars": 0
+    },
+    {
+      "id": "waifu-agent-office",
+      "lang": "Multi",
+      "stars": 0
+    },
+    {
+      "id": "reporelief",
+      "lang": "Multi",
+      "stars": 0
+    },
+    {
+      "id": "arnabx-zk-vault-notes",
+      "lang": "Multi",
+      "stars": 0
+    },
+    {
+      "id": "arnabx-pr-sentinel",
+      "lang": "HTML",
+      "stars": 0
+    },
+    {
       "id": "age-calculator",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 2.8
+      "lang": "HTML",
+      "stars": 1
     },
     {
       "id": "ai-chatbot",
-      "cluster": "core",
-      "files": 3,
-      "kb": 7.8
-    },
-    {
-      "id": "arnab78",
-      "cluster": "core",
-      "files": 29,
-      "kb": 26604.7
-    },
-    {
-      "id": "arnabdas789",
-      "cluster": "core",
-      "files": 33,
-      "kb": 834.8
+      "lang": "HTML",
+      "stars": 1
     },
     {
       "id": "arnabdas789.github.io",
-      "cluster": "devops",
-      "files": 3,
-      "kb": 3.7
-    },
-    {
-      "id": "arnabx-ai-studio",
-      "cluster": "webapp",
-      "files": 15,
-      "kb": 15.0
-    },
-    {
-      "id": "arnabx-algo-lab",
-      "cluster": "core",
-      "files": 5,
-      "kb": 5.7
-    },
-    {
-      "id": "arnabx-arch-lab",
-      "cluster": "core",
-      "files": 15,
-      "kb": 14.6
-    },
-    {
-      "id": "arnabx-astar-heuristic",
-      "cluster": "math",
-      "files": 4,
-      "kb": 3.1
-    },
-    {
-      "id": "arnabx-base-conv",
-      "cluster": "core",
-      "files": 6,
-      "kb": 7.7
-    },
-    {
-      "id": "arnabx-bezier-spline",
-      "cluster": "math",
-      "files": 4,
-      "kb": 2.5
-    },
-    {
-      "id": "arnabx-bplus-tree",
-      "cluster": "core",
-      "files": 3,
-      "kb": 2.2
-    },
-    {
-      "id": "arnabx-cloud-studio",
-      "cluster": "devops",
-      "files": 20,
-      "kb": 16.2
-    },
-    {
-      "id": "arnabx-color-studio",
-      "cluster": "webapp",
-      "files": 11,
-      "kb": 10.8
-    },
-    {
-      "id": "arnabx-crc32-hardware",
-      "cluster": "crypto",
-      "files": 4,
-      "kb": 2.6
-    },
-    {
-      "id": "arnabx-cron-architect",
-      "cluster": "devops",
-      "files": 3,
-      "kb": 3.9
-    },
-    {
-      "id": "arnabx-cron-studio",
-      "cluster": "devops",
-      "files": 6,
-      "kb": 7.7
-    },
-    {
-      "id": "arnabx-crypto-vault",
-      "cluster": "crypto",
-      "files": 4,
-      "kb": 3.9
-    },
-    {
-      "id": "arnabx-css-alchemy",
-      "cluster": "core",
-      "files": 3,
-      "kb": 3.8
-    },
-    {
-      "id": "arnabx-cyber-vault",
-      "cluster": "crypto",
-      "files": 16,
-      "kb": 14.9
-    },
-    {
-      "id": "arnabx-data-forge",
-      "cluster": "core",
-      "files": 15,
-      "kb": 14.8
-    },
-    {
-      "id": "arnabx-devcli",
-      "cluster": "devops",
-      "files": 18,
-      "kb": 12.1
-    },
-    {
-      "id": "arnabx-devlog",
-      "cluster": "core",
-      "files": 18,
-      "kb": 14.7
-    },
-    {
-      "id": "arnabx-devops-cockpit",
-      "cluster": "devops",
-      "files": 15,
-      "kb": 15.3
-    },
-    {
-      "id": "arnabx-devtools",
-      "cluster": "devops",
-      "files": 3,
-      "kb": 6.2
-    },
-    {
-      "id": "arnabx-diffie-hellman",
-      "cluster": "crypto",
-      "files": 4,
-      "kb": 3.1
-    },
-    {
-      "id": "arnabx-dijkstra-router",
-      "cluster": "math",
-      "files": 4,
-      "kb": 2.5
-    },
-    {
-      "id": "arnabx-docs",
-      "cluster": "core",
-      "files": 15,
-      "kb": 13.9
-    },
-    {
-      "id": "arnabx-ecosystem-hub",
-      "cluster": "devops",
-      "files": 19,
-      "kb": 36.4
-    },
-    {
-      "id": "arnabx-eigen-power",
-      "cluster": "math",
-      "files": 4,
-      "kb": 2.5
-    },
-    {
-      "id": "arnabx-elliptic-curve",
-      "cluster": "core",
-      "files": 3,
-      "kb": 2.2
-    },
-    {
-      "id": "arnabx-git-graph",
-      "cluster": "devops",
-      "files": 11,
-      "kb": 10.4
-    },
-    {
-      "id": "arnabx-hamming-ecc",
-      "cluster": "core",
-      "files": 3,
-      "kb": 2.7
-    },
-    {
-      "id": "arnabx-http-client",
-      "cluster": "core",
-      "files": 3,
-      "kb": 3.9
-    },
-    {
-      "id": "arnabx-huffman-tree",
-      "cluster": "core",
-      "files": 3,
-      "kb": 2.1
-    },
-    {
-      "id": "arnabx-ip-subnet",
-      "cluster": "core",
-      "files": 6,
-      "kb": 7.6
-    },
-    {
-      "id": "arnabx-json-studio",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 3.9
-    },
-    {
-      "id": "arnabx-jwt-auditor",
-      "cluster": "crypto",
-      "files": 4,
-      "kb": 4.3
-    },
-    {
-      "id": "arnabx-jwt-lab",
-      "cluster": "crypto",
-      "files": 10,
-      "kb": 10.2
-    },
-    {
-      "id": "arnabx-kalman-filter",
-      "cluster": "math",
-      "files": 4,
-      "kb": 2.5
-    },
-    {
-      "id": "arnabx-lsm-memtable",
-      "cluster": "core",
-      "files": 3,
-      "kb": 2.8
-    },
-    {
-      "id": "arnabx-markdown-studio",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 3.9
-    },
-    {
-      "id": "arnabx-markov-decision",
-      "cluster": "math",
-      "files": 4,
-      "kb": 3.1
-    },
-    {
-      "id": "arnabx-math-engine",
-      "cluster": "math",
-      "files": 12,
-      "kb": 10.7
-    },
-    {
-      "id": "arnabx-md-studio",
-      "cluster": "webapp",
-      "files": 9,
-      "kb": 9.9
-    },
-    {
-      "id": "arnabx-nexus",
-      "cluster": "devops",
-      "files": 29,
-      "kb": 24.2
-    },
-    {
-      "id": "arnabx-parser-lab",
-      "cluster": "devops",
-      "files": 15,
-      "kb": 13.7
-    },
-    {
-      "id": "arnabx-perf-lab",
-      "cluster": "devops",
-      "files": 11,
-      "kb": 10.2
-    },
-    {
-      "id": "arnabx-qr-decomposition",
-      "cluster": "math",
-      "files": 4,
-      "kb": 3.1
-    },
-    {
-      "id": "arnabx-qr-forge",
-      "cluster": "core",
-      "files": 6,
-      "kb": 8.7
-    },
-    {
-      "id": "arnabx-qubit-bloch",
-      "cluster": "math",
-      "files": 4,
-      "kb": 3.1
-    },
-    {
-      "id": "arnabx-raft-consensus",
-      "cluster": "core",
-      "files": 3,
-      "kb": 2.8
-    },
-    {
-      "id": "arnabx-rayleigh-noise",
-      "cluster": "math",
-      "files": 4,
-      "kb": 2.5
-    },
-    {
-      "id": "arnabx-regex-forge",
-      "cluster": "core",
-      "files": 3,
-      "kb": 4.1
-    },
-    {
-      "id": "arnabx-sentinel",
-      "cluster": "crypto",
-      "files": 19,
-      "kb": 21.6
-    },
-    {
-      "id": "arnabx-simplex-solver",
-      "cluster": "math",
-      "files": 4,
-      "kb": 2.5
-    },
-    {
-      "id": "arnabx-skip-list",
-      "cluster": "core",
-      "files": 3,
-      "kb": 2.7
-    },
-    {
-      "id": "arnabx-sql-sandbox",
-      "cluster": "devops",
-      "files": 3,
-      "kb": 4.9
-    },
-    {
-      "id": "arnabx-svg-forge",
-      "cluster": "core",
-      "files": 9,
-      "kb": 10.1
-    },
-    {
-      "id": "arnabx-time-zone",
-      "cluster": "core",
-      "files": 9,
-      "kb": 9.9
-    },
-    {
-      "id": "arnabx-token-bucket",
-      "cluster": "core",
-      "files": 3,
-      "kb": 2.8
-    },
-    {
-      "id": "arnabx-ui-kit",
-      "cluster": "core",
-      "files": 16,
-      "kb": 14.4
-    },
-    {
-      "id": "arnabx-uuid-lab",
-      "cluster": "core",
-      "files": 6,
-      "kb": 7.6
-    },
-    {
-      "id": "arnabx-webhook-lab",
-      "cluster": "devops",
-      "files": 16,
-      "kb": 15.1
-    },
-    {
-      "id": "arnabx-yaml-json",
-      "cluster": "core",
-      "files": 6,
-      "kb": 7.7
-    },
-    {
-      "id": "arnabx-zero-knowledge",
-      "cluster": "crypto",
-      "files": 4,
-      "kb": 3.1
-    },
-    {
-      "id": "awesome-github-profile-templates",
-      "cluster": "devops",
-      "files": 19,
-      "kb": 16.3
-    },
-    {
-      "id": "bmi-calculator",
-      "cluster": "webapp",
-      "files": 5,
-      "kb": 2.0
+      "lang": "HTML",
+      "stars": 0
     },
     {
       "id": "calculator",
-      "cluster": "webapp",
-      "files": 5,
-      "kb": 1.9
+      "lang": "HTML",
+      "stars": 3
     },
     {
-      "id": "code-editor-pro",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 7.9
+      "id": "bmi-calculator",
+      "lang": "HTML",
+      "stars": 3
+    },
+    {
+      "id": "awesome-github-profile-templates",
+      "lang": "HTML",
+      "stars": 0
     },
     {
       "id": "color-picker",
-      "cluster": "webapp",
-      "files": 5,
-      "kb": 1.4
+      "lang": "HTML",
+      "stars": 3
     },
     {
-      "id": "dice-roller",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 2.7
+      "id": "code-editor-pro",
+      "lang": "HTML",
+      "stars": 1
     },
     {
       "id": "digital-clock",
-      "cluster": "webapp",
-      "files": 5,
-      "kb": 1.6
+      "lang": "HTML",
+      "stars": 3
     },
     {
-      "id": "expense-dashboard",
-      "cluster": "core",
-      "files": 3,
-      "kb": 7.9
-    },
-    {
-      "id": "expense-tracker",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 4.7
+      "id": "dice-roller",
+      "lang": "HTML",
+      "stars": 1
     },
     {
       "id": "file-converter",
-      "cluster": "core",
-      "files": 3,
-      "kb": 7.9
+      "lang": "HTML",
+      "stars": 1
     },
     {
-      "id": "github-readme-generator",
-      "cluster": "devops",
-      "files": 4,
-      "kb": 4.4
-    },
-    {
-      "id": "image-editor",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 7.9
-    },
-    {
-      "id": "kanban-task-manager",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 4.4
+      "id": "expense-dashboard",
+      "lang": "HTML",
+      "stars": 1
     },
     {
       "id": "markdown-editor-pro",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 4.3
+      "lang": "HTML",
+      "stars": 1
+    },
+    {
+      "id": "image-editor",
+      "lang": "HTML",
+      "stars": 1
+    },
+    {
+      "id": "github-readme-generator",
+      "lang": "HTML",
+      "stars": 1
     },
     {
       "id": "music-player",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 7.9
-    },
-    {
-      "id": "nexus-dev-command-center",
-      "cluster": "devops",
-      "files": 3,
-      "kb": 31.1
-    },
-    {
-      "id": "notes-app",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 3.3
+      "lang": "HTML",
+      "stars": 1
     },
     {
       "id": "password-generator",
-      "cluster": "core",
-      "files": 5,
-      "kb": 1.9
+      "lang": "HTML",
+      "stars": 3
     },
     {
-      "id": "password-manager",
-      "cluster": "core",
-      "files": 3,
-      "kb": 7.9
+      "id": "notes-app",
+      "lang": "HTML",
+      "stars": 1
     },
     {
       "id": "pomodoro-timer",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 3.5
+      "lang": "HTML",
+      "stars": 1
     },
     {
-      "id": "qr-code-generator",
-      "cluster": "core",
-      "files": 3,
-      "kb": 7.9
+      "id": "password-manager",
+      "lang": "HTML",
+      "stars": 1
     },
     {
       "id": "quiz-app",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 3.5
-    },
-    {
-      "id": "quote-generator",
-      "cluster": "core",
-      "files": 5,
-      "kb": 1.4
+      "lang": "HTML",
+      "stars": 1
     },
     {
       "id": "rock-paper-scissors",
-      "cluster": "core",
-      "files": 3,
-      "kb": 3.1
+      "lang": "HTML",
+      "stars": 1
+    },
+    {
+      "id": "qr-code-generator",
+      "lang": "HTML",
+      "stars": 1
     },
     {
       "id": "snake-game",
-      "cluster": "webapp",
-      "files": 5,
-      "kb": 2.5
+      "lang": "HTML",
+      "stars": 3
     },
     {
-      "id": "stopwatch",
-      "cluster": "core",
-      "files": 5,
-      "kb": 1.4
-    },
-    {
-      "id": "tic-tac-toe",
-      "cluster": "core",
-      "files": 3,
-      "kb": 3.6
+      "id": "quote-generator",
+      "lang": "HTML",
+      "stars": 3
     },
     {
       "id": "todo-app",
-      "cluster": "webapp",
-      "files": 5,
-      "kb": 2.2
+      "lang": "HTML",
+      "stars": 3
     },
     {
-      "id": "typing-speed-test",
-      "cluster": "core",
-      "files": 3,
-      "kb": 2.9
+      "id": "stopwatch",
+      "lang": "HTML",
+      "stars": 3
     },
     {
-      "id": "unit-converter",
-      "cluster": "core",
-      "files": 3,
-      "kb": 3.0
-    },
-    {
-      "id": "weather-app",
-      "cluster": "webapp",
-      "files": 3,
-      "kb": 9.8
+      "id": "tic-tac-toe",
+      "lang": "HTML",
+      "stars": 1
     }
-  ],
-  "edges": [
-    {
-      "source": "age-calculator",
-      "target": "arnabx-ai-studio",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "arnabx-color-studio",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "arnabx-json-studio",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "arnabx-markdown-studio",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "arnabx-md-studio",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "bmi-calculator",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "calculator",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "code-editor-pro",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "color-picker",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "dice-roller",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "digital-clock",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "expense-tracker",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "image-editor",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "kanban-task-manager",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "markdown-editor-pro",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "music-player",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "notes-app",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "pomodoro-timer",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "quiz-app",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "snake-game",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "todo-app",
-      "cluster": "webapp"
-    },
-    {
-      "source": "age-calculator",
-      "target": "weather-app",
-      "cluster": "webapp"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnab78",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabdas789",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-algo-lab",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-arch-lab",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-base-conv",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-bplus-tree",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-css-alchemy",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-data-forge",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-devlog",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-docs",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-elliptic-curve",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-hamming-ecc",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-http-client",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-huffman-tree",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-ip-subnet",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-lsm-memtable",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-qr-forge",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-raft-consensus",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-regex-forge",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-skip-list",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-svg-forge",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-time-zone",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-token-bucket",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-ui-kit",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-uuid-lab",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "arnabx-yaml-json",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "expense-dashboard",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "file-converter",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "password-generator",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "password-manager",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "qr-code-generator",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "quote-generator",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "rock-paper-scissors",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "stopwatch",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "tic-tac-toe",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "typing-speed-test",
-      "cluster": "core"
-    },
-    {
-      "source": "ai-chatbot",
-      "target": "unit-converter",
-      "cluster": "core"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabdas789.github.io",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabx-cloud-studio",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabx-cron-architect",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabx-cron-studio",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabx-devcli",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabx-devops-cockpit",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabx-devtools",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabx-git-graph",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabx-nexus",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabx-parser-lab",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabx-perf-lab",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabx-sql-sandbox",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "arnabx-webhook-lab",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "awesome-github-profile-templates",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "github-readme-generator",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-ecosystem-hub",
-      "target": "nexus-dev-command-center",
-      "cluster": "devops"
-    },
-    {
-      "source": "arnabx-astar-heuristic",
-      "target": "arnabx-bezier-spline",
-      "cluster": "math"
-    },
-    {
-      "source": "arnabx-astar-heuristic",
-      "target": "arnabx-dijkstra-router",
-      "cluster": "math"
-    },
-    {
-      "source": "arnabx-astar-heuristic",
-      "target": "arnabx-eigen-power",
-      "cluster": "math"
-    },
-    {
-      "source": "arnabx-astar-heuristic",
-      "target": "arnabx-kalman-filter",
-      "cluster": "math"
-    },
-    {
-      "source": "arnabx-astar-heuristic",
-      "target": "arnabx-markov-decision",
-      "cluster": "math"
-    },
-    {
-      "source": "arnabx-astar-heuristic",
-      "target": "arnabx-math-engine",
-      "cluster": "math"
-    },
-    {
-      "source": "arnabx-astar-heuristic",
-      "target": "arnabx-qr-decomposition",
-      "cluster": "math"
-    },
-    {
-      "source": "arnabx-astar-heuristic",
-      "target": "arnabx-qubit-bloch",
-      "cluster": "math"
-    },
-    {
-      "source": "arnabx-astar-heuristic",
-      "target": "arnabx-rayleigh-noise",
-      "cluster": "math"
-    },
-    {
-      "source": "arnabx-astar-heuristic",
-      "target": "arnabx-simplex-solver",
-      "cluster": "math"
-    },
-    {
-      "source": "arnabx-crc32-hardware",
-      "target": "arnabx-crypto-vault",
-      "cluster": "crypto"
-    },
-    {
-      "source": "arnabx-crc32-hardware",
-      "target": "arnabx-cyber-vault",
-      "cluster": "crypto"
-    },
-    {
-      "source": "arnabx-crc32-hardware",
-      "target": "arnabx-diffie-hellman",
-      "cluster": "crypto"
-    },
-    {
-      "source": "arnabx-crc32-hardware",
-      "target": "arnabx-jwt-auditor",
-      "cluster": "crypto"
-    },
-    {
-      "source": "arnabx-crc32-hardware",
-      "target": "arnabx-jwt-lab",
-      "cluster": "crypto"
-    },
-    {
-      "source": "arnabx-crc32-hardware",
-      "target": "arnabx-sentinel",
-      "cluster": "crypto"
-    },
-    {
-      "source": "arnabx-crc32-hardware",
-      "target": "arnabx-zero-knowledge",
-      "cluster": "crypto"
-    }
-  ],
-  "mesh_hash": "59D54BA0A2D0D4179FF2"
+  ]
 }
