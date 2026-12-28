@@ -1,7 +1,7 @@
 
 # [3D-HUD LOCK] Preserve all seven custom 3D HUD SVGs across autonomous sync
 import shutil as _shutil, os as _os
-_HUD_FILES = ["hero-banner.svg", "about-hud.svg", "achievements-hud.svg", "flagship-hud.svg", "kernel-hud.svg", "pillars-hud.svg", "apps-hud.svg", "telemetry-hud.svg", "devlog-hud.svg", "footer-hud.svg"]
+_HUD_FILES = ["hero-banner.svg", "about-hud.svg", "achievements-hud.svg", "flagship-hud.svg", "kernel-hud.svg", "pillars-hud.svg", "apps-hud.svg", "telemetry-hud.svg", "devlog-hud.svg", "velocity-hud.svg", "footer-hud.svg"]
 _HUD_BAK = {}
 for _hf in _HUD_FILES:
     _hp = _os.path.join("assets", _hf)
