@@ -61,7 +61,7 @@
   <circle cx="125" cy="176" r="45" stroke="#00F0FF" stroke-width="8" stroke-dasharray="250 285" stroke-linecap="round" filter="url(#neonGlow)"/>
   <text x="125" y="182" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="21">98%</text>
   <text x="32" y="246" fill="#CBD5E1" font-family="monospace" font-size="9.5">✓ 112+ Autonomous Repos</text>
-  <text x="32" y="264" fill="#CBD5E1" font-family="monospace" font-size="9.5">✓ 393+ Verified Commits</text>
+  <text x="32" y="264" fill="#CBD5E1" font-family="monospace" font-size="9.5">✓ 396+ Verified Commits</text>
   <text x="32" y="282" fill="#CBD5E1" font-family="monospace" font-size="9.5">✓ 31-Pillar Mesh Online</text>
   <rect x="32" y="298" width="186" height="28" rx="6" fill="#00F0FF" fill-opacity="0.18" stroke="#00F0FF"/>
   <text x="125" y="316" text-anchor="middle" fill="#00F0FF" font-family="monospace" font-size="10" font-weight="900">VIEW ROADMAP ↗</text>
