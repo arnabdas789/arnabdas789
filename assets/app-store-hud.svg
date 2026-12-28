@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1">
+  <stop stop-color="#071426"/><stop offset="1" stop-color="#11102d"/>
+ </linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1000" height="650" rx="25" fill="url(#bg)"/>
+<rect x="18" y="18" width="964" height="614" rx="20"
+      fill="none" stroke="#8b5cf6" stroke-opacity=".5"/>
+<path d="M35 130H965" stroke="#8b5cf6" stroke-opacity=".45"/>
+<text x="55" y="70" fill="#8b5cf6" font-size="15" letter-spacing="5"
+      font-family="monospace">ARNABX ECOSYSTEM / V2000</text>
+<text x="55" y="112" fill="#ffffff" font-size="34" font-weight="bold"
+      font-family="Arial">ARNABX APP STORE</text>
+<text x="945" y="108" text-anchor="end" fill="#94a3b8"
+      font-size="13" font-family="monospace">APPLICATION SHOWCASE / MODULE DIRECTORY</text>
+
+        <rect x="55" y="190" width="890" height="78" rx="13"
+              fill="#0b1830" stroke="#8b5cf6" stroke-opacity=".45"/>
+        <circle cx="88" cy="229" r="17" fill="#8b5cf6" fill-opacity=".2"
+                stroke="#8b5cf6"/>
+        <text x="88" y="235" text-anchor="middle" fill="#8b5cf6"
+              font-size="16" font-weight="bold">01</text>
+        <text x="125" y="222" fill="#f8fafc" font-size="20"
+              font-weight="bold">MASTER PORTAL</text>
+        <text x="125" y="246" fill="#94a3b8" font-size="13">Central ecosystem command interface</text>
+        <text x="910" y="236" text-anchor="end" fill="#8b5cf6"
+              font-size="17" font-weight="bold">LIVE</text>
+        
+        <rect x="55" y="295" width="890" height="78" rx="13"
+              fill="#0b1830" stroke="#8b5cf6" stroke-opacity=".45"/>
+        <circle cx="88" cy="334" r="17" fill="#8b5cf6" fill-opacity=".2"
+                stroke="#8b5cf6"/>
+        <text x="88" y="340" text-anchor="middle" fill="#8b5cf6"
+              font-size="16" font-weight="bold">02</text>
+        <text x="125" y="327" fill="#f8fafc" font-size="20"
+              font-weight="bold">NEXUS COMMAND CENTER</text>
+        <text x="125" y="351" fill="#94a3b8" font-size="13">Developer workspace and task control</text>
+        <text x="910" y="341" text-anchor="end" fill="#8b5cf6"
+              font-size="17" font-weight="bold">CORE</text>
+        
+        <rect x="55" y="400" width="890" height="78" rx="13"
+              fill="#0b1830" stroke="#8b5cf6" stroke-opacity=".45"/>
+        <circle cx="88" cy="439" r="17" fill="#8b5cf6" fill-opacity=".2"
+                stroke="#8b5cf6"/>
+        <text x="88" y="445" text-anchor="middle" fill="#8b5cf6"
+              font-size="16" font-weight="bold">03</text>
+        <text x="125" y="432" fill="#f8fafc" font-size="20"
+              font-weight="bold">WEATHER PRO</text>
+        <text x="125" y="456" fill="#94a3b8" font-size="13">Forecast and live weather experience</text>
+        <text x="910" y="446" text-anchor="end" fill="#8b5cf6"
+              font-size="17" font-weight="bold">DATA</text>
+        
+        <rect x="55" y="505" width="890" height="78" rx="13"
+              fill="#0b1830" stroke="#8b5cf6" stroke-opacity=".45"/>
+        <circle cx="88" cy="544" r="17" fill="#8b5cf6" fill-opacity=".2"
+                stroke="#8b5cf6"/>
+        <text x="88" y="550" text-anchor="middle" fill="#8b5cf6"
+              font-size="16" font-weight="bold">04</text>
+        <text x="125" y="537" fill="#f8fafc" font-size="20"
+              font-weight="bold">ARNABX DEVCLI</text>
+        <text x="125" y="561" fill="#94a3b8" font-size="13">Python automation and developer tools</text>
+        <text x="910" y="551" text-anchor="end" fill="#8b5cf6"
+              font-size="17" font-weight="bold">TOOLS</text>
+        
+<text x="55" y="610" fill="#64748b" font-size="12"
+      font-family="monospace">ARNAB DAS • OPEN-SOURCE ARCHITECT • ARNABX</text>
+<circle cx="940" cy="600" r="5" fill="#8b5cf6" filter="url(#glow)"/>
+</svg>

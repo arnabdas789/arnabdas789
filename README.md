@@ -12,6 +12,10 @@
 
 ![Engineering Pillars 4-Quadrant Matrix HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/pillars-matrix-hud.svg)
 
+![ArnabX App Store HUD](./assets/app-store-hud.svg)
+
+![Autonomous Sync Feed HUD](./assets/sync-feed-hud.svg)
+
 ### Open-Source Architect • 31-Pillar ArnabX Ecosystem
 
 ![Core Architectural Stack HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/arsenal-hud.svg)
