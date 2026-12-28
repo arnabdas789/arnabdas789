@@ -8,6 +8,8 @@
 </p>
 
 <p align="center">
+<p align="center"><img src="https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/live-telemetry.svg" alt="ArnabX Live Benchmark Telemetry" width="100%"/></p>
+
   <a href="https://github.com/arnabdas789/arnab-x-zkp"><img src="https://github.com/arnabdas789/arnabdas789/raw/main/assets/card-zkp.svg" width="24%" alt="ZKP"/></a>
   <a href="https://github.com/arnabdas789/arnab-x-wasm"><img src="https://github.com/arnabdas789/arnabdas789/raw/main/assets/card-wasm.svg" width="24%" alt="WASM"/></a>
   <a href="https://github.com/arnabdas789/arnab-x-lag"><img src="https://github.com/arnabdas789/arnabdas789/raw/main/assets/card-raft.svg" width="24%" alt="RAFT"/></a>
@@ -20,7 +22,7 @@
 
 ![Hard Engineering Issues Solved](https://github.com/arnabdas789/arnabdas789/raw/main/assets/hard-issues-hud.svg)
 
-![Live Contribution Telemetry](https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/live-telemetry.svgarnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg)
+![Live Contribution Telemetry](https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg)
 
 <details>
 <summary><b>⚡ EXPAND FULL 15-HUD TELEMETRY &amp; ARCHITECTURE ARCHIVE</b></summary>
