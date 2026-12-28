@@ -233,7 +233,7 @@ font-size:1.25rem;margin-top:8px}
         <a class="btn b1" href="./quantum-zk/">⚛️ Quantum & ZKP v8</a><a class="btn b2" href="./ai-core/">🧠 AI Core v7</a><a class="btn b3" href="./telemetry/">📊 Telemetry</a><a class="btn b1" href="./terminal/">💻 Web Terminal</a><a class="btn b3" href="./nexus-3d/">🌐 3D Nexus (100)</a><a class="btn b1" href="./lab/">⚡ 15-Engine Super-Lab</a>
         <a class="btn b2" href="https://arnabdas789.github.io/arnabx-ops-tower/">🛰️ Live Ops Tower</a>
         <a class="btn b3" href="https://arnab78.vercel.app/">🌐 Master Portal</a>
-        <a class="btn b4" href="https://github.com/arnabdas789">🐙 GitHub Profile</a>
+        <a class="btn b4" href="https://github.comarnabdas789/arnabdas789/issues/new?title=Guestbook+Message&body=%40arnabdas789+">🐙 GitHub Profile</a>
       </div>
     </div>
   </div>
@@ -816,7 +816,7 @@ function flt(){
   const loadFeed=async()=>{
     if(!feed)return;
     try{
-      const r=await fetch('https://github.com');
+      const r=await fetch('https://github.comarnabdas789/arnabdas789/issues?state=all&per_page=6');
       const items=await r.json();
       if(!Array.isArray(items)||!items.length){
         feed.innerHTML='<div class="v6-msg"><div class="v6-msg-body">No public messages yet. Click <b>+ POST COMMENT</b> to be the first!</div></div>';
