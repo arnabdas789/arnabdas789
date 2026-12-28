@@ -68,3 +68,7 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=arnabdas789&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 </div>
+
+---
+
+![ArnabX Quantum Closing Deck](https://github.com/arnabdas789/arnabdas789/raw/main/assets/footer-hud.svg)
