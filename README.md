@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.comarnab-x-zkp"><img src="https://github.comcard-zkp.svg" width="24%" alt="ZKP"/></a>
-  <a href="https://github.comarnab-x-wasm"><img src="https://github.comcard-wasm.svg" width="24%" alt="WASM"/></a>
-  <a href="https://github.comarnab-x-lag"><img src="https://github.comcard-raft.svg" width="24%" alt="RAFT"/></a>
-  <a href="https://github.comarnab-x-sql"><img src="https://github.comcard-sql.svg" width="24%" alt="SQL"/></a>
+  <a href="https://github.com/arnabdas789/arnab-x-zkp"><img src="https://github.com/arnabdas789/arnabdas789/raw/main/assets/card-zkp.svg" width="24%" alt="ZKP"/></a>
+  <a href="https://github.com/arnabdas789/arnab-x-wasm"><img src="https://github.com/arnabdas789/arnabdas789/raw/main/assets/card-wasm.svg" width="24%" alt="WASM"/></a>
+  <a href="https://github.com/arnabdas789/arnab-x-lag"><img src="https://github.com/arnabdas789/arnabdas789/raw/main/assets/card-raft.svg" width="24%" alt="RAFT"/></a>
+  <a href="https://github.com/arnabdas789/arnab-x-sql"><img src="https://github.com/arnabdas789/arnabdas789/raw/main/assets/card-sql.svg" width="24%" alt="SQL"/></a>
 </p>
 
 ![Live Contribution Telemetry](https://githubusercontent.comarnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg)
