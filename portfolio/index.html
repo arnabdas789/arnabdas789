@@ -896,5 +896,33 @@ function flt(){
   })();
   </script>
 
+
+  <!-- V11000-NEURAL-CANVAS -->
+  <canvas id="v11-stars" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;opacity:.55"></canvas>
+  <script>
+  (()=>{
+    const c=document.getElementById('v11-stars');
+    if(!c)return;
+    const x=c.getContext('2d');
+    let w,h,pts=[];
+    const rs=()=>{w=c.width=innerWidth;h=c.height=innerHeight;pts=Array.from({length:48},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45}));};
+    rs();addEventListener('resize',rs);
+    const loop=()=>{
+      x.clearRect(0,0,w,h);
+      for(let i=0;i<pts.length;i++){
+        const a=pts[i];a.x+=a.vx;a.y+=a.vy;
+        if(a.x<0||a.x>w)a.vx*=-1;if(a.y<0||a.y>h)a.vy*=-1;
+        x.fillStyle='#38bdf8';x.beginPath();x.arc(a.x,a.y,1.8,0,6.28);x.fill();
+        for(let j=i+1;j<pts.length;j++){
+          const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+          if(d<130){x.strokeStyle=`rgba(168,85,247,${1-d/130})`;x.lineWidth=.7;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke();}
+        }
+      }
+      requestAnimationFrame(loop);
+    };
+    loop();
+  })();
+  </script>
+
 </body>
 </html>

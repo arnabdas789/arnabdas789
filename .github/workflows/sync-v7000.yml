@@ -1,33 +1,36 @@
-name: Sync V8000 & V7000 Cybernetic HUDs
+name: ArnabX V11000 Autonomous Multiverse Sync
 on:
   push:
     branches: [main]
     paths:
       - 'scripts/**'
   schedule:
-    - cron: '30 */6 * * *'
+    - cron: '15 */6 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  sync-huds:
+  multiverse-sync:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Build V8000 & V7000 HUDs
+      - name: Execute All Telemetry & Visual Engines
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python scripts/sync_v7000.py
+          python scripts/build_v10000_part1.py
+          python scripts/build_v10000_part2.py
           python scripts/build_v9000.py
-      - name: Commit & Push Updated HUDs
+          python scripts/sync_v7000.py
+          python scripts/sync_mentions.py
+      - name: Commit & Push Live Assets
         run: |
           git config user.name "arnabx-bot"
           git config user.email "actions@github.com"
-          git add assets/v9000-titan-command.svg assets/v9000-flagship-grid.svg assets/v7000-cyber-core.svg assets/v7000-tech-dna.svg README.md
-          git diff --staged --quiet || (git commit -m "chore(v8000): sync Apex Overlord & Cybernetic Reactor HUDs" && git push)
+          git add assets/*.svg README.md
+          git diff --staged --quiet || (git commit -m "chore(v11000): autonomous multiverse telemetry sync" && git push)
