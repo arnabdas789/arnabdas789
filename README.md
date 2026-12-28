@@ -38,7 +38,7 @@
 
 | Featured App / Pillar | Action |
 | :--- | :---: |
-| **🌐 Master Portal** — *31-Pillar Hub* | [Launch App](https://arnab78.vercel.app) |
+| **🌐 Master Portal** — *31-Pillar Hub* | [[![Launch App](https://shields.io)](https://github.io)](https://arnab78.vercel.app) |
 | **💸 Expense Tracker** — *Finance & Budget* | [Open Repo](https://github.com/arnabdas789/expense-tracker) |
 | **📋 Kanban Task Manager** — *Workflow* | [Open Repo](https://github.com/arnabdas789/kanban-task-manager) |
 | **🌦️ Weather Pro** — *Live Telemetry & Forecast* | [Open Repo](https://github.com/arnabdas789/weather-pro) |

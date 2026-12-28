@@ -384,6 +384,29 @@ inp.addEventListener('keydown', e => {
   const list = document.getElementById("ax-cmd-list");
   const btn = document.getElementById("ax-cmd-btn");
 
+  // [v500.0 DYNAMIC MANIFEST UPLINK]
+  fetch("./arnabx_global_manifest.json")
+    .then(r => r.ok ? r.json() : null)
+    .then(data => {
+      if (!data) return;
+      const items = Array.isArray(data) ? data : (data.repositories || data.repos || Object.values(data));
+      const existing = new Set(ENGINES.map(e => e.name.toLowerCase()));
+      items.forEach(repo => {
+        const name = typeof repo === "string" ? repo : (repo.name || repo.repo || "");
+        if (name && !existing.has(name.toLowerCase())) {
+          existing.add(name.toLowerCase());
+          ENGINES.push({
+            name: name,
+            desc: (repo.description || repo.desc || "ArnabX Autonomous Ecosystem Module").slice(0, 75),
+            tag: (repo.pillar || repo.category || repo.language || "ARNABX").toUpperCase(),
+            url: "https://github.com" + name
+          });
+        }
+      });
+      input.placeholder = `// Search all ${ENGINES.length} ArnabX Engines (zkp, wasm, sql, kv, lag)...`;
+    }).catch(() => {});
+
+
   function render(q) {
     const term = (q || "").toLowerCase().trim();
     const filtered = ENGINES.filter(e => e.name.toLowerCase().includes(term) || e.desc.toLowerCase().includes(term) || e.tag.toLowerCase().includes(term));
