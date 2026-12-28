@@ -19,13 +19,13 @@
   <polygon points="22,6 978,6 994,22 994,228 978,244 22,244 6,228 6,22" fill="url(#bgA)" stroke="url(#borderA)" stroke-width="2.2"/>
   <polygon points="27,13 973,13 987,27 987,223 973,237 27,237 13,223 13,27" stroke="#1E293B" stroke-width="1" stroke-dasharray="10 5"/>
 
-  <!-- Top Window Dots & System Path -->
+  <!-- Top Window Dots &amp; System Path -->
   <circle cx="34" cy="30" r="4.5" fill="#FF2A5F"/>
   <circle cx="50" cy="30" r="4.5" fill="#F59E0B"/>
   <circle cx="66" cy="30" r="4.5" fill="#10B981"/>
   <text x="86" y="34" fill="#38BDF8" font-family="monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">arnabdas789/ABOUT_ME.SYS — 3D NEURAL PROFILE</text>
 
-  <!-- Main Title & Bio -->
+  <!-- Main Title &amp; Bio -->
   <text x="32" y="72" fill="#F8FAFC" font-family="sans-serif" font-weight="800" font-size="23">Full-Stack Systems Architect &amp; AI / Security Engineer</text>
   <text x="32" y="102" fill="#94A3B8" font-family="sans-serif" font-size="14.5">Architecting zero-backend browser engines, autonomous Python DevOps pipelines,</text>
   <text x="32" y="124" fill="#94A3B8" font-family="sans-serif" font-size="14.5">and interactive 3D simulations across Cryptography, Quantum, ML &amp; Distributed VMs.</text>

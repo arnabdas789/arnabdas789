@@ -26,7 +26,7 @@
   <text x="528" y="90" fill="#F8FAFC" font-family="monospace" font-size="11">Qubit Bloch Simulator • N-Body Orbital Gravity • Lorenz Chaos</text>
   <text x="528" y="112" fill="#94A3B8" font-family="monospace" font-size="10">STACK: HTML5 Canvas • 4D Polytope Engine • Linear Algebra</text>
 
-  <!-- Q3: AI & DSP -->
+  <!-- Q3: AI &amp; DSP -->
   <rect x="24" y="144" width="466" height="86" rx="8" fill="#260A18" stroke="#FF2A5F" stroke-width="1.5"/>
   <text x="42" y="168" fill="#FF2A5F" font-family="monospace" font-size="13" font-weight="900">🤖 AI, MACHINE LEARNING &amp; SIGNAL PROCESSING</text>
   <text x="42" y="190" fill="#F8FAFC" font-family="monospace" font-size="11">K-Means Clustering • 1024-pt DFT Analyzer • Kalman &amp; Markov</text>

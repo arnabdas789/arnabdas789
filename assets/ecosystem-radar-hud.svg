@@ -11,7 +11,7 @@
   <circle cx="172" cy="92" r="4" fill="#10B981"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
   <circle cx="118" cy="144" r="4" fill="#A855F7"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" repeatCount="indefinite"/></circle>
   
-    <text x="310" y="72" fill="#E2E8F0" font-family="monospace" font-size="10.5" font-weight="800">PYTHON // AI & CRYPTO</text>
+    <text x="310" y="72" fill="#E2E8F0" font-family="monospace" font-size="10.5" font-weight="800">PYTHON // AI &amp; CRYPTO</text>
     <rect x="540" y="61" width="540" height="12" rx="6" fill="#0B224D"/>
     <rect x="540" y="61" width="468.0" height="12" rx="6" fill="#00F0FF"/>
     <text x="1165" y="72" text-anchor="end" fill="#00F0FF" font-family="monospace" font-size="11" font-weight="900">42%</text>

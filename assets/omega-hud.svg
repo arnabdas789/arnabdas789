@@ -17,7 +17,7 @@
   </defs>
   <polygon points="18,6 982,6 994,18 994,192 982,204 18,204 6,192 6,18" fill="url(#oBg)" stroke="url(#oBrd)" stroke-width="2"/>
 
-  <!-- Left: Rotating Elliptic Curve & ZKP Shield -->
+  <!-- Left: Rotating Elliptic Curve &amp; ZKP Shield -->
   <g transform="translate(145, 105)">
     <polygon points="0,-72 62,-36 62,36 0,72 -62,36 -62,-36" stroke="#00F5D4" stroke-width="1.8" fill="#041824" filter="url(#oGlw)">
       <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="12s" repeatCount="indefinite"/>
@@ -29,7 +29,7 @@
     <text x="0" y="13" text-anchor="middle" fill="#00F5D4" font-family="monospace" font-size="9" font-weight="800">secp256k1</text>
   </g>
 
-  <!-- Right: Cryptographic Ledger & Consensus Telemetry -->
+  <!-- Right: Cryptographic Ledger &amp; Consensus Telemetry -->
   <g transform="translate(310, 34)">
     <text x="0" y="12" fill="#FBBF24" font-family="monospace" font-size="13" font-weight="900" letter-spacing="2">OMEGA CRYPTOGRAPHIC &amp; CONSENSUS LEDGER [v1000.0]</text>
     <text x="0" y="34" fill="#94A3B8" font-family="monospace" font-size="11">CURVE: <tspan fill="#00F5D4" font-weight="800">secp256k1 Schnorr</tspan>  •  COMMITMENT: <tspan fill="#A855F7" font-weight="800">Pedersen</tspan>  •  WAL: <tspan fill="#10B981" font-weight="800">CRC32 + Raft</tspan></text>

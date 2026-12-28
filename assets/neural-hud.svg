@@ -26,7 +26,7 @@
   </g>
   <text x="165" y="194" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="9.5" font-weight="800" letter-spacing="1.4">NEURAL TOPOLOGY [4-5-3]</text>
 
-  <!-- Right: AI, ML & DFT Signal Processing Telemetry -->
+  <!-- Right: AI, ML &amp; DFT Signal Processing Telemetry -->
   <text x="335" y="34" fill="#00F5D4" font-family="monospace" font-size="13" font-weight="900" letter-spacing="2">AI, ML &amp; DFT SIGNAL SPECTRUM ENGINE [v1100.0]</text>
   <text x="335" y="54" fill="#94A3B8" font-family="monospace" font-size="11">MODELS: <tspan fill="#FFFFFF" font-weight="800">K-Means • Kalman Filter • Markov</tspan>  •  FFT/DFT: <tspan fill="#10B981" font-weight="800">REAL-TIME DSP</tspan></text>
 
