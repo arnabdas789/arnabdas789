@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.io">
-    <img src="https://githubusercontent.com" alt="ArnabX Modern Holographic Portfolio HUD" width="100%" />
+    <img src="assets/v5000-showcase-hud.svg" alt="ArnabX Modern Holographic Portfolio HUD" width="100%" />
   </a>
 </p>
 
