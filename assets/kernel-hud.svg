@@ -1,0 +1,49 @@
+<svg width="1000" height="210" viewBox="0 0 1000 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="kBg" x1="0" y1="0" x2="1000" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#02050E"/>
+      <stop offset="50%" stop-color="#071229"/>
+      <stop offset="100%" stop-color="#02050E"/>
+    </linearGradient>
+    <linearGradient id="kBrd" x1="0" y1="0" x2="1000" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FF2A5F"/>
+    </linearGradient>
+    <filter id="kGlw" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <polygon points="18,6 982,6 994,18 994,192 982,204 18,204 6,192 6,18" fill="url(#kBg)" stroke="url(#kBrd)" stroke-width="2"/>
+  <rect x="6" y="6" width="988" height="28" fill="#061024" fill-opacity="0.9"/>
+  <circle cx="26" cy="20" r="5" fill="#FF2A5F"/>
+  <circle cx="44" cy="20" r="5" fill="#FBBF24"/>
+  <circle cx="62" cy="20" r="5" fill="#10B981"/>
+  <text x="500" y="24" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="800" letter-spacing="2">ARNABX-KERNEL // AUTONOMOUS TELEMETRY &amp; SWARM SHELL [v600.0]</text>
+
+  <g font-family="monospace" font-size="12">
+    <text x="26" y="60" fill="#00F5D4" font-weight="800">arnabx@singularity:~$ <tspan fill="#F8FAFC" font-weight="400">systemctl status arnabx-mesh --pillars=31 --repos=112</tspan></text>
+    <text x="26" y="84" fill="#10B981" font-weight="800">● arnabx-mesh.service <tspan fill="#CBD5E1" font-weight="400">- Autonomous 10-HUD Cybernetic Ecosystem Engine</tspan></text>
+    <text x="44" y="106" fill="#94A3B8">Loaded: <tspan fill="#38BDF8">loaded (/etc/systemd/system/arnabx-mesh.service; enabled)</tspan></text>
+    <text x="44" y="128" fill="#94A3B8">Active: <tspan fill="#10B981" font-weight="800">active (running)</tspan> • Merkle Root: <tspan fill="#FBBF24">VERIFIED [SHA-256]</tspan> • Latency: <tspan fill="#00F5D4">0.42ms</tspan></text>
+    <text x="26" y="154" fill="#00F5D4" font-weight="800">arnabx@singularity:~$ <tspan fill="#FF2A5F">./launch_neural_portal --mode=4d-hyper</tspan></text>
+    <text x="26" y="178" fill="#CBD5E1">[OK] Mounted 112+ Repositories | Ready for Neural Search [Ctrl+K] <tspan fill="#00F5D4" font-weight="900">█<animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></tspan></text>
+  </g>
+
+  <g transform="translate(760, 52)">
+    <rect x="0" y="0" width="206" height="130" rx="8" fill="#040918" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="14" y="22" fill="#38BDF8" font-family="monospace" font-size="10.5" font-weight="800">SWARM LOAD // LIVE</text>
+    <text x="14" y="46" fill="#94A3B8" font-family="monospace" font-size="10">ZKP CRYPTO</text>
+    <rect x="14" y="52" width="178" height="6" rx="3" fill="#0F172A"/>
+    <rect x="14" y="52" width="152" height="6" rx="3" fill="#00F5D4" filter="url(#kGlw)"><animate attributeName="width" values="130;172;145;152" dur="2.4s" repeatCount="indefinite"/></rect>
+
+    <text x="14" y="76" fill="#94A3B8" font-family="monospace" font-size="10">QUANTUM SIM</text>
+    <rect x="14" y="82" width="178" height="6" rx="3" fill="#0F172A"/>
+    <rect x="14" y="82" width="140" height="6" rx="3" fill="#A855F7" filter="url(#kGlw)"><animate attributeName="width" values="165;120;158;140" dur="1.9s" repeatCount="indefinite"/></rect>
+
+    <text x="14" y="106" fill="#94A3B8" font-family="monospace" font-size="10">RAFT CONSENSUS</text>
+    <rect x="14" y="112" width="178" height="6" rx="3" fill="#0F172A"/>
+    <rect x="14" y="112" width="166" height="6" rx="3" fill="#FF2A5F" filter="url(#kGlw)"><animate attributeName="width" values="148;176;160;166" dur="2.1s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>

@@ -10,6 +10,9 @@
   <img src="./assets/flagship-hud.svg" alt="Flagship Distributed and Swarm Engines HUD" width="100%" />
 </div>
 
+
+![Autonomous Kernel Telemetry HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/kernel-hud.svg)
+
 ### 🧠 Engineering Pillars & Architecture Matrix
 
 | Domain | Core Engines Built | Stack |
@@ -39,11 +42,11 @@
 | Featured App / Pillar | Action |
 | :--- | :---: |
 | **🌐 Master Portal** — *31-Pillar Hub* | [[![Launch 4D Portal](https://img.shields.io/badge/LAUNCH_4D_PORTAL-00F5D4?style=for-the-badge&logo=vercel&logoColor=020617)](https://github.io)](https://arnab78.vercel.app) |
-| **💸 Expense Tracker** — *Finance & Budget* | ![Open Repo](https://img.shields.io/badge/OPEN_REPO-38BDF8?style=flat-square&logo=github&logoColor=020617)(https://github.com/arnabdas789/expense-tracker) |
-| **📋 Kanban Task Manager** — *Workflow* | ![Open Repo](https://img.shields.io/badge/OPEN_REPO-38BDF8?style=flat-square&logo=github&logoColor=020617)(https://github.com/arnabdas789/kanban-task-manager) |
-| **🌦️ Weather Pro** — *Live Telemetry & Forecast* | ![Open Repo](https://img.shields.io/badge/OPEN_REPO-38BDF8?style=flat-square&logo=github&logoColor=020617)(https://github.com/arnabdas789/weather-pro) |
-| **🖥️ Nexus Command Center** — *Developer Workspace* | ![Open Repo](https://img.shields.io/badge/OPEN_REPO-38BDF8?style=flat-square&logo=github&logoColor=020617)(https://github.com/arnabdas789/nexus-dev-command-center) |
-| **🛠️ ArnabX DevCLI** — *Python Automation CLI* | ![Open Repo](https://img.shields.io/badge/OPEN_REPO-38BDF8?style=flat-square&logo=github&logoColor=020617)(https://github.com/arnabdas789/arnabx-devcli) |
+| **💸 Expense Tracker** — *Finance & Budget* | [![Open Repo](https://img.shields.io/badge/OPEN_REPO-38BDF8?style=flat-square&logo=github&logoColor=020617)](https://github.com/arnabdas789/expense-tracker) |
+| **📋 Kanban Task Manager** — *Workflow* | [![Open Repo](https://img.shields.io/badge/OPEN_REPO-38BDF8?style=flat-square&logo=github&logoColor=020617)](https://github.com/arnabdas789/kanban-task-manager) |
+| **🌦️ Weather Pro** — *Live Telemetry & Forecast* | [![Open Repo](https://img.shields.io/badge/OPEN_REPO-38BDF8?style=flat-square&logo=github&logoColor=020617)](https://github.com/arnabdas789/weather-pro) |
+| **🖥️ Nexus Command Center** — *Developer Workspace* | [![Open Repo](https://img.shields.io/badge/OPEN_REPO-38BDF8?style=flat-square&logo=github&logoColor=020617)](https://github.com/arnabdas789/nexus-dev-command-center) |
+| **🛠️ ArnabX DevCLI** — *Python Automation CLI* | [![Open Repo](https://img.shields.io/badge/OPEN_REPO-38BDF8?style=flat-square&logo=github&logoColor=020617)](https://github.com/arnabdas789/arnabx-devcli) |
 
 ---
 
