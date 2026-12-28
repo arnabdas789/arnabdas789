@@ -319,5 +319,89 @@ inp.addEventListener('keydown', e => {
 })();
 </script>
 
+
+<!-- [v400.0 NEURAL-COMMAND-OS PALETTE] -->
+<style>
+  #ax-cmd-btn {
+    position: fixed; bottom: 20px; right: 20px; z-index: 9998;
+    background: rgba(4, 9, 24, 0.92); color: #00F5D4;
+    border: 1.5px solid #00F5D4; border-radius: 999px;
+    padding: 10px 18px; font-family: monospace; font-weight: 800; font-size: 12px;
+    cursor: pointer; box-shadow: 0 0 20px rgba(0, 245, 212, 0.35);
+    backdrop-filter: blur(12px); transition: all 0.2s ease;
+  }
+  #ax-cmd-btn:hover { background: #00F5D4; color: #020617; transform: scale(1.05); }
+  #ax-cmd-modal {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(1, 2, 8, 0.82); backdrop-filter: blur(16px);
+    align-items: flex-start; justify-content: center; padding-top: 10vh;
+  }
+  #ax-cmd-modal.open { display: flex; }
+  .ax-cmd-box {
+    width: min(640px, 92vw); background: #050B18;
+    border: 1.5px solid #38BDF8; border-radius: 14px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.85), 0 0 30px rgba(56, 189, 248, 0.25);
+    overflow: hidden; font-family: monospace;
+  }
+  #ax-cmd-input {
+    width: 100%; padding: 16px 20px; background: #020612; border: none;
+    border-bottom: 1px solid #1E293B; color: #F8FAFC; font-size: 15px;
+    font-family: monospace; outline: none;
+  }
+  #ax-cmd-list { max-height: 340px; overflow-y: auto; padding: 8px; }
+  .ax-cmd-item {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 11px 14px; border-radius: 8px; color: #CBD5E1;
+    text-decoration: none; font-size: 13px; transition: background 0.15s;
+  }
+  .ax-cmd-item:hover { background: rgba(0, 245, 212, 0.14); color: #00F5D4; }
+  .ax-cmd-tag {
+    font-size: 10px; padding: 3px 8px; border-radius: 999px;
+    background: #0F172A; color: #38BDF8; border: 1px solid #1E293B;
+  }
+</style>
+<button id="ax-cmd-btn" title="Press Ctrl+K or /">⚡ NEURAL SEARCH [CTRL+K]</button>
+<div id="ax-cmd-modal">
+  <div class="ax-cmd-box">
+    <input id="ax-cmd-input" type="text" placeholder="// Search 112+ ArnabX Engines (zkp, wasm, sql, kv, lag, chaos)..." autocomplete="off"/>
+    <div id="ax-cmd-list"></div>
+  </div>
+</div>
+<script>
+(function(){
+  const ENGINES = [
+    { name: "arnab-x-zkp", desc: "secp256k1 Schnorr ZKP + Pedersen Commitments", tag: "CRYPTO", url: "https://github.com" },
+    { name: "arnab-x-wasm", desc: "Spec-Compliant WebAssembly (.wasm) Binary Emitter", tag: "VM / WASM", url: "https://github.com" },
+    { name: "arnab-x-lag", desc: "5-Node Raft Consensus + CRC32 WAL Engine", tag: "DISTRIBUTED", url: "https://github.com" },
+    { name: "arnab-x-sql", desc: "MVCC Snapshot-Isolated Relational SQL Engine", tag: "DATABASE", url: "https://github.com" },
+    { name: "arnab-x-kv", desc: "Log-Structured Merge-Tree (LSM) Storage Engine", tag: "STORAGE", url: "https://github.com" },
+    { name: "das-x-arnab", desc: "AST Blast-Radius & Autonomous Swarm Module", tag: "SWARM", url: "https://github.com" },
+    { name: "GitHub Profile HUD", desc: "v300.0 9-HUD 3D/4D Cybernetic Profile", tag: "PROFILE", url: "https://github.com" },
+    { name: "All 112+ Repositories", desc: "Browse Full ArnabX Open-Source Directory", tag: "INDEX", url: "https://github.com" }
+  ];
+  const modal = document.getElementById("ax-cmd-modal");
+  const input = document.getElementById("ax-cmd-input");
+  const list = document.getElementById("ax-cmd-list");
+  const btn = document.getElementById("ax-cmd-btn");
+
+  function render(q) {
+    const term = (q || "").toLowerCase().trim();
+    const filtered = ENGINES.filter(e => e.name.toLowerCase().includes(term) || e.desc.toLowerCase().includes(term) || e.tag.toLowerCase().includes(term));
+    list.innerHTML = filtered.map(e => `<a class="ax-cmd-item" href="${e.url}" target="_blank" rel="noopener"><div><strong style="color:#F8FAFC">${e.name}</strong><div style="font-size:11px;color:#94A3B8;margin-top:2px">${e.desc}</div></div><span class="ax-cmd-tag">${e.tag}</span></a>`).join("") || `<div style="padding:16px;color:#64748B;text-align:center">No matching engine found.</div>`;
+  }
+  function openModal() { modal.classList.add("open"); input.value = ""; render(""); setTimeout(() => input.focus(), 30); }
+  function closeModal() { modal.classList.remove("open"); }
+
+  btn.addEventListener("click", openModal);
+  modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+  input.addEventListener("input", () => render(input.value));
+  document.addEventListener("keydown", (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); modal.classList.contains("open") ? closeModal() : openModal(); }
+    else if (e.key === "/" && !modal.classList.contains("open") && document.activeElement.tagName !== "INPUT") { e.preventDefault(); openModal(); }
+    else if (e.key === "Escape" && modal.classList.contains("open")) { closeModal(); }
+  });
+})();
+</script>
+
 </body>
 </html>
