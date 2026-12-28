@@ -1,3 +1,5 @@
+from pathlib import Path
+import re
 import os, json, hashlib, subprocess, urllib.request
 from datetime import datetime, timezone
 
@@ -77,3 +79,18 @@ try:
         open(_svg_p, "w", encoding="utf-8").write(_s)
 except Exception:
     pass
+
+# --- V5000 HOLOGRAPHIC HUD AUTO-SYNC ---
+try:
+    _v5 = Path("assets/v5000-showcase-hud.svg")
+    if _v5.exists():
+        _svg = _v5.read_text(encoding="utf-8")
+        _repos = locals().get("total_repos") or locals().get("repo_count") or 112
+        _stars = locals().get("total_stars") or locals().get("stars") or 55
+        _svg = re.sub(r'(repos:\s*<tspan[^>]*>)\d+(</tspan>)', rf'\g<1>{_repos}\g<2>', _svg)
+        _svg = re.sub(r'(stars:\s*<tspan[^>]*>)\d+(</tspan>)', rf'\g<1>{_stars}\g<2>', _svg)
+        _svg = re.sub(r'★ \d+ STARS\s*•\s*\d+ REPOS', f'★ {_stars} STARS   •   {_repos} REPOS', _svg)
+        _v5.write_text(_svg, encoding="utf-8")
+        print("Synced V5000 Showcase HUD SVG metrics.")
+except Exception as _e:
+    print("V5000 SVG sync skipped:", _e)

@@ -202,6 +202,24 @@ font-size:1.25rem;margin-top:8px}
 .v5-dev.d1{width:34px;height:22px}.v5-dev.d2{width:18px;height:24px}.v5-dev.d3{width:11px;height:18px}
 @media(max-width:960px){.v5-grid{grid-template-columns:1fr}.v5-cards{grid-template-columns:1fr}.v5-dock{grid-template-columns:1fr}}
 
+
+/* V6000-GUESTBOOK-CLI */
+.v6-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin:26px 0}
+.v6-panel{background:linear-gradient(155deg,#071426ee,#0c1026ee);border:1px solid #38bdf855;border-radius:20px;padding:22px;box-shadow:0 16px 44px #0008}
+.v6-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #1e3a5f}
+.v6-head h3{margin:0;font-size:.92rem;letter-spacing:.14em;color:#67e8f9}
+.v6-btn{background:#0ea5e926;border:1px solid #38bdf8;color:#e0f2fe;padding:6px 12px;border-radius:8px;font-size:.68rem;font-weight:800;text-decoration:none;letter-spacing:.1em}
+.v6-btn:hover{background:#0ea5e944}
+.v6-feed{display:flex;flex-direction:column;gap:10px;max-height:270px;overflow-y:auto}
+.v6-msg{background:#060f1f;border:1px solid #1e3a5f;border-radius:10px;padding:10px 12px;font-size:.78rem}
+.v6-msg-top{display:flex;justify-content:space-between;color:#7dd3fc;font-family:monospace;font-size:.7rem;margin-bottom:4px}
+.v6-msg-body{color:#cbd5e1;line-height:1.45;word-break:break-word}
+.v6-cli-out{background:#040914;border:1px solid #1e293b;border-radius:10px;padding:12px;height:205px;overflow-y:auto;font-family:monospace;font-size:.74rem;color:#94a3b8;line-height:1.55;margin-bottom:10px}
+.v6-cli-in{display:flex;gap:8px;align-items:center;background:#040914;border:1px solid #38bdf855;border-radius:8px;padding:8px 10px}
+.v6-cli-in span{color:#34d399;font-family:monospace;font-size:.78rem;font-weight:700}
+.v6-cli-in input{flex:1;background:transparent;border:none;color:#f8fafc;font-family:monospace;font-size:.78rem;outline:none}
+@media(max-width:860px){.v6-grid{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -336,6 +354,34 @@ font-size:1.25rem;margin-top:8px}
           <span style="color:#34d399;font-weight:900;font-size:.75rem;letter-spacing:.1em">● ACTIVE</span>
         </div>
       </div>
+    </div>
+  </section>
+
+
+  <!-- V6000-GUESTBOOK-CLI -->
+  <section class="v6-grid" aria-label="Live Guestbook and ArnabX CLI">
+    <div class="v6-panel">
+      <div class="v6-head">
+        <h3>● LIVE GUESTBOOK &amp; @MENTIONS</h3>
+        <a class="v6-btn" href="https://github.com+" target="_blank" rel="noopener">+ POST COMMENT</a>
+      </div>
+      <div class="v6-feed" id="v6-feed">
+        <div class="v6-msg"><div class="v6-msg-body">Connecting to GitHub Comm-Link API...</div></div>
+      </div>
+    </div>
+    <div class="v6-panel">
+      <div class="v6-head">
+        <h3>&gt;_ ARNABX INTERACTIVE TERMINAL</h3>
+        <span style="color:#34d399;font-family:monospace;font-size:.68rem">v6.0 READY</span>
+      </div>
+      <div class="v6-cli-out" id="v6-cli-out">
+        <div>ArnabX Cybernetic Shell v6.0 [Termux-Synced]</div>
+        <div>Type <span style="color:#67e8f9">help</span>, <span style="color:#67e8f9">repos</span>, <span style="color:#67e8f9">stack</span>, <span style="color:#67e8f9">guestbook</span>, or <span style="color:#67e8f9">clear</span>.</div>
+      </div>
+      <form class="v6-cli-in" id="v6-cli-form">
+        <span>arnabx@hud:~$</span>
+        <input id="v6-cli-input" type="text" placeholder="enter command (e.g. help)..." autocomplete="off"/>
+      </form>
     </div>
   </section>
 
@@ -759,6 +805,57 @@ function flt(){
       });
     });
   });
+})();
+</script>
+
+
+<script>
+/* V6000-GUESTBOOK-CLI-JS */
+(()=>{
+  const feed=document.getElementById('v6-feed');
+  const loadFeed=async()=>{
+    if(!feed)return;
+    try{
+      const r=await fetch('https://github.com');
+      const items=await r.json();
+      if(!Array.isArray(items)||!items.length){
+        feed.innerHTML='<div class="v6-msg"><div class="v6-msg-body">No public messages yet. Click <b>+ POST COMMENT</b> to be the first!</div></div>';
+        return;
+      }
+      feed.innerHTML=items.map(it=>{
+        const u=(it.user&&it.user.login)||'guest';
+        const d=(it.updated_at||'').slice(0,10);
+        const txt=(it.body||it.title||'').replace(/</g,'&lt;').slice(0,180);
+        return `<div class="v6-msg"><div class="v6-msg-top"><span>@${u}</span><span>${d}</span></div><div class="v6-msg-body">${txt}</div></div>`;
+      }).join('');
+    }catch(e){
+      feed.innerHTML='<div class="v6-msg"><div class="v6-msg-body">GitHub API rate-limited. View live feed on GitHub Issues.</div></div>';
+    }
+  };
+  loadFeed();
+
+  const form=document.getElementById('v6-cli-form');
+  const inp=document.getElementById('v6-cli-input');
+  const out=document.getElementById('v6-cli-out');
+  if(form&&inp&&out){
+    const cmds={
+      help:'Commands: repos | stack | guestbook | status | clear',
+      repos:'112+ Public Repositories | 31 Architecture Pillars | 98 Engines',
+      stack:'AI Systems, ZKP Cryptography, Rust/WASM, Raft Consensus, Full-Stack Web',
+      guestbook:'Click "+ POST COMMENT" on the left panel to leave a live GitHub mention!',
+      status:'MESH ONLINE // Merkle Root E0D46209C8A97FF0B3036C1A // 100% Operational'
+    };
+    form.addEventListener('submit',e=>{
+      e.preventDefault();
+      const q=inp.value.trim().toLowerCase();
+      if(!q)return;
+      if(q==='clear'){out.innerHTML='';inp.value='';return;}
+      const res=cmds[q]||`Unknown command: ${q.replace(/</g,'&lt;')}. Try "help".`;
+      out.innerHTML+=`<div><span style="color:#34d399">$ ${q.replace(/</g,'&lt;')}</span><br/>${res}</div>`;
+      out.scrollTop=out.scrollHeight;
+      inp.value='';
+    });
+  }
 })();
 </script>
 
