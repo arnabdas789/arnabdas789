@@ -1,24 +1,9 @@
+# ARNAB DAS
 ![Arnab Das Cyber HUD Banner](https://github.com/arnabdas789/arnabdas789/raw/main/assets/hero-banner.svg)
 
 [![Launch 4D Master Portal](https://github.com/arnabdas789/arnabdas789/raw/main/assets/portal-dock.svg)](https://arnabdas789.github.io/arnabdas789/)
 
-![About Me HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/about-hud.svg)
-
-![My System Achievements HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/achievements-hud.svg)
-
-![Flagship Distributed and Swarm Engines HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/flagship-hud.svg)
-
-![Autonomous Kernel Telemetry HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/kernel-hud.svg)
-
-![Engineering Pillars 4-Quadrant Matrix HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/pillars-matrix-hud.svg)
-
-![ArnabX App Store HUD](./assets/app-store-hud.svg)
-
-![Autonomous Sync Feed HUD](./assets/sync-feed-hud.svg)
-
-### Open-Source Architect • 31-Pillar ArnabX Ecosystem
-
-![Core Architectural Stack HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/arsenal-hud.svg)
+## Open-Source Architect | 31-Pillar ArnabX Ecosystem
 
 <p>
   <a href="https://arnab78.vercel.app"><img src="https://img.shields.io/badge/Master_Portal-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white" /></a>
@@ -28,8 +13,6 @@
 </p>
 
 <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /></p>
-
-</div>
 
 ---
 
@@ -45,8 +28,6 @@
 | **🛠️ ArnabX DevCLI** — *Python Automation CLI* | [![Open Repo](https://img.shields.io/badge/OPEN_REPO-38BDF8?style=flat-square&logo=github&logoColor=020617)](https://github.com/arnabdas789/arnabx-devcli) |
 
 ---
-
-![Live Autonomous DevLog HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/devlog-hud.svg)
 
 ### ⚡ Latest Auto-Synced Updates ([View Full DevLog](./DAILY.md))
 
@@ -72,14 +53,25 @@
 
 ---
 
+---
+
+<details>
+<summary><strong>Explore the ArnabX HUD Gallery</strong> — Open all visual modules</summary>
+
+![About Me HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/about-hud.svg)
+![My System Achievements HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/achievements-hud.svg)
+![Flagship Distributed and Swarm Engines HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/flagship-hud.svg)
+![Autonomous Kernel Telemetry HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/kernel-hud.svg)
+![Engineering Pillars 4-Quadrant Matrix HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/pillars-matrix-hud.svg)
+![ArnabX App Store HUD](./assets/app-store-hud.svg)
+![Autonomous Sync Feed HUD](./assets/sync-feed-hud.svg)
+![Core Architectural Stack HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/arsenal-hud.svg)
+![Live Autonomous DevLog HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/devlog-hud.svg)
 ![Neural Velocity Radar HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/velocity-hud.svg)
-
 ![Quantum Holographic Core HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/quantum-core-hud.svg)
-
 ![Neural Synapse and DFT Spectrum HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/neural-hud.svg)
-
 ![ArnabX Swarm Topology HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/topology-hud.svg)
-
 ![Omega Cryptographic Ledger HUD](https://github.com/arnabdas789/arnabdas789/raw/main/assets/omega-hud.svg)
-
 ![ArnabX Quantum Closing Deck](https://github.com/arnabdas789/arnabdas789/raw/main/assets/footer-hud.svg)
+
+</details>
