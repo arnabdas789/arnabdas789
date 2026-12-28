@@ -157,6 +157,51 @@ font-size:1.25rem;margin-top:8px}
 .v4-identity h2{font-size:2.2rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* V5000-HOLOGRAPHIC-STAGE */
+.v5-stage{position:relative;margin:28px 0;padding:28px;border-radius:26px;border:1px solid #38bdf877;background:radial-gradient(circle at 18% 15%,#0e2948 0%,#071122 52%,#040814 100%);box-shadow:0 0 55px #0ea5e926,inset 0 0 40px #38bdf814;overflow:hidden;isolation:isolate}
+.v5-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.65;pointer-events:none}
+.v5-inner{position:relative;z-index:1}
+.v5-topbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-bottom:16px;border-bottom:1px solid #38bdf833}
+.v5-brand{font-size:.72rem;font-weight:900;letter-spacing:.22em;color:#67e8f9;display:flex;align-items:center;gap:8px}
+.v5-pulse{width:8px;height:8px;border-radius:50%;background:#22d3ee;box-shadow:0 0 12px #22d3ee;animation:v5pulse 2s infinite}
+@keyframes v5pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.8)}}
+.v5-nav{display:flex;gap:8px;flex-wrap:wrap}
+.v5-nav button{background:#0b1c33cc;border:1px solid #38bdf844;color:#bae6fd;padding:6px 12px;border-radius:8px;font-size:.66rem;font-weight:800;letter-spacing:.12em;cursor:pointer;transition:.2s}
+.v5-nav button.active,.v5-nav button:hover{background:#0ea5e933;border-color:#67e8f9;color:#fff;box-shadow:0 0 16px #22d3ee44}
+.v5-title-wrap{text-align:center;margin:22px 0 26px}
+.v5-kicker{font-size:.68rem;letter-spacing:.24em;color:#a78bfa;font-weight:800}
+.v5-title{font-size:clamp(1.8rem,4.4vw,3.1rem);font-weight:900;letter-spacing:-.04em;margin:6px 0;background:linear-gradient(90deg,#e0f2fe,#67e8f9,#c084fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.v5-grid{display:grid;grid-template-columns:1.05fr 1.95fr;gap:18px;align-items:stretch}
+.v5-ide{background:#060d1acc;backdrop-filter:blur(12px);border:1px solid #38bdf855;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 16px 40px #0008}
+.v5-ide-head{background:#0b172a;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1e3a5f}
+.v5-dots{display:flex;gap:6px}.v5-dots span{width:9px;height:9px;border-radius:50%}
+.v5-ide-file{font-size:.68rem;color:#7dd3fc;font-family:monospace}
+.v5-ide-body{display:grid;grid-template-columns:92px 1fr;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.72rem;line-height:1.65;flex:1}
+.v5-tree{background:#050b16;padding:12px 10px;border-right:1px solid #1e293b;color:#64748b;font-size:.65rem}
+.v5-tree div{padding:3px 4px;border-radius:4px}.v5-tree .sel{color:#67e8f9;background:#0ea5e91f}
+.v5-code{padding:12px 14px;color:#cbd5e1;overflow-x:auto;margin:0}
+.v5-code .kw{color:#c084fc}.v5-code .fn{color:#38bdf8}.v5-code .str{color:#34d399}.v5-code .cm{color:#64748b}
+.v5-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;perspective:1000px}
+.v5-card{position:relative;background:linear-gradient(160deg,#0c1e38dd,#13112fdd);backdrop-filter:blur(12px);border:1px solid #38bdf866;border-radius:18px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;transform-style:preserve-3d;box-shadow:0 12px 30px #0007}
+.v5-card:nth-child(2){border-color:#a855f788;box-shadow:0 12px 32px #9333ea26}
+.v5-card:hover{transform:translateY(-6px) rotateX(3deg) rotateY(-3deg);border-color:#67e8f9;box-shadow:0 18px 42px #22d3ee33}
+.v5-card-vis{height:108px;border-radius:12px;margin-bottom:12px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;border:1px solid #ffffff1a;background:radial-gradient(circle at 50% 40%,#1d4ed855,#090d1e)}
+.v5-card:nth-child(2) .v5-card-vis{background:radial-gradient(circle at 50% 40%,#7e22ce66,#0d091f)}
+.v5-card:nth-child(3) .v5-card-vis{background:radial-gradient(circle at 50% 40%,#0891b266,#061320)}
+.v5-badge{position:absolute;top:8px;left:8px;font-size:.58rem;font-weight:900;letter-spacing:.12em;padding:3px 7px;border-radius:6px;background:#020617cc;color:#67e8f9;border:1px solid #38bdf855}
+.v5-card h3{font-size:.95rem;color:#f8fafc;margin:0 0 6px;letter-spacing:-.02em}
+.v5-card p{font-size:.74rem;color:#94a3b8;line-height:1.55;margin:0 0 12px}
+.v5-metrics{display:flex;justify-content:space-between;font-size:.66rem;color:#7dd3fc;padding-top:10px;border-top:1px solid #33415588;font-weight:700}
+.v5-dock{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.v5-dock-box{background:#071326cc;border:1px solid #2dd4bf44;border-radius:14px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.v5-dock-box h4{margin:0 0 4px;font-size:.72rem;letter-spacing:.16em;color:#5eead4}
+.v5-dock-box p{margin:0;font-size:.76rem;color:#cbd5e1}
+.v5-devices{display:flex;align-items:flex-end;gap:6px}
+.v5-dev{border:1.5px solid #38bdf8;border-radius:4px;background:#0ea5e922}
+.v5-dev.d1{width:34px;height:22px}.v5-dev.d2{width:18px;height:24px}.v5-dev.d3{width:11px;height:18px}
+@media(max-width:960px){.v5-grid{grid-template-columns:1fr}.v5-cards{grid-template-columns:1fr}.v5-dock{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -176,6 +221,123 @@ font-size:1.25rem;margin-top:8px}
   </div>
 
 
+
+
+  <!-- V5000-HOLOGRAPHIC-STAGE -->
+  <section class="v5-stage" aria-label="ArnabX V5000 Holographic Showcase">
+    <canvas class="v5-canvas" id="v5-constellation"></canvas>
+    <div class="v5-inner">
+      <div class="v5-topbar">
+        <div class="v5-brand"><span class="v5-pulse"></span> ARNABX.DEV // HOLOGRAPHIC HUD V5000</div>
+        <div class="v5-nav" role="tablist">
+          <button class="active" data-v5filter="all">ALL SYSTEMS</button>
+          <button data-v5filter="ai">NEURAL AI</button>
+          <button data-v5filter="web">CYBER WEB</button>
+          <button data-v5filter="quantum">QUANTUM CORE</button>
+        </div>
+      </div>
+
+      <div class="v5-title-wrap">
+        <div class="v5-kicker">ARNAB DAS // SYSTEMS ARCHITECT &amp; FULL-STACK ENGINEER</div>
+        <h2 class="v5-title">MODERN CYBERNETIC PORTFOLIO</h2>
+      </div>
+
+      <div class="v5-grid">
+        <div class="v5-ide">
+          <div class="v5-ide-head">
+            <div class="v5-dots"><span style="background:#f87171"></span><span style="background:#fbbf24"></span><span style="background:#34d399"></span></div>
+            <span class="v5-ide-file">arnabx_kernel.ts — LIVE TELEMETRY</span>
+          </div>
+          <div class="v5-ide-body">
+            <div class="v5-tree">
+              <div class="sel">▸ kernel.ts</div>
+              <div>&nbsp;&nbsp;neural.rs</div>
+              <div>&nbsp;&nbsp;mesh.json</div>
+              <div>&nbsp;&nbsp;zkp_auth.go</div>
+              <div>&nbsp;&nbsp;wasm_ui.js</div>
+            </div>
+            <pre class="v5-code"><span class="cm">// ArnabX Ecosystem Runtime v5.0</span>
+<span class="kw">export const</span> <span class="fn">bootEcosystem</span> = () =&gt; ({
+  repos: <span class="str">112</span>,
+  pillars: <span class="str">31</span>,
+  merkleRoot: <span class="str">"E0D46209...6C1A"</span>,
+  status: <span class="str">"ONLINE // ZERO-LATENCY"</span>
+});</pre>
+          </div>
+        </div>
+
+        <div class="v5-cards" id="v5-cards">
+          <article class="v5-card" data-cat="ai">
+            <div>
+              <div class="v5-card-vis">
+                <span class="v5-badge">AI / NEURAL</span>
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 3"/>
+                  <circle cx="32" cy="32" r="12" stroke="#67e8f9" stroke-width="2"/>
+                  <path d="M10 32H54M32 10V54M17 17L47 47M47 17L17 47" stroke="#38bdf855" stroke-width="1"/>
+                </svg>
+              </div>
+              <h3>PROJECT NEURA // AI</h3>
+              <p>Autonomous neural command engine with real-time GitHub API telemetry and multi-agent orchestration.</p>
+            </div>
+            <div class="v5-metrics"><span>★ 55 STARS</span><span>99.9% UPTIME</span></div>
+          </article>
+
+          <article class="v5-card" data-cat="web">
+            <div>
+              <div class="v5-card-vis">
+                <span class="v5-badge">WEB / MATRIX</span>
+                <svg width="72" height="56" viewBox="0 0 72 56" fill="none">
+                  <rect x="8" y="24" width="10" height="24" rx="2" stroke="#c084fc" stroke-width="1.6"/>
+                  <rect x="24" y="14" width="12" height="34" rx="2" stroke="#e879f9" stroke-width="1.6"/>
+                  <rect x="42" y="8" width="12" height="40" rx="2" stroke="#38bdf8" stroke-width="1.6"/>
+                  <rect x="58" y="20" width="8" height="28" rx="2" stroke="#a855f7" stroke-width="1.6"/>
+                </svg>
+              </div>
+              <h3>CYBERNET DEVSUITE</h3>
+              <p>Next-gen web engineering suite powering Expense Tracker, Kanban Manager, Weather Pro &amp; DevTools.</p>
+            </div>
+            <div class="v5-metrics"><span>112 REPOS</span><span>31 PILLARS</span></div>
+          </article>
+
+          <article class="v5-card" data-cat="quantum">
+            <div>
+              <div class="v5-card-vis">
+                <span class="v5-badge">CRYPTO / ZKP</span>
+                <svg width="68" height="60" viewBox="0 0 68 60" fill="none">
+                  <ellipse cx="34" cy="30" rx="26" ry="11" transform="rotate(-22 34 30)" stroke="#22d3ee" stroke-width="1.6"/>
+                  <ellipse cx="34" cy="30" rx="26" ry="11" transform="rotate(22 34 30)" stroke="#818cf8" stroke-width="1.6"/>
+                  <circle cx="34" cy="30" r="5" fill="#67e8f9"/>
+                </svg>
+              </div>
+              <h3>QUANTUM MESH // ZKP</h3>
+              <p>Cryptographic Merkle verification, Raft consensus simulation, and high-speed WASM compute kernels.</p>
+            </div>
+            <div class="v5-metrics"><span>SHA-256 VERIFIED</span><span>WASM CORE</span></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="v5-dock">
+        <div class="v5-dock-box">
+          <div>
+            <h4>RESPONSIVE LAYOUT PREVIEW</h4>
+            <p>Adaptive 4K Desktop, Tablet &amp; Mobile Termux-verified rendering</p>
+          </div>
+          <div class="v5-devices" aria-hidden="true">
+            <div class="v5-dev d1"></div><div class="v5-dev d2"></div><div class="v5-dev d3"></div>
+          </div>
+        </div>
+        <div class="v5-dock-box">
+          <div>
+            <h4>LATEST ACHIEVEMENTS</h4>
+            <p>446+ Commits • 112 Active Repositories • 15-HUD Telemetry Online</p>
+          </div>
+          <span style="color:#34d399;font-weight:900;font-size:.75rem;letter-spacing:.1em">● ACTIVE</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- V4000-FUTURE-IDENTITY -->
   <section class="v4-identity" aria-labelledby="v4-title">
@@ -561,5 +723,44 @@ function flt(){
   render();
 })();
 </script>
+
+<script>
+/* V5000-HOLOGRAPHIC-JS */
+(()=>{
+  const c=document.getElementById('v5-constellation');
+  if(c&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+    const ctx=c.getContext('2d');
+    let w,h,pts=[];
+    const resize=()=>{w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;
+      pts=Array.from({length:28},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45}));};
+    resize();window.addEventListener('resize',resize);
+    const draw=()=>{
+      ctx.clearRect(0,0,w,h);
+      for(let i=0;i<pts.length;i++){
+        const a=pts[i];a.x+=a.vx;a.y+=a.vy;
+        if(a.x<0||a.x>w)a.vx*=-1;if(a.y<0||a.y>h)a.vy*=-1;
+        ctx.fillStyle='#67e8f9';ctx.beginPath();ctx.arc(a.x,a.y,1.6,0,Math.PI*2);ctx.fill();
+        for(let j=i+1;j<pts.length;j++){
+          const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+          if(d<115){ctx.strokeStyle=`rgba(56,189,248,${(1-d/115)*.35})`;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}
+        }
+      }
+      requestAnimationFrame(draw);
+    };
+    draw();
+  }
+  document.querySelectorAll('[data-v5filter]').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('[data-v5filter]').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      const f=btn.dataset.v5filter;
+      document.querySelectorAll('#v5-cards .v5-card').forEach(card=>{
+        card.style.display=(f==='all'||card.dataset.cat===f)?'flex':'none';
+      });
+    });
+  });
+})();
+</script>
+
 </body>
 </html>
