@@ -4,6 +4,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com+">
+    <img src="assets/live-mentions-hud.svg" alt="ArnabX Live Mentions and Comments HUD" width="100%" />
+  </a>
+</p>
+
 [![ArnabX AI Dev Suite 3D Workstation](https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/ai-dev-suite-hud.svg)](https://arnabdas789.github.io/arnabdas789/)
 
 <p align="center">
