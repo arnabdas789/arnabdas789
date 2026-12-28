@@ -11,15 +11,10 @@
 </p>
 
 <!-- MENTIONS-DIR-START -->
-### 🌐 Live Open-Source Contributors & Maintainers Directory *(Click any `@username` to view their GitHub Profile)*
-| User Profile | Role | Project Repository | Latest Message / Reply | Thread |
-| :--- | :--- | :--- | :--- | :--- |
-| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`brunnojob/reporelief`](https://github.com/brunnojob/reporelief) | Hi! I would like to work on this issue. | `2026-12-27` |
-| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`VN-Vtuber-Phrolova/waifu-agent-office`](https://github.com/VN-Vtuber-Phrolova/waifu-agent-office) | Hi! I would like to work on this issue. | `2026-12-27` |
-| <a href="https://github.com/BuiThanhNghiaDTU19122004"><img src="https://github.com/BuiThanhNghiaDTU19122004.png?size=24" width="20" height="20" valign="middle"/> <b>@BuiThanhNghiaDTU19122004</b></a> | `MAINTAINER / DEV` | [`VN-Vtuber-Phrolova/waifu-agent-office`](https://github.com/VN-Vtuber-Phrolova/waifu-agent-office) | ok feel free to do that for me | `2026-12-27` |
-| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`VN-Vtuber-Phrolova/waifu-agent-office`](https://github.com/VN-Vtuber-Phrolova/waifu-agent-office) | Hi! I would like to work on this issue. | `2026-12-27` |
-| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`VN-Vtuber-Phrolova/waifu-agent-office`](https://github.com/VN-Vtuber-Phrolova/waifu-agent-office) | Hi! I would like to work on this issue. | `2026-12-27` |
-| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=24" width="20" height="20" valign="middle"/> <b>@arnabdas789</b></a> | `ARNABX AUTHOR` | [`brunnojob/reporelief`](https://github.com/brunnojob/reporelief) | Hi! I would like to work on this issue as well. | `2026-12-27` |
+### 🌐 Live Contributors & Maintainers *(Tap `@username` for Profile)*
+| User & Repo | Live Message |
+| :--- | :--- |
+| <a href="https://github.com/arnabdas789"><img src="https://github.com/arnabdas789.png?size=32" width="22" height="22" valign="middle"/> <b>@arnabdas789</b></a><br/><sub><a href="https://github.com/arnabdas789/arnabdas789">arnabdas789/arnabdas789</a> • 2026-12-28</sub> | Comm-Link Online! Click here to post a public comment or @arnabdas789 me... |
 <!-- MENTIONS-DIR-END -->
 
 <!-- LEGACY-HUDS-COLLAPSED -->
