@@ -1,14 +1,11 @@
-<!-- V1Q-QUADRILLION-START -->
+<!-- V1S-SEXTILLION-START -->
 <p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v1q-quadrillion-monolith.svg" width="100%" alt="ARNABX V1Q Quadrillion Omega"/></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v1s-sextillion-monolith.svg" width="100%" alt="ARNABX V1S Sextillion Omega"/></a>
 </p>
 <p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v1q-fractal-quantum-art.svg" width="100%" alt="V1Q Computed Mandelbrot Quantum Field"/></a>
+  <a href="https://github.com/arnabdas789/arnabdas789/blob/main/arnabx_v1s_sextillion_manifest.json"><img src="assets/v1s-ast-telemetry.svg" width="100%" alt="V1S AST & Codebase Telemetry"/></a>
 </p>
-<p align="center">
-  <img src="assets/v1t-hourly-heatmap.svg" width="100%" alt="24-Hour Commit Velocity Matrix"/>
-</p>
-<!-- V1Q-QUADRILLION-END -->
+<!-- V1S-SEXTILLION-END -->
 
 <!-- V20B-INFINITY-START -->
 <p align="center">
