@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1676 >>
+stream
+BT
+/F1 18 Tf
+50 750 Td
+(ARNAB DAS (ARNABX)) Tj
+/F1 10 Tf
+0 -17 Td (AI Systems Architect & Full-Stack Builder) Tj
+0 -17 Td (Location: West Bengal, India | GitHub: github.com/arnabdas789 | X: @arnabdas_789) Tj
+0 -17 Td (Portal: https://github.io | Live App: https://vercel.app) Tj
+0 -17 Td (---------------------------------------------------------------------------) Tj
+0 -17 Td (PROFESSIONAL SUMMARY) Tj
+0 -17 Td (AI Systems Architect & Full-Stack Builder with 112+ public repositories.) Tj
+0 -17 Td (Experienced in building autonomous agent workflows, 3D Web HUDs, full-stack) Tj
+0 -17 Td (React/TypeScript apps, native Kotlin/Jetpack Compose Android apps, and Python) Tj
+0 -17 Td (CLI/CI-CD automation pipelines.) Tj
+0 -17 Td () Tj
+0 -17 Td (CORE TECHNICAL STACK) Tj
+0 -17 Td (- Frontend & UI: React, TypeScript, JavaScript \(ES6+\), HTML5, CSS3, Tailwind CSS) Tj
+0 -17 Td (- Backend & Systems: Node.js, Python, REST APIs, Distributed Systems, WebSockets) Tj
+0 -17 Td (- Mobile Development: Kotlin, Jetpack Compose, Material 3, MVVM Architecture) Tj
+0 -17 Td (- DevOps & Automation: Git, GitHub Actions, Linux / Termux, Automated Telemetry) Tj
+0 -17 Td () Tj
+0 -17 Td (KEY PROJECTS & ECOSYSTEM HIGHLIGHTS) Tj
+0 -17 Td (* ArnabX 4D Master Portal: 3D Web HUD & automated ecosystem hub \(112+ repos\)) Tj
+0 -17 Td (* ArnabX DevTools Suite: Developer productivity tools & automated CI workflows) Tj
+0 -17 Td (* Expense Tracker Pro: Interactive financial analytics & budget management app) Tj
+0 -17 Td (* Kanban Task Manager: Agile sprint board with real-time state persistence) Tj
+0 -17 Td (* Weather Pro Dashboard: Live meteorological API client with dynamic forecasting) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001969 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2039
+%%EOF

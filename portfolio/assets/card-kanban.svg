@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#f59e0b" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  
+        <line x1="160" y1="140" x2="400" y2="225" stroke="#f59e0b" stroke-width="1.5" opacity="0.4"/>
+        <line x1="640" y1="140" x2="400" y2="225" stroke="#f59e0b" stroke-width="1.5" opacity="0.4"/>
+        <line x1="200" y1="320" x2="600" y2="320" stroke="#f59e0b" stroke-width="1.5" opacity="0.4"/>
+        <circle cx="160" cy="140" r="8" fill="#f59e0b">
+          <animate attributeName="cx" values="160;240;160" dur="4s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="640" cy="140" r="8" fill="#f59e0b">
+          <animate attributeName="cy" values="140;210;140" dur="3.5s" repeatCount="indefinite"/>
+        </circle>
+  <rect x="24" y="24" width="752" height="402" rx="18" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="3" fill="#f59e0b" opacity="0.7">
+    <animate attributeName="y" values="24;422;24" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="58" cy="58" r="6" fill="#f59e0b">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="76" y="63" fill="#f59e0b" font-family="monospace" font-size="15" font-weight="bold">ARNABX // LIVE MODULE</text>
+  <text x="400" y="215" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="36" font-weight="bold" letter-spacing="2">KANBAN MANAGER</text>
+  <text x="400" y="258" text-anchor="middle" fill="#f59e0b" font-family="monospace" font-size="18" font-weight="bold">AGILE SPRINT // STATE BOARD</text>
+</svg>

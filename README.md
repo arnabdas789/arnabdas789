@@ -1,5 +1,17 @@
+<!-- V250000-QUANTUM-START -->
 <p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v20000-singularity-hero.svg" width="100%"/></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v250000-quantum-banner.svg" width="100%" alt="ARNABX V250000 Quantum Banner"/></a>
+</p>
+<p align="center">
+  <img src="assets/v250000-lang-matrix.svg" width="100%" alt="V250000 Language Telemetry"/>
+</p>
+<p align="center">
+  <a href="https://github.com/arnabdas789?tab=repositories"><img src="assets/v250000-architecture-mesh.svg" width="100%" alt="V250000 8-Core Systems Mesh"/></a>
+</p>
+<!-- V250000-QUANTUM-END -->
+
+<p align="center">
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v100000-infinity-hero.svg" width="100%"/></a>
 </p>
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v8-btn-portfolio.svg" width="32%"/></a>

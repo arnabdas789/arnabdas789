@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f1224"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#f43f5e" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  
+    <path d="M 100 290 Q 250 220 400 290 T 700 290" fill="none" stroke="#f43f5e" stroke-width="3" opacity="0.6">
+      <animate attributeName="d" values="M 100 290 Q 250 220 400 290 T 700 290;M 100 290 Q 250 360 400 290 T 700 290;M 100 290 Q 250 220 400 290 T 700 290" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+  <rect x="24" y="24" width="752" height="402" rx="18" fill="none" stroke="#f43f5e" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="3" fill="#f43f5e" opacity="0.7">
+    <animate attributeName="y" values="24;422;24" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="58" cy="58" r="6" fill="#f43f5e">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="76" y="63" fill="#f43f5e" font-family="monospace" font-size="15" font-weight="bold">ARNABX // LIVE MODULE</text>
+  <text x="400" y="215" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="36" font-weight="bold" letter-spacing="2">ANDROID COMPOSE</text>
+  <text x="400" y="258" text-anchor="middle" fill="#f43f5e" font-family="monospace" font-size="18" font-weight="bold">KOTLIN // JETPACK MATERIAL 3</text>
+</svg>

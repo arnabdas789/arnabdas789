@@ -94,3 +94,6 @@ try:
         print("Synced V5000 Showcase HUD SVG metrics.")
 except Exception as _e:
     print("V5000 SVG sync skipped:", _e)
+
+import subprocess, os
+subprocess.run(["python", os.path.join(os.path.dirname(__file__), "v250000_quantum_singularity.py")], check=False)
