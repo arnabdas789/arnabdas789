@@ -1,0 +1,902 @@
+[
+  {
+    "file": ".github/workflows/arnabx-ci.yml",
+    "bytes": 573
+  },
+  {
+    "file": ".github/workflows/arnabx-v500k-autonomous.yml",
+    "bytes": 1323
+  },
+  {
+    "file": ".github/workflows/ecosystem-pipeline.yml",
+    "bytes": 785
+  },
+  {
+    "file": ".github/workflows/pacman.yml",
+    "bytes": 482
+  },
+  {
+    "file": ".github/workflows/snake.yml",
+    "bytes": 605
+  },
+  {
+    "file": ".github/workflows/sync-mentions.yml",
+    "bytes": 882
+  },
+  {
+    "file": ".github/workflows/sync-v7000.yml",
+    "bytes": 1054
+  },
+  {
+    "file": ".github/workflows/telemetry-hud.yml",
+    "bytes": 689
+  },
+  {
+    "file": ".github/workflows/telemetry-pulse.yml",
+    "bytes": 706
+  },
+  {
+    "file": ".github/workflows/watchdog.yml",
+    "bytes": 967
+  },
+  {
+    "file": ".gitignore",
+    "bytes": 9
+  },
+  {
+    "file": "ARCHITECTURE_10YR_BLUEPRINT.md",
+    "bytes": 18251
+  },
+  {
+    "file": "AUDIT.md",
+    "bytes": 278
+  },
+  {
+    "file": "DAILY.md",
+    "bytes": 1058
+  },
+  {
+    "file": "LICENSE",
+    "bytes": 1066
+  },
+  {
+    "file": "LIVE_DIRECTORY.md",
+    "bytes": 13098
+  },
+  {
+    "file": "README.md",
+    "bytes": 9942
+  },
+  {
+    "file": "arnabx-ai-agent-hub/.github/ISSUE_TEMPLATE/add-resource.yml",
+    "bytes": 452
+  },
+  {
+    "file": "arnabx-ai-agent-hub/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 216
+  },
+  {
+    "file": "arnabx-ai-agent-hub/.github/workflows/validate.yml",
+    "bytes": 382
+  },
+  {
+    "file": "arnabx-ai-agent-hub/.github/workflows/weekly-maintenance.yml",
+    "bytes": 615
+  },
+  {
+    "file": "arnabx-ai-agent-hub/.gitignore",
+    "bytes": 41
+  },
+  {
+    "file": "arnabx-ai-agent-hub/CODE_OF_CONDUCT.md",
+    "bytes": 331
+  },
+  {
+    "file": "arnabx-ai-agent-hub/CONTRIBUTING.md",
+    "bytes": 520
+  },
+  {
+    "file": "arnabx-ai-agent-hub/LICENSE",
+    "bytes": 676
+  },
+  {
+    "file": "arnabx-ai-agent-hub/README.md",
+    "bytes": 387
+  },
+  {
+    "file": "arnabx-ai-agent-hub/benchmark-logs/season3-report.csv",
+    "bytes": 279
+  },
+  {
+    "file": "arnabx-ai-agent-hub/link-report.txt",
+    "bytes": 183
+  },
+  {
+    "file": "arnabx-ai-agent-hub/monitor-logs/health-report.csv",
+    "bytes": 350
+  },
+  {
+    "file": "arnabx-ai-agent-hub/package.json",
+    "bytes": 263
+  },
+  {
+    "file": "arnabx-ai-agent-hub/resources/agent-frameworks.json",
+    "bytes": 655
+  },
+  {
+    "file": "arnabx-ai-agent-hub/scripts/check-links.js",
+    "bytes": 1078
+  },
+  {
+    "file": "arnabx-ai-agent-hub/scripts/live-monitor.js",
+    "bytes": 2104
+  },
+  {
+    "file": "arnabx-ai-agent-hub/scripts/season3-benchmark.js",
+    "bytes": 1278
+  },
+  {
+    "file": "arnabx-ai-agent-hub/scripts/validate.js",
+    "bytes": 1142
+  },
+  {
+    "file": "arnabx-developer-hub/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 423
+  },
+  {
+    "file": "arnabx-developer-hub/.github/workflows/validate.yml",
+    "bytes": 603
+  },
+  {
+    "file": "arnabx-developer-hub/.gitignore",
+    "bytes": 66
+  },
+  {
+    "file": "arnabx-developer-hub/CODE_OF_CONDUCT.md",
+    "bytes": 876
+  },
+  {
+    "file": "arnabx-developer-hub/CONTRIBUTING.md",
+    "bytes": 1157
+  },
+  {
+    "file": "arnabx-developer-hub/LICENSE",
+    "bytes": 807
+  },
+  {
+    "file": "arnabx-developer-hub/README.md",
+    "bytes": 1483
+  },
+  {
+    "file": "arnabx-developer-hub/package-lock.json",
+    "bytes": 803
+  },
+  {
+    "file": "arnabx-developer-hub/package.json",
+    "bytes": 696
+  },
+  {
+    "file": "arnabx-developer-hub/resources/ai-tools.json",
+    "bytes": 1173
+  },
+  {
+    "file": "arnabx-developer-hub/resources/api-tools.json",
+    "bytes": 674
+  },
+  {
+    "file": "arnabx-developer-hub/resources/automation.json",
+    "bytes": 628
+  },
+  {
+    "file": "arnabx-developer-hub/resources/security.json",
+    "bytes": 657
+  },
+  {
+    "file": "arnabx-developer-hub/resources/web-development.json",
+    "bytes": 672
+  },
+  {
+    "file": "arnabx-developer-hub/scripts/validate-links.js",
+    "bytes": 2828
+  },
+  {
+    "file": "arnabx-developer-hub/scripts/validate-resources.js",
+    "bytes": 2127
+  },
+  {
+    "file": "arnabx_10yr_deep_manifest.json",
+    "bytes": 38720
+  },
+  {
+    "file": "arnabx_deep_telemetry.json",
+    "bytes": 521
+  },
+  {
+    "file": "arnabx_global_manifest.json",
+    "bytes": 817
+  },
+  {
+    "file": "arnabx_hyper_topology.json",
+    "bytes": 32248
+  },
+  {
+    "file": "arnabx_v1b_titanium_audit.json",
+    "bytes": 17901
+  },
+  {
+    "file": "arnabx_v1q_quadrillion_manifest.json",
+    "bytes": 541
+  },
+  {
+    "file": "arnabx_v1s_sextillion_manifest.json",
+    "bytes": 25648
+  },
+  {
+    "file": "arnabx_v1t_trillion_manifest.json",
+    "bytes": 20998
+  },
+  {
+    "file": "arnabx_v20b_infinity_manifest.json",
+    "bytes": 20728
+  },
+  {
+    "file": "arnabx_v50m_ast_audit.json",
+    "bytes": 2400
+  },
+  {
+    "file": "assets/about-hud.svg",
+    "bytes": 4434
+  },
+  {
+    "file": "assets/achievements-hud.svg",
+    "bytes": 4583
+  },
+  {
+    "file": "assets/ai-dev-suite-hud.svg",
+    "bytes": 32387
+  },
+  {
+    "file": "assets/app-store-hud.svg",
+    "bytes": 4073
+  },
+  {
+    "file": "assets/apps-hud.svg",
+    "bytes": 3857
+  },
+  {
+    "file": "assets/arsenal-hud.svg",
+    "bytes": 2741
+  },
+  {
+    "file": "assets/banner-raft.svg",
+    "bytes": 1224
+  },
+  {
+    "file": "assets/banner-sql.svg",
+    "bytes": 1220
+  },
+  {
+    "file": "assets/banner-wasm.svg",
+    "bytes": 1219
+  },
+  {
+    "file": "assets/banner-zkp.svg",
+    "bytes": 1231
+  },
+  {
+    "file": "assets/banner.jpg",
+    "bytes": 57583
+  },
+  {
+    "file": "assets/btn-audit.svg",
+    "bytes": 536
+  },
+  {
+    "file": "assets/btn-devlog.svg",
+    "bytes": 531
+  },
+  {
+    "file": "assets/btn-dir.svg",
+    "bytes": 540
+  },
+  {
+    "file": "assets/btn-portal.svg",
+    "bytes": 537
+  },
+  {
+    "file": "assets/card-raft.svg",
+    "bytes": 683
+  },
+  {
+    "file": "assets/card-sql.svg",
+    "bytes": 682
+  },
+  {
+    "file": "assets/card-wasm.svg",
+    "bytes": 686
+  },
+  {
+    "file": "assets/card-zkp.svg",
+    "bytes": 683
+  },
+  {
+    "file": "assets/command-matrix-hud.svg",
+    "bytes": 5513
+  },
+  {
+    "file": "assets/devlog-hud.svg",
+    "bytes": 1940
+  },
+  {
+    "file": "assets/ecosystem-radar-hud.svg",
+    "bytes": 2823
+  },
+  {
+    "file": "assets/flagship-hud.svg",
+    "bytes": 4797
+  },
+  {
+    "file": "assets/footer-hud.svg",
+    "bytes": 1388
+  },
+  {
+    "file": "assets/gif.gif",
+    "bytes": 427719
+  },
+  {
+    "file": "assets/hard-issues-hud.svg",
+    "bytes": 4716
+  },
+  {
+    "file": "assets/hero-banner.svg",
+    "bytes": 150720
+  },
+  {
+    "file": "assets/kernel-hud.svg",
+    "bytes": 3991
+  },
+  {
+    "file": "assets/live-mentions-hud.svg",
+    "bytes": 19806
+  },
+  {
+    "file": "assets/live-stats.svg",
+    "bytes": 520
+  },
+  {
+    "file": "assets/live-telemetry.svg",
+    "bytes": 3389
+  },
+  {
+    "file": "assets/neural-command-center-hud.svg",
+    "bytes": 5247
+  },
+  {
+    "file": "assets/neural-hud.svg",
+    "bytes": 17302
+  },
+  {
+    "file": "assets/omega-hud.svg",
+    "bytes": 3692
+  },
+  {
+    "file": "assets/pillars-hud.svg",
+    "bytes": 4975
+  },
+  {
+    "file": "assets/pillars-matrix-hud.svg",
+    "bytes": 3317
+  },
+  {
+    "file": "assets/portal-dock.svg",
+    "bytes": 2002
+  },
+  {
+    "file": "assets/quantum-core-hud.svg",
+    "bytes": 4880
+  },
+  {
+    "file": "assets/repo-banner.svg",
+    "bytes": 1816
+  },
+  {
+    "file": "assets/social-preview.png",
+    "bytes": 166919
+  },
+  {
+    "file": "assets/social-preview.svg",
+    "bytes": 2539
+  },
+  {
+    "file": "assets/sync-feed-hud.svg",
+    "bytes": 4104
+  },
+  {
+    "file": "assets/tech-matrix-hud.svg",
+    "bytes": 4038
+  },
+  {
+    "file": "assets/telemetry-hud.svg",
+    "bytes": 2124
+  },
+  {
+    "file": "assets/tenor.gif",
+    "bytes": 232701
+  },
+  {
+    "file": "assets/topology-hud.svg",
+    "bytes": 3318
+  },
+  {
+    "file": "assets/v10000-heatmap-engine.svg",
+    "bytes": 26378
+  },
+  {
+    "file": "assets/v10000-impact-matrix.svg",
+    "bytes": 3992
+  },
+  {
+    "file": "assets/v10000-omega-os.svg",
+    "bytes": 8531
+  },
+  {
+    "file": "assets/v100000-infinity-hero.svg",
+    "bytes": 3319
+  },
+  {
+    "file": "assets/v10m-hypercore-monument.svg",
+    "bytes": 5432
+  },
+  {
+    "file": "assets/v10m-neural-radar.svg",
+    "bytes": 4644
+  },
+  {
+    "file": "assets/v12000-sovereign-hud.svg",
+    "bytes": 7555
+  },
+  {
+    "file": "assets/v14000-galaxy-overlord.svg",
+    "bytes": 6543
+  },
+  {
+    "file": "assets/v15000-cosmic-architect.svg",
+    "bytes": 6544
+  },
+  {
+    "file": "assets/v1b-isometric-cityscape.svg",
+    "bytes": 12463
+  },
+  {
+    "file": "assets/v1b-titanium-sovereign.svg",
+    "bytes": 5716
+  },
+  {
+    "file": "assets/v1m-domain-constellation.svg",
+    "bytes": 4844
+  },
+  {
+    "file": "assets/v1m-omega-monument.svg",
+    "bytes": 5076
+  },
+  {
+    "file": "assets/v1q-fractal-quantum-art.svg",
+    "bytes": 253801
+  },
+  {
+    "file": "assets/v1q-quadrillion-monolith.svg",
+    "bytes": 4932
+  },
+  {
+    "file": "assets/v1s-ast-telemetry.svg",
+    "bytes": 2350
+  },
+  {
+    "file": "assets/v1s-sextillion-monolith.svg",
+    "bytes": 5382
+  },
+  {
+    "file": "assets/v1t-hourly-heatmap.svg",
+    "bytes": 12106
+  },
+  {
+    "file": "assets/v1t-trillion-monolith.svg",
+    "bytes": 5163
+  },
+  {
+    "file": "assets/v20000-singularity-hero.svg",
+    "bytes": 6400
+  },
+  {
+    "file": "assets/v20000-top12-vault.svg",
+    "bytes": 9208
+  },
+  {
+    "file": "assets/v20000-velocity-matrix.svg",
+    "bytes": 29249
+  },
+  {
+    "file": "assets/v20b-commit-leaderboard.svg",
+    "bytes": 5667
+  },
+  {
+    "file": "assets/v20b-infinity-monolith.svg",
+    "bytes": 5326
+  },
+  {
+    "file": "assets/v250000-architecture-mesh.svg",
+    "bytes": 5232
+  },
+  {
+    "file": "assets/v250000-lang-matrix.svg",
+    "bytes": 1880
+  },
+  {
+    "file": "assets/v250000-quantum-banner.svg",
+    "bytes": 4187
+  },
+  {
+    "file": "assets/v300000-contribution-pulse.svg",
+    "bytes": 10162
+  },
+  {
+    "file": "assets/v400000-command-terminal.svg",
+    "bytes": 8898
+  },
+  {
+    "file": "assets/v40b-isometric-metropolis.svg",
+    "bytes": 8064
+  },
+  {
+    "file": "assets/v5000-showcase-hud.svg",
+    "bytes": 15492
+  },
+  {
+    "file": "assets/v50m-code-dna-helix.svg",
+    "bytes": 9750
+  },
+  {
+    "file": "assets/v50m-cosmic-sovereign.svg",
+    "bytes": 5471
+  },
+  {
+    "file": "assets/v7000-cyber-core.svg",
+    "bytes": 14239
+  },
+  {
+    "file": "assets/v7000-tech-dna.svg",
+    "bytes": 3827
+  },
+  {
+    "file": "assets/v8-btn-guestbook.svg",
+    "bytes": 510
+  },
+  {
+    "file": "assets/v8-btn-portfolio.svg",
+    "bytes": 516
+  },
+  {
+    "file": "assets/v8-btn-repos.svg",
+    "bytes": 516
+  },
+  {
+    "file": "assets/v8000-apex-hero.svg",
+    "bytes": 5062
+  },
+  {
+    "file": "assets/v9000-flagship-grid.svg",
+    "bytes": 5432
+  },
+  {
+    "file": "assets/v9000-titan-command.svg",
+    "bytes": 14699
+  },
+  {
+    "file": "assets/velocity-hud.svg",
+    "bytes": 4596
+  },
+  {
+    "file": "backups/profile-v100000-20261229-084423/README.md",
+    "bytes": 8248
+  },
+  {
+    "file": "backups/profile-v100000-20261229-084423/index.html",
+    "bytes": 125274
+  },
+  {
+    "file": "backups/profile-v100000-20261229-084423/portfolio-index.html",
+    "bytes": 125274
+  },
+  {
+    "file": "backups/profile-v100000-20261229-084423/v100000_infinity_overhaul.py",
+    "bytes": 12098
+  },
+  {
+    "file": "backups/profile-v100000-20261229-084606/README.md",
+    "bytes": 8248
+  },
+  {
+    "file": "backups/profile-v100000-20261229-084606/index.html",
+    "bytes": 125274
+  },
+  {
+    "file": "backups/profile-v100000-20261229-084606/portfolio/index.html",
+    "bytes": 125274
+  },
+  {
+    "file": "ci_matrix.json",
+    "bytes": 1262
+  },
+  {
+    "file": "index.html",
+    "bytes": 151238
+  },
+  {
+    "file": "legacy/apply_v2400.py",
+    "bytes": 5013
+  },
+  {
+    "file": "legacy/apply_v2500.py",
+    "bytes": 7513
+  },
+  {
+    "file": "legacy/apply_v2600.py",
+    "bytes": 9268
+  },
+  {
+    "file": "legacy/profile_v2100.py",
+    "bytes": 1117
+  },
+  {
+    "file": "mesh_graph.json",
+    "bytes": 12241
+  },
+  {
+    "file": "portfolio/ai-core/index.html",
+    "bytes": 5142
+  },
+  {
+    "file": "portfolio/assets/ArnabDasResume.pdf",
+    "bytes": 2009
+  },
+  {
+    "file": "portfolio/assets/about-hud.svg",
+    "bytes": 2280
+  },
+  {
+    "file": "portfolio/assets/achievements-hud.svg",
+    "bytes": 2866
+  },
+  {
+    "file": "portfolio/assets/arnab-das.jpg",
+    "bytes": 102507
+  },
+  {
+    "file": "portfolio/assets/card-android.svg",
+    "bytes": 1797
+  },
+  {
+    "file": "portfolio/assets/card-devtools.svg",
+    "bytes": 2080
+  },
+  {
+    "file": "portfolio/assets/card-expense.svg",
+    "bytes": 3705
+  },
+  {
+    "file": "portfolio/assets/card-kanban.svg",
+    "bytes": 2122
+  },
+  {
+    "file": "portfolio/assets/card-portal.svg",
+    "bytes": 2047
+  },
+  {
+    "file": "portfolio/assets/card-weather.svg",
+    "bytes": 1953
+  },
+  {
+    "file": "portfolio/assets/hero-banner.svg",
+    "bytes": 2607
+  },
+  {
+    "file": "portfolio/index.html",
+    "bytes": 151138
+  },
+  {
+    "file": "portfolio/lab/index.html",
+    "bytes": 5277
+  },
+  {
+    "file": "portfolio/lab-v2/index.html",
+    "bytes": 10541
+  },
+  {
+    "file": "portfolio/lab-v4/index.html",
+    "bytes": 6047
+  },
+  {
+    "file": "portfolio/nexus-3d/index.html",
+    "bytes": 3887
+  },
+  {
+    "file": "portfolio/quantum-zk/index.html",
+    "bytes": 5526
+  },
+  {
+    "file": "portfolio/telemetry/index.html",
+    "bytes": 3784
+  },
+  {
+    "file": "portfolio/terminal/index.html",
+    "bytes": 5439
+  },
+  {
+    "file": "scripts/apply_v100000_profile_upgrade.py",
+    "bytes": 12043
+  },
+  {
+    "file": "scripts/ast_topology_engine.py",
+    "bytes": 2384
+  },
+  {
+    "file": "scripts/build_mesh.py",
+    "bytes": 2471
+  },
+  {
+    "file": "scripts/build_v10000_part1.py",
+    "bytes": 9956
+  },
+  {
+    "file": "scripts/build_v10000_part2.py",
+    "bytes": 3206
+  },
+  {
+    "file": "scripts/build_v8000.py",
+    "bytes": 8405
+  },
+  {
+    "file": "scripts/build_v9000.py",
+    "bytes": 7037
+  },
+  {
+    "file": "scripts/fleet_ci_matrix.py",
+    "bytes": 5319
+  },
+  {
+    "file": "scripts/issue_hunter.py",
+    "bytes": 955
+  },
+  {
+    "file": "scripts/omni_v12000.py",
+    "bytes": 9514
+  },
+  {
+    "file": "scripts/render_hud_svg.py",
+    "bytes": 2958
+  },
+  {
+    "file": "scripts/render_v13_hud.py",
+    "bytes": 3858
+  },
+  {
+    "file": "scripts/sync_ecosystem.py",
+    "bytes": 4589
+  },
+  {
+    "file": "scripts/sync_mentions.py",
+    "bytes": 9181
+  },
+  {
+    "file": "scripts/sync_v7000.py",
+    "bytes": 10172
+  },
+  {
+    "file": "scripts/titan_omega_build.py",
+    "bytes": 2590
+  },
+  {
+    "file": "scripts/update_ecosystem.py",
+    "bytes": 1420
+  },
+  {
+    "file": "scripts/update_readme.py",
+    "bytes": 1097
+  },
+  {
+    "file": "scripts/update_telemetry.py",
+    "bytes": 675
+  },
+  {
+    "file": "scripts/upgrade_web.py",
+    "bytes": 5687
+  },
+  {
+    "file": "scripts/v100000_infinity_overhaul.py",
+    "bytes": 12098
+  },
+  {
+    "file": "scripts/v100b_final_omega_engine.py",
+    "bytes": 11113
+  },
+  {
+    "file": "scripts/v10m_genesis_hypercore.py",
+    "bytes": 14613
+  },
+  {
+    "file": "scripts/v14000_week_overhaul.py",
+    "bytes": 11277
+  },
+  {
+    "file": "scripts/v15000_month_overhaul.py",
+    "bytes": 11282
+  },
+  {
+    "file": "scripts/v1b_titanium_singularity.py",
+    "bytes": 21141
+  },
+  {
+    "file": "scripts/v1m_10year_magnum_opus.py",
+    "bytes": 17430
+  },
+  {
+    "file": "scripts/v1q_quadrillion_engine.py",
+    "bytes": 14713
+  },
+  {
+    "file": "scripts/v1s_sextillion_engine.py",
+    "bytes": 18172
+  },
+  {
+    "file": "scripts/v1t_trillion_zero_sleep_engine.py",
+    "bytes": 16327
+  },
+  {
+    "file": "scripts/v20000_year_singularity.py",
+    "bytes": 14634
+  },
+  {
+    "file": "scripts/v20b_stage1_history_compiler.py",
+    "bytes": 16069
+  },
+  {
+    "file": "scripts/v250000_quantum_singularity.py",
+    "bytes": 11514
+  },
+  {
+    "file": "scripts/v260000_portal_upgrade.py",
+    "bytes": 3893
+  },
+  {
+    "file": "scripts/v300000_singularity_overdrive.py",
+    "bytes": 6158
+  },
+  {
+    "file": "scripts/v400000_terminal_overdrive.py",
+    "bytes": 4603
+  },
+  {
+    "file": "scripts/v50m_cosmic_compute_overhaul.py",
+    "bytes": 16625
+  },
+  {
+    "file": "season4-engine.js",
+    "bytes": 2372
+  },
+  {
+    "file": "sw.js",
+    "bytes": 290
+  },
+  {
+    "file": "topology.json",
+    "bytes": 11043
+  },
+  {
+    "file": "visit.svg",
+    "bytes": 573
+  },
+  {
+    "file": "worker.js",
+    "bytes": 510
+  }
+]
