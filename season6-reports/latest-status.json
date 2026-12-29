@@ -1,11 +1,10 @@
 {
-  "round": 101,
-  "agent": "FILE_AUDITOR",
-  "files": 250,
-  "bytes": 3577003,
-  "jsonValid": 31,
-  "jsonInvalid": 0,
-  "digest": "625c4cf3ec2c673418bce3d5ff13fabdcb58b2eafd8c7353edd9fc54986dccbc",
-  "durationMs": 31,
-  "timestamp": "2026-12-29T12:38:20.781Z"
+  "round": 102,
+  "agent": "JSON_VALIDATOR",
+  "files": 251,
+  "validJSON": 31,
+  "invalidJSON": 0,
+  "bytes": 3583012,
+  "digest": "5bc94dfcc6e44d9756f72e0841dea3c1c13dcfc79058a95cfb33c43369842180",
+  "timestamp": "2026-12-29T12:39:24.324Z"
 }
