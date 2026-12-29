@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://github.com/arnabdas789?tab=repositories"><img src="assets/v250000-architecture-mesh.svg" width="100%" alt="V250000 8-Core Systems Mesh"/></a>
 </p>
+<p align="center"><img src="assets/v300000-contribution-pulse.svg" width="100%" alt="V300000 Commit Velocity Pulse"/></p>
 <!-- V250000-QUANTUM-END -->
 
 <p align="center">
