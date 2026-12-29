@@ -1,0 +1,897 @@
+{
+  "version": "V1,000,000,000 TITANIUM SINGULARITY",
+  "generated_utc": "2026-12-29 07:02 UTC",
+  "compute_seconds": 42.53,
+  "metrics": {
+    "repos_audited": 109,
+    "total_files": 384,
+    "total_loc": 20704,
+    "total_symbols": 4355,
+    "cyclomatic_branches": 1364,
+    "shannon_entropy_bits": 5.608,
+    "sha512_root": "0AC97B1788B79E00CF0985F42E2493A4513B274280BF",
+    "sha512_ops_sec": 697699,
+    "nbody_ops_sec": 644247
+  },
+  "language_loc": {
+    "HTML5": 9106,
+    "JSON": 6131,
+    "Python": 5205,
+    "JavaScript": 240,
+    "CSS3": 22
+  },
+  "repositories": [
+    {
+      "repo": "arnabdas789",
+      "files": 56,
+      "loc": 11472,
+      "symbols": 1770,
+      "branches": 577,
+      "digest": "51BD5B1CBD28A1C3"
+    },
+    {
+      "repo": "arnab78",
+      "files": 52,
+      "loc": 2869,
+      "symbols": 980,
+      "branches": 304,
+      "digest": "F04463D9DB3E7A1E"
+    },
+    {
+      "repo": "arnabx-ecosystem-hub",
+      "files": 6,
+      "loc": 1050,
+      "symbols": 8,
+      "branches": 4,
+      "digest": "0CB1AED93F5040BC"
+    },
+    {
+      "repo": "nexus-dev-command-center",
+      "files": 3,
+      "loc": 938,
+      "symbols": 283,
+      "branches": 80,
+      "digest": "BE5ED315A4E3C5AB"
+    },
+    {
+      "repo": "weather-app",
+      "files": 3,
+      "loc": 357,
+      "symbols": 80,
+      "branches": 16,
+      "digest": "D992596DED528050"
+    },
+    {
+      "repo": "arnabx-sentinel",
+      "files": 6,
+      "loc": 308,
+      "symbols": 10,
+      "branches": 4,
+      "digest": "272A46F241545219"
+    },
+    {
+      "repo": "arnabx-nexus",
+      "files": 18,
+      "loc": 182,
+      "symbols": 97,
+      "branches": 11,
+      "digest": "9D518D4F0D090D42"
+    },
+    {
+      "repo": "arnab-x-lag",
+      "files": 5,
+      "loc": 151,
+      "symbols": 35,
+      "branches": 8,
+      "digest": "7EBB83A129A63907"
+    },
+    {
+      "repo": "arnabx-devlog",
+      "files": 6,
+      "loc": 126,
+      "symbols": 9,
+      "branches": 4,
+      "digest": "27629667911AE6DC"
+    },
+    {
+      "repo": "arnabx-webhook-lab",
+      "files": 5,
+      "loc": 109,
+      "symbols": 27,
+      "branches": 6,
+      "digest": "B8C6F6B77A90DD4C"
+    },
+    {
+      "repo": "arnabx-data-forge",
+      "files": 4,
+      "loc": 107,
+      "symbols": 29,
+      "branches": 5,
+      "digest": "53177B1B7830EE72"
+    },
+    {
+      "repo": "arnabx-algo-lab",
+      "files": 2,
+      "loc": 102,
+      "symbols": 24,
+      "branches": 9,
+      "digest": "54236B49035B532E"
+    },
+    {
+      "repo": "arnabx-devops-cockpit",
+      "files": 4,
+      "loc": 102,
+      "symbols": 23,
+      "branches": 3,
+      "digest": "7CCF5FFAC8E5F94B"
+    },
+    {
+      "repo": "arnabx-cyber-vault",
+      "files": 4,
+      "loc": 101,
+      "symbols": 38,
+      "branches": 9,
+      "digest": "E5732E453021B5BA"
+    },
+    {
+      "repo": "arnabx-arch-lab",
+      "files": 4,
+      "loc": 101,
+      "symbols": 30,
+      "branches": 5,
+      "digest": "2F9263DD29458842"
+    },
+    {
+      "repo": "arnabx-ai-studio",
+      "files": 4,
+      "loc": 98,
+      "symbols": 39,
+      "branches": 5,
+      "digest": "F5AD42FBB177FF87"
+    },
+    {
+      "repo": "qr-code-generator",
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "branches": 20,
+      "digest": "65540251A6C76B38"
+    },
+    {
+      "repo": "password-manager",
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "branches": 20,
+      "digest": "1BAEED580CFD5FC0"
+    },
+    {
+      "repo": "music-player",
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "branches": 20,
+      "digest": "8805A73CD3264492"
+    },
+    {
+      "repo": "image-editor",
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "branches": 20,
+      "digest": "819550FE67A6FD53"
+    },
+    {
+      "repo": "expense-dashboard",
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "branches": 20,
+      "digest": "45D9F678B1A834DD"
+    },
+    {
+      "repo": "file-converter",
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "branches": 21,
+      "digest": "177CF20DD25D483E"
+    },
+    {
+      "repo": "code-editor-pro",
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "branches": 20,
+      "digest": "006F5B01B50FF13A"
+    },
+    {
+      "repo": "ai-chatbot",
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "branches": 20,
+      "digest": "1566B1851C8D952E"
+    },
+    {
+      "repo": "arnabx-parser-lab",
+      "files": 4,
+      "loc": 86,
+      "symbols": 21,
+      "branches": 5,
+      "digest": "0F5739E991C3C829"
+    },
+    {
+      "repo": "arnabx-devcli",
+      "files": 5,
+      "loc": 80,
+      "symbols": 12,
+      "branches": 15,
+      "digest": "26BB3A94F71C6D56"
+    },
+    {
+      "repo": "das-x-arnab",
+      "files": 3,
+      "loc": 78,
+      "symbols": 16,
+      "branches": 1,
+      "digest": "77B3F714873B4819"
+    },
+    {
+      "repo": "arnabx-ui-kit",
+      "files": 5,
+      "loc": 76,
+      "symbols": 31,
+      "branches": 3,
+      "digest": "2B135329498A7047"
+    },
+    {
+      "repo": "arnabx-docs",
+      "files": 4,
+      "loc": 68,
+      "symbols": 16,
+      "branches": 4,
+      "digest": "4B7611D10B046C59"
+    },
+    {
+      "repo": "arnabx-cloud-studio",
+      "files": 7,
+      "loc": 65,
+      "symbols": 23,
+      "branches": 9,
+      "digest": "316C452DD907F7E5"
+    },
+    {
+      "repo": "arnabx-pr-sentinel",
+      "files": 2,
+      "loc": 56,
+      "symbols": 9,
+      "branches": 5,
+      "digest": "A7A0DF495FDFDDEC"
+    },
+    {
+      "repo": "arnab-x-vm",
+      "files": 3,
+      "loc": 56,
+      "symbols": 11,
+      "branches": 2,
+      "digest": "B7639251EC9B5E15"
+    },
+    {
+      "repo": "awesome-github-profile-templates",
+      "files": 4,
+      "loc": 52,
+      "symbols": 30,
+      "branches": 2,
+      "digest": "8D3B0163E61085A1"
+    },
+    {
+      "repo": "arnab-x-zkp",
+      "files": 4,
+      "loc": 50,
+      "symbols": 14,
+      "branches": 4,
+      "digest": "73E8591548B20084"
+    },
+    {
+      "repo": "pomodoro-timer",
+      "files": 1,
+      "loc": 37,
+      "symbols": 12,
+      "branches": 2,
+      "digest": "75D47EF7B88A6FB7"
+    },
+    {
+      "repo": "tic-tac-toe",
+      "files": 1,
+      "loc": 36,
+      "symbols": 8,
+      "branches": 3,
+      "digest": "D741338493D9B93F"
+    },
+    {
+      "repo": "arnabx-color-studio",
+      "files": 4,
+      "loc": 36,
+      "symbols": 15,
+      "branches": 2,
+      "digest": "E5A3232AD44CB12B"
+    },
+    {
+      "repo": "markdown-editor-pro",
+      "files": 1,
+      "loc": 35,
+      "symbols": 8,
+      "branches": 1,
+      "digest": "2D781086CE52354F"
+    },
+    {
+      "repo": "arnab-x-wasm",
+      "files": 4,
+      "loc": 34,
+      "symbols": 8,
+      "branches": 2,
+      "digest": "C65F3C3EE907DA83"
+    },
+    {
+      "repo": "arnabx-math-engine",
+      "files": 4,
+      "loc": 33,
+      "symbols": 15,
+      "branches": 3,
+      "digest": "A66C8E311F89BAE8"
+    },
+    {
+      "repo": "quiz-app",
+      "files": 1,
+      "loc": 32,
+      "symbols": 5,
+      "branches": 2,
+      "digest": "7B9503A2D778EF79"
+    },
+    {
+      "repo": "todo-app",
+      "files": 1,
+      "loc": 31,
+      "symbols": 8,
+      "branches": 1,
+      "digest": "9FFEE54B385D41C4"
+    },
+    {
+      "repo": "arnabx-git-graph",
+      "files": 4,
+      "loc": 31,
+      "symbols": 14,
+      "branches": 2,
+      "digest": "1AFA3B8B70B31E3F"
+    },
+    {
+      "repo": "arnabx-perf-lab",
+      "files": 4,
+      "loc": 31,
+      "symbols": 14,
+      "branches": 3,
+      "digest": "CA3F9A5937CF3CE3"
+    },
+    {
+      "repo": "password-generator",
+      "files": 1,
+      "loc": 30,
+      "symbols": 5,
+      "branches": 1,
+      "digest": "BC12607FCC1A9C28"
+    },
+    {
+      "repo": "arnab-x-sql",
+      "files": 4,
+      "loc": 30,
+      "symbols": 6,
+      "branches": 2,
+      "digest": "4631D63CA5E1F391"
+    },
+    {
+      "repo": "bmi-calculator",
+      "files": 1,
+      "loc": 28,
+      "symbols": 5,
+      "branches": 0,
+      "digest": "EE39B9EA7BBCCC5A"
+    },
+    {
+      "repo": "notes-app",
+      "files": 1,
+      "loc": 26,
+      "symbols": 8,
+      "branches": 1,
+      "digest": "B669933FF4AFB929"
+    },
+    {
+      "repo": "snake-game",
+      "files": 1,
+      "loc": 23,
+      "symbols": 5,
+      "branches": 8,
+      "digest": "61EA63B3C198B884"
+    },
+    {
+      "repo": "arnabx-jwt-lab",
+      "files": 4,
+      "loc": 22,
+      "symbols": 12,
+      "branches": 3,
+      "digest": "44D93D7585E1D0CF"
+    },
+    {
+      "repo": "arnabx-md-studio",
+      "files": 4,
+      "loc": 22,
+      "symbols": 10,
+      "branches": 2,
+      "digest": "3D7D52C41B87A729"
+    },
+    {
+      "repo": "arnabx-svg-forge",
+      "files": 4,
+      "loc": 22,
+      "symbols": 10,
+      "branches": 2,
+      "digest": "47F09BBA01845059"
+    },
+    {
+      "repo": "github-readme-generator",
+      "files": 1,
+      "loc": 21,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "03C87B45D880E3C7"
+    },
+    {
+      "repo": "arnabx-time-zone",
+      "files": 4,
+      "loc": 21,
+      "symbols": 10,
+      "branches": 2,
+      "digest": "AB5D863BA4899C44"
+    },
+    {
+      "repo": "digital-clock",
+      "files": 1,
+      "loc": 20,
+      "symbols": 2,
+      "branches": 0,
+      "digest": "2F74708B6CC71FEA"
+    },
+    {
+      "repo": "arnab-x-crdt",
+      "files": 2,
+      "loc": 18,
+      "symbols": 7,
+      "branches": 2,
+      "digest": "B79EAF129909FD09"
+    },
+    {
+      "repo": "arnab-x-kv",
+      "files": 2,
+      "loc": 17,
+      "symbols": 6,
+      "branches": 1,
+      "digest": "1926B9A73B90ABEB"
+    },
+    {
+      "repo": "arnabx-markdown-studio",
+      "files": 2,
+      "loc": 17,
+      "symbols": 11,
+      "branches": 0,
+      "digest": "EE6183881A6C1F1A"
+    },
+    {
+      "repo": "calculator",
+      "files": 1,
+      "loc": 16,
+      "symbols": 2,
+      "branches": 5,
+      "digest": "B2A33A00C49A7672"
+    },
+    {
+      "repo": "arnabx-devtools",
+      "files": 2,
+      "loc": 14,
+      "symbols": 28,
+      "branches": 4,
+      "digest": "D061893A9FCA4BD1"
+    },
+    {
+      "repo": "arnabx-qr-forge",
+      "files": 3,
+      "loc": 14,
+      "symbols": 9,
+      "branches": 2,
+      "digest": "DD95604364B1D521"
+    },
+    {
+      "repo": "arnabx-crypto-vault",
+      "files": 2,
+      "loc": 13,
+      "symbols": 9,
+      "branches": 0,
+      "digest": "E4A6F5F054C2E52E"
+    },
+    {
+      "repo": "arnabx-astar-heuristic",
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "0F13E128807E31AB"
+    },
+    {
+      "repo": "arnabx-diffie-hellman",
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "07EA657019F9BAB2"
+    },
+    {
+      "repo": "arnabx-markov-decision",
+      "files": 2,
+      "loc": 13,
+      "symbols": 5,
+      "branches": 1,
+      "digest": "C5EFCA58CB3C257F"
+    },
+    {
+      "repo": "arnabx-jwt-auditor",
+      "files": 2,
+      "loc": 13,
+      "symbols": 15,
+      "branches": 4,
+      "digest": "AA6753F7EF4BF87B"
+    },
+    {
+      "repo": "arnabx-qr-decomposition",
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "4DF215294E7DBE42"
+    },
+    {
+      "repo": "arnabx-qubit-bloch",
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "229F36D39F7E0EC6"
+    },
+    {
+      "repo": "arnabx-zero-knowledge",
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "5B7F0BC95AD95777"
+    },
+    {
+      "repo": "arnabx-cron-architect",
+      "files": 2,
+      "loc": 13,
+      "symbols": 14,
+      "branches": 5,
+      "digest": "FD94E328F96087FC"
+    },
+    {
+      "repo": "arnabx-css-alchemy",
+      "files": 2,
+      "loc": 13,
+      "symbols": 8,
+      "branches": 0,
+      "digest": "306987498F586497"
+    },
+    {
+      "repo": "arnabx-http-client",
+      "files": 2,
+      "loc": 13,
+      "symbols": 12,
+      "branches": 4,
+      "digest": "0EA4B90399852716"
+    },
+    {
+      "repo": "arnabx-hamming-ecc",
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "67A1BC84CA235ACE"
+    },
+    {
+      "repo": "arnabx-json-studio",
+      "files": 2,
+      "loc": 13,
+      "symbols": 13,
+      "branches": 2,
+      "digest": "9F841A42CACC1828"
+    },
+    {
+      "repo": "arnabx-lsm-memtable",
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "B3F21222D3A024D5"
+    },
+    {
+      "repo": "arnabx-raft-consensus",
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "762A7BD5573A1D1C"
+    },
+    {
+      "repo": "arnabx-skip-list",
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "A9417E95D24B90AA"
+    },
+    {
+      "repo": "arnabx-regex-forge",
+      "files": 2,
+      "loc": 13,
+      "symbols": 10,
+      "branches": 1,
+      "digest": "6C38B5BBFEA80B45"
+    },
+    {
+      "repo": "arnabx-sql-sandbox",
+      "files": 2,
+      "loc": 13,
+      "symbols": 19,
+      "branches": 10,
+      "digest": "476D05374C7D6075"
+    },
+    {
+      "repo": "arnabx-token-bucket",
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "D151DC0926522AA6"
+    },
+    {
+      "repo": "arnabx-base-conv",
+      "files": 3,
+      "loc": 10,
+      "symbols": 3,
+      "branches": 1,
+      "digest": "977057CDC4FEC0A7"
+    },
+    {
+      "repo": "arnabx-cron-studio",
+      "files": 3,
+      "loc": 10,
+      "symbols": 3,
+      "branches": 1,
+      "digest": "E7AD15829EF31EC0"
+    },
+    {
+      "repo": "arnabx-ip-subnet",
+      "files": 3,
+      "loc": 10,
+      "symbols": 3,
+      "branches": 1,
+      "digest": "782BCA64F40012EE"
+    },
+    {
+      "repo": "arnabx-yaml-json",
+      "files": 3,
+      "loc": 10,
+      "symbols": 3,
+      "branches": 1,
+      "digest": "B4BF66C16FBD9792"
+    },
+    {
+      "repo": "arnabx-uuid-lab",
+      "files": 3,
+      "loc": 10,
+      "symbols": 3,
+      "branches": 1,
+      "digest": "CA9FC91B992F4A63"
+    },
+    {
+      "repo": "arnabx-bezier-spline",
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "85BF0A285E2C5667"
+    },
+    {
+      "repo": "arnabx-crc32-hardware",
+      "files": 2,
+      "loc": 9,
+      "symbols": 6,
+      "branches": 2,
+      "digest": "664AD5AE1CF564EC"
+    },
+    {
+      "repo": "arnabx-dijkstra-router",
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "C9E772C3496EB0DC"
+    },
+    {
+      "repo": "arnabx-eigen-power",
+      "files": 2,
+      "loc": 9,
+      "symbols": 7,
+      "branches": 1,
+      "digest": "6C0DE2F9CF0EBAEE"
+    },
+    {
+      "repo": "arnabx-kalman-filter",
+      "files": 2,
+      "loc": 9,
+      "symbols": 6,
+      "branches": 1,
+      "digest": "CC1BFA9F62B1FECC"
+    },
+    {
+      "repo": "arnabx-rayleigh-noise",
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "7C06C3291F58C603"
+    },
+    {
+      "repo": "arnabx-simplex-solver",
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "EFBA3909DF728F2D"
+    },
+    {
+      "repo": "arnabx-bplus-tree",
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "9A7319517C9B864C"
+    },
+    {
+      "repo": "arnabx-huffman-tree",
+      "files": 2,
+      "loc": 9,
+      "symbols": 5,
+      "branches": 1,
+      "digest": "5AEC16D05781D9D2"
+    },
+    {
+      "repo": "arnabx-elliptic-curve",
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "7D7916409A2AEB92"
+    },
+    {
+      "repo": "arnabx-base58-bitcoin",
+      "files": 2,
+      "loc": 9,
+      "symbols": 3,
+      "branches": 0,
+      "digest": "01FE6AE293435368"
+    },
+    {
+      "repo": "arnabx-nand-alu",
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "branches": 0,
+      "digest": "E58FA44380A1CD55"
+    },
+    {
+      "repo": "arnabx-lorenz-attractor",
+      "files": 2,
+      "loc": 9,
+      "symbols": 7,
+      "branches": 1,
+      "digest": "F86B0C850473E590"
+    },
+    {
+      "repo": "typing-speed-test",
+      "files": 1,
+      "loc": 5,
+      "symbols": 3,
+      "branches": 2,
+      "digest": "9D932ACBE139A948"
+    },
+    {
+      "repo": "unit-converter",
+      "files": 1,
+      "loc": 5,
+      "symbols": 2,
+      "branches": 0,
+      "digest": "CE28A78A769DBEA7"
+    },
+    {
+      "repo": "rock-paper-scissors",
+      "files": 1,
+      "loc": 5,
+      "symbols": 4,
+      "branches": 2,
+      "digest": "0C527870B8D98B46"
+    },
+    {
+      "repo": "dice-roller",
+      "files": 1,
+      "loc": 4,
+      "symbols": 3,
+      "branches": 0,
+      "digest": "E8363F79D33FB923"
+    },
+    {
+      "repo": "age-calculator",
+      "files": 1,
+      "loc": 4,
+      "symbols": 2,
+      "branches": 1,
+      "digest": "E7E5E5787DA0ADEF"
+    },
+    {
+      "repo": "expense-tracker",
+      "files": 1,
+      "loc": 3,
+      "symbols": 21,
+      "branches": 1,
+      "digest": "BBC6612CA01D7B0F"
+    },
+    {
+      "repo": "kanban-task-manager",
+      "files": 1,
+      "loc": 3,
+      "symbols": 16,
+      "branches": 2,
+      "digest": "C6DAD8B560D126CC"
+    },
+    {
+      "repo": "stopwatch",
+      "files": 1,
+      "loc": 1,
+      "symbols": 0,
+      "branches": 0,
+      "digest": "856A79B1A75F30FA"
+    },
+    {
+      "repo": "quote-generator",
+      "files": 1,
+      "loc": 1,
+      "symbols": 0,
+      "branches": 0,
+      "digest": "7D90B904F9FB8D1D"
+    },
+    {
+      "repo": "color-picker",
+      "files": 1,
+      "loc": 1,
+      "symbols": 0,
+      "branches": 0,
+      "digest": "FACB773A8D9B1C23"
+    },
+    {
+      "repo": "arnabdas789.github.io",
+      "files": 1,
+      "loc": 1,
+      "symbols": 18,
+      "branches": 1,
+      "digest": "13DD6F44097E243C"
+    }
+  ]
+}

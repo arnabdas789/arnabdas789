@@ -1,3 +1,12 @@
+<!-- V1B-TITANIUM-START -->
+<p align="center">
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v1b-titanium-sovereign.svg" width="100%" alt="ARNABX V1B Titanium Sovereign"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/arnabdas789/arnabdas789/blob/main/arnabx_v1b_titanium_audit.json"><img src="assets/v1b-isometric-cityscape.svg" width="100%" alt="V1B Ecosystem Code Skyline"/></a>
+</p>
+<!-- V1B-TITANIUM-END -->
+
 <!-- V50M-COSMIC-START -->
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v50m-cosmic-sovereign.svg" width="100%" alt="ARNABX V50M Cosmic Sovereign"/></a>

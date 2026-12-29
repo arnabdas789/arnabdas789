@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="305" viewBox="0 0 1200 305">
+  <rect width="1200" height="305" rx="14" fill="#020617" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="32" y="36" fill="#fbbf24" font-family="monospace" font-size="16" font-weight="bold">🏙️ V1,000,000,000 ECOSYSTEM CODE SKYLINE (TOP 16 REPOSITORIES BY REAL AST LOC)</text>
+  <line x1="32" y1="245" x2="1168" y2="245" stroke="#334155" stroke-width="1.5"/>
+  
+    <rect x="46" y="80" width="44" height="165" rx="5" fill="#06b6d4" fill-opacity="0.28" stroke="#06b6d4" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="165" dur="0.60s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="80" dur="0.60s" fill="freeze"/>
+    </rect>
+    <circle cx="68" cy="72" r="3.5" fill="#06b6d4">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="68" y="64" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">11,472</text>
+    <text x="68" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 68,264)">arnabdas789</text>
+    <rect x="116" y="105" width="44" height="140" rx="5" fill="#8b5cf6" fill-opacity="0.28" stroke="#8b5cf6" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="140" dur="0.67s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="105" dur="0.67s" fill="freeze"/>
+    </rect>
+    <circle cx="138" cy="97" r="3.5" fill="#8b5cf6">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="138" y="89" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">2,869</text>
+    <text x="138" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 138,264)">arnab78</text>
+    <rect x="186" y="123" width="44" height="122" rx="5" fill="#10b981" fill-opacity="0.28" stroke="#10b981" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="122" dur="0.74s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="123" dur="0.74s" fill="freeze"/>
+    </rect>
+    <circle cx="208" cy="115" r="3.5" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="208" y="107" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">1,050</text>
+    <text x="208" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 208,264)">arnabx-ecos</text>
+    <rect x="256" y="125" width="44" height="120" rx="5" fill="#f59e0b" fill-opacity="0.28" stroke="#f59e0b" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="120" dur="0.81s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="125" dur="0.81s" fill="freeze"/>
+    </rect>
+    <circle cx="278" cy="117" r="3.5" fill="#f59e0b">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="278" y="109" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">938</text>
+    <text x="278" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 278,264)">nexus-dev-c</text>
+    <rect x="326" y="142" width="44" height="103" rx="5" fill="#ec4899" fill-opacity="0.28" stroke="#ec4899" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="103" dur="0.88s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="142" dur="0.88s" fill="freeze"/>
+    </rect>
+    <circle cx="348" cy="134" r="3.5" fill="#ec4899">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="348" y="126" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">357</text>
+    <text x="348" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 348,264)">weather-app</text>
+    <rect x="396" y="144" width="44" height="101" rx="5" fill="#38bdf8" fill-opacity="0.28" stroke="#38bdf8" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="101" dur="0.95s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="144" dur="0.95s" fill="freeze"/>
+    </rect>
+    <circle cx="418" cy="136" r="3.5" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="418" y="128" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">308</text>
+    <text x="418" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 418,264)">arnabx-sent</text>
+    <rect x="466" y="154" width="44" height="91" rx="5" fill="#06b6d4" fill-opacity="0.28" stroke="#06b6d4" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="91" dur="1.02s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="154" dur="1.02s" fill="freeze"/>
+    </rect>
+    <circle cx="488" cy="146" r="3.5" fill="#06b6d4">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="488" y="138" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">182</text>
+    <text x="488" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 488,264)">arnabx-nexu</text>
+    <rect x="536" y="157" width="44" height="88" rx="5" fill="#8b5cf6" fill-opacity="0.28" stroke="#8b5cf6" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="88" dur="1.09s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="157" dur="1.09s" fill="freeze"/>
+    </rect>
+    <circle cx="558" cy="149" r="3.5" fill="#8b5cf6">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="558" y="141" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">151</text>
+    <text x="558" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 558,264)">arnab-x-lag</text>
+    <rect x="606" y="160" width="44" height="85" rx="5" fill="#10b981" fill-opacity="0.28" stroke="#10b981" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="85" dur="1.16s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="160" dur="1.16s" fill="freeze"/>
+    </rect>
+    <circle cx="628" cy="152" r="3.5" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="628" y="144" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">126</text>
+    <text x="628" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 628,264)">arnabx-devl</text>
+    <rect x="676" y="163" width="44" height="82" rx="5" fill="#f59e0b" fill-opacity="0.28" stroke="#f59e0b" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="82" dur="1.23s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="163" dur="1.23s" fill="freeze"/>
+    </rect>
+    <circle cx="698" cy="155" r="3.5" fill="#f59e0b">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="698" y="147" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">109</text>
+    <text x="698" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 698,264)">arnabx-webh</text>
+    <rect x="746" y="163" width="44" height="82" rx="5" fill="#ec4899" fill-opacity="0.28" stroke="#ec4899" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="82" dur="1.30s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="163" dur="1.30s" fill="freeze"/>
+    </rect>
+    <circle cx="768" cy="155" r="3.5" fill="#ec4899">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="768" y="147" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">107</text>
+    <text x="768" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 768,264)">arnabx-data</text>
+    <rect x="816" y="164" width="44" height="81" rx="5" fill="#38bdf8" fill-opacity="0.28" stroke="#38bdf8" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="81" dur="1.37s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="164" dur="1.37s" fill="freeze"/>
+    </rect>
+    <circle cx="838" cy="156" r="3.5" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="838" y="148" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">102</text>
+    <text x="838" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 838,264)">arnabx-algo</text>
+    <rect x="886" y="164" width="44" height="81" rx="5" fill="#06b6d4" fill-opacity="0.28" stroke="#06b6d4" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="81" dur="1.44s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="164" dur="1.44s" fill="freeze"/>
+    </rect>
+    <circle cx="908" cy="156" r="3.5" fill="#06b6d4">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="908" y="148" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">102</text>
+    <text x="908" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 908,264)">arnabx-devo</text>
+    <rect x="956" y="164" width="44" height="81" rx="5" fill="#8b5cf6" fill-opacity="0.28" stroke="#8b5cf6" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="81" dur="1.51s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="164" dur="1.51s" fill="freeze"/>
+    </rect>
+    <circle cx="978" cy="156" r="3.5" fill="#8b5cf6">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="978" y="148" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">101</text>
+    <text x="978" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 978,264)">arnabx-cybe</text>
+    <rect x="1026" y="164" width="44" height="81" rx="5" fill="#10b981" fill-opacity="0.28" stroke="#10b981" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="81" dur="1.58s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="164" dur="1.58s" fill="freeze"/>
+    </rect>
+    <circle cx="1048" cy="156" r="3.5" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1048" y="148" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">101</text>
+    <text x="1048" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 1048,264)">arnabx-arch</text>
+    <rect x="1096" y="164" width="44" height="81" rx="5" fill="#f59e0b" fill-opacity="0.28" stroke="#f59e0b" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="81" dur="1.65s" fill="freeze"/>
+      <animate attributeName="y" from="245" to="164" dur="1.65s" fill="freeze"/>
+    </rect>
+    <circle cx="1118" cy="156" r="3.5" fill="#f59e0b">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1118" y="148" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9" font-weight="bold">98</text>
+    <text x="1118" y="264" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="8.5" transform="rotate(18 1118,264)">arnabx-ai-s</text>
+</svg>

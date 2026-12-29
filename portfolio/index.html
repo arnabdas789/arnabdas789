@@ -662,6 +662,47 @@ font-size:1.25rem;margin-top:8px}
   <span style="color:#34d399">MERKLE: 861D471686B577EF...</span>
 </div>
 <!-- V1M-PORTAL-BADGE-END -->
+<!-- V1B-TERMINAL-START -->
+<section style="margin:24px 0;padding:20px;border:1.5px solid #06b6d4;border-radius:18px;background:rgba(2,6,23,.95);box-shadow:0 0 28px rgba(6,182,212,.18);font-family:monospace">
+  <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e293b;padding-bottom:10px;margin-bottom:12px">
+    <span style="color:#38bdf8;font-weight:800">⚡ ARNABX V1.0B INTERACTIVE KERNEL SHELL (Type: help, stats, repos, merkle, resume)</span>
+    <span style="color:#10b981;font-size:.8rem">● ONLINE (109 REPOS / 20,704 LOC)</span>
+  </div>
+  <div id="v1b-term-out" style="max-height:190px;overflow-y:auto;color:#cbd5e1;font-size:.85rem;line-height:1.55;margin-bottom:10px">
+    <div>[BOOT] ARNABX V1,000,000,000 Titanium Kernel Initialized.</div>
+    <div>[AUDIT] 109 Repositories | 384 Files | 20,704 Verified LOC | Entropy: 5.608 bits</div>
+    <div>[HINT] Type a command below and press Enter (e.g., <b>stats</b>, <b>repos</b>, <b>merkle</b>, <b>resume</b>).</div>
+  </div>
+  <div style="display:flex;gap:8px;align-items:center">
+    <span style="color:#10b981;font-weight:bold">arnabx@v1b:~$</span>
+    <input id="v1b-term-in" type="text" placeholder="Enter command (help / stats / repos / merkle / resume)..." style="flex:1;background:#0f172a;border:1px solid #334155;border-radius:8px;padding:8px 12px;color:#fff;font-family:monospace;font-size:.88rem"/>
+  </div>
+</section>
+<script>
+(()=>{
+  const inp=document.getElementById('v1b-term-in'), out=document.getElementById('v1b-term-out');
+  if(!inp||!out)return;
+  const cmds={
+    help:"Available commands: stats, repos, merkle, benchmarks, resume, clear",
+    stats:"Audited Repos: 109 | Source Files: 384 | Verified LOC: 20,704 | AST Symbols: 4,355 | Shannon Entropy: 5.608 bits",
+    repos:"Top Flagships: arnabdas789, arnab78, arnabx-ecosystem-hub, nexus-dev-command-center, weather-app, arnabx-sentinel",
+    merkle:"SHA-512 Global Source Merkle Root: 0AC97B1788B79E00CF0985F42E2493A4513B274280BF",
+    benchmarks:"SHA-512 Throughput: 697,699 ops/s | N-Body Physics: 644,247 ops/s",
+    resume:"Opening verified ArnabDasResume.pdf..."
+  };
+  inp.addEventListener('keydown',e=>{
+    if(e.key==='Enter'){
+      const v=inp.value.trim().toLowerCase();inp.value='';if(!v)return;
+      out.innerHTML+=`<div style="color:#38bdf8">&gt; ${v}</div>`;
+      if(v==='clear'){out.innerHTML='';return;}
+      if(v==='resume')window.open('./assets/ArnabDasResume.pdf','_blank');
+      out.innerHTML+=`<div>${cmds[v]||"Unknown command. Type 'help' for commands."}</div>`;
+      out.scrollTop=out.scrollHeight;
+    }
+  });
+})();
+</script>
+<!-- V1B-TERMINAL-END -->
 <!-- V260000-ANIMATED-DECK-START -->
 <section style="margin:24px 0;padding:22px;border:1.5px solid rgba(168,85,247,.45);border-radius:20px;background:linear-gradient(135deg,rgba(6,13,31,.96),rgba(15,23,42,.94));box-shadow:0 0 28px rgba(168,85,247,.15)">
   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px">

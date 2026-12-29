@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#010205"/>
+      <stop offset="50%" stop-color="#060a18"/>
+      <stop offset="100%" stop-color="#0d1326"/>
+    </linearGradient>
+    <linearGradient id="tbdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="25%" stop-color="#a855f7"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="75%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <pattern id="tgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#06b6d4" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="400" rx="18" fill="url(#tbg)"/>
+  <rect width="1200" height="400" rx="18" fill="url(#tgrid)"/>
+  <rect x="8" y="8" width="1184" height="384" rx="14" fill="none" stroke="url(#tbdr)" stroke-width="2.5"/>
+  <rect x="8" y="8" width="1184" height="3" fill="#f59e0b" opacity="0.85">
+    <animate attributeName="y" values="10;386;10" dur="5.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <g transform="translate(1010,200)">
+    <circle r="152" fill="none" stroke="#06b6d4" stroke-width="1.2" stroke-dasharray="16 8" opacity="0.5">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="126" fill="none" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="28 12" opacity="0.7">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="100" fill="none" stroke="#ec4899" stroke-width="2" stroke-dasharray="20 10" opacity="0.8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="74" fill="none" stroke="#a855f7" stroke-width="2.2" stroke-dasharray="14 8" opacity="0.9">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="48" fill="none" stroke="#10b981" stroke-width="1.8" stroke-dasharray="8 6" opacity="0.95">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="28" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="2">
+      <animate attributeName="r" values="25;32;25" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text y="-2" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="12" font-weight="bold">V1.0B</text>
+    <text y="11" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="8" font-weight="bold">TITAN</text>
+  </g>
+
+  <circle cx="38" cy="38" r="6" fill="#f59e0b">
+    <animate attributeName="opacity" values="1;0.15;1" dur="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="54" y="43" fill="#fbbf24" font-family="monospace" font-size="13" font-weight="bold">ARNABX V1,000,000,000 TITANIUM SINGULARITY // FULL ECOSYSTEM AST (2026-12-29 07:02 UTC)</text>
+
+  <text x="36" y="102" fill="#ffffff" font-family="sans-serif" font-size="46" font-weight="bold" letter-spacing="3">ARNAB DAS // ARNABX</text>
+  <text x="36" y="136" fill="#38bdf8" font-family="monospace" font-size="15" font-weight="bold">PRINCIPAL ARCHITECT • 109 REPOS • 20,704 VERIFIED LOC • ENTROPY: 5.608 BITS</text>
+
+  <g transform="translate(36,164)">
+    <rect width="160" height="78" rx="9" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+    <text x="12" y="24" fill="#94a3b8" font-family="monospace" font-size="11">ECOSYSTEM LOC</text>
+    <text x="12" y="56" fill="#06b6d4" font-family="monospace" font-size="22" font-weight="bold">20,704</text>
+
+    <rect x="172" width="160" height="78" rx="9" fill="#0f172a" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="184" y="24" fill="#94a3b8" font-family="monospace" font-size="11">SOURCE FILES</text>
+    <text x="184" y="56" fill="#c084fc" font-family="monospace" font-size="23" font-weight="bold">384</text>
+
+    <rect x="344" width="160" height="78" rx="9" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+    <text x="356" y="24" fill="#94a3b8" font-family="monospace" font-size="11">AST SYMBOLS</text>
+    <text x="356" y="56" fill="#34d399" font-family="monospace" font-size="23" font-weight="bold">4,355</text>
+
+    <rect x="516" width="160" height="78" rx="9" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="528" y="24" fill="#94a3b8" font-family="monospace" font-size="11">SHA-512 OPS/S</text>
+    <text x="528" y="56" fill="#fbbf24" font-family="monospace" font-size="21" font-weight="bold">697K/s</text>
+
+    <rect x="688" width="165" height="78" rx="9" fill="#0f172a" stroke="#ec4899" stroke-width="1.5"/>
+    <text x="700" y="24" fill="#94a3b8" font-family="monospace" font-size="11">N-BODY OPS/S</text>
+    <text x="700" y="56" fill="#f472b6" font-family="monospace" font-size="21" font-weight="bold">644K/s</text>
+  </g>
+
+  <text x="36" y="282" fill="#e2e8f0" font-family="monospace" font-size="13">FULL MANIFEST: arnabx_v1b_titanium_audit.json (109 Repos Parsed in 42.53s)</text>
+  <text x="36" y="312" fill="#38bdf8" font-family="monospace" font-size="12">SHA-512 MERKLE ROOT: 0AC97B1788B79E00CF0985F42E2493A4513B274280BF</text>
+  <text x="36" y="342" fill="#64748b" font-family="monospace" font-size="12">LIVE PORTAL: https://arnabdas789.github.io/arnabdas789/  •  COMMITS: 531  •  ZERO-SLEEP PARALLEL AUDIT</text>
+</svg>
