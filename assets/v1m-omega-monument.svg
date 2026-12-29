@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#010409"/>
+      <stop offset="50%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="35%" stop-color="#a855f7"/>
+      <stop offset="70%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <pattern id="mgrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#38bdf8" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="18" fill="url(#mbg)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#mgrid)"/>
+  <rect x="8" y="8" width="1184" height="344" rx="14" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+  <rect x="8" y="8" width="1184" height="3" fill="#f59e0b" opacity="0.8">
+    <animate attributeName="y" values="10;346;10" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <g transform="translate(1015,180)">
+    <circle r="118" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="22 10" opacity="0.65">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="90" fill="none" stroke="#06b6d4" stroke-width="2" stroke-dasharray="36 14" opacity="0.8">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="62" fill="none" stroke="#a855f7" stroke-width="2.5" stroke-dasharray="14 8" opacity="0.9">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="34" fill="#f59e0b" fill-opacity="0.18" stroke="#fbbf24" stroke-width="2">
+      <animate attributeName="r" values="30;38;30" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text y="-3" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="13" font-weight="bold">V1.0M</text>
+    <text y="13" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="10" font-weight="bold">OMEGA</text>
+  </g>
+
+  <circle cx="40" cy="40" r="6" fill="#f59e0b">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="56" y="45" fill="#fbbf24" font-family="monospace" font-size="13" font-weight="bold">ARNABX V1,000,000 OMEGA ARCHITECT // 10-YEAR SINGULARITY MONUMENT (2026-12-29 04:38 UTC)</text>
+
+  <text x="38" y="104" fill="#ffffff" font-family="sans-serif" font-size="46" font-weight="bold" letter-spacing="3">ARNAB DAS // ARNABX</text>
+  <text x="38" y="138" fill="#38bdf8" font-family="monospace" font-size="16" font-weight="bold">PRINCIPAL SYSTEMS ARCHITECT • CRYPTOGRAPHY, AI AGENTS &amp; DISTRIBUTED ENGINES</text>
+
+  <g transform="translate(38,166)">
+    <rect width="165" height="74" rx="9" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+    <text x="14" y="25" fill="#94a3b8" font-family="monospace" font-size="11">AUDITED ENGINES</text>
+    <text x="14" y="56" fill="#06b6d4" font-family="monospace" font-size="25" font-weight="bold">112+</text>
+
+    <rect x="178" width="165" height="74" rx="9" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+    <text x="192" y="25" fill="#94a3b8" font-family="monospace" font-size="11">VERIFIED COMMITS</text>
+    <text x="192" y="56" fill="#34d399" font-family="monospace" font-size="25" font-weight="bold">523</text>
+
+    <rect x="356" width="165" height="74" rx="9" fill="#0f172a" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="370" y="25" fill="#94a3b8" font-family="monospace" font-size="11">CODE VOLUME</text>
+    <text x="370" y="56" fill="#c084fc" font-family="monospace" font-size="24" font-weight="bold">5.28 MB</text>
+
+    <rect x="534" width="145" height="74" rx="9" fill="#0f172a" stroke="#ec4899" stroke-width="1.5"/>
+    <text x="548" y="25" fill="#94a3b8" font-family="monospace" font-size="11">STARS / FORKS</text>
+    <text x="548" y="56" fill="#f472b6" font-family="monospace" font-size="22" font-weight="bold">55★/3⑂</text>
+
+    <rect x="692" width="175" height="74" rx="9" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="706" y="25" fill="#94a3b8" font-family="monospace" font-size="11">MERKLE PROOF</text>
+    <text x="706" y="54" fill="#fbbf24" font-family="monospace" font-size="13" font-weight="bold">861D471686B577..</text>
+  </g>
+
+  <text x="38" y="280" fill="#e2e8f0" font-family="monospace" font-size="13">BLUEPRINT: ARCHITECTURE_10YR_BLUEPRINT.md  •  MANIFEST: arnabx_10yr_deep_manifest.json</text>
+  <text x="38" y="312" fill="#64748b" font-family="monospace" font-size="12">LIVE PORTAL: https://arnabdas789.github.io/arnabdas789/  |  VERIFIED RESUME: portfolio/assets/ArnabDasResume.pdf</text>
+</svg>

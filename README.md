@@ -1,3 +1,12 @@
+<!-- V1M-OMEGA-START -->
+<p align="center">
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v1m-omega-monument.svg" width="100%" alt="ARNABX V1M Omega Monument"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/arnabdas789/arnabdas789/blob/main/ARCHITECTURE_10YR_BLUEPRINT.md"><img src="assets/v1m-domain-constellation.svg" width="100%" alt="V1M 5-Pillar Domain Constellation"/></a>
+</p>
+<!-- V1M-OMEGA-END -->
+
 <!-- V250000-QUANTUM-START -->
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v250000-quantum-banner.svg" width="100%" alt="ARNABX V250000 Quantum Banner"/></a>
