@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="275" viewBox="0 0 1200 275">
+  <rect width="1200" height="275" rx="14" fill="#020617" stroke="#a855f7" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="34" y="36" fill="#c084fc" font-family="monospace" font-size="16" font-weight="bold">🕒 V1T 24-HOUR CIRCADIAN COMMIT VELOCITY MATRIX (1,769 VERIFIED COMMITS)</text>
+  <line x1="34" y1="225" x2="1166" y2="225" stroke="#334155" stroke-width="1.5"/>
+  
+    <rect x="44" y="212" width="32" height="13" rx="4" fill="#06b6d4" opacity="0.88">
+      <animate attributeName="height" from="0" to="13" dur="0.50s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="212" dur="0.50s" fill="freeze"/>
+    </rect>
+    <text x="60" y="206" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">25</text>
+    <text x="60" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">00h</text>
+    <rect x="91" y="217" width="32" height="8" rx="4" fill="#06b6d4" opacity="0.88">
+      <animate attributeName="height" from="0" to="8" dur="0.54s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="217" dur="0.54s" fill="freeze"/>
+    </rect>
+    <text x="107" y="211" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">8</text>
+    <text x="107" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">01h</text>
+    <rect x="138" y="217" width="32" height="8" rx="4" fill="#06b6d4" opacity="0.88">
+      <animate attributeName="height" from="0" to="8" dur="0.58s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="217" dur="0.58s" fill="freeze"/>
+    </rect>
+    <text x="154" y="211" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">2</text>
+    <text x="154" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">02h</text>
+    <rect x="185" y="217" width="32" height="8" rx="4" fill="#06b6d4" opacity="0.88">
+      <animate attributeName="height" from="0" to="8" dur="0.62s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="217" dur="0.62s" fill="freeze"/>
+    </rect>
+    <text x="201" y="211" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">6</text>
+    <text x="201" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">03h</text>
+    <rect x="232" y="217" width="32" height="8" rx="4" fill="#06b6d4" opacity="0.88">
+      <animate attributeName="height" from="0" to="8" dur="0.66s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="217" dur="0.66s" fill="freeze"/>
+    </rect>
+    <text x="248" y="211" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">11</text>
+    <text x="248" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">04h</text>
+    <rect x="279" y="216" width="32" height="9" rx="4" fill="#06b6d4" opacity="0.88">
+      <animate attributeName="height" from="0" to="9" dur="0.70s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="216" dur="0.70s" fill="freeze"/>
+    </rect>
+    <text x="295" y="210" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">18</text>
+    <text x="295" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">05h</text>
+    <rect x="326" y="217" width="32" height="8" rx="4" fill="#06b6d4" opacity="0.88">
+      <animate attributeName="height" from="0" to="8" dur="0.74s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="217" dur="0.74s" fill="freeze"/>
+    </rect>
+    <text x="342" y="211" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">9</text>
+    <text x="342" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">06h</text>
+    <rect x="373" y="217" width="32" height="8" rx="4" fill="#06b6d4" opacity="0.88">
+      <animate attributeName="height" from="0" to="8" dur="0.78s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="217" dur="0.78s" fill="freeze"/>
+    </rect>
+    <text x="389" y="211" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">13</text>
+    <text x="389" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">07h</text>
+    <rect x="420" y="217" width="32" height="8" rx="4" fill="#06b6d4" opacity="0.88">
+      <animate attributeName="height" from="0" to="8" dur="0.82s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="217" dur="0.82s" fill="freeze"/>
+    </rect>
+    <text x="436" y="211" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">6</text>
+    <text x="436" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">08h</text>
+    <rect x="467" y="203" width="32" height="22" rx="4" fill="#06b6d4" opacity="0.88">
+      <animate attributeName="height" from="0" to="22" dur="0.86s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="203" dur="0.86s" fill="freeze"/>
+    </rect>
+    <text x="483" y="197" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">41</text>
+    <text x="483" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">09h</text>
+    <rect x="514" y="123" width="32" height="102" rx="4" fill="#06b6d4" opacity="0.88">
+      <animate attributeName="height" from="0" to="102" dur="0.90s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="123" dur="0.90s" fill="freeze"/>
+    </rect>
+    <text x="530" y="117" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">188</text>
+    <text x="530" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">10h</text>
+    <rect x="561" y="217" width="32" height="8" rx="4" fill="#06b6d4" opacity="0.88">
+      <animate attributeName="height" from="0" to="8" dur="0.94s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="217" dur="0.94s" fill="freeze"/>
+    </rect>
+    <text x="577" y="211" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">10</text>
+    <text x="577" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">11h</text>
+    <rect x="608" y="108" width="32" height="117" rx="4" fill="#a855f7" opacity="0.88">
+      <animate attributeName="height" from="0" to="117" dur="0.98s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="108" dur="0.98s" fill="freeze"/>
+    </rect>
+    <text x="624" y="102" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">216</text>
+    <text x="624" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">12h</text>
+    <rect x="655" y="140" width="32" height="85" rx="4" fill="#a855f7" opacity="0.88">
+      <animate attributeName="height" from="0" to="85" dur="1.02s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="140" dur="1.02s" fill="freeze"/>
+    </rect>
+    <text x="671" y="134" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">156</text>
+    <text x="671" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">13h</text>
+    <rect x="702" y="180" width="32" height="45" rx="4" fill="#a855f7" opacity="0.88">
+      <animate attributeName="height" from="0" to="45" dur="1.06s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="180" dur="1.06s" fill="freeze"/>
+    </rect>
+    <text x="718" y="174" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">83</text>
+    <text x="718" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">14h</text>
+    <rect x="749" y="175" width="32" height="50" rx="4" fill="#a855f7" opacity="0.88">
+      <animate attributeName="height" from="0" to="50" dur="1.10s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="175" dur="1.10s" fill="freeze"/>
+    </rect>
+    <text x="765" y="169" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">93</text>
+    <text x="765" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">15h</text>
+    <rect x="796" y="215" width="32" height="10" rx="4" fill="#a855f7" opacity="0.88">
+      <animate attributeName="height" from="0" to="10" dur="1.14s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="215" dur="1.14s" fill="freeze"/>
+    </rect>
+    <text x="812" y="209" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">20</text>
+    <text x="812" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">16h</text>
+    <rect x="843" y="170" width="32" height="55" rx="4" fill="#a855f7" opacity="0.88">
+      <animate attributeName="height" from="0" to="55" dur="1.18s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="170" dur="1.18s" fill="freeze"/>
+    </rect>
+    <text x="859" y="164" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">102</text>
+    <text x="859" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">17h</text>
+    <rect x="890" y="131" width="32" height="94" rx="4" fill="#10b981" opacity="0.88">
+      <animate attributeName="height" from="0" to="94" dur="1.22s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="131" dur="1.22s" fill="freeze"/>
+    </rect>
+    <text x="906" y="125" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">173</text>
+    <text x="906" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">18h</text>
+    <rect x="937" y="80" width="32" height="145" rx="4" fill="#10b981" opacity="0.88">
+      <animate attributeName="height" from="0" to="145" dur="1.26s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="80" dur="1.26s" fill="freeze"/>
+    </rect>
+    <text x="953" y="74" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">266</text>
+    <text x="953" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">19h</text>
+    <rect x="984" y="175" width="32" height="50" rx="4" fill="#10b981" opacity="0.88">
+      <animate attributeName="height" from="0" to="50" dur="1.30s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="175" dur="1.30s" fill="freeze"/>
+    </rect>
+    <text x="1000" y="169" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">92</text>
+    <text x="1000" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">20h</text>
+    <rect x="1031" y="185" width="32" height="40" rx="4" fill="#10b981" opacity="0.88">
+      <animate attributeName="height" from="0" to="40" dur="1.34s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="185" dur="1.34s" fill="freeze"/>
+    </rect>
+    <text x="1047" y="179" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">74</text>
+    <text x="1047" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">21h</text>
+    <rect x="1078" y="186" width="32" height="39" rx="4" fill="#10b981" opacity="0.88">
+      <animate attributeName="height" from="0" to="39" dur="1.38s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="186" dur="1.38s" fill="freeze"/>
+    </rect>
+    <text x="1094" y="180" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">73</text>
+    <text x="1094" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">22h</text>
+    <rect x="1125" y="180" width="32" height="45" rx="4" fill="#10b981" opacity="0.88">
+      <animate attributeName="height" from="0" to="45" dur="1.42s" fill="freeze"/>
+      <animate attributeName="y" from="225" to="180" dur="1.42s" fill="freeze"/>
+    </rect>
+    <text x="1141" y="174" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="9">84</text>
+    <text x="1141" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="10">23h</text>
+</svg>

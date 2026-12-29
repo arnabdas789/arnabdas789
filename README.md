@@ -1,3 +1,12 @@
+<!-- V1T-TRILLION-START -->
+<p align="center">
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v1t-trillion-monolith.svg" width="100%" alt="ARNABX V1T Trillion Omega"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/arnabdas789/arnabdas789/blob/main/arnabx_v1t_trillion_manifest.json"><img src="assets/v1t-hourly-heatmap.svg" width="100%" alt="V1T 24-Hour Commit Heatmap"/></a>
+</p>
+<!-- V1T-TRILLION-END -->
+
 <!-- V20B-INFINITY-START -->
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v20b-infinity-monolith.svg" width="100%" alt="ARNABX V20B Infinity Monolith"/></a>
