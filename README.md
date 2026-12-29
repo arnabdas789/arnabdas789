@@ -1,3 +1,12 @@
+<!-- V50M-COSMIC-START -->
+<p align="center">
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v50m-cosmic-sovereign.svg" width="100%" alt="ARNABX V50M Cosmic Sovereign"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/arnabdas789/arnabdas789/blob/main/arnabx_v50m_ast_audit.json"><img src="assets/v50m-code-dna-helix.svg" width="100%" alt="V50M AST Code DNA Helix"/></a>
+</p>
+<!-- V50M-COSMIC-END -->
+
 <!-- V10M-HYPERCORE-START -->
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v10m-hypercore-monument.svg" width="100%" alt="ARNABX V10M Genesis Hyper-Core"/></a>
