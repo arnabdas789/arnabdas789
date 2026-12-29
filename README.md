@@ -1,3 +1,26 @@
+<!-- ARNABX-MASTER-START -->
+<p align="center">
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/arnabx-master-hero.svg" width="100%" alt="ARNABX Master Hero"/></a>
+</p>
+
+## 🚀 Featured Projects (Live Demos & Source Code)
+
+| Project | Description | Stack | Action |
+| :--- | :--- | :--- | :--- |
+| **arnab78** (⭐ 3) | My personal website and JavaScript games built with HTML CSS and JavaScript | `HTML` | [Live Demo](https://arnabdas789.github.io/arnab78/) • [⭐ Star Repo](https://github.com/arnabdas789/arnab78) |
+| **snake-game** (⭐ 3) | 🐍 Classic arcade Snake game with progressive speed levels & high-score tracking | `HTML` | [Live Demo](https://arnabdas789.github.io/snake-game/) • [⭐ Star Repo](https://github.com/arnabdas789/snake-game) |
+| **password-generator** (⭐ 3) | High-entropy password studio with strength analyzer & custom rules | `HTML` | [Live Demo](https://arnabdas789.github.io/password-generator/) • [⭐ Star Repo](https://github.com/arnabdas789/password-generator) |
+| **calculator** (⭐ 3) | Built with HTML, CSS & JavaScript by Arnab Das | `HTML` | [Live Demo](https://arnabdas789.github.io/calculator/) • [⭐ Star Repo](https://github.com/arnabdas789/calculator) |
+| **todo-app** (⭐ 3) | ✅ Minimalist task & productivity manager with local storage persistence & priori | `HTML` | [Live Demo](https://arnabdas789.github.io/todo-app/) • [⭐ Star Repo](https://github.com/arnabdas789/todo-app) |
+| **stopwatch** (⭐ 3) | Built with HTML, CSS & JavaScript by Arnab Das | `HTML` | [Live Demo](https://arnabdas789.github.io/stopwatch/) • [⭐ Star Repo](https://github.com/arnabdas789/stopwatch) |
+
+🎯 **[View 24 Active Open-Source Contribution Targets →](OPEN_SOURCE_TARGETS.md)**
+
+<details>
+<summary><b>⚡ EXPAND LEGACY TELEMETRY &amp; HISTORICAL HUD ARCHIVE</b></summary>
+<br/>
+<!-- ARNABX-MASTER-END -->
+
 <!-- ARNABX-SEASON6-START -->
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/season6-master-hero.svg" width="100%" alt="ARNABX Season 6 Master Hero"/></a>

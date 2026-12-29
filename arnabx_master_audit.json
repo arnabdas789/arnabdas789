@@ -1,0 +1,63 @@
+{
+  "generated_utc": "2026-12-29 14:53 UTC",
+  "compute_minutes": 67.19,
+  "repos_audited": 110,
+  "total_commits": 1783,
+  "total_insertions": 75269,
+  "verified_loc": 18142,
+  "pow_bits": 28,
+  "pow_nonce": 573764897,
+  "hash_rate": 394864,
+  "fractal_crc": "87DAA51EF78D",
+  "sha512_root": "D0844D7F4F16970702FC93F23E1C246AF60B1AF6734A1A11",
+  "featured_projects": [
+    {
+      "name": "arnab78",
+      "description": "My personal website and JavaScript games built with HTML CSS and JavaScript",
+      "language": "HTML",
+      "stars": 3,
+      "live_url": "https://arnabdas789.github.io/arnab78/",
+      "repo_url": "https://github.com/arnabdas789/arnab78"
+    },
+    {
+      "name": "snake-game",
+      "description": "\ud83d\udc0d Classic arcade Snake game with progressive speed levels & high-score tracking",
+      "language": "HTML",
+      "stars": 3,
+      "live_url": "https://arnabdas789.github.io/snake-game/",
+      "repo_url": "https://github.com/arnabdas789/snake-game"
+    },
+    {
+      "name": "password-generator",
+      "description": "High-entropy password studio with strength analyzer & custom rules",
+      "language": "HTML",
+      "stars": 3,
+      "live_url": "https://arnabdas789.github.io/password-generator/",
+      "repo_url": "https://github.com/arnabdas789/password-generator"
+    },
+    {
+      "name": "calculator",
+      "description": "Built with HTML, CSS & JavaScript by Arnab Das",
+      "language": "HTML",
+      "stars": 3,
+      "live_url": "https://arnabdas789.github.io/calculator/",
+      "repo_url": "https://github.com/arnabdas789/calculator"
+    },
+    {
+      "name": "todo-app",
+      "description": "\u2705 Minimalist task & productivity manager with local storage persistence & priority filters",
+      "language": "HTML",
+      "stars": 3,
+      "live_url": "https://arnabdas789.github.io/todo-app/",
+      "repo_url": "https://github.com/arnabdas789/todo-app"
+    },
+    {
+      "name": "stopwatch",
+      "description": "Built with HTML, CSS & JavaScript by Arnab Das",
+      "language": "HTML",
+      "stars": 3,
+      "live_url": "https://arnabdas789.github.io/stopwatch/",
+      "repo_url": "https://github.com/arnabdas789/stopwatch"
+    }
+  ]
+}
