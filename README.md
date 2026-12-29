@@ -5,39 +5,10 @@
 <p align="center">
   <a href="https://github.com/arnabdas789/arnabdas789/blob/main/arnabx_v50m_ast_audit.json"><img src="assets/v50m-code-dna-helix.svg" width="100%" alt="V50M AST Code DNA Helix"/></a>
 </p>
+<p align="center"><img src="assets/v10m-neural-radar.svg" width="100%" alt="Multi-Domain Radar"/></p>
+<p align="center"><img src="assets/v300000-contribution-pulse.svg" width="100%" alt="Commit Velocity Pulse"/></p>
+<p align="center"><img src="assets/v400000-command-terminal.svg" width="100%" alt="Live Command Terminal"/></p>
 <!-- V50M-COSMIC-END -->
-
-<!-- V10M-HYPERCORE-START -->
-<p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v10m-hypercore-monument.svg" width="100%" alt="ARNABX V10M Genesis Hyper-Core"/></a>
-</p>
-<p align="center">
-  <a href="https://github.com/arnabdas789/arnabdas789/blob/main/arnabx_hyper_topology.json"><img src="assets/v10m-neural-radar.svg" width="100%" alt="V10M Multi-Domain Radar"/></a>
-</p>
-<!-- V10M-HYPERCORE-END -->
-
-<!-- V1M-OMEGA-START -->
-<p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v1m-omega-monument.svg" width="100%" alt="ARNABX V1M Omega Monument"/></a>
-</p>
-<p align="center">
-  <a href="https://github.com/arnabdas789/arnabdas789/blob/main/ARCHITECTURE_10YR_BLUEPRINT.md"><img src="assets/v1m-domain-constellation.svg" width="100%" alt="V1M 5-Pillar Domain Constellation"/></a>
-</p>
-<!-- V1M-OMEGA-END -->
-
-<!-- V250000-QUANTUM-START -->
-<p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v250000-quantum-banner.svg" width="100%" alt="ARNABX V250000 Quantum Banner"/></a>
-</p>
-<p align="center">
-  <img src="assets/v250000-lang-matrix.svg" width="100%" alt="V250000 Language Telemetry"/>
-</p>
-<p align="center">
-  <a href="https://github.com/arnabdas789?tab=repositories"><img src="assets/v250000-architecture-mesh.svg" width="100%" alt="V250000 8-Core Systems Mesh"/></a>
-</p>
-<p align="center"><img src="assets/v300000-contribution-pulse.svg" width="100%" alt="V300000 Commit Velocity Pulse"/></p>
-<p align="center"><img src="assets/v400000-command-terminal.svg" width="100%" alt="V400000 Live Command Terminal"/></p>
-<!-- V250000-QUANTUM-END -->
 
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v100000-infinity-hero.svg" width="100%"/></a>
