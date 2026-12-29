@@ -1,23 +1,17 @@
-<!-- V1B-TITANIUM-START -->
+<!-- V20B-INFINITY-START -->
 <p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v1b-titanium-sovereign.svg" width="100%" alt="ARNABX V1B Titanium Sovereign"/></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v20b-infinity-monolith.svg" width="100%" alt="ARNABX V20B Infinity Monolith"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/arnabdas789/arnabdas789/blob/main/arnabx_v1b_titanium_audit.json"><img src="assets/v1b-isometric-cityscape.svg" width="100%" alt="V1B Ecosystem Code Skyline"/></a>
-</p>
-<!-- V1B-TITANIUM-END -->
-
-<!-- V50M-COSMIC-START -->
-<p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v50m-cosmic-sovereign.svg" width="100%" alt="ARNABX V50M Cosmic Sovereign"/></a>
+  <a href="https://github.com/arnabdas789/arnabdas789/blob/main/arnabx_v20b_infinity_manifest.json"><img src="assets/v20b-commit-leaderboard.svg" width="100%" alt="V20B Full-History Commit Leaderboard"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/arnabdas789/arnabdas789/blob/main/arnabx_v50m_ast_audit.json"><img src="assets/v50m-code-dna-helix.svg" width="100%" alt="V50M AST Code DNA Helix"/></a>
+  <img src="assets/v1b-isometric-cityscape.svg" width="100%" alt="V1B Ecosystem Code Skyline"/>
 </p>
-<p align="center"><img src="assets/v10m-neural-radar.svg" width="100%" alt="Multi-Domain Radar"/></p>
-<p align="center"><img src="assets/v300000-contribution-pulse.svg" width="100%" alt="Commit Velocity Pulse"/></p>
-<p align="center"><img src="assets/v400000-command-terminal.svg" width="100%" alt="Live Command Terminal"/></p>
-<!-- V50M-COSMIC-END -->
+<p align="center">
+  <img src="assets/v10m-neural-radar.svg" width="100%" alt="Multi-Domain Radar"/>
+</p>
+<!-- V20B-INFINITY-END -->
 
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v100000-infinity-hero.svg" width="100%"/></a>

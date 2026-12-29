@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="v20bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#010205"/>
+      <stop offset="50%" stop-color="#060b19"/>
+      <stop offset="100%" stop-color="#0e162e"/>
+    </linearGradient>
+    <linearGradient id="v20bdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="25%" stop-color="#a855f7"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="75%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <pattern id="v20grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="400" rx="18" fill="url(#v20bg)"/>
+  <rect width="1200" height="400" rx="18" fill="url(#v20grid)"/>
+  <rect x="8" y="8" width="1184" height="384" rx="14" fill="none" stroke="url(#v20bdr)" stroke-width="2.5"/>
+
+  <g transform="translate(1010,200)">
+    <circle r="150" fill="none" stroke="#06b6d4" stroke-width="1.2" stroke-dasharray="18 8" opacity="0.55">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="120" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="30 12" opacity="0.75">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="90" fill="none" stroke="#ec4899" stroke-width="2" stroke-dasharray="22 10" opacity="0.85">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="60" fill="none" stroke="#a855f7" stroke-width="2.2" stroke-dasharray="14 6" opacity="0.95">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="32" fill="#06b6d4" fill-opacity="0.22" stroke="#38bdf8" stroke-width="2">
+      <animate attributeName="r" values="28;36;28" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text y="-2" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="12" font-weight="bold">V20B</text>
+    <text y="11" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="8" font-weight="bold">OMEGA</text>
+  </g>
+
+  <circle cx="38" cy="38" r="6" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.15;1" dur="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="54" y="43" fill="#34d399" font-family="monospace" font-size="13" font-weight="bold">ARNABX V20,000,000,000 OMEGA INFINITY // FULL-HISTORY GIT COMPILER (2026-12-29 07:17 UTC)</text>
+
+  <text x="36" y="102" fill="#ffffff" font-family="sans-serif" font-size="46" font-weight="bold" letter-spacing="3">ARNAB DAS // ARNABX</text>
+  <text x="36" y="136" fill="#fbbf24" font-family="monospace" font-size="15" font-weight="bold">PRINCIPAL ARCHITECT • 1,765 ECOSYSTEM COMMITS • 21,962 LOC • 109 REPOS</text>
+
+  <g transform="translate(36,164)">
+    <rect width="160" height="78" rx="9" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+    <text x="12" y="24" fill="#94a3b8" font-family="monospace" font-size="11">TOTAL COMMITS</text>
+    <text x="12" y="56" fill="#34d399" font-family="monospace" font-size="23" font-weight="bold">1,765</text>
+
+    <rect x="172" width="160" height="78" rx="9" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+    <text x="184" y="24" fill="#94a3b8" font-family="monospace" font-size="11">VERIFIED LOC</text>
+    <text x="184" y="56" fill="#06b6d4" font-family="monospace" font-size="22" font-weight="bold">21,962</text>
+
+    <rect x="344" width="160" height="78" rx="9" fill="#0f172a" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="356" y="24" fill="#94a3b8" font-family="monospace" font-size="11">HALSTEAD VOL</text>
+    <text x="356" y="56" fill="#c084fc" font-family="monospace" font-size="21" font-weight="bold">6,170K</text>
+
+    <rect x="516" width="160" height="78" rx="9" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="528" y="24" fill="#94a3b8" font-family="monospace" font-size="11">SHA-512 OPS/S</text>
+    <text x="528" y="56" fill="#fbbf24" font-family="monospace" font-size="21" font-weight="bold">684K/s</text>
+
+    <rect x="688" width="165" height="78" rx="9" fill="#0f172a" stroke="#ec4899" stroke-width="1.5"/>
+    <text x="700" y="24" fill="#94a3b8" font-family="monospace" font-size="11">2D WAVE PDE</text>
+    <text x="700" y="56" fill="#f472b6" font-family="monospace" font-size="21" font-weight="bold">767K/s</text>
+  </g>
+
+  <text x="36" y="282" fill="#e2e8f0" font-family="monospace" font-size="13">MANIFEST: arnabx_v20b_infinity_manifest.json (109 Full-History Repos in 45.81s)</text>
+  <text x="36" y="312" fill="#38bdf8" font-family="monospace" font-size="12">SHA-512 GLOBAL MERKLE: 3895C5FDD9EC5296B08CEEA83AC443EA1018341626C2</text>
+  <text x="36" y="342" fill="#64748b" font-family="monospace" font-size="12">LIVE PORTAL: https://arnabdas789.github.io/arnabdas789/  •  AST SYMBOLS: 4,362  •  ZERO-SLEEP COMPILER</text>
+</svg>

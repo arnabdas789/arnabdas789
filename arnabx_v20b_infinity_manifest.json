@@ -1,0 +1,1006 @@
+{
+  "version": "V20,000,000,000 OMEGA INFINITY",
+  "generated_utc": "2026-12-29 07:17 UTC",
+  "elapsed_sec": 45.81,
+  "metrics": {
+    "repos_compiled": 109,
+    "ecosystem_total_commits": 1765,
+    "ecosystem_total_loc": 21962,
+    "ecosystem_total_files": 386,
+    "ecosystem_ast_symbols": 4362,
+    "halstead_volume": 6170972,
+    "sha512_ops_sec": 684408,
+    "pde_cells_sec": 767443,
+    "sha512_root": "3895C5FDD9EC5296B08CEEA83AC443EA1018341626C2"
+  },
+  "language_loc": {
+    "HTML5": 9188,
+    "JSON": 7028,
+    "Python": 5484,
+    "JavaScript": 240,
+    "CSS3": 22
+  },
+  "repositories": [
+    {
+      "repo": "arnabdas789",
+      "commits": 533,
+      "files": 58,
+      "loc": 12730,
+      "symbols": 1777,
+      "halstead": 2570262.6,
+      "digest": "2F9C1DCD71439D28"
+    },
+    {
+      "repo": "arnabx-ecosystem-hub",
+      "commits": 45,
+      "files": 6,
+      "loc": 1050,
+      "symbols": 8,
+      "halstead": 76490.6,
+      "digest": "0CB1AED93F5040BC"
+    },
+    {
+      "repo": "arnab78",
+      "commits": 42,
+      "files": 52,
+      "loc": 2869,
+      "symbols": 980,
+      "halstead": 1999096.5,
+      "digest": "F04463D9DB3E7A1E"
+    },
+    {
+      "repo": "arnabx-sentinel",
+      "commits": 36,
+      "files": 6,
+      "loc": 308,
+      "symbols": 10,
+      "halstead": 45452.1,
+      "digest": "272A46F241545219"
+    },
+    {
+      "repo": "arnabx-devlog",
+      "commits": 32,
+      "files": 6,
+      "loc": 126,
+      "symbols": 9,
+      "halstead": 29533.2,
+      "digest": "27629667911AE6DC"
+    },
+    {
+      "repo": "nexus-dev-command-center",
+      "commits": 29,
+      "files": 3,
+      "loc": 938,
+      "symbols": 283,
+      "halstead": 155593.1,
+      "digest": "BE5ED315A4E3C5AB"
+    },
+    {
+      "repo": "arnabx-nexus",
+      "commits": 28,
+      "files": 18,
+      "loc": 182,
+      "symbols": 97,
+      "halstead": 58844.2,
+      "digest": "9D518D4F0D090D42"
+    },
+    {
+      "repo": "arnabx-ai-studio",
+      "commits": 22,
+      "files": 4,
+      "loc": 98,
+      "symbols": 39,
+      "halstead": 35465.0,
+      "digest": "F5AD42FBB177FF87"
+    },
+    {
+      "repo": "arnabx-cloud-studio",
+      "commits": 22,
+      "files": 7,
+      "loc": 65,
+      "symbols": 23,
+      "halstead": 36366.2,
+      "digest": "316C452DD907F7E5"
+    },
+    {
+      "repo": "arnabx-cyber-vault",
+      "commits": 21,
+      "files": 4,
+      "loc": 101,
+      "symbols": 38,
+      "halstead": 33501.8,
+      "digest": "E5732E453021B5BA"
+    },
+    {
+      "repo": "arnabx-arch-lab",
+      "commits": 21,
+      "files": 4,
+      "loc": 101,
+      "symbols": 30,
+      "halstead": 32854.6,
+      "digest": "2F9263DD29458842"
+    },
+    {
+      "repo": "arnabx-ui-kit",
+      "commits": 21,
+      "files": 5,
+      "loc": 76,
+      "symbols": 31,
+      "halstead": 31656.2,
+      "digest": "2B135329498A7047"
+    },
+    {
+      "repo": "arnabx-webhook-lab",
+      "commits": 20,
+      "files": 5,
+      "loc": 109,
+      "symbols": 27,
+      "halstead": 33070.6,
+      "digest": "B8C6F6B77A90DD4C"
+    },
+    {
+      "repo": "arnabx-data-forge",
+      "commits": 20,
+      "files": 4,
+      "loc": 107,
+      "symbols": 29,
+      "halstead": 34358.6,
+      "digest": "53177B1B7830EE72"
+    },
+    {
+      "repo": "arnabx-devops-cockpit",
+      "commits": 20,
+      "files": 4,
+      "loc": 102,
+      "symbols": 23,
+      "halstead": 34400.1,
+      "digest": "7CCF5FFAC8E5F94B"
+    },
+    {
+      "repo": "arnabx-parser-lab",
+      "commits": 20,
+      "files": 4,
+      "loc": 86,
+      "symbols": 21,
+      "halstead": 30106.8,
+      "digest": "0F5739E991C3C829"
+    },
+    {
+      "repo": "arnabx-docs",
+      "commits": 20,
+      "files": 4,
+      "loc": 68,
+      "symbols": 16,
+      "halstead": 30720.7,
+      "digest": "4B7611D10B046C59"
+    },
+    {
+      "repo": "arnabx-devcli",
+      "commits": 17,
+      "files": 5,
+      "loc": 80,
+      "symbols": 12,
+      "halstead": 8644.5,
+      "digest": "26BB3A94F71C6D56"
+    },
+    {
+      "repo": "awesome-github-profile-templates",
+      "commits": 15,
+      "files": 4,
+      "loc": 52,
+      "symbols": 30,
+      "halstead": 33219.2,
+      "digest": "8D3B0163E61085A1"
+    },
+    {
+      "repo": "arnabx-color-studio",
+      "commits": 15,
+      "files": 4,
+      "loc": 36,
+      "symbols": 15,
+      "halstead": 27105.9,
+      "digest": "E5A3232AD44CB12B"
+    },
+    {
+      "repo": "arnabx-math-engine",
+      "commits": 14,
+      "files": 4,
+      "loc": 33,
+      "symbols": 15,
+      "halstead": 25574.5,
+      "digest": "A66C8E311F89BAE8"
+    },
+    {
+      "repo": "arnabx-git-graph",
+      "commits": 14,
+      "files": 4,
+      "loc": 31,
+      "symbols": 14,
+      "halstead": 25366.6,
+      "digest": "1AFA3B8B70B31E3F"
+    },
+    {
+      "repo": "arnabx-perf-lab",
+      "commits": 14,
+      "files": 4,
+      "loc": 31,
+      "symbols": 14,
+      "halstead": 24695.6,
+      "digest": "CA3F9A5937CF3CE3"
+    },
+    {
+      "repo": "arnabx-qr-forge",
+      "commits": 13,
+      "files": 3,
+      "loc": 14,
+      "symbols": 9,
+      "halstead": 23853.4,
+      "digest": "DD95604364B1D521"
+    },
+    {
+      "repo": "password-generator",
+      "commits": 12,
+      "files": 1,
+      "loc": 30,
+      "symbols": 5,
+      "halstead": 2010.9,
+      "digest": "BC12607FCC1A9C28"
+    },
+    {
+      "repo": "arnabx-jwt-lab",
+      "commits": 12,
+      "files": 4,
+      "loc": 22,
+      "symbols": 12,
+      "halstead": 24501.9,
+      "digest": "44D93D7585E1D0CF"
+    },
+    {
+      "repo": "arnabx-md-studio",
+      "commits": 12,
+      "files": 4,
+      "loc": 22,
+      "symbols": 10,
+      "halstead": 24875.8,
+      "digest": "3D7D52C41B87A729"
+    },
+    {
+      "repo": "arnabx-svg-forge",
+      "commits": 12,
+      "files": 4,
+      "loc": 22,
+      "symbols": 10,
+      "halstead": 25322.0,
+      "digest": "47F09BBA01845059"
+    },
+    {
+      "repo": "arnabx-time-zone",
+      "commits": 12,
+      "files": 4,
+      "loc": 21,
+      "symbols": 10,
+      "halstead": 24623.5,
+      "digest": "AB5D863BA4899C44"
+    },
+    {
+      "repo": "calculator",
+      "commits": 12,
+      "files": 1,
+      "loc": 16,
+      "symbols": 2,
+      "halstead": 2559.9,
+      "digest": "B2A33A00C49A7672"
+    },
+    {
+      "repo": "arnabx-devtools",
+      "commits": 12,
+      "files": 2,
+      "loc": 14,
+      "symbols": 28,
+      "halstead": 16529.1,
+      "digest": "D061893A9FCA4BD1"
+    },
+    {
+      "repo": "arnabx-base-conv",
+      "commits": 12,
+      "files": 3,
+      "loc": 10,
+      "symbols": 3,
+      "halstead": 19030.6,
+      "digest": "977057CDC4FEC0A7"
+    },
+    {
+      "repo": "arnabx-ip-subnet",
+      "commits": 12,
+      "files": 3,
+      "loc": 10,
+      "symbols": 3,
+      "halstead": 18959.5,
+      "digest": "782BCA64F40012EE"
+    },
+    {
+      "repo": "arnabx-uuid-lab",
+      "commits": 12,
+      "files": 3,
+      "loc": 10,
+      "symbols": 3,
+      "halstead": 18977.8,
+      "digest": "CA9FC91B992F4A63"
+    },
+    {
+      "repo": "bmi-calculator",
+      "commits": 11,
+      "files": 1,
+      "loc": 28,
+      "symbols": 5,
+      "halstead": 2335.0,
+      "digest": "EE39B9EA7BBCCC5A"
+    },
+    {
+      "repo": "snake-game",
+      "commits": 11,
+      "files": 1,
+      "loc": 23,
+      "symbols": 5,
+      "halstead": 4981.6,
+      "digest": "61EA63B3C198B884"
+    },
+    {
+      "repo": "github-readme-generator",
+      "commits": 11,
+      "files": 1,
+      "loc": 21,
+      "symbols": 4,
+      "halstead": 6588.0,
+      "digest": "03C87B45D880E3C7"
+    },
+    {
+      "repo": "digital-clock",
+      "commits": 11,
+      "files": 1,
+      "loc": 20,
+      "symbols": 2,
+      "halstead": 1368.3,
+      "digest": "2F74708B6CC71FEA"
+    },
+    {
+      "repo": "arnabx-cron-studio",
+      "commits": 11,
+      "files": 3,
+      "loc": 10,
+      "symbols": 3,
+      "halstead": 19002.0,
+      "digest": "E7AD15829EF31EC0"
+    },
+    {
+      "repo": "arnabx-yaml-json",
+      "commits": 11,
+      "files": 3,
+      "loc": 10,
+      "symbols": 3,
+      "halstead": 19129.6,
+      "digest": "B4BF66C16FBD9792"
+    },
+    {
+      "repo": "weather-app",
+      "commits": 10,
+      "files": 3,
+      "loc": 357,
+      "symbols": 80,
+      "halstead": 60578.0,
+      "digest": "D992596DED528050"
+    },
+    {
+      "repo": "arnabx-algo-lab",
+      "commits": 10,
+      "files": 2,
+      "loc": 102,
+      "symbols": 24,
+      "halstead": 14969.7,
+      "digest": "54236B49035B532E"
+    },
+    {
+      "repo": "arnabx-astar-heuristic",
+      "commits": 10,
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "halstead": 3687.7,
+      "digest": "0F13E128807E31AB"
+    },
+    {
+      "repo": "arnabx-diffie-hellman",
+      "commits": 10,
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "halstead": 3741.5,
+      "digest": "07EA657019F9BAB2"
+    },
+    {
+      "repo": "arnabx-cron-architect",
+      "commits": 10,
+      "files": 2,
+      "loc": 13,
+      "symbols": 14,
+      "halstead": 8255.4,
+      "digest": "FD94E328F96087FC"
+    },
+    {
+      "repo": "arnabx-css-alchemy",
+      "commits": 10,
+      "files": 2,
+      "loc": 13,
+      "symbols": 8,
+      "halstead": 7121.4,
+      "digest": "306987498F586497"
+    },
+    {
+      "repo": "stopwatch",
+      "commits": 10,
+      "files": 1,
+      "loc": 1,
+      "symbols": 0,
+      "halstead": 827.6,
+      "digest": "856A79B1A75F30FA"
+    },
+    {
+      "repo": "quote-generator",
+      "commits": 10,
+      "files": 1,
+      "loc": 1,
+      "symbols": 0,
+      "halstead": 697.1,
+      "digest": "7D90B904F9FB8D1D"
+    },
+    {
+      "repo": "color-picker",
+      "commits": 10,
+      "files": 1,
+      "loc": 1,
+      "symbols": 0,
+      "halstead": 673.7,
+      "digest": "FACB773A8D9B1C23"
+    },
+    {
+      "repo": "todo-app",
+      "commits": 9,
+      "files": 1,
+      "loc": 31,
+      "symbols": 8,
+      "halstead": 2997.4,
+      "digest": "9FFEE54B385D41C4"
+    },
+    {
+      "repo": "arnabx-markdown-studio",
+      "commits": 9,
+      "files": 2,
+      "loc": 17,
+      "symbols": 11,
+      "halstead": 8205.9,
+      "digest": "EE6183881A6C1F1A"
+    },
+    {
+      "repo": "arnabx-crypto-vault",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 9,
+      "halstead": 6325.3,
+      "digest": "E4A6F5F054C2E52E"
+    },
+    {
+      "repo": "arnabx-jwt-auditor",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 15,
+      "halstead": 7964.7,
+      "digest": "AA6753F7EF4BF87B"
+    },
+    {
+      "repo": "arnabx-qubit-bloch",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "halstead": 3749.3,
+      "digest": "229F36D39F7E0EC6"
+    },
+    {
+      "repo": "arnabx-markov-decision",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 5,
+      "halstead": 3605.0,
+      "digest": "C5EFCA58CB3C257F"
+    },
+    {
+      "repo": "arnabx-qr-decomposition",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "halstead": 3745.0,
+      "digest": "4DF215294E7DBE42"
+    },
+    {
+      "repo": "arnabx-zero-knowledge",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "halstead": 3643.3,
+      "digest": "5B7F0BC95AD95777"
+    },
+    {
+      "repo": "arnabx-http-client",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 12,
+      "halstead": 7636.8,
+      "digest": "0EA4B90399852716"
+    },
+    {
+      "repo": "arnabx-hamming-ecc",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "halstead": 3629.0,
+      "digest": "67A1BC84CA235ACE"
+    },
+    {
+      "repo": "arnabx-lsm-memtable",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "halstead": 3619.4,
+      "digest": "B3F21222D3A024D5"
+    },
+    {
+      "repo": "arnabx-raft-consensus",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "halstead": 3688.8,
+      "digest": "762A7BD5573A1D1C"
+    },
+    {
+      "repo": "arnabx-skip-list",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "halstead": 3569.4,
+      "digest": "A9417E95D24B90AA"
+    },
+    {
+      "repo": "arnabx-regex-forge",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 10,
+      "halstead": 8797.2,
+      "digest": "6C38B5BBFEA80B45"
+    },
+    {
+      "repo": "arnabx-token-bucket",
+      "commits": 9,
+      "files": 2,
+      "loc": 13,
+      "symbols": 4,
+      "halstead": 3543.2,
+      "digest": "D151DC0926522AA6"
+    },
+    {
+      "repo": "arnabx-crc32-hardware",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 6,
+      "halstead": 2775.8,
+      "digest": "664AD5AE1CF564EC"
+    },
+    {
+      "repo": "arnabx-bezier-spline",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "halstead": 2670.0,
+      "digest": "85BF0A285E2C5667"
+    },
+    {
+      "repo": "arnabx-eigen-power",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 7,
+      "halstead": 2865.3,
+      "digest": "6C0DE2F9CF0EBAEE"
+    },
+    {
+      "repo": "arnabx-dijkstra-router",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "halstead": 2630.9,
+      "digest": "C9E772C3496EB0DC"
+    },
+    {
+      "repo": "arnabx-kalman-filter",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 6,
+      "halstead": 2626.9,
+      "digest": "CC1BFA9F62B1FECC"
+    },
+    {
+      "repo": "arnabx-simplex-solver",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "halstead": 2379.6,
+      "digest": "EFBA3909DF728F2D"
+    },
+    {
+      "repo": "arnabx-rayleigh-noise",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "halstead": 2572.7,
+      "digest": "7C06C3291F58C603"
+    },
+    {
+      "repo": "arnabx-bplus-tree",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "halstead": 2507.1,
+      "digest": "9A7319517C9B864C"
+    },
+    {
+      "repo": "arnabx-huffman-tree",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 5,
+      "halstead": 2352.9,
+      "digest": "5AEC16D05781D9D2"
+    },
+    {
+      "repo": "arnabx-elliptic-curve",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "halstead": 2462.4,
+      "digest": "7D7916409A2AEB92"
+    },
+    {
+      "repo": "arnabx-base58-bitcoin",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 3,
+      "halstead": 2147.3,
+      "digest": "01FE6AE293435368"
+    },
+    {
+      "repo": "arnabx-nand-alu",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 4,
+      "halstead": 2545.4,
+      "digest": "E58FA44380A1CD55"
+    },
+    {
+      "repo": "arnabx-lorenz-attractor",
+      "commits": 9,
+      "files": 2,
+      "loc": 9,
+      "symbols": 7,
+      "halstead": 2971.3,
+      "digest": "F86B0C850473E590"
+    },
+    {
+      "repo": "arnab-x-lag",
+      "commits": 8,
+      "files": 5,
+      "loc": 151,
+      "symbols": 35,
+      "halstead": 19916.7,
+      "digest": "7EBB83A129A63907"
+    },
+    {
+      "repo": "arnabx-json-studio",
+      "commits": 8,
+      "files": 2,
+      "loc": 13,
+      "symbols": 13,
+      "halstead": 7446.7,
+      "digest": "9F841A42CACC1828"
+    },
+    {
+      "repo": "arnabx-sql-sandbox",
+      "commits": 8,
+      "files": 2,
+      "loc": 13,
+      "symbols": 19,
+      "halstead": 12355.9,
+      "digest": "476D05374C7D6075"
+    },
+    {
+      "repo": "expense-tracker",
+      "commits": 8,
+      "files": 1,
+      "loc": 3,
+      "symbols": 21,
+      "halstead": 10604.2,
+      "digest": "BBC6612CA01D7B0F"
+    },
+    {
+      "repo": "arnab-x-zkp",
+      "commits": 7,
+      "files": 4,
+      "loc": 50,
+      "symbols": 14,
+      "halstead": 3588.1,
+      "digest": "73E8591548B20084"
+    },
+    {
+      "repo": "age-calculator",
+      "commits": 7,
+      "files": 1,
+      "loc": 4,
+      "symbols": 2,
+      "halstead": 2190.6,
+      "digest": "E7E5E5787DA0ADEF"
+    },
+    {
+      "repo": "kanban-task-manager",
+      "commits": 7,
+      "files": 1,
+      "loc": 3,
+      "symbols": 16,
+      "halstead": 9174.2,
+      "digest": "C6DAD8B560D126CC"
+    },
+    {
+      "repo": "arnabdas789.github.io",
+      "commits": 7,
+      "files": 1,
+      "loc": 1,
+      "symbols": 18,
+      "halstead": 7842.0,
+      "digest": "13DD6F44097E243C"
+    },
+    {
+      "repo": "ai-chatbot",
+      "commits": 6,
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "halstead": 19607.1,
+      "digest": "1566B1851C8D952E"
+    },
+    {
+      "repo": "pomodoro-timer",
+      "commits": 6,
+      "files": 1,
+      "loc": 37,
+      "symbols": 12,
+      "halstead": 4297.4,
+      "digest": "75D47EF7B88A6FB7"
+    },
+    {
+      "repo": "tic-tac-toe",
+      "commits": 6,
+      "files": 1,
+      "loc": 36,
+      "symbols": 8,
+      "halstead": 4895.8,
+      "digest": "D741338493D9B93F"
+    },
+    {
+      "repo": "arnab-x-wasm",
+      "commits": 6,
+      "files": 4,
+      "loc": 34,
+      "symbols": 8,
+      "halstead": 2552.1,
+      "digest": "C65F3C3EE907DA83"
+    },
+    {
+      "repo": "quiz-app",
+      "commits": 6,
+      "files": 1,
+      "loc": 32,
+      "symbols": 5,
+      "halstead": 5425.5,
+      "digest": "7B9503A2D778EF79"
+    },
+    {
+      "repo": "arnab-x-sql",
+      "commits": 6,
+      "files": 4,
+      "loc": 30,
+      "symbols": 6,
+      "halstead": 2028.3,
+      "digest": "4631D63CA5E1F391"
+    },
+    {
+      "repo": "notes-app",
+      "commits": 6,
+      "files": 1,
+      "loc": 26,
+      "symbols": 8,
+      "halstead": 4059.0,
+      "digest": "B669933FF4AFB929"
+    },
+    {
+      "repo": "typing-speed-test",
+      "commits": 6,
+      "files": 1,
+      "loc": 5,
+      "symbols": 3,
+      "halstead": 2594.6,
+      "digest": "9D932ACBE139A948"
+    },
+    {
+      "repo": "rock-paper-scissors",
+      "commits": 6,
+      "files": 1,
+      "loc": 5,
+      "symbols": 4,
+      "halstead": 3328.2,
+      "digest": "0C527870B8D98B46"
+    },
+    {
+      "repo": "unit-converter",
+      "commits": 6,
+      "files": 1,
+      "loc": 5,
+      "symbols": 2,
+      "halstead": 3068.6,
+      "digest": "CE28A78A769DBEA7"
+    },
+    {
+      "repo": "dice-roller",
+      "commits": 6,
+      "files": 1,
+      "loc": 4,
+      "symbols": 3,
+      "halstead": 2357.5,
+      "digest": "E8363F79D33FB923"
+    },
+    {
+      "repo": "qr-code-generator",
+      "commits": 5,
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "halstead": 19650.2,
+      "digest": "65540251A6C76B38"
+    },
+    {
+      "repo": "music-player",
+      "commits": 5,
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "halstead": 19632.7,
+      "digest": "8805A73CD3264492"
+    },
+    {
+      "repo": "password-manager",
+      "commits": 5,
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "halstead": 19598.7,
+      "digest": "1BAEED580CFD5FC0"
+    },
+    {
+      "repo": "file-converter",
+      "commits": 5,
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "halstead": 19615.4,
+      "digest": "177CF20DD25D483E"
+    },
+    {
+      "repo": "expense-dashboard",
+      "commits": 5,
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "halstead": 19590.1,
+      "digest": "45D9F678B1A834DD"
+    },
+    {
+      "repo": "image-editor",
+      "commits": 5,
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "halstead": 19623.8,
+      "digest": "819550FE67A6FD53"
+    },
+    {
+      "repo": "code-editor-pro",
+      "commits": 5,
+      "files": 1,
+      "loc": 90,
+      "symbols": 19,
+      "halstead": 19693.2,
+      "digest": "006F5B01B50FF13A"
+    },
+    {
+      "repo": "markdown-editor-pro",
+      "commits": 5,
+      "files": 1,
+      "loc": 35,
+      "symbols": 8,
+      "halstead": 6793.3,
+      "digest": "2D781086CE52354F"
+    },
+    {
+      "repo": "arnabx-pr-sentinel",
+      "commits": 4,
+      "files": 2,
+      "loc": 56,
+      "symbols": 9,
+      "halstead": 7910.1,
+      "digest": "A7A0DF495FDFDDEC"
+    },
+    {
+      "repo": "arnab-x-vm",
+      "commits": 4,
+      "files": 3,
+      "loc": 56,
+      "symbols": 11,
+      "halstead": 5831.6,
+      "digest": "B7639251EC9B5E15"
+    },
+    {
+      "repo": "das-x-arnab",
+      "commits": 3,
+      "files": 3,
+      "loc": 78,
+      "symbols": 16,
+      "halstead": 7208.8,
+      "digest": "77B3F714873B4819"
+    },
+    {
+      "repo": "arnab-x-crdt",
+      "commits": 3,
+      "files": 2,
+      "loc": 18,
+      "symbols": 7,
+      "halstead": 1360.2,
+      "digest": "B79EAF129909FD09"
+    },
+    {
+      "repo": "arnab-x-kv",
+      "commits": 3,
+      "files": 2,
+      "loc": 17,
+      "symbols": 6,
+      "halstead": 1324.0,
+      "digest": "1926B9A73B90ABEB"
+    }
+  ]
+}

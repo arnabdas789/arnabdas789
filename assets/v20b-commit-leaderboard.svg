@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" rx="14" fill="#020617" stroke="#10b981" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="34" y="36" fill="#34d399" font-family="monospace" font-size="16" font-weight="bold">🏆 V20B FULL-HISTORY COMMIT LEADERBOARD (1,765 TOTAL ECOSYSTEM COMMITS)</text>
+  
+    <text x="34" y="76" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="bold">#01 arnabdas789</text>
+    <rect x="290" y="64" width="650" height="15" rx="4" fill="#0f172a"/>
+    <rect x="290" y="64" width="650" height="15" rx="4" fill="#10b981" opacity="0.9">
+      <animate attributeName="width" from="0" to="650" dur="0.60s" fill="freeze"/>
+    </rect>
+    <text x="1165" y="76" text-anchor="end" fill="#10b981" font-family="monospace" font-size="12" font-weight="bold">533 commits • 12,730 LOC</text>
+    <text x="34" y="100" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="bold">#02 arnabx-ecosystem-hub</text>
+    <rect x="290" y="88" width="650" height="15" rx="4" fill="#0f172a"/>
+    <rect x="290" y="88" width="54" height="15" rx="4" fill="#06b6d4" opacity="0.9">
+      <animate attributeName="width" from="0" to="54" dur="0.68s" fill="freeze"/>
+    </rect>
+    <text x="1165" y="100" text-anchor="end" fill="#06b6d4" font-family="monospace" font-size="12" font-weight="bold">45 commits • 1,050 LOC</text>
+    <text x="34" y="124" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="bold">#03 arnab78</text>
+    <rect x="290" y="112" width="650" height="15" rx="4" fill="#0f172a"/>
+    <rect x="290" y="112" width="51" height="15" rx="4" fill="#a855f7" opacity="0.9">
+      <animate attributeName="width" from="0" to="51" dur="0.76s" fill="freeze"/>
+    </rect>
+    <text x="1165" y="124" text-anchor="end" fill="#a855f7" font-family="monospace" font-size="12" font-weight="bold">42 commits • 2,869 LOC</text>
+    <text x="34" y="148" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="bold">#04 arnabx-sentinel</text>
+    <rect x="290" y="136" width="650" height="15" rx="4" fill="#0f172a"/>
+    <rect x="290" y="136" width="43" height="15" rx="4" fill="#f59e0b" opacity="0.9">
+      <animate attributeName="width" from="0" to="43" dur="0.84s" fill="freeze"/>
+    </rect>
+    <text x="1165" y="148" text-anchor="end" fill="#f59e0b" font-family="monospace" font-size="12" font-weight="bold">36 commits • 308 LOC</text>
+    <text x="34" y="172" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="bold">#05 arnabx-devlog</text>
+    <rect x="290" y="160" width="650" height="15" rx="4" fill="#0f172a"/>
+    <rect x="290" y="160" width="39" height="15" rx="4" fill="#ec4899" opacity="0.9">
+      <animate attributeName="width" from="0" to="39" dur="0.92s" fill="freeze"/>
+    </rect>
+    <text x="1165" y="172" text-anchor="end" fill="#ec4899" font-family="monospace" font-size="12" font-weight="bold">32 commits • 126 LOC</text>
+    <text x="34" y="196" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="bold">#06 nexus-dev-command-center</text>
+    <rect x="290" y="184" width="650" height="15" rx="4" fill="#0f172a"/>
+    <rect x="290" y="184" width="35" height="15" rx="4" fill="#10b981" opacity="0.9">
+      <animate attributeName="width" from="0" to="35" dur="1.00s" fill="freeze"/>
+    </rect>
+    <text x="1165" y="196" text-anchor="end" fill="#10b981" font-family="monospace" font-size="12" font-weight="bold">29 commits • 938 LOC</text>
+    <text x="34" y="220" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="bold">#07 arnabx-nexus</text>
+    <rect x="290" y="208" width="650" height="15" rx="4" fill="#0f172a"/>
+    <rect x="290" y="208" width="34" height="15" rx="4" fill="#06b6d4" opacity="0.9">
+      <animate attributeName="width" from="0" to="34" dur="1.08s" fill="freeze"/>
+    </rect>
+    <text x="1165" y="220" text-anchor="end" fill="#06b6d4" font-family="monospace" font-size="12" font-weight="bold">28 commits • 182 LOC</text>
+    <text x="34" y="244" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="bold">#08 arnabx-ai-studio</text>
+    <rect x="290" y="232" width="650" height="15" rx="4" fill="#0f172a"/>
+    <rect x="290" y="232" width="28" height="15" rx="4" fill="#a855f7" opacity="0.9">
+      <animate attributeName="width" from="0" to="28" dur="1.16s" fill="freeze"/>
+    </rect>
+    <text x="1165" y="244" text-anchor="end" fill="#a855f7" font-family="monospace" font-size="12" font-weight="bold">22 commits • 98 LOC</text>
+    <text x="34" y="268" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="bold">#09 arnabx-cloud-studio</text>
+    <rect x="290" y="256" width="650" height="15" rx="4" fill="#0f172a"/>
+    <rect x="290" y="256" width="28" height="15" rx="4" fill="#f59e0b" opacity="0.9">
+      <animate attributeName="width" from="0" to="28" dur="1.24s" fill="freeze"/>
+    </rect>
+    <text x="1165" y="268" text-anchor="end" fill="#f59e0b" font-family="monospace" font-size="12" font-weight="bold">22 commits • 65 LOC</text>
+    <text x="34" y="292" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="bold">#10 arnabx-cyber-vault</text>
+    <rect x="290" y="280" width="650" height="15" rx="4" fill="#0f172a"/>
+    <rect x="290" y="280" width="28" height="15" rx="4" fill="#ec4899" opacity="0.9">
+      <animate attributeName="width" from="0" to="28" dur="1.32s" fill="freeze"/>
+    </rect>
+    <text x="1165" y="292" text-anchor="end" fill="#ec4899" font-family="monospace" font-size="12" font-weight="bold">21 commits • 101 LOC</text>
+</svg>
