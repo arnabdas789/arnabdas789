@@ -11,6 +11,7 @@
 <p align="center">
   <img src="assets/v10m-neural-radar.svg" width="100%" alt="Multi-Domain Radar"/>
 </p>
+<p align="center"><a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v40b-isometric-metropolis.svg" width="100%" alt="V40B 3D Isometric Metropolis"/></a></p>
 <!-- V20B-INFINITY-END -->
 
 <p align="center">
