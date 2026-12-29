@@ -10,7 +10,7 @@
   
     <g transform="translate(34,96)">
       <text x="0" y="16" fill="#f8fafc" font-family="monospace" font-weight="900" font-size="14">HTML</text>
-      <text x="610" y="16" text-anchor="end" fill="#22d3ee" font-family="monospace" font-weight="800" font-size="13">99 REPOS (88%)</text>
+      <text x="610" y="16" text-anchor="end" fill="#22d3ee" font-family="monospace" font-weight="800" font-size="13">99 REPOS (86%)</text>
       <rect x="0" y="24" width="610" height="10" rx="5" fill="#0b1d36"/>
       <rect x="0" y="24" width="460" height="10" rx="5" fill="#22d3ee">
         <animate attributeName="width" from="0" to="460" dur="1.2s" fill="freeze"/>
@@ -18,10 +18,10 @@
     </g>
     <g transform="translate(34,140)">
       <text x="0" y="16" fill="#f8fafc" font-family="monospace" font-weight="900" font-size="14">JAVASCRIPT</text>
-      <text x="610" y="16" text-anchor="end" fill="#c084fc" font-family="monospace" font-weight="800" font-size="13">8 REPOS (7%)</text>
+      <text x="610" y="16" text-anchor="end" fill="#c084fc" font-family="monospace" font-weight="800" font-size="13">10 REPOS (8%)</text>
       <rect x="0" y="24" width="610" height="10" rx="5" fill="#0b1d36"/>
-      <rect x="0" y="24" width="40" height="10" rx="5" fill="#c084fc">
-        <animate attributeName="width" from="0" to="40" dur="1.2s" fill="freeze"/>
+      <rect x="0" y="24" width="46" height="10" rx="5" fill="#c084fc">
+        <animate attributeName="width" from="0" to="46" dur="1.2s" fill="freeze"/>
       </rect>
     </g>
     <g transform="translate(34,184)">
