@@ -1,3 +1,20 @@
+<!-- ARNABX-SEASON4-START -->
+<p align="center">
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/season4-master-hero.svg" width="100%" alt="ARNABX Season 4 Master Hero"/></a>
+</p>
+
+## 🚀 Featured Projects (Live Demos & Source Code)
+
+| Project | Description | Stack | Action |
+| :--- | :--- | :--- | :--- |
+
+🎯 **[View 0 Active Open-Source Contribution Targets →](OPEN_SOURCE_TARGETS.md)**  •  📊 **[Season 4 Audit Report →](season4-logs/SEASON4_REPORT.md)**
+
+<details>
+<summary><b>⚡ EXPAND LEGACY TELEMETRY &amp; HISTORICAL HUD ARCHIVE</b></summary>
+<br/>
+<!-- ARNABX-SEASON4-END -->
+
 <!-- V250000-QUANTUM-START -->
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v250000-quantum-banner.svg" width="100%" alt="ARNABX V250000 Quantum Banner"/></a>
