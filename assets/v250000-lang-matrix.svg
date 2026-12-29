@@ -4,10 +4,10 @@
   
     <text x="36" y="84" fill="#e2e8f0" font-family="monospace" font-size="14" font-weight="bold">HTML</text>
     <rect x="190" y="70" width="680" height="18" rx="4" fill="#0f172a" stroke="#1e293b"/>
-    <rect x="190" y="70" width="600" height="18" rx="4" fill="#06b6d4" opacity="0.85">
-      <animate attributeName="width" from="0" to="600" dur="0.80s" fill="freeze"/>
+    <rect x="190" y="70" width="606" height="18" rx="4" fill="#06b6d4" opacity="0.85">
+      <animate attributeName="width" from="0" to="606" dur="0.80s" fill="freeze"/>
     </rect>
-    <text x="890" y="84" fill="#06b6d4" font-family="monospace" font-size="13" font-weight="bold">98 repos (88.3%)</text>
+    <text x="890" y="84" fill="#06b6d4" font-family="monospace" font-size="13" font-weight="bold">99 repos (89.2%)</text>
     <text x="36" y="118" fill="#e2e8f0" font-family="monospace" font-size="14" font-weight="bold">JavaScript</text>
     <rect x="190" y="104" width="680" height="18" rx="4" fill="#0f172a" stroke="#1e293b"/>
     <rect x="190" y="104" width="61" height="18" rx="4" fill="#a855f7" opacity="0.85">
@@ -19,5 +19,5 @@
     <rect x="190" y="138" width="40" height="18" rx="4" fill="#10b981" opacity="0.85">
       <animate attributeName="width" from="0" to="40" dur="1.10s" fill="freeze"/>
     </rect>
-    <text x="890" y="152" fill="#10b981" font-family="monospace" font-size="13" font-weight="bold">3 repos (2.7%)</text>
+    <text x="890" y="152" fill="#10b981" font-family="monospace" font-size="13" font-weight="bold">2 repos (1.8%)</text>
 </svg>
