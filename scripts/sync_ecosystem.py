@@ -97,3 +97,7 @@ except Exception as _e:
 
 import subprocess, os
 subprocess.run(["python", os.path.join(os.path.dirname(__file__), "v250000_quantum_singularity.py")], check=False)
+
+subprocess.run(["python", os.path.join(os.path.dirname(__file__), "v300000_singularity_overdrive.py")], check=False)
+
+subprocess.run(["python", os.path.join(os.path.dirname(__file__), "v400000_terminal_overdrive.py")], check=False)
