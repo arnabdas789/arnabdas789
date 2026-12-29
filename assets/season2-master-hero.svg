@@ -1,0 +1,34 @@
+<svg xmlns="http://w3.org" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="s2bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="s2bdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="16" fill="url(#s2bg)"/>
+  <rect x="6" y="6" width="1188" height="348" rx="12" fill="none" stroke="url(#s2bdr)" stroke-width="2"/>
+  <text x="36" y="42" fill="#00f5d4" font-family="monospace" font-size="13" font-weight="bold">⚡ ARNABX SEASON 2 MASTER ENGINE // 53.87 MIN ZERO-SLEEP AUDIT (2026-12-29 14:42 UTC)</text>
+  <text x="36" y="98" fill="#ffffff" font-family="sans-serif" font-size="44" font-weight="bold" letter-spacing="2">ARNAB DAS // SEASON 2</text>
+  <text x="36" y="130" fill="#38bdf8" font-family="monospace" font-size="14" font-weight="bold">FULL-STACK &amp; SYSTEMS BUILDER • 1 REPOS • 557 COMMITS • 10,942 LOC</text>
+  <g transform="translate(36,158)">
+    <rect width="265" height="76" rx="8" fill="#0b1120" stroke="#10b981" stroke-width="1.5"/>
+    <text x="14" y="24" fill="#94a3b8" font-family="monospace" font-size="11">GIT INSERTIONS</text>
+    <text x="14" y="56" fill="#34d399" font-family="monospace" font-size="22" font-weight="bold">+47,285</text>
+    <rect x="282" width="265" height="76" rx="8" fill="#0b1120" stroke="#06b6d4" stroke-width="1.5"/>
+    <text x="296" y="24" fill="#94a3b8" font-family="monospace" font-size="11">VERIFIED LOC</text>
+    <text x="296" y="56" fill="#22d3ee" font-family="monospace" font-size="22" font-weight="bold">10,942</text>
+    <rect x="564" width="265" height="76" rx="8" fill="#0b1120" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="578" y="24" fill="#94a3b8" font-family="monospace" font-size="11">POW PROOF (28-BIT)</text>
+    <text x="578" y="56" fill="#c084fc" font-family="monospace" font-size="20" font-weight="bold">#26,204,316</text>
+    <rect x="846" width="282" height="76" rx="8" fill="#0b1120" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="860" y="24" fill="#94a3b8" font-family="monospace" font-size="11">SEASON 2 RUNTIME</text>
+    <text x="860" y="56" fill="#fbbf24" font-family="monospace" font-size="22" font-weight="bold">53.87 MINS</text>
+  </g>
+  <text x="36" y="276" fill="#94a3b8" font-family="monospace" font-size="12">SEASON 2 SHA-512 ROOT: AB8E664A00F12C0FAA4CAEA7DDB2BF58509A4BF67EEDD5E0 • CRC: 87DAA51EF78D</text>
+  <text x="36" y="308" fill="#64748b" font-family="monospace" font-size="12">REPORT: season2-reports/SEASON2_REPORT.md  •  TARGETS: OPEN_SOURCE_TARGETS.md</text>
+</svg>
