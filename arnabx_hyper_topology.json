@@ -1,0 +1,1474 @@
+{
+  "engine": "V10,000,000 GENESIS HYPER-CORE",
+  "timestamp": "2026-12-29 06:57 UTC",
+  "impact_index": 903,
+  "sha512_root": "FD8FE8536172CD5E49E948AFD8E1FB40CA363FED",
+  "total_mb": 5.38,
+  "domains": {
+    "Web & 3D HUDs": 66,
+    "Mobile & DevOps CLI": 10,
+    "Cryptography & ZKP": 14,
+    "Distributed Kernels": 11,
+    "AI & Neural Agents": 11
+  },
+  "nodes": [
+    {
+      "id": "unit-converter",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 1039,
+      "stars": 1,
+      "sig": "EC32D4CC9454DC60"
+    },
+    {
+      "id": "rock-paper-scissors",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 1105,
+      "stars": 1,
+      "sig": "64BE3FE8057316D9"
+    },
+    {
+      "id": "typing-speed-test",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 921,
+      "stars": 1,
+      "sig": "F3D225C3970A4E1A"
+    },
+    {
+      "id": "tic-tac-toe",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 1582,
+      "stars": 1,
+      "sig": "15A8641B5D40758E"
+    },
+    {
+      "id": "weather-app",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 17793,
+      "stars": 1,
+      "sig": "CE46B47AD0DE1752"
+    },
+    {
+      "id": "stopwatch",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 369,
+      "stars": 3,
+      "sig": "675E7CA85C1E1413"
+    },
+    {
+      "id": "todo-app",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 1106,
+      "stars": 3,
+      "sig": "150CAAA144E892EB"
+    },
+    {
+      "id": "snake-game",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 1454,
+      "stars": 3,
+      "sig": "A8D5E26F612BEC7B"
+    },
+    {
+      "id": "quote-generator",
+      "tier": "Mobile & DevOps CLI",
+      "lang": "HTML",
+      "bytes": 322,
+      "stars": 3,
+      "sig": "97B506158BCEFDEC"
+    },
+    {
+      "id": "quiz-app",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 1601,
+      "stars": 1,
+      "sig": "93B2038ED91D45C2"
+    },
+    {
+      "id": "qr-code-generator",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 6031,
+      "stars": 1,
+      "sig": "A43C90B0E0FB6CAC"
+    },
+    {
+      "id": "pomodoro-timer",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 1557,
+      "stars": 1,
+      "sig": "CAED2E77BDB19EBD"
+    },
+    {
+      "id": "password-manager",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 6034,
+      "stars": 1,
+      "sig": "6B0962CBDEE0D6BC"
+    },
+    {
+      "id": "password-generator",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 795,
+      "stars": 3,
+      "sig": "76F4424B1C6C52A8"
+    },
+    {
+      "id": "notes-app",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 1392,
+      "stars": 1,
+      "sig": "ADAAB97472C4BEFE"
+    },
+    {
+      "id": "nexus-dev-command-center",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 46406,
+      "stars": 1,
+      "sig": "0963CE6CC6CA7A8B"
+    },
+    {
+      "id": "music-player",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 6019,
+      "stars": 1,
+      "sig": "231D8556BB7B5FF3"
+    },
+    {
+      "id": "markdown-editor-pro",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2366,
+      "stars": 1,
+      "sig": "DE7D098599A75030"
+    },
+    {
+      "id": "image-editor",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 6015,
+      "stars": 1,
+      "sig": "5C3B615639B0A704"
+    },
+    {
+      "id": "github-readme-generator",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2285,
+      "stars": 1,
+      "sig": "08E5821808AC490F"
+    },
+    {
+      "id": "file-converter",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 6023,
+      "stars": 1,
+      "sig": "E44B23B554A1E3FC"
+    },
+    {
+      "id": "expense-tracker",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 3129,
+      "stars": 1,
+      "sig": "2F8FD1F500D34C26"
+    },
+    {
+      "id": "expense-dashboard",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 6031,
+      "stars": 1,
+      "sig": "A7EC222D1734263F"
+    },
+    {
+      "id": "digital-clock",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 584,
+      "stars": 3,
+      "sig": "AD596578ECE38F29"
+    },
+    {
+      "id": "dice-roller",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 800,
+      "stars": 1,
+      "sig": "C5753E89068F54B2"
+    },
+    {
+      "id": "das-x-arnab",
+      "tier": "Web & 3D HUDs",
+      "lang": "JavaScript",
+      "bytes": 8959,
+      "stars": 0,
+      "sig": "6A1F9B6FEE53EF7A"
+    },
+    {
+      "id": "color-picker",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 310,
+      "stars": 3,
+      "sig": "EE925D5FB06F374E"
+    },
+    {
+      "id": "code-editor-pro",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 6039,
+      "stars": 1,
+      "sig": "0E414FD4C5FC3A5F"
+    },
+    {
+      "id": "calculator",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 914,
+      "stars": 3,
+      "sig": "9E1DAECA92397A1E"
+    },
+    {
+      "id": "bmi-calculator",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 903,
+      "stars": 3,
+      "sig": "EBCC34154FD52B63"
+    },
+    {
+      "id": "awesome-github-profile-templates",
+      "tier": "Cryptography & ZKP",
+      "lang": "HTML",
+      "bytes": 4989,
+      "stars": 0,
+      "sig": "76C1228D8A7D35D1"
+    },
+    {
+      "id": "arnabx-zk-vault-notes",
+      "tier": "Cryptography & ZKP",
+      "lang": "Multi-Lang",
+      "bytes": 0,
+      "stars": 0,
+      "sig": "4D1C1F16849FB10D"
+    },
+    {
+      "id": "arnabx-pr-sentinel",
+      "tier": "Mobile & DevOps CLI",
+      "lang": "HTML",
+      "bytes": 2977,
+      "stars": 0,
+      "sig": "C935E9B442505813"
+    },
+    {
+      "id": "arnab78",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 546934,
+      "stars": 3,
+      "sig": "33308CA050F64F94"
+    },
+    {
+      "id": "arnab-x-zkp",
+      "tier": "Cryptography & ZKP",
+      "lang": "JavaScript",
+      "bytes": 6614,
+      "stars": 0,
+      "sig": "30589BB52D18A75B"
+    },
+    {
+      "id": "arnab-x-wasm",
+      "tier": "Distributed Kernels",
+      "lang": "JavaScript",
+      "bytes": 5390,
+      "stars": 0,
+      "sig": "651B12C668C592BA"
+    },
+    {
+      "id": "arnab-x-vm",
+      "tier": "Distributed Kernels",
+      "lang": "JavaScript",
+      "bytes": 13885,
+      "stars": 0,
+      "sig": "F3F33274FC3BF8E3"
+    },
+    {
+      "id": "arnab-x-sql",
+      "tier": "Distributed Kernels",
+      "lang": "JavaScript",
+      "bytes": 6341,
+      "stars": 0,
+      "sig": "D2AB87653CA80357"
+    },
+    {
+      "id": "arnab-x-lag",
+      "tier": "Distributed Kernels",
+      "lang": "JavaScript",
+      "bytes": 28226,
+      "stars": 0,
+      "sig": "941A2A4245AC1689"
+    },
+    {
+      "id": "arnab-x-kv",
+      "tier": "Distributed Kernels",
+      "lang": "JavaScript",
+      "bytes": 4922,
+      "stars": 0,
+      "sig": "859EABDCBB6602FD"
+    },
+    {
+      "id": "arnab-x-crdt",
+      "tier": "Distributed Kernels",
+      "lang": "JavaScript",
+      "bytes": 4983,
+      "stars": 0,
+      "sig": "BFB9777382B120F8"
+    },
+    {
+      "id": "ai-chatbot",
+      "tier": "AI & Neural Agents",
+      "lang": "HTML",
+      "bytes": 6017,
+      "stars": 1,
+      "sig": "567D2DF1B6203689"
+    },
+    {
+      "id": "age-calculator",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 802,
+      "stars": 1,
+      "sig": "FEAEA1EDE6A51DA7"
+    },
+    {
+      "id": "waifu-agent-office",
+      "tier": "AI & Neural Agents",
+      "lang": "Multi-Lang",
+      "bytes": 4014541,
+      "stars": 0,
+      "sig": "B2848FBD1A31FBC6"
+    },
+    {
+      "id": "reporelief",
+      "tier": "AI & Neural Agents",
+      "lang": "Multi-Lang",
+      "bytes": 137422,
+      "stars": 0,
+      "sig": "1C166922AB2E2EEA"
+    },
+    {
+      "id": "arnabdas789.github.io",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2626,
+      "stars": 0,
+      "sig": "36C22533F987A617"
+    },
+    {
+      "id": "kanban-task-manager",
+      "tier": "AI & Neural Agents",
+      "lang": "HTML",
+      "bytes": 2762,
+      "stars": 0,
+      "sig": "0BF3A0E4DED4A950"
+    },
+    {
+      "id": "arnabx-algo-lab",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 4808,
+      "stars": 0,
+      "sig": "B8878881771E75AF"
+    },
+    {
+      "id": "arnabx-crypto-vault",
+      "tier": "Cryptography & ZKP",
+      "lang": "HTML",
+      "bytes": 2189,
+      "stars": 0,
+      "sig": "4262B69FDEF19FE6"
+    },
+    {
+      "id": "arnabx-astar-heuristic",
+      "tier": "AI & Neural Agents",
+      "lang": "HTML",
+      "bytes": 1310,
+      "stars": 0,
+      "sig": "93EBA28D5BAB4A7E"
+    },
+    {
+      "id": "arnabx-bezier-spline",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 852,
+      "stars": 0,
+      "sig": "D1A1C77495F8DE55"
+    },
+    {
+      "id": "arnabx-crc32-hardware",
+      "tier": "Cryptography & ZKP",
+      "lang": "HTML",
+      "bytes": 907,
+      "stars": 0,
+      "sig": "1810B5A577E6883F"
+    },
+    {
+      "id": "arnabx-cyber-vault",
+      "tier": "Cryptography & ZKP",
+      "lang": "HTML",
+      "bytes": 5117,
+      "stars": 0,
+      "sig": "399BE4AD53B961EA"
+    },
+    {
+      "id": "arnabx-diffie-hellman",
+      "tier": "Cryptography & ZKP",
+      "lang": "HTML",
+      "bytes": 1338,
+      "stars": 0,
+      "sig": "8129BE2B2589CA15"
+    },
+    {
+      "id": "arnabx-dijkstra-router",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 853,
+      "stars": 0,
+      "sig": "2486D9E9EA877284"
+    },
+    {
+      "id": "arnabx-eigen-power",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 875,
+      "stars": 0,
+      "sig": "D60391B762525304"
+    },
+    {
+      "id": "arnabx-jwt-lab",
+      "tier": "Cryptography & ZKP",
+      "lang": "HTML",
+      "bytes": 2225,
+      "stars": 0,
+      "sig": "CE1F620BB18302BD"
+    },
+    {
+      "id": "arnabx-jwt-auditor",
+      "tier": "Cryptography & ZKP",
+      "lang": "HTML",
+      "bytes": 2574,
+      "stars": 0,
+      "sig": "9B27ADB00F53A785"
+    },
+    {
+      "id": "arnabx-markov-decision",
+      "tier": "AI & Neural Agents",
+      "lang": "HTML",
+      "bytes": 1321,
+      "stars": 0,
+      "sig": "CCA71519FB4D2F07"
+    },
+    {
+      "id": "arnabx-kalman-filter",
+      "tier": "AI & Neural Agents",
+      "lang": "HTML",
+      "bytes": 850,
+      "stars": 0,
+      "sig": "FEFCFB82480FF510"
+    },
+    {
+      "id": "arnabx-math-engine",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2465,
+      "stars": 0,
+      "sig": "5F58500200D8A76F"
+    },
+    {
+      "id": "arnabx-qr-decomposition",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 1367,
+      "stars": 0,
+      "sig": "309B7B97BCBCAC47"
+    },
+    {
+      "id": "arnabx-qubit-bloch",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 1347,
+      "stars": 0,
+      "sig": "F0595E0F917F9595"
+    },
+    {
+      "id": "arnabx-rayleigh-noise",
+      "tier": "AI & Neural Agents",
+      "lang": "HTML",
+      "bytes": 853,
+      "stars": 0,
+      "sig": "0ADFBEFFC5771F9D"
+    },
+    {
+      "id": "arnabx-zero-knowledge",
+      "tier": "Cryptography & ZKP",
+      "lang": "HTML",
+      "bytes": 1335,
+      "stars": 0,
+      "sig": "1A91CDAF67B13431"
+    },
+    {
+      "id": "arnabx-simplex-solver",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 804,
+      "stars": 0,
+      "sig": "A3CAAE8A92FC622C"
+    },
+    {
+      "id": "arnabx-sentinel",
+      "tier": "Mobile & DevOps CLI",
+      "lang": "Python",
+      "bytes": 5904,
+      "stars": 0,
+      "sig": "F5D136934F15D313"
+    },
+    {
+      "id": "arnabx-ai-studio",
+      "tier": "AI & Neural Agents",
+      "lang": "HTML",
+      "bytes": 5527,
+      "stars": 0,
+      "sig": "3C9C042E98A5302B"
+    },
+    {
+      "id": "arnabx-cloud-studio",
+      "tier": "Mobile & DevOps CLI",
+      "lang": "HTML",
+      "bytes": 5752,
+      "stars": 0,
+      "sig": "63AAF282DB8D11F8"
+    },
+    {
+      "id": "arnabx-arch-lab",
+      "tier": "AI & Neural Agents",
+      "lang": "HTML",
+      "bytes": 5221,
+      "stars": 0,
+      "sig": "A03C1AA4DF40B476"
+    },
+    {
+      "id": "arnabx-color-studio",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2839,
+      "stars": 0,
+      "sig": "C97887E24C1A39E3"
+    },
+    {
+      "id": "arnabx-bplus-tree",
+      "tier": "Distributed Kernels",
+      "lang": "HTML",
+      "bytes": 832,
+      "stars": 0,
+      "sig": "CC3FA03040DBCD31"
+    },
+    {
+      "id": "arnabx-base-conv",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 358,
+      "stars": 0,
+      "sig": "2E8A22A5BF28051F"
+    },
+    {
+      "id": "arnabx-cron-architect",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2556,
+      "stars": 0,
+      "sig": "2E7C31CC3D2B4FD3"
+    },
+    {
+      "id": "arnabx-css-alchemy",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2392,
+      "stars": 0,
+      "sig": "54C4F76EAFE49FF9"
+    },
+    {
+      "id": "arnabx-devcli",
+      "tier": "Mobile & DevOps CLI",
+      "lang": "Python",
+      "bytes": 3989,
+      "stars": 0,
+      "sig": "D8C35B9E0E1388BC"
+    },
+    {
+      "id": "arnabx-data-forge",
+      "tier": "Distributed Kernels",
+      "lang": "HTML",
+      "bytes": 5365,
+      "stars": 0,
+      "sig": "E68E370A6CD1CF41"
+    },
+    {
+      "id": "arnabx-cron-studio",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 381,
+      "stars": 0,
+      "sig": "3887330317C61DD8"
+    },
+    {
+      "id": "arnabx-devtools",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 4835,
+      "stars": 0,
+      "sig": "13FCA2667E0C08A7"
+    },
+    {
+      "id": "arnabx-ecosystem-hub",
+      "tier": "Mobile & DevOps CLI",
+      "lang": "HTML",
+      "bytes": 1683,
+      "stars": 0,
+      "sig": "4C264FA3B844048C"
+    },
+    {
+      "id": "arnabx-devops-cockpit",
+      "tier": "Mobile & DevOps CLI",
+      "lang": "HTML",
+      "bytes": 5887,
+      "stars": 0,
+      "sig": "FCB56F475C4F33C9"
+    },
+    {
+      "id": "arnabx-docs",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 4555,
+      "stars": 0,
+      "sig": "01D35E717E5E3B34"
+    },
+    {
+      "id": "arnabx-devlog",
+      "tier": "AI & Neural Agents",
+      "lang": "HTML",
+      "bytes": 3534,
+      "stars": 0,
+      "sig": "486CC1EE174F2C64"
+    },
+    {
+      "id": "arnabx-git-graph",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2471,
+      "stars": 0,
+      "sig": "0A92F36284FE5D7A"
+    },
+    {
+      "id": "arnabx-http-client",
+      "tier": "Mobile & DevOps CLI",
+      "lang": "HTML",
+      "bytes": 2568,
+      "stars": 0,
+      "sig": "605AA1CB3F54C05E"
+    },
+    {
+      "id": "arnabx-hamming-ecc",
+      "tier": "Cryptography & ZKP",
+      "lang": "HTML",
+      "bytes": 1326,
+      "stars": 0,
+      "sig": "37E5A05482509A4F"
+    },
+    {
+      "id": "arnabx-huffman-tree",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 801,
+      "stars": 0,
+      "sig": "B624351A0F492672"
+    },
+    {
+      "id": "arnabx-elliptic-curve",
+      "tier": "Cryptography & ZKP",
+      "lang": "HTML",
+      "bytes": 826,
+      "stars": 0,
+      "sig": "B76A91660B97DB7F"
+    },
+    {
+      "id": "arnabx-md-studio",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2184,
+      "stars": 0,
+      "sig": "7A2BCFB527C93004"
+    },
+    {
+      "id": "arnabx-ip-subnet",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 329,
+      "stars": 0,
+      "sig": "4D186E691F93F4C1"
+    },
+    {
+      "id": "arnabx-json-studio",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2477,
+      "stars": 0,
+      "sig": "5F5F85516CA6A900"
+    },
+    {
+      "id": "arnabx-markdown-studio",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2544,
+      "stars": 0,
+      "sig": "64FE2C5E9DF7BEF8"
+    },
+    {
+      "id": "arnabx-lsm-memtable",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 1353,
+      "stars": 0,
+      "sig": "0F1E4A4497568DA2"
+    },
+    {
+      "id": "arnabx-nexus",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 15312,
+      "stars": 0,
+      "sig": "B40B8DD76B70F396"
+    },
+    {
+      "id": "arnabx-parser-lab",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 4278,
+      "stars": 0,
+      "sig": "46F2E93867A06D9C"
+    },
+    {
+      "id": "arnabx-perf-lab",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2271,
+      "stars": 0,
+      "sig": "03E820C80B5AE287"
+    },
+    {
+      "id": "arnabx-qr-forge",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2024,
+      "stars": 0,
+      "sig": "1FD238157DA67A1E"
+    },
+    {
+      "id": "arnabx-raft-consensus",
+      "tier": "Distributed Kernels",
+      "lang": "HTML",
+      "bytes": 1350,
+      "stars": 0,
+      "sig": "20EAA7FA70CEE334"
+    },
+    {
+      "id": "arnabx-skip-list",
+      "tier": "Distributed Kernels",
+      "lang": "HTML",
+      "bytes": 1321,
+      "stars": 0,
+      "sig": "AB4F80D85FE25AEE"
+    },
+    {
+      "id": "arnabx-svg-forge",
+      "tier": "Mobile & DevOps CLI",
+      "lang": "HTML",
+      "bytes": 2367,
+      "stars": 0,
+      "sig": "E14C5EE918F9B71C"
+    },
+    {
+      "id": "arnabx-time-zone",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2204,
+      "stars": 0,
+      "sig": "D9296C46F8DC3705"
+    },
+    {
+      "id": "arnabx-regex-forge",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 2674,
+      "stars": 0,
+      "sig": "58AE92900D9799B8"
+    },
+    {
+      "id": "arnabx-sql-sandbox",
+      "tier": "Distributed Kernels",
+      "lang": "HTML",
+      "bytes": 3530,
+      "stars": 0,
+      "sig": "2B3E68C8EC4307DB"
+    },
+    {
+      "id": "arnabx-ui-kit",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 4112,
+      "stars": 0,
+      "sig": "0786C5BCC1DFFC0C"
+    },
+    {
+      "id": "arnabx-webhook-lab",
+      "tier": "Mobile & DevOps CLI",
+      "lang": "HTML",
+      "bytes": 5668,
+      "stars": 0,
+      "sig": "8324CF9D8255BE44"
+    },
+    {
+      "id": "arnabx-uuid-lab",
+      "tier": "Cryptography & ZKP",
+      "lang": "HTML",
+      "bytes": 335,
+      "stars": 0,
+      "sig": "F41F38C96271CDBD"
+    },
+    {
+      "id": "arnabx-yaml-json",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 370,
+      "stars": 0,
+      "sig": "45F36ABCB325662E"
+    },
+    {
+      "id": "arnabx-token-bucket",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 1328,
+      "stars": 0,
+      "sig": "5EE45B94E8C9359D"
+    },
+    {
+      "id": "arnabx-base58-bitcoin",
+      "tier": "Cryptography & ZKP",
+      "lang": "HTML",
+      "bytes": 781,
+      "stars": 0,
+      "sig": "15DFA67F9D2F6199"
+    },
+    {
+      "id": "arnabx-nand-alu",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 850,
+      "stars": 0,
+      "sig": "21229C49E127A6AB"
+    },
+    {
+      "id": "arnabx-lorenz-attractor",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 903,
+      "stars": 0,
+      "sig": "C11D5F8F6DAC5A1A"
+    },
+    {
+      "id": "arnabdas789",
+      "tier": "Web & 3D HUDs",
+      "lang": "HTML",
+      "bytes": 544544,
+      "stars": 3,
+      "sig": "B367CC6A06F5CEC1"
+    }
+  ],
+  "edges": [
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "unit-converter",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "rock-paper-scissors",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "typing-speed-test",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "tic-tac-toe",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "weather-app",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "stopwatch",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "todo-app",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "snake-game",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "quote-generator",
+      "tier": "Mobile & DevOps CLI"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "quiz-app",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "qr-code-generator",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "pomodoro-timer",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "password-manager",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "password-generator",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "notes-app",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "nexus-dev-command-center",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "music-player",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "markdown-editor-pro",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "image-editor",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "github-readme-generator",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "file-converter",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "expense-tracker",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "expense-dashboard",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "digital-clock",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "dice-roller",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "das-x-arnab",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "color-picker",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "code-editor-pro",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "calculator",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "bmi-calculator",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "awesome-github-profile-templates",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-zk-vault-notes",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-pr-sentinel",
+      "tier": "Mobile & DevOps CLI"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnab78",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnab-x-zkp",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnab-x-wasm",
+      "tier": "Distributed Kernels"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnab-x-vm",
+      "tier": "Distributed Kernels"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnab-x-sql",
+      "tier": "Distributed Kernels"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnab-x-lag",
+      "tier": "Distributed Kernels"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnab-x-kv",
+      "tier": "Distributed Kernels"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnab-x-crdt",
+      "tier": "Distributed Kernels"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "ai-chatbot",
+      "tier": "AI & Neural Agents"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "age-calculator",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "waifu-agent-office",
+      "tier": "AI & Neural Agents"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "reporelief",
+      "tier": "AI & Neural Agents"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabdas789.github.io",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "kanban-task-manager",
+      "tier": "AI & Neural Agents"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-algo-lab",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-crypto-vault",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-astar-heuristic",
+      "tier": "AI & Neural Agents"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-bezier-spline",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-crc32-hardware",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-cyber-vault",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-diffie-hellman",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-dijkstra-router",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-eigen-power",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-jwt-lab",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-jwt-auditor",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-markov-decision",
+      "tier": "AI & Neural Agents"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-kalman-filter",
+      "tier": "AI & Neural Agents"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-math-engine",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-qr-decomposition",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-qubit-bloch",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-rayleigh-noise",
+      "tier": "AI & Neural Agents"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-zero-knowledge",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-simplex-solver",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-sentinel",
+      "tier": "Mobile & DevOps CLI"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-ai-studio",
+      "tier": "AI & Neural Agents"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-cloud-studio",
+      "tier": "Mobile & DevOps CLI"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-arch-lab",
+      "tier": "AI & Neural Agents"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-color-studio",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-bplus-tree",
+      "tier": "Distributed Kernels"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-base-conv",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-cron-architect",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-css-alchemy",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-devcli",
+      "tier": "Mobile & DevOps CLI"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-data-forge",
+      "tier": "Distributed Kernels"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-cron-studio",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-devtools",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-ecosystem-hub",
+      "tier": "Mobile & DevOps CLI"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-devops-cockpit",
+      "tier": "Mobile & DevOps CLI"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-docs",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-devlog",
+      "tier": "AI & Neural Agents"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-git-graph",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-http-client",
+      "tier": "Mobile & DevOps CLI"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-hamming-ecc",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-huffman-tree",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-elliptic-curve",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-md-studio",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-ip-subnet",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-json-studio",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-markdown-studio",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-lsm-memtable",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-nexus",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-parser-lab",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-perf-lab",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-qr-forge",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-raft-consensus",
+      "tier": "Distributed Kernels"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-skip-list",
+      "tier": "Distributed Kernels"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-svg-forge",
+      "tier": "Mobile & DevOps CLI"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-time-zone",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-regex-forge",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-sql-sandbox",
+      "tier": "Distributed Kernels"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-ui-kit",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-webhook-lab",
+      "tier": "Mobile & DevOps CLI"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-uuid-lab",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-yaml-json",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-token-bucket",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-base58-bitcoin",
+      "tier": "Cryptography & ZKP"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-nand-alu",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabx-lorenz-attractor",
+      "tier": "Web & 3D HUDs"
+    },
+    {
+      "from": "ARNABX-HYPER-CORE",
+      "to": "arnabdas789",
+      "tier": "Web & 3D HUDs"
+    }
+  ]
+}

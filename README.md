@@ -1,3 +1,12 @@
+<!-- V10M-HYPERCORE-START -->
+<p align="center">
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v10m-hypercore-monument.svg" width="100%" alt="ARNABX V10M Genesis Hyper-Core"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/arnabdas789/arnabdas789/blob/main/arnabx_hyper_topology.json"><img src="assets/v10m-neural-radar.svg" width="100%" alt="V10M Multi-Domain Radar"/></a>
+</p>
+<!-- V10M-HYPERCORE-END -->
+
 <!-- V1M-OMEGA-START -->
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v1m-omega-monument.svg" width="100%" alt="ARNABX V1M Omega Monument"/></a>
