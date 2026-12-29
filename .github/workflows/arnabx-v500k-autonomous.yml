@@ -1,0 +1,45 @@
+name: ARNABX V500000 Autonomous Singularity Sync
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  singularity-sync:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: arnabx-singularity-lock
+      cancel-in-progress: false
+    steps:
+      - name: Checkout ARNABX Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run V250K, V300K & V400K Telemetry Engines
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/v250000_quantum_singularity.py
+          python scripts/v300000_singularity_overdrive.py
+          python scripts/v400000_terminal_overdrive.py
+
+      - name: Self-Healing Commit & Push
+        run: |
+          git config user.name "arnabx-singularity-bot"
+          git config user.email "arnabdas789@github.com"
+          git add README.md assets/v250000-*.svg assets/v300000-*.svg assets/v400000-*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(v500k): autonomous singularity telemetry & HUD refresh"
+            git pull --rebase -X ours origin main
+            git push origin main
+          fi
