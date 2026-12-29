@@ -1,0 +1,26 @@
+{
+  "season": 14,
+  "round": 90,
+  "total": 90,
+  "passed": 90,
+  "failed": 0,
+  "health": {
+    "status": 200,
+    "valid": true,
+    "ok": true
+  },
+  "stages": {
+    "status": 200,
+    "valid": true,
+    "ok": true
+  },
+  "agents": {
+    "status": 200,
+    "valid": true,
+    "ok": true
+  },
+  "dashboard": true,
+  "files": 3,
+  "lastHash": "3abbc289d992180ffb0b4335b0e8c2fa4c23d0923e6d328030a1d26bfd20c802",
+  "updatedAt": "2026-12-29T13:11:54.849Z"
+}

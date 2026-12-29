@@ -1,0 +1,692 @@
+[
+  {
+    "type": "SVG",
+    "path": "assets/about-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/achievements-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/hero-banner.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/live-stats.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/live-telemetry.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/social-preview.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/flagship-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/pillars-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/apps-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/telemetry-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/devlog-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/footer-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/kernel-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/velocity-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/topology-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/repo-banner.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/quantum-core-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/omega-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/neural-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/arsenal-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/portal-dock.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/pillars-matrix-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/app-store-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/sync-feed-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/command-matrix-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/neural-command-center-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/ai-dev-suite-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/btn-audit.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/btn-devlog.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/btn-dir.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/btn-portal.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/card-raft.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/card-sql.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/card-wasm.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/card-zkp.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/tech-matrix-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/ecosystem-radar-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/banner-raft.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/banner-sql.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/banner-wasm.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/banner-zkp.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/hard-issues-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v5000-showcase-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/live-mentions-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v7000-cyber-core.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v7000-tech-dna.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v8000-apex-hero.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v8-btn-guestbook.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v8-btn-portfolio.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v8-btn-repos.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v9000-flagship-grid.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v9000-titan-command.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v10000-heatmap-engine.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v10000-impact-matrix.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v10000-omega-os.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v12000-sovereign-hud.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v14000-galaxy-overlord.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v15000-cosmic-architect.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v20000-singularity-hero.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v20000-top12-vault.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v20000-velocity-matrix.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v100000-infinity-hero.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v250000-architecture-mesh.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v250000-lang-matrix.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v250000-quantum-banner.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v300000-contribution-pulse.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v400000-command-terminal.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v1m-domain-constellation.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v1m-omega-monument.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v10m-hypercore-monument.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v10m-neural-radar.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v50m-code-dna-helix.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v50m-cosmic-sovereign.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v1b-isometric-cityscape.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v1b-titanium-sovereign.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v20b-commit-leaderboard.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v20b-infinity-monolith.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v40b-isometric-metropolis.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v1t-hourly-heatmap.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v1t-trillion-monolith.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v1q-fractal-quantum-art.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v1q-quadrillion-monolith.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v1s-ast-telemetry.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "SVG",
+    "path": "assets/v1s-sextillion-monolith.svg",
+    "status": "VALID",
+    "detail": ""
+  },
+  {
+    "type": "URL",
+    "path": "https://github.com/${u}.png?size=32",
+    "status": "URL_CHECK",
+    "detail": "HTTP 404"
+  },
+  {
+    "type": "URL",
+    "path": "https://github.com/BuiThanhNghiaDTU19122004.png?size=32",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://github.com/arnabdas789.png?size=32",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://github.com/lowlevelbtw.png?size=32",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/about-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/achievements-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/ai-dev-suite-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/arsenal-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/btn-audit.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/btn-devlog.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/btn-dir.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/btn-portal.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/card-raft.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/card-sql.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/card-wasm.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/card-zkp.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/ecosystem-radar-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/flagship-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/footer-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/hard-issues-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/hero-banner.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/kernel-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/live-telemetry.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/neural-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/omega-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/pillars-matrix-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/quantum-core-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/tech-matrix-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/topology-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/velocity-hud.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  },
+  {
+    "type": "URL",
+    "path": "https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg",
+    "status": "URL_OK",
+    "detail": "HTTP 200"
+  }
+]

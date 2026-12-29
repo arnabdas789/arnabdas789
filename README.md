@@ -14,7 +14,7 @@
 
 <!-- V1Q-QUADRILLION-START -->
 <p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/season2-master-hero.svg" width="100%" alt="ARNABX Season 2 Master Hero"/></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/season3-master-hero.svg" width="100%" alt="ARNABX Season 3 Master Hero"/></a>
 </p>
 
 ## 🚀 Featured Projects (Live Demos & Source Code)
@@ -22,12 +22,12 @@
 | Project | Description | Stack | Action |
 | :--- | :--- | :--- | :--- |
 
-🎯 **[View 0 Active Open-Source Contribution Targets →](OPEN_SOURCE_TARGETS.md)**  •  📊 **[Season 2 Audit Report →](season2-reports/SEASON2_REPORT.md)**
+🎯 **[View 0 Active Open-Source Contribution Targets →](OPEN_SOURCE_TARGETS.md)**  •  📊 **[Season 3 Audit Report →](season3-reports/SEASON3_REPORT.md)**
 
 <details>
 <summary><b>⚡ EXPAND LEGACY TELEMETRY &amp; HISTORICAL HUD ARCHIVE</b></summary>
 <br/>
-<!-- ARNABX-SEASON2-END -->
+<!-- ARNABX-SEASON3-END -->
 
 <!-- V20B-INFINITY-START -->
 <p align="center">

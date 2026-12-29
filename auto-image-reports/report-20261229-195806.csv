@@ -1,0 +1,116 @@
+type,path,status,detail
+SVG,assets/about-hud.svg,VALID,
+SVG,assets/achievements-hud.svg,VALID,
+SVG,assets/hero-banner.svg,VALID,
+SVG,assets/live-stats.svg,VALID,
+SVG,assets/live-telemetry.svg,VALID,
+SVG,assets/social-preview.svg,VALID,
+SVG,assets/flagship-hud.svg,VALID,
+SVG,assets/pillars-hud.svg,VALID,
+SVG,assets/apps-hud.svg,VALID,
+SVG,assets/telemetry-hud.svg,VALID,
+SVG,assets/devlog-hud.svg,VALID,
+SVG,assets/footer-hud.svg,VALID,
+SVG,assets/kernel-hud.svg,VALID,
+SVG,assets/velocity-hud.svg,VALID,
+SVG,assets/topology-hud.svg,VALID,
+SVG,assets/repo-banner.svg,VALID,
+SVG,assets/quantum-core-hud.svg,VALID,
+SVG,assets/omega-hud.svg,VALID,
+SVG,assets/neural-hud.svg,VALID,
+SVG,assets/arsenal-hud.svg,VALID,
+SVG,assets/portal-dock.svg,VALID,
+SVG,assets/pillars-matrix-hud.svg,VALID,
+SVG,assets/app-store-hud.svg,VALID,
+SVG,assets/sync-feed-hud.svg,VALID,
+SVG,assets/command-matrix-hud.svg,VALID,
+SVG,assets/neural-command-center-hud.svg,VALID,
+SVG,assets/ai-dev-suite-hud.svg,VALID,
+SVG,assets/btn-audit.svg,VALID,
+SVG,assets/btn-devlog.svg,VALID,
+SVG,assets/btn-dir.svg,VALID,
+SVG,assets/btn-portal.svg,VALID,
+SVG,assets/card-raft.svg,VALID,
+SVG,assets/card-sql.svg,VALID,
+SVG,assets/card-wasm.svg,VALID,
+SVG,assets/card-zkp.svg,VALID,
+SVG,assets/tech-matrix-hud.svg,VALID,
+SVG,assets/ecosystem-radar-hud.svg,VALID,
+SVG,assets/banner-raft.svg,VALID,
+SVG,assets/banner-sql.svg,VALID,
+SVG,assets/banner-wasm.svg,VALID,
+SVG,assets/banner-zkp.svg,VALID,
+SVG,assets/hard-issues-hud.svg,VALID,
+SVG,assets/v5000-showcase-hud.svg,VALID,
+SVG,assets/live-mentions-hud.svg,VALID,
+SVG,assets/v7000-cyber-core.svg,VALID,
+SVG,assets/v7000-tech-dna.svg,VALID,
+SVG,assets/v8000-apex-hero.svg,VALID,
+SVG,assets/v8-btn-guestbook.svg,VALID,
+SVG,assets/v8-btn-portfolio.svg,VALID,
+SVG,assets/v8-btn-repos.svg,VALID,
+SVG,assets/v9000-flagship-grid.svg,VALID,
+SVG,assets/v9000-titan-command.svg,VALID,
+SVG,assets/v10000-heatmap-engine.svg,VALID,
+SVG,assets/v10000-impact-matrix.svg,VALID,
+SVG,assets/v10000-omega-os.svg,VALID,
+SVG,assets/v12000-sovereign-hud.svg,VALID,
+SVG,assets/v14000-galaxy-overlord.svg,VALID,
+SVG,assets/v15000-cosmic-architect.svg,VALID,
+SVG,assets/v20000-singularity-hero.svg,VALID,
+SVG,assets/v20000-top12-vault.svg,VALID,
+SVG,assets/v20000-velocity-matrix.svg,VALID,
+SVG,assets/v100000-infinity-hero.svg,VALID,
+SVG,assets/v250000-architecture-mesh.svg,VALID,
+SVG,assets/v250000-lang-matrix.svg,VALID,
+SVG,assets/v250000-quantum-banner.svg,VALID,
+SVG,assets/v300000-contribution-pulse.svg,VALID,
+SVG,assets/v400000-command-terminal.svg,VALID,
+SVG,assets/v1m-domain-constellation.svg,VALID,
+SVG,assets/v1m-omega-monument.svg,VALID,
+SVG,assets/v10m-hypercore-monument.svg,VALID,
+SVG,assets/v10m-neural-radar.svg,VALID,
+SVG,assets/v50m-code-dna-helix.svg,VALID,
+SVG,assets/v50m-cosmic-sovereign.svg,VALID,
+SVG,assets/v1b-isometric-cityscape.svg,VALID,
+SVG,assets/v1b-titanium-sovereign.svg,VALID,
+SVG,assets/v20b-commit-leaderboard.svg,VALID,
+SVG,assets/v20b-infinity-monolith.svg,VALID,
+SVG,assets/v40b-isometric-metropolis.svg,VALID,
+SVG,assets/v1t-hourly-heatmap.svg,VALID,
+SVG,assets/v1t-trillion-monolith.svg,VALID,
+SVG,assets/v1q-fractal-quantum-art.svg,VALID,
+SVG,assets/v1q-quadrillion-monolith.svg,VALID,
+SVG,assets/v1s-ast-telemetry.svg,VALID,
+SVG,assets/v1s-sextillion-monolith.svg,VALID,
+URL,https://github.com/${u}.png?size=32,URL_CHECK,HTTP 404
+URL,https://github.com/BuiThanhNghiaDTU19122004.png?size=32,URL_OK,HTTP 200
+URL,https://github.com/arnabdas789.png?size=32,URL_OK,HTTP 200
+URL,https://github.com/lowlevelbtw.png?size=32,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/about-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/achievements-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/ai-dev-suite-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/arsenal-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/btn-audit.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/btn-devlog.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/btn-dir.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/btn-portal.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/card-raft.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/card-sql.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/card-wasm.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/card-zkp.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/ecosystem-radar-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/flagship-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/footer-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/hard-issues-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/hero-banner.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/kernel-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/live-telemetry.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/neural-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/omega-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/pillars-matrix-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/quantum-core-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/tech-matrix-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/topology-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/velocity-hud.svg,URL_OK,HTTP 200
+URL,https://raw.githubusercontent.com/arnabdas789/arnabdas789/output/pacman-contribution-graph-dark.svg,URL_OK,HTTP 200

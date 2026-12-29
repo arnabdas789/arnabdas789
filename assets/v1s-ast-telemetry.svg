@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="305" viewBox="0 0 1200 305">
   <rect width="1200" height="305" rx="14" fill="#020617" stroke="#00f5d4" stroke-opacity="0.45" stroke-width="2"/>
-  <text x="36" y="36" fill="#00f5d4" font-family="monospace" font-size="16" font-weight="bold">🧬 V1S ECOSYSTEM CODEBASE & AST TELEMETRY (24,969 VERIFIED LOC • 54,823 AST NODES)</text>
+  <text x="36" y="36" fill="#00f5d4" font-family="monospace" font-size="16" font-weight="bold">🧬 V1S ECOSYSTEM CODEBASE &amp; AST TELEMETRY (24,969 VERIFIED LOC • 54,823 AST NODES)</text>
   
     <text x="36" y="77" fill="#e2e8f0" font-family="monospace" font-size="12" font-weight="bold">.HTML </text>
     <rect x="115" y="62" width="820" height="19" rx="4" fill="#00f5d4" opacity="0.88">
