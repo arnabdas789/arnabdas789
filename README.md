@@ -9,9 +9,6 @@
 
 <!-- V20B-INFINITY-START -->
 <p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v20b-infinity-monolith.svg" width="100%" alt="ARNABX V20B Infinity Monolith"/></a>
-</p>
-<p align="center">
   <a href="https://github.com/arnabdas789/arnabdas789/blob/main/arnabx_v20b_infinity_manifest.json"><img src="assets/v20b-commit-leaderboard.svg" width="100%" alt="V20B Full-History Commit Leaderboard"/></a>
 </p>
 <p align="center">
