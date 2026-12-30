@@ -1,4 +1,5 @@
 # Arnab Das (@arnabdas789) Web Projects
+- [arnabx-glass-ui-studio](https://arnabdas789.github.io/arnabx-glass-ui-studio/): Design frosted-glass CSS cards and copy clean CSS code.
 - [arnabx-typing-arena](https://arnabdas789.github.io/arnabx-typing-arena/): Measure real-time typing speed (WPM) and accuracy.
 - [arnabx-github-card-maker](https://arnabdas789.github.io/arnabx-github-card-maker/): Instant GitHub Profile README Badge Generator
 - [arnabx-profile-pulse-action](https://arnabdas789.github.io/arnabx-profile-pulse-action/): Reusable zero-dependency GitHub Action for live profile telemetry
@@ -51,4 +52,3 @@
 - [arnabx-sentinel](https://arnabdas789.github.io/arnabx-sentinel/): Automated SRE Uptime Monitor & Live Status Dashboard auditing 30 live cloud services via GitHub Actions
 - [arnabx-ai-studio](https://arnabdas789.github.io/arnabx-ai-studio/): 4-in-1 Browser AI & Data Studio: NLP Sentiment Analyzer, LLM Token Counter, Keyword Extractor & CSV Visualizer
 - [arnabx-cloud-studio](https://arnabdas789.github.io/arnabx-cloud-studio/): Full-Stack Multi-Service Monorepo: Web SaaS Dashboard + Python REST API + CLI Tool
-- [arnabx-arch-lab](https://arnabdas789.github.io/arnabx-arch-lab/): Interactive System Design & Cloud Architecture Simulator: Load Balancer Failover, Rate Limiter & Cache Latency Lab
