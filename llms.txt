@@ -1,11 +1,13 @@
-# ArnabX Autonomous Ecosystem (@arnabdas789)
+# Arnab Das (@arnabdas789) Web Projects
+- [arnabx-ai-agent-hub](https://arnabdas789.github.io/arnabx-ai-agent-hub/): Arnabx Ai Agent Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
+- [arnabx-developer-hub](https://arnabdas789.github.io/arnabx-developer-hub/): Arnabx Developer Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
+- [arnabx-json-minifier](https://arnabdas789.github.io/arnabx-json-minifier/): Instant browser-based JSON formatter, validator, and minifier.
 - [arnabx-slug-forge](https://arnabdas789.github.io/arnabx-slug-forge/): Convert any text into kebab-case, camelCase, snake_case, and UPPER_CASE.
 - [arnabx-base64-pro](https://arnabdas789.github.io/arnabx-base64-pro/): Safe UTF-8 Base64 encoding and decoding tool in pure JavaScript.
 - [arnabx-jwt-decoder](https://arnabdas789.github.io/arnabx-jwt-decoder/): Decode JWT headers and payloads offline without sending tokens to any server.
 - [arnabx-entropy-pass](https://arnabdas789.github.io/arnabx-entropy-pass/): Generate high-entropy passwords using Web Crypto API.
 - [arnabx-sha256-live](https://arnabdas789.github.io/arnabx-sha256-live/): Compute instant SHA-256 digests in the browser.
 - [arnabx-url-inspector](https://arnabdas789.github.io/arnabx-url-inspector/): Break down complex URLs into protocol, host, path, and JSON query params.
-- [arnabx-json-minifier](https://arnabdas789.github.io/arnabx-json-minifier/): Instant browser-based JSON formatter, validator, and minifier.
 - [arnabx-regex-lab](https://arnabdas789.github.io/arnabx-regex-lab/): Live JavaScript Regex Tester
 - [arnabx-timestamp-tool](https://arnabdas789.github.io/arnabx-timestamp-tool/): Unix & ISO Timestamp Converter
 - [arnabx-url-parser](https://arnabdas789.github.io/arnabx-url-parser/): URL & Query String Inspector
@@ -23,8 +25,6 @@
 - [arnabx-pomodoro-focus](https://arnabdas789.github.io/arnabx-pomodoro-focus/): 25-Min Deep Work Focus Timer
 - [arnabx-jwt-inspector](https://arnabdas789.github.io/arnabx-jwt-inspector/): Client-Side JWT Payload Decoder
 - [arnabx-css-gradient](https://arnabdas789.github.io/arnabx-css-gradient/): Live Dual-Tone CSS Gradient Generator & One-Click Copy
-- [arnabx-developer-hub](https://arnabdas789.github.io/arnabx-developer-hub/): Arnabx Developer Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
-- [arnabx-ai-agent-hub](https://arnabdas789.github.io/arnabx-ai-agent-hub/): Arnabx Ai Agent Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
 - [arnabx-algo-lab](https://arnabdas789.github.io/arnabx-algo-lab/): Interactive Computer Science & Algorithms Visualizer: Live Sorting Animations, Binary Search Tracer & Big-O Bench
 - [arnabx-crypto-vault](https://arnabdas789.github.io/arnabx-crypto-vault/): 🛡️ Web Crypto API SHA-256 / SHA-512 Hash & Base64 Security Engine
 - [arnabx-astar-heuristic](https://arnabdas789.github.io/arnabx-astar-heuristic/): 🧭 A* Pathfinding f(n)=g(n)+h(n) Heuristic Evaluator
