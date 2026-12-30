@@ -1,0 +1,57 @@
+name: ARNABX Worker Guardian
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  guardian:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inspect failed telemetry workers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+
+          echo "ARNABX WORKER GUARDIAN STARTED"
+
+          gh run list \
+            --repo "$GITHUB_REPOSITORY" \
+            --workflow telemetry-pulse.yml \
+            --limit 20 \
+            --json databaseId,conclusion,attempt \
+            > /tmp/runs.json
+
+          jq -c '.[] | select(.conclusion == "failure" and .attempt == 1)' \
+            /tmp/runs.json |
+          while read -r run; do
+            id=$(echo "$run" | jq -r '.databaseId')
+
+            echo "Inspecting failed run: $id"
+
+            gh run view "$id" \
+              --repo "$GITHUB_REPOSITORY" \
+              --log-failed > /tmp/failed.log 2>&1 || true
+
+            if grep -Eqi \
+              'non-fast-forward|failed to push some refs' \
+              /tmp/failed.log; then
+
+              echo "Push conflict detected. Retrying failed job."
+
+              gh run rerun "$id" \
+                --repo "$GITHUB_REPOSITORY" \
+                --failed
+
+              echo "Recovery requested."
+              exit 0
+            fi
+          done
+
+          echo "No eligible push-conflict failure found."
