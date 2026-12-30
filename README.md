@@ -213,5 +213,6 @@
 <!-- ARNABX-LIVE-PULSE:START -->
 ### ⚡ Live Autonomous Ecosystem Telemetry
 - **Public Repositories:** `134` | **Total Stars:** `55` | **Followers:** `34`
-- **Latest Autonomous Tools:** [arnabx-slug-forge](https://github.com{s}) • [arnabx-base64-pro](https://github.com{s}) • [arnabx-entropy-pass](https://github.com{s}) • [arnabx-sha256-live](https://github.com{s}) • [arnabx-url-inspector](https://github.com{s})
+- **Live Tools Hub:** [Explore All Autonomous Web Apps →](https://github.io)
+- **Latest Active Repos:** [arnabx-url-inspector](https://github.com/arnabdas789/arnabx-url-inspector) • [arnabx-sha256-live](https://github.com/arnabdas789/arnabx-sha256-live) • [arnabx-entropy-pass](https://github.com/arnabdas789/arnabx-entropy-pass) • [arnabx-jwt-decoder](https://github.com/arnabdas789/arnabx-jwt-decoder) • [arnabx-base64-pro](https://github.com/arnabdas789/arnabx-base64-pro)
 <!-- ARNABX-LIVE-PULSE:END -->
