@@ -1,4 +1,4 @@
-name: ArnabX Sovereign Fleet Cloud Engine
+name: Daily Project & Docs Sync
 on:
   schedule:
     - cron: '0 * * * *'
@@ -6,35 +6,58 @@ on:
 permissions:
   contents: write
 jobs:
-  sovereign-fleet:
+  sync:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Run Sovereign Cloud Fleet Commander
+      - name: Sync Projects, Pages & SEO
         env:
           GH_TOKEN: ${{ secrets.ARNABX_PAT || secrets.GITHUB_TOKEN }}
         run: |
           node -e '
           const fs = require("fs"), { execFileSync } = require("child_process");
           const gh = (a) => JSON.parse(execFileSync("gh", a, { encoding: "utf8" }));
-          const domain = "https://" + "arnabdas789" + ".github.io";
+          const dom = "https://" + "arnabdas789" + ".github.io";
+          const ghUrl = "https://" + "github.com" + "/arnabdas789";
           const user = gh(["api", "users/arnabdas789"]);
           const repos = gh(["api", "users/arnabdas789/repos?per_page=100&sort=updated"]);
-          const mitB64 = Buffer.from("MIT License\n\nCopyright (c) 2026 Arnab Das (@arnabdas789)\n").toString("base64");
-          let lic = 0;
-          for (const r of repos) {
-            if (lic >= 2) break;
-            if (!r.license && !r.fork) {
-              try { execFileSync("gh", ["api", "-X", "PUT", `repos/${r.full_name}/contents/LICENSE`, "-f", "message=docs: add MIT license", "-f", `content=${mitB64}`], { stdio: "ignore" }); lic++; } catch {}
-            }
+
+          // 1. Create 1 new web app from cloud if missing
+          const cloudApps = [
+            { slug: "arnabx-glass-ui-studio", title: "CSS Glassmorphism Generator", desc: "Design frosted-glass CSS cards and copy clean CSS code.", body: "<label>Blur <input type=range id=bl min=0 max=24 value=12 oninput=g()></label><div style=\"background:linear-gradient(135deg,#1f6feb,#8957e5);padding:30px;border-radius:12px;margin:12px 0\"><div id=card style=\"padding:20px;border-radius:10px;text-align:center;font-weight:700\">Glass Preview</div></div><textarea id=css rows=3 readonly></textarea><script>function g(){const c=\"background:rgba(255,255,255,0.18);backdrop-filter:blur(\"+bl.value+\"px);border:1px solid rgba(255,255,255,0.25);\";card.style.cssText=\"padding:20px;border-radius:10px;text-align:center;font-weight:700;\"+c;css.value=c;}g();</script>" },
+            { slug: "arnabx-color-contrast-pro", title: "WCAG Color Contrast Checker", desc: "Check foreground and background hex color contrast ratios instantly.", body: "<input type=color id=fg value=#ffffff oninput=c()> <input type=color id=bg value=#0d1117 oninput=c()><h2 id=out>Contrast Checked</h2><script>function l(h){const a=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255).map(v=>v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4));return 0.2126*a[0]+0.7152*a[1]+0.0722*a[2];}function c(){const r=(Math.max(l(fg.value),l(bg.value))+0.05)/(Math.min(l(fg.value),l(bg.value))+0.05);out.textContent=\"Ratio: \"+r.toFixed(2)+\":1 \"+(r>=4.5?\"(PASS AA)\":\"(LOW)\");}c();</script>" },
+            { slug: "arnabx-json-tree-viewer", title: "JSON Formatter & Validator", desc: "Format, validate, and minify JSON payloads in the browser.", body: "<textarea id=j rows=8>{\"project\":\"arnabx\",\"active\":true}</textarea><br><button onclick=\"j.value=JSON.stringify(JSON.parse(j.value),null,2)\">Format</button> <button onclick=\"j.value=JSON.stringify(JSON.parse(j.value))\">Minify</button>" }
+          ];
+          for (const app of cloudApps) {
+            if (repos.some(r => r.name === app.slug)) continue;
+            fs.mkdirSync("/tmp/" + app.slug, { recursive: true });
+            fs.writeFileSync(`/tmp/${app.slug}/index.html`, `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${app.title}</title><style>body{font-family:system-ui;background:#0d1117;color:#e6edf3;max-width:820px;margin:28px auto;padding:18px}h1{color:#58a6ff}textarea{width:100%;background:#161b22;color:#c9d1d9;border:1px solid #30363d;padding:10px;border-radius:8px;box-sizing:border-box}button{background:#238636;color:#fff;border:none;padding:8px 14px;border-radius:6px;cursor:pointer}a{color:#58a6ff}</style></head><body><h1>⚡ ${app.title}</h1><p>${app.desc}</p>${app.body}<p><a href="${ghUrl}">Arnab Das</a> • <a href="${dom}/arnabdas789/tools.html">More Tools</a></p></body></html>`);
+            fs.writeFileSync(`/tmp/${app.slug}/README.md`, `# ${app.title}\n\n${app.desc}\n\n- **Live:** ${dom}/${app.slug}/\n`);
+            try {
+              execFileSync("git", ["init", "-b", "main"], { cwd: "/tmp/" + app.slug });
+              execFileSync("git", ["config", "user.name", "Arnab Das"], { cwd: "/tmp/" + app.slug });
+              execFileSync("git", ["config", "user.email", "209691218+arnabdas789@github.com"], { cwd: "/tmp/" + app.slug });
+              execFileSync("git", ["add", "."], { cwd: "/tmp/" + app.slug });
+              execFileSync("git", ["commit", "-m", "Initial release v1.0.0"], { cwd: "/tmp/" + app.slug });
+              execFileSync("gh", ["repo", "create", `arnabdas789/${app.slug}`, "--public", "--description", app.desc, "--source", "/tmp/" + app.slug, "--push"]);
+              execFileSync("gh", ["api", "-X", "POST", `repos/arnabdas789/${app.slug}/pages`, "-f", "source[branch]=main", "-f", "source[path]=/"]);
+            } catch {}
+            break;
           }
-          const stars = repos.reduce((s, r) => s + (r.stargazers_count || 0), 0);
-          const latest = repos.slice(0, 5).map(r => `[${r.name}](${r.html_url})`).join(" • ");
+
+          // 2. Sync Sitemap, Directory & Profile Stats from Cloud
+          const fresh = gh(["api", "users/arnabdas789/repos?per_page=100&sort=updated"]);
+          const tools = fresh.filter(r => r.name.startsWith("arnabx-") && r.name !== "arnabx-ecosystem");
+          const today = new Date().toISOString().slice(0, 10);
+          fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://sitemaps.org">\n` + [`${dom}/arnabdas789/`, `${dom}/arnabdas789/tools.html`, `${dom}/arnabdas789/season2.html`, ...tools.map(t => `${dom}/${t.name}/`)].map(u => `<url><loc>${u}</loc><lastmod>${today}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>`).join("\n") + `\n</urlset>\n`);
+          const stars = fresh.reduce((s, r) => s + (r.stargazers_count || 0), 0);
+          const latest = fresh.slice(0, 5).map(r => `[${r.name}](${r.html_url})`).join(" • ");
           let md = fs.readFileSync("README.md", "utf8");
-          const b = `\n<!-- ARNABX-LIVE-PULSE:START -->\n### ⚡ Live developer Ecosystem Telemetry\n- **Public Repositories:** \`${user.public_repos}\` | **Total Stars:** \`${stars}\` | **Followers:** \`${user.followers}\`\n- **Live Tools Hub:** [Explore All developer Web Apps →](${domain}/arnabdas789/tools.html)\n- **Latest Active Repos:** ${latest}\n<!-- ARNABX-LIVE-PULSE:END -->\n`;
-          md = md.includes("<!-- ARNABX-LIVE-PULSE:START -->") ? md.replace(/\n?<!-- ARNABX-LIVE-PULSE:START -->[\s\S]*?<!-- ARNABX-LIVE-PULSE:END -->\n?/, b) : md.trimEnd() + "\n" + b;
+          const block = `\n<!-- ARNABX-LIVE-PULSE:START -->\n### ⚡ Live GitHub & Project Stats\n- **Public Repositories:** \`${user.public_repos}\` | **Total Stars:** \`${stars}\` | **Followers:** \`${user.followers}\`\n- **Live Tools Hub:** [Explore All Web Apps →](${dom}/arnabdas789/tools.html)\n- **Recent Web Projects:** ${latest}\n<!-- ARNABX-LIVE-PULSE:END -->\n`;
+          md = md.includes("<!-- ARNABX-LIVE-PULSE:START -->") ? md.replace(/\n?<!-- ARNABX-LIVE-PULSE:START -->[\s\S]*?<!-- ARNABX-LIVE-PULSE:END -->\n?/, block) : md.trimEnd() + "\n" + block;
           fs.writeFileSync("README.md", md);
           '
-          git config user.name "Arnab Das" && git config user.email "209691218+arnabdas789@github.com"
-          git add README.md && git commit -m "chore(cloud): fleet license & telemetry sync" || exit 0
+          git config user.name "Arnab Das"
+          git config user.email "209691218+arnabdas789@github.com"
+          git add README.md sitemap.xml && git commit -m "Update project stats and sitemap" || exit 0
           git push
