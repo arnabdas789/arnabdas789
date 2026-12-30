@@ -137,6 +137,7 @@ def git_push_cycle(cycle, stars, followers):
         subprocess.run(["git", "add", "assets/v1z-live-pulse.svg", "data/v1z_state.json"], check=True)
         msg = f"chore(v1z-daemon): cycle #{cycle} telemetry sync [stars:{stars} | followers:{followers}]"
         subprocess.run(["git", "commit", "-m", msg], check=True)
+        subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=True)
         subprocess.run(["git", "push", "origin", "main"], check=True)
         print(f"[GIT] Pushed cycle #{cycle} successfully.")
     except subprocess.CalledProcessError as e:
