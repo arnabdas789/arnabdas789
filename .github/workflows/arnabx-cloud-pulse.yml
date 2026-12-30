@@ -1,4 +1,4 @@
-name: ArnabX Cloud Autonomous Pulse
+name: ArnabX Sovereign Cloud Builder & Telemetry
 on:
   schedule:
     - cron: '0 * * * *'
@@ -6,21 +6,55 @@ on:
 permissions:
   contents: write
 jobs:
-  cloud-worker:
+  sovereign-cloud-swarm:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Sync Live GitHub Telemetry
+      - name: Run Autonomous Cloud Repo Builder, Release & Telemetry
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.ARNABX_PAT || secrets.GITHUB_TOKEN }}
         run: |
-          USER_JSON=$(gh api users/arnabdas789)
-          REPOS=$(echo "$USER_JSON" | jq -r '.public_repos')
-          FOLLOWERS=$(echo "$USER_JSON" | jq -r '.followers')
-          STARS=$(gh api "users/arnabdas789/repos?per_page=100" --jq '[.[].stargazers_count] | add')
-          echo "Cloud Pulse UTC: $(date -u) | Repos: $REPOS | Stars: $STARS | Followers: $FOLLOWERS" > CLOUD_HEARTBEAT.txt
-          git config user.name "ArnabX Cloud Bot"
+          node -e '
+          const fs = require("fs");
+          const { execFileSync } = require("child_process");
+          const gh = (args) => JSON.parse(execFileSync("gh", args, { encoding: "utf8" }));
+
+          const user = gh(["api", "users/arnabdas789"]);
+          const repos = gh(["api", "users/arnabdas789/repos?per_page=100&sort=updated"]);
+          const today = new Date().toISOString().slice(0, 10);
+          const createdToday = repos.filter(r => r.name.startsWith("arnabx-") && r.created_at.startsWith(today)).length;
+
+          if (createdToday < 5 && process.env.GH_TOKEN) {
+            const slug = `arnabx-cloud-tool-${Date.now().toString(36).slice(-5)}`;
+            const desc = "Autonomous cloud-built developer utility by Arnab Das (@arnabdas789).";
+            fs.mkdirSync("/tmp/tool", { recursive: true });
+            fs.writeFileSync("/tmp/tool/index.html", `<!doctype html><html><head><meta charset="utf-8"><title>${slug}</title><style>body{font-family:system-ui;background:#0d1117;color:#e6edf3;max-width:720px;margin:30px auto;padding:20px}textarea{width:100%;height:140px;background:#161b22;color:#fff;border:1px solid #30363d;padding:10px;border-radius:8px}button{background:#238636;color:#fff;border:none;padding:10px 16px;border-radius:6px;margin:10px 0}</style></head><body><h1>⚡ ${slug}</h1><p>${desc}</p><textarea id="i"></textarea><button onclick="document.getElementById(\x27o\x27).value=btoa(unescape(encodeURIComponent(document.getElementById(\x27i\x27).value)))">Encode Base64</button><textarea id="o" readonly></textarea></body></html>`);
+            fs.writeFileSync("/tmp/tool/README.md", `# ⚡ ${slug}\n\n${desc}\n\n- **Live:** https://github.io{slug}/\n`);
+            try {
+              execFileSync("git", ["init", "-b", "main"], { cwd: "/tmp/tool" });
+              execFileSync("git", ["config", "user.name", "ArnabX Cloud Swarm"], { cwd: "/tmp/tool" });
+              execFileSync("git", ["config", "user.email", "arnabdas789@github.com"], { cwd: "/tmp/tool" });
+              execFileSync("git", ["add", "."], { cwd: "/tmp/tool" });
+              execFileSync("git", ["commit", "-m", "feat: cloud autonomous release v1.0.0"], { cwd: "/tmp/tool" });
+              execFileSync("gh", ["repo", "create", `arnabdas789/${slug}`, "--public", "--description", desc, "--source", "/tmp/tool", "--push"], { cwd: "/tmp/tool" });
+              execFileSync("gh", ["api", "-X", "POST", `repos/arnabdas789/${slug}/pages`, "-f", "source[branch]=main", "-f", "source[path]=/"], { cwd: "/tmp/tool" });
+              execFileSync("gh", ["release", "create", "v1.0.0", "--repo", `arnabdas789/${slug}`, "--title", "v1.0.0 Cloud Release", "--notes", desc], { cwd: "/tmp/tool" });
+            } catch {}
+          }
+
+          const freshRepos = gh(["api", "users/arnabdas789/repos?per_page=100&sort=updated"]);
+          const totalStars = freshRepos.reduce((s, r) => s + (r.stargazers_count || 0), 0);
+          const latest = freshRepos.slice(0, 5).map(r => `[${r.name}](${r.html_url})`).join(" • ");
+
+          let md = fs.readFileSync("README.md", "utf8");
+          const banner = `\n<!-- ARNABX-LIVE-PULSE:START -->\n### ⚡ Live Autonomous Ecosystem Telemetry\n- **Public Repositories:** \`${user.public_repos}\` | **Total Stars:** \`${totalStars}\` | **Followers:** \`${user.followers}\`\n- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://github.io)\n- **Latest Active Repos:** ${latest}\n<!-- ARNABX-LIVE-PULSE:END -->\n`;
+          md = md.includes("<!-- ARNABX-LIVE-PULSE:START -->")
+            ? md.replace(/\n?<!-- ARNABX-LIVE-PULSE:START -->[\s\S]*?<!-- ARNABX-LIVE-PULSE:END -->\n?/, banner)
+            : md.trimEnd() + "\n" + banner;
+          fs.writeFileSync("README.md", md);
+          '
+          git config user.name "ArnabX Cloud Swarm"
           git config user.email "arnabdas789@github.com"
-          git add CLOUD_HEARTBEAT.txt
-          git commit -m "chore(cloud): autonomous 6h pulse sync" || exit 0
+          git add README.md
+          git commit -m "chore(cloud): sovereign hourly build & telemetry sync" || exit 0
           git push
