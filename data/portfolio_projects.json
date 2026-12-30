@@ -1,0 +1,701 @@
+{
+  "updated_at": "2026-12-30T09:07:48.136087+00:00",
+  "total_public_repos": 111,
+  "total_stars": 55,
+  "featured_projects": [
+    {
+      "name": "snake-game",
+      "stars": 3,
+      "forks": 0,
+      "language": "HTML",
+      "description": "\ud83d\udc0d Classic arcade Snake game with progressive speed levels & high-score tracking",
+      "repo_url": "https://github.com/arnabdas789/snake-game",
+      "demo_url": "https://arnabdas789.github.io/snake-game/",
+      "topics": [
+        "arcade",
+        "arnabx-ecosystem",
+        "beginner-project",
+        "css",
+        "game",
+        "html",
+        "html5",
+        "html5-canvas",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "snake-game",
+        "web-app"
+      ]
+    },
+    {
+      "name": "stopwatch",
+      "stars": 3,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Built with HTML, CSS & JavaScript by Arnab Das",
+      "repo_url": "https://github.com/arnabdas789/stopwatch",
+      "demo_url": "https://arnabdas789.github.io/stopwatch/",
+      "topics": [
+        "arnabx-ecosystem",
+        "beginner-project",
+        "css",
+        "html",
+        "html5",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "todo-app",
+      "stars": 3,
+      "forks": 0,
+      "language": "HTML",
+      "description": "\u2705 Minimalist task & productivity manager with local storage persistence & priority filters",
+      "repo_url": "https://github.com/arnabdas789/todo-app",
+      "demo_url": "https://arnabdas789.github.io/todo-app/",
+      "topics": [
+        "arnabx-ecosystem",
+        "beginner-project",
+        "css",
+        "css3",
+        "html",
+        "html5",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "productivity",
+        "todo-app",
+        "web-app"
+      ]
+    },
+    {
+      "name": "quote-generator",
+      "stars": 3,
+      "forks": 0,
+      "language": "HTML",
+      "description": "\ud83d\udcac Dynamic developer & inspirational quote generator with one-click copy & social share",
+      "repo_url": "https://github.com/arnabdas789/quote-generator",
+      "demo_url": "https://arnabdas789.github.io/quote-generator/",
+      "topics": [
+        "api",
+        "arnabx-ecosystem",
+        "beginner-project",
+        "css",
+        "css3",
+        "html",
+        "html5",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "password-generator",
+      "stars": 3,
+      "forks": 0,
+      "language": "HTML",
+      "description": "High-entropy password studio with strength analyzer & custom rules",
+      "repo_url": "https://github.com/arnabdas789/password-generator",
+      "demo_url": "https://arnabdas789.github.io/password-generator/",
+      "topics": [
+        "arnabx-ecosystem",
+        "beginner-project",
+        "css",
+        "css3",
+        "html",
+        "html5",
+        "javascript",
+        "open-source",
+        "password-generator",
+        "portfolio",
+        "security",
+        "web-app"
+      ]
+    },
+    {
+      "name": "digital-clock",
+      "stars": 3,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Built with HTML, CSS & JavaScript by Arnab Das",
+      "repo_url": "https://github.com/arnabdas789/digital-clock",
+      "demo_url": "https://arnabdas789.github.io/digital-clock/",
+      "topics": [
+        "arnabx-ecosystem",
+        "beginner-project",
+        "clock",
+        "css",
+        "html",
+        "html5",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "color-picker",
+      "stars": 3,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Built with HTML, CSS & JavaScript by Arnab Das",
+      "repo_url": "https://github.com/arnabdas789/color-picker",
+      "demo_url": "https://arnabdas789.github.io/color-picker/",
+      "topics": [
+        "arnabx-ecosystem",
+        "beginner-project",
+        "css",
+        "html",
+        "html5",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "calculator",
+      "stars": 3,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Built with HTML, CSS & JavaScript by Arnab Das",
+      "repo_url": "https://github.com/arnabdas789/calculator",
+      "demo_url": "https://arnabdas789.github.io/calculator/",
+      "topics": [
+        "arnabx-ecosystem",
+        "beginner-project",
+        "calculator",
+        "css",
+        "html",
+        "html5",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "bmi-calculator",
+      "stars": 3,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Built with HTML, CSS & JavaScript by Arnab Das",
+      "repo_url": "https://github.com/arnabdas789/bmi-calculator",
+      "demo_url": "https://arnabdas789.github.io/bmi-calculator/",
+      "topics": [
+        "arnabx-ecosystem",
+        "beginner-project",
+        "bmi",
+        "css",
+        "html",
+        "html5",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "arnab78",
+      "stars": 3,
+      "forks": 0,
+      "language": "HTML",
+      "description": "My personal website and JavaScript games built with HTML CSS and JavaScript",
+      "repo_url": "https://github.com/arnabdas789/arnab78",
+      "demo_url": "https://arnabdas789.github.io/arnab78/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "games",
+        "html",
+        "html5",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app",
+        "web-development"
+      ]
+    },
+    {
+      "name": "rock-paper-scissors",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Rock Paper Scissors game with score",
+      "repo_url": "https://github.com/arnabdas789/rock-paper-scissors",
+      "demo_url": "https://arnabdas789.github.io/rock-paper-scissors/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "tic-tac-toe",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Classic 2-player Tic Tac Toe game built with HTML, CSS & JavaScript",
+      "repo_url": "https://github.com/arnabdas789/tic-tac-toe",
+      "demo_url": "https://arnabdas789.github.io/tic-tac-toe/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "game",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "typing-speed-test",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Typing speed test in WPM built with JavaScript",
+      "repo_url": "https://github.com/arnabdas789/typing-speed-test",
+      "demo_url": "https://arnabdas789.github.io/typing-speed-test/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "unit-converter",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Unit converter built with JavaScript",
+      "repo_url": "https://github.com/arnabdas789/unit-converter",
+      "demo_url": "https://arnabdas789.github.io/unit-converter/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "weather-app",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Live weather app with city search, built with HTML, CSS & JavaScript",
+      "repo_url": "https://github.com/arnabdas789/weather-app",
+      "demo_url": "https://arnabdas789.github.io/weather-app/",
+      "topics": [
+        "api",
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "quiz-app",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Quiz game with score, built with HTML, CSS & JavaScript",
+      "repo_url": "https://github.com/arnabdas789/quiz-app",
+      "demo_url": "https://arnabdas789.github.io/quiz-app/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "qr-code-generator",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "qr-code-generator built with HTML, CSS and JavaScript",
+      "repo_url": "https://github.com/arnabdas789/qr-code-generator",
+      "demo_url": "https://arnabdas789.github.io/qr-code-generator/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "pomodoro-timer",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Pomodoro timer, 25 min focus 5 min break, built with HTML, CSS & JavaScript",
+      "repo_url": "https://github.com/arnabdas789/pomodoro-timer",
+      "demo_url": "https://arnabdas789.github.io/pomodoro-timer/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "password-manager",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "password-manager built with HTML, CSS and JavaScript",
+      "repo_url": "https://github.com/arnabdas789/password-manager",
+      "demo_url": "https://arnabdas789.github.io/password-manager/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "notes-app",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Notes app, save notes in browser, built with HTML, CSS & JavaScript",
+      "repo_url": "https://github.com/arnabdas789/notes-app",
+      "demo_url": "https://arnabdas789.github.io/notes-app/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "nexus-dev-command-center",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "All-in-one developer workspace with Pomodoro, weather, GitHub stats & music",
+      "repo_url": "https://github.com/arnabdas789/nexus-dev-command-center",
+      "demo_url": "https://arnabdas789.github.io/nexus-dev-command-center/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "dashboard",
+        "developer-tools",
+        "html",
+        "javascript",
+        "open-source",
+        "pomodoro",
+        "portfolio",
+        "productivity",
+        "weather-app",
+        "web-app"
+      ]
+    },
+    {
+      "name": "music-player",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "music-player built with HTML, CSS and JavaScript",
+      "repo_url": "https://github.com/arnabdas789/music-player",
+      "demo_url": "https://arnabdas789.github.io/music-player/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "markdown-editor-pro",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Markdown Editor Pro - live preview, download and copy HTML",
+      "repo_url": "https://github.com/arnabdas789/markdown-editor-pro",
+      "demo_url": "https://arnabdas789.github.io/markdown-editor-pro/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "markdown",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "image-editor",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "image-editor built with HTML, CSS and JavaScript",
+      "repo_url": "https://github.com/arnabdas789/image-editor",
+      "demo_url": "https://arnabdas789.github.io/image-editor/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "github-readme-generator",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Instant Markdown profile builder with Shields.io badges & analytics cards",
+      "repo_url": "https://github.com/arnabdas789/github-readme-generator",
+      "demo_url": "https://arnabdas789.github.io/github-readme-generator/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "developer-tools",
+        "github",
+        "github-profile",
+        "github-profile-readme",
+        "github-project",
+        "github-projects",
+        "html",
+        "javascript",
+        "markdown",
+        "open-source",
+        "portfolio",
+        "readme-generator",
+        "readme-generator-ai",
+        "readme-generator-free",
+        "readme-generator-template",
+        "readme-gerenator",
+        "web-app"
+      ]
+    },
+    {
+      "name": "file-converter",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "file-converter built with HTML, CSS and JavaScript",
+      "repo_url": "https://github.com/arnabdas789/file-converter",
+      "demo_url": "https://arnabdas789.github.io/file-converter/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "expense-tracker",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Smart personal finance, budget tracking & real-time analytics web app",
+      "repo_url": "https://github.com/arnabdas789/expense-tracker",
+      "demo_url": "https://arnabdas789.github.io/expense-tracker/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "expense-dashboard",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Track income and expenses with charts",
+      "repo_url": "https://github.com/arnabdas789/expense-dashboard",
+      "demo_url": "https://arnabdas789.github.io/expense-dashboard/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "dice-roller",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Dice roller built with JavaScript",
+      "repo_url": "https://github.com/arnabdas789/dice-roller",
+      "demo_url": "https://arnabdas789.github.io/dice-roller/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "code-editor-pro",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "code-editor-pro built with HTML, CSS and JavaScript",
+      "repo_url": "https://github.com/arnabdas789/code-editor-pro",
+      "demo_url": "https://arnabdas789.github.io/code-editor-pro/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "ai-chatbot",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "ai-chatbot built with HTML, CSS and JavaScript",
+      "repo_url": "https://github.com/arnabdas789/ai-chatbot",
+      "demo_url": "https://arnabdas789.github.io/ai-chatbot/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "age-calculator",
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Age calculator built with JavaScript",
+      "repo_url": "https://github.com/arnabdas789/age-calculator",
+      "demo_url": "https://arnabdas789.github.io/age-calculator/",
+      "topics": [
+        "arnabx-ecosystem",
+        "css",
+        "html",
+        "javascript",
+        "open-source",
+        "portfolio",
+        "web-app"
+      ]
+    },
+    {
+      "name": "arnabx-ai-agent-hub",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "description": "Arnabx Ai Agent Hub \u2014 ArnabX Project",
+      "repo_url": "https://github.com/arnabdas789/arnabx-ai-agent-hub",
+      "demo_url": "https://github.com/arnabdas789/arnabx-ai-agent-hub",
+      "topics": []
+    },
+    {
+      "name": "arnabx-developer-hub",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "description": "Arnabx Developer Hub \u2014 ArnabX Project",
+      "repo_url": "https://github.com/arnabdas789/arnabx-developer-hub",
+      "demo_url": "https://github.com/arnabdas789/arnabx-developer-hub",
+      "topics": []
+    },
+    {
+      "name": "das-x-arnab",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "description": "Das X Arnab \u2014 ArnabX Autonomous Open-Source Ecosystem Module",
+      "repo_url": "https://github.com/arnabdas789/das-x-arnab",
+      "demo_url": "https://arnabdas789.github.io/das-x-arnab/",
+      "topics": [
+        "arnabx-ecosystem",
+        "ast",
+        "benchmark",
+        "javascript",
+        "open-source",
+        "swarm",
+        "systems-programming",
+        "telemetry",
+        "zero-dependency"
+      ]
+    },
+    {
+      "name": "awesome-github-profile-templates",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Multi-Tool GitHub Profile Suite: 1-Click Templates, Live README Builder & Badge Vault",
+      "repo_url": "https://github.com/arnabdas789/awesome-github-profile-templates",
+      "demo_url": "https://arnabdas789.github.io/awesome-github-profile-templates/",
+      "topics": [
+        "arnabx-ecosystem",
+        "awesome",
+        "github-profile-readme",
+        "hacktoberfest",
+        "javascript",
+        "markdown",
+        "open-source",
+        "portfolio",
+        "readme-generator",
+        "templates",
+        "web-app"
+      ]
+    }
+  ]
+}
