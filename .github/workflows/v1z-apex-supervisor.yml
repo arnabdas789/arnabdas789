@@ -1,0 +1,24 @@
+name: ArnabX Apex 24x7 Autonomous Engineering Supervisor
+on:
+  schedule:
+    - cron: '5 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apex-engineer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run Apex Multi-Project Engineering & CI/CD Fleet
+        env:
+          PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
+        run: |
+          python3 scripts/worker_apex_supervisor.py
+          git config user.name "arnabx-apex"
+          git config user.email "bot@arnabdas789.github.io"
+          git add APEX_OPERATIONS_LOG.md
+          git diff --staged --quiet || (git commit -m "chore(apex): autonomous multi-project engineering log" && git pull --rebase origin main && git push origin main)
