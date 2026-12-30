@@ -1,6 +1,6 @@
 {
   "owner": "arnabdas789",
-  "updatedAtUTC": "2026-12-30T14:00:55.976Z",
+  "updatedAtUTC": "2026-12-30T14:09:18.519Z",
   "metrics": {
     "publicRepos": 134,
     "totalStars": 55,
@@ -9,9 +9,9 @@
   },
   "tools": [
     {
-      "name": "arnabx-url-inspector",
-      "url": "https://arnabdas789.github.io/arnabx-url-inspector/",
-      "repo": "https://github.com/arnabdas789/arnabx-url-inspector",
+      "name": "arnabx-entropy-pass",
+      "url": "https://arnabdas789.github.io/arnabx-entropy-pass/",
+      "repo": "https://github.com/arnabdas789/arnabx-entropy-pass",
       "stars": 0
     },
     {
@@ -21,9 +21,9 @@
       "stars": 0
     },
     {
-      "name": "arnabx-entropy-pass",
-      "url": "https://arnabdas789.github.io/arnabx-entropy-pass/",
-      "repo": "https://github.com/arnabdas789/arnabx-entropy-pass",
+      "name": "arnabx-url-inspector",
+      "url": "https://arnabdas789.github.io/arnabx-url-inspector/",
+      "repo": "https://github.com/arnabdas789/arnabx-url-inspector",
       "stars": 0
     },
     {
