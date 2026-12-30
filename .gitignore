@@ -6,3 +6,5 @@ swarm-1m-state/
 watchdog-state/
 status.sh
 arnabx-*.js
+
+arnabx_*.json
