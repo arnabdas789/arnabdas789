@@ -1,4 +1,5 @@
 # ArnabX Autonomous Ecosystem (@arnabdas789)
+- [arnabx-cipher-vault](https://arnabdas789.github.io/arnabx-cipher-vault/): Encrypt and decrypt sensitive text using WebCrypto PBKDF2 + AES-256-GCM in the browser.
 - [arnabx-ai-agent-hub](https://arnabdas789.github.io/arnabx-ai-agent-hub/): Arnabx Ai Agent Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
 - [arnabx-developer-hub](https://arnabdas789.github.io/arnabx-developer-hub/): Arnabx Developer Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
 - [arnabx-json-minifier](https://arnabdas789.github.io/arnabx-json-minifier/): Instant browser-based JSON formatter, validator, and minifier.
@@ -52,4 +53,3 @@
 - [arnabx-bplus-tree](https://arnabdas789.github.io/arnabx-bplus-tree/): 🌲 Database B+ Tree Index Analyzer
 - [arnabx-base-conv](https://arnabdas789.github.io/arnabx-base-conv/): Real-time Binary, Octal, Decimal & Hexadecimal developer converter
 - [arnabx-cron-architect](https://arnabdas789.github.io/arnabx-cron-architect/): ⏱️ Visual Cron Schedule Builder & Next-Execution Simulator
-- [arnabx-css-alchemy](https://arnabdas789.github.io/arnabx-css-alchemy/): 🎨 Interactive Glassmorphism, Mesh Gradient & Box-Shadow CSS Generator
