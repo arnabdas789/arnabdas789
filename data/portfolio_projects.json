@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T17:02:25.370050+00:00",
-  "total_public_repos": 137,
+  "updated_at": "2026-12-30T23:40:05.027331+00:00",
+  "total_public_repos": 138,
   "total_stars": 55,
   "featured_projects": [
     {
@@ -657,6 +657,16 @@
       ]
     },
     {
+      "name": "arnabx-color-contrast-pro",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Check foreground and background hex color contrast ratios instantly.",
+      "repo_url": "https://github.com/arnabdas789/arnabx-color-contrast-pro",
+      "demo_url": "https://arnabdas789.github.io/arnabx-color-contrast-pro/",
+      "topics": []
+    },
+    {
       "name": "awesome-browser-dev-tools",
       "stars": 0,
       "forks": 0,
@@ -702,22 +712,6 @@
         "javascript",
         "typing-test",
         "wpm"
-      ]
-    },
-    {
-      "name": "arnabx-github-card-maker",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "description": "Instant GitHub Profile README Badge Generator",
-      "repo_url": "https://github.com/arnabdas789/arnabx-github-card-maker",
-      "demo_url": "https://arnabdas789.github.io/arnabx-github-card-maker/",
-      "topics": [
-        "badges",
-        "generator",
-        "github-profile",
-        "javascript",
-        "readme"
       ]
     }
   ]
