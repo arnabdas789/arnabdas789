@@ -133,15 +133,18 @@ def generate_telemetry_svg(cycle, stats, merkle_root, fractal_checksum, elapsed_
         f.write(svg)
 
 def git_push_cycle(cycle, stars, followers):
-    try:
-        subprocess.run(["git", "add", "assets/v1z-live-pulse.svg", "data/v1z_state.json"], check=True)
-        msg = f"chore(v1z-daemon): cycle #{cycle} telemetry sync [stars:{stars} | followers:{followers}]"
-        subprocess.run(["git", "commit", "-m", msg], check=True)
-        subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=True)
-        subprocess.run(["git", "push", "origin", "main"], check=True)
-        print(f"[GIT] Pushed cycle #{cycle} successfully.")
-    except subprocess.CalledProcessError as e:
-        print(f"[GIT WARN] Push skipped or failed: {e}")
+    subprocess.run(["git", "add", "assets/v1z-live-pulse.svg", "data/v1z_state.json"], check=False)
+    msg = f"chore(v1z-daemon): cycle #{cycle} telemetry sync [stars:{stars} | followers:{followers}]"
+    subprocess.run(["git", "commit", "-m", msg], check=False)
+    for attempt in range(1, 4):
+        try:
+            subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=True)
+            subprocess.run(["git", "push", "origin", "main"], check=True)
+            print(f"[GIT] Pushed cycle #{cycle} successfully on attempt {attempt}.")
+            return
+        except subprocess.CalledProcessError as e:
+            print(f"[GIT RETRY {attempt}/3] Lock contention, waiting 4s... ({e})")
+            time.sleep(4)
 
 def run_daemon():
     cycle = 1
