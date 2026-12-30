@@ -1,0 +1,24 @@
+name: ArnabX Titan 24x7 Multi-Project Upgrader
+on:
+  schedule:
+    - cron: '20 */4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  titan-upgrade:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run Titan Multi-Project Build & Deploy
+        env:
+          PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
+        run: |
+          python3 scripts/worker_titan_multi_project_upgrader.py
+          git config user.name "arnabx-titan"
+          git config user.email "bot@arnabdas789.github.io"
+          git add data/titan_state.json
+          git diff --staged --quiet || (git commit -m "chore(titan): update multi-project build state" && git pull --rebase origin main && git push origin main)
