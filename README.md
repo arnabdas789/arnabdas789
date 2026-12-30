@@ -1,5 +1,10 @@
 [![Community](https://img.shields.io/badge/Community_Spotlight-00f5d4?style=for-the-badge&logoColor=black)](COMMUNITY_SPOTLIGHT.md) [![Mentions](https://img.shields.io/badge/Mention_%26_PR_Radar-f43f5e?style=for-the-badge&logoColor=white)](MENTION_AND_PR_RADAR.md) [![Apex](https://img.shields.io/badge/Apex_Supervisor_Log-a855f7?style=for-the-badge&logoColor=white)](APEX_OPERATIONS_LOG.md) [![Sovereign](https://img.shields.io/badge/Sovereign_500M_Report-f59e0b?style=for-the-badge&logoColor=black)](SOVEREIGN_ARCHITECT_REPORT.md)
 
+<!-- TITAN-GROWTH-PULSE:START -->
+![Followers](https://img.shields.io/github/followers/arnabdas789?style=for-the-badge&color=00f5d4&labelColor=0f172a) ![Stars](https://img.shields.io/github/stars/arnabdas789?style=for-the-badge&color=f59e0b&labelColor=0f172a) ![Forks](https://img.shields.io/github/forks/arnabdas789?style=for-the-badge&color=38bdf8&labelColor=0f172a)
+<!-- TITAN-GROWTH-PULSE:END -->
+
+
 <div align="center">
 
 [![Portfolio](https://shields.io🌐_Live_Portfolio-00f5d4?style=for-the-badge&logoColor=black)](https://github.io)
