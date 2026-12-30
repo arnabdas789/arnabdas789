@@ -1,64 +1,82 @@
-# 🌐 ArnabX Live Ecosystem Directory (122 Repositories)
-_Auto-maintained 24/7 • Last Sync: 2026-12-30 10:23 UTC_
+# 🌐 ArnabX Live Ecosystem Directory (140 Repositories)
+_Auto-maintained 24/7 • Last Sync: 2026-12-30 17:32 UTC_
 
-- **[arnabdas789](https://github.com/arnabdas789/arnabdas789)** (`HTML` • ★ 3) — This is my profile 
-- **[snake-game](https://github.com/arnabdas789/snake-game)** (`HTML` • ★ 3) — 🐍 Classic arcade Snake game with progressive speed levels & high-score tracking
-- **[stopwatch](https://github.com/arnabdas789/stopwatch)** (`HTML` • ★ 3) — Built with HTML, CSS & JavaScript by Arnab Das
-- **[todo-app](https://github.com/arnabdas789/todo-app)** (`HTML` • ★ 3) — ✅ Minimalist task & productivity manager with local storage persistence & priority filters
-- **[quote-generator](https://github.com/arnabdas789/quote-generator)** (`HTML` • ★ 3) — 💬 Dynamic developer & inspirational quote generator with one-click copy & social share
-- **[password-generator](https://github.com/arnabdas789/password-generator)** (`HTML` • ★ 3) — High-entropy password studio with strength analyzer & custom rules
-- **[digital-clock](https://github.com/arnabdas789/digital-clock)** (`HTML` • ★ 3) — Built with HTML, CSS & JavaScript by Arnab Das
-- **[color-picker](https://github.com/arnabdas789/color-picker)** (`HTML` • ★ 3) — Built with HTML, CSS & JavaScript by Arnab Das
-- **[calculator](https://github.com/arnabdas789/calculator)** (`HTML` • ★ 3) — Built with HTML, CSS & JavaScript by Arnab Das
-- **[bmi-calculator](https://github.com/arnabdas789/bmi-calculator)** (`HTML` • ★ 3) — Built with HTML, CSS & JavaScript by Arnab Das
+- **[arnabdas789](https://github.com/arnabdas789/arnabdas789)** (`HTML` • ★ 3) — Official Developer Portfolio & Live Directory of 60+ Browser Web Tools
 - **[arnab78](https://github.com/arnabdas789/arnab78)** (`HTML` • ★ 3) — My personal website and JavaScript games built with HTML CSS and JavaScript
+- **[todo-app](https://github.com/arnabdas789/todo-app)** (`HTML` • ★ 3) — ✅ Minimalist task & productivity manager with local storage persistence & priority filters
+- **[snake-game](https://github.com/arnabdas789/snake-game)** (`HTML` • ★ 3) — 🐍 Classic arcade Snake game with progressive speed levels & high-score tracking
+- **[password-generator](https://github.com/arnabdas789/password-generator)** (`HTML` • ★ 3) — High-entropy password studio with strength analyzer & custom rules
+- **[quote-generator](https://github.com/arnabdas789/quote-generator)** (`HTML` • ★ 3) — 💬 Dynamic developer & inspirational quote generator with one-click copy & social share
+- **[bmi-calculator](https://github.com/arnabdas789/bmi-calculator)** (`HTML` • ★ 3) — Built with HTML, CSS & JavaScript by Arnab Das
+- **[calculator](https://github.com/arnabdas789/calculator)** (`HTML` • ★ 3) — Built with HTML, CSS & JavaScript by Arnab Das
+- **[color-picker](https://github.com/arnabdas789/color-picker)** (`HTML` • ★ 3) — Built with HTML, CSS & JavaScript by Arnab Das
+- **[digital-clock](https://github.com/arnabdas789/digital-clock)** (`HTML` • ★ 3) — Built with HTML, CSS & JavaScript by Arnab Das
+- **[stopwatch](https://github.com/arnabdas789/stopwatch)** (`HTML` • ★ 3) — Built with HTML, CSS & JavaScript by Arnab Das
+- **[age-calculator](https://github.com/arnabdas789/age-calculator)** (`HTML` • ★ 1) — Age calculator built with JavaScript
+- **[ai-chatbot](https://github.com/arnabdas789/ai-chatbot)** (`HTML` • ★ 1) — ai-chatbot built with HTML, CSS and JavaScript
+- **[code-editor-pro](https://github.com/arnabdas789/code-editor-pro)** (`HTML` • ★ 1) — code-editor-pro built with HTML, CSS and JavaScript
+- **[dice-roller](https://github.com/arnabdas789/dice-roller)** (`HTML` • ★ 1) — Dice roller built with JavaScript
+- **[expense-dashboard](https://github.com/arnabdas789/expense-dashboard)** (`HTML` • ★ 1) — Track income and expenses with charts
+- **[expense-tracker](https://github.com/arnabdas789/expense-tracker)** (`HTML` • ★ 1) — Smart personal finance, budget tracking & real-time analytics web app
+- **[file-converter](https://github.com/arnabdas789/file-converter)** (`HTML` • ★ 1) — file-converter built with HTML, CSS and JavaScript
+- **[image-editor](https://github.com/arnabdas789/image-editor)** (`HTML` • ★ 1) — image-editor built with HTML, CSS and JavaScript
+- **[markdown-editor-pro](https://github.com/arnabdas789/markdown-editor-pro)** (`HTML` • ★ 1) — Markdown Editor Pro - live preview, download and copy HTML
+- **[music-player](https://github.com/arnabdas789/music-player)** (`HTML` • ★ 1) — music-player built with HTML, CSS and JavaScript
+- **[notes-app](https://github.com/arnabdas789/notes-app)** (`HTML` • ★ 1) — Notes app, save notes in browser, built with HTML, CSS & JavaScript
+- **[password-manager](https://github.com/arnabdas789/password-manager)** (`HTML` • ★ 1) — password-manager built with HTML, CSS and JavaScript
+- **[pomodoro-timer](https://github.com/arnabdas789/pomodoro-timer)** (`HTML` • ★ 1) — Pomodoro timer, 25 min focus 5 min break, built with HTML, CSS & JavaScript
+- **[qr-code-generator](https://github.com/arnabdas789/qr-code-generator)** (`HTML` • ★ 1) — qr-code-generator built with HTML, CSS and JavaScript
+- **[quiz-app](https://github.com/arnabdas789/quiz-app)** (`HTML` • ★ 1) — Quiz game with score, built with HTML, CSS & JavaScript
 - **[rock-paper-scissors](https://github.com/arnabdas789/rock-paper-scissors)** (`HTML` • ★ 1) — Rock Paper Scissors game with score
 - **[tic-tac-toe](https://github.com/arnabdas789/tic-tac-toe)** (`HTML` • ★ 1) — Classic 2-player Tic Tac Toe game built with HTML, CSS & JavaScript
 - **[typing-speed-test](https://github.com/arnabdas789/typing-speed-test)** (`HTML` • ★ 1) — Typing speed test in WPM built with JavaScript
 - **[unit-converter](https://github.com/arnabdas789/unit-converter)** (`HTML` • ★ 1) — Unit converter built with JavaScript
 - **[weather-app](https://github.com/arnabdas789/weather-app)** (`HTML` • ★ 1) — Live weather app with city search, built with HTML, CSS & JavaScript
-- **[quiz-app](https://github.com/arnabdas789/quiz-app)** (`HTML` • ★ 1) — Quiz game with score, built with HTML, CSS & JavaScript
-- **[qr-code-generator](https://github.com/arnabdas789/qr-code-generator)** (`HTML` • ★ 1) — qr-code-generator built with HTML, CSS and JavaScript
-- **[pomodoro-timer](https://github.com/arnabdas789/pomodoro-timer)** (`HTML` • ★ 1) — Pomodoro timer, 25 min focus 5 min break, built with HTML, CSS & JavaScript
-- **[password-manager](https://github.com/arnabdas789/password-manager)** (`HTML` • ★ 1) — password-manager built with HTML, CSS and JavaScript
-- **[notes-app](https://github.com/arnabdas789/notes-app)** (`HTML` • ★ 1) — Notes app, save notes in browser, built with HTML, CSS & JavaScript
 - **[nexus-dev-command-center](https://github.com/arnabdas789/nexus-dev-command-center)** (`HTML` • ★ 1) — All-in-one developer workspace with Pomodoro, weather, GitHub stats & music
-- **[music-player](https://github.com/arnabdas789/music-player)** (`HTML` • ★ 1) — music-player built with HTML, CSS and JavaScript
-- **[markdown-editor-pro](https://github.com/arnabdas789/markdown-editor-pro)** (`HTML` • ★ 1) — Markdown Editor Pro - live preview, download and copy HTML
-- **[image-editor](https://github.com/arnabdas789/image-editor)** (`HTML` • ★ 1) — image-editor built with HTML, CSS and JavaScript
 - **[github-readme-generator](https://github.com/arnabdas789/github-readme-generator)** (`HTML` • ★ 1) — Instant Markdown profile builder with Shields.io badges & analytics cards
-- **[file-converter](https://github.com/arnabdas789/file-converter)** (`HTML` • ★ 1) — file-converter built with HTML, CSS and JavaScript
-- **[expense-tracker](https://github.com/arnabdas789/expense-tracker)** (`HTML` • ★ 1) — Smart personal finance, budget tracking & real-time analytics web app
-- **[expense-dashboard](https://github.com/arnabdas789/expense-dashboard)** (`HTML` • ★ 1) — Track income and expenses with charts
-- **[dice-roller](https://github.com/arnabdas789/dice-roller)** (`HTML` • ★ 1) — Dice roller built with JavaScript
-- **[code-editor-pro](https://github.com/arnabdas789/code-editor-pro)** (`HTML` • ★ 1) — code-editor-pro built with HTML, CSS and JavaScript
-- **[ai-chatbot](https://github.com/arnabdas789/ai-chatbot)** (`HTML` • ★ 1) — ai-chatbot built with HTML, CSS and JavaScript
-- **[age-calculator](https://github.com/arnabdas789/age-calculator)** (`HTML` • ★ 1) — Age calculator built with JavaScript
-- **[arnabx-lorem-generator](https://github.com/arnabdas789/arnabx-lorem-generator)** (`HTML` • ★ 0) — Instant Placeholder Text Generator
-- **[arnabx-color-lab](https://github.com/arnabdas789/arnabx-color-lab)** (`HTML` • ★ 0) — HEX & RGB Color Studio
-- **[arnabx-diff-checker](https://github.com/arnabdas789/arnabx-diff-checker)** (`HTML` • ★ 0) — Side-by-Side Text Diff Utility
-- **[arnabx-pomodoro-focus](https://github.com/arnabdas789/arnabx-pomodoro-focus)** (`HTML` • ★ 0) — 25-Min Deep Work Focus Timer
-- **[arnabx-jwt-inspector](https://github.com/arnabdas789/arnabx-jwt-inspector)** (`HTML` • ★ 0) — Client-Side JWT Payload Decoder
-- **[arnabx-qr-forge](https://github.com/arnabdas789/arnabx-qr-forge)** (`HTML` • ★ 0) — 📱 Instant High-Resolution QR Code & Payload Matrix Generator
-- **[arnabx-base64-codec](https://github.com/arnabdas789/arnabx-base64-codec)** (`HTML` • ★ 0) — Instant Client-Side Base64 & URI Encoder/Decoder
-- **[arnabx-css-gradient](https://github.com/arnabdas789/arnabx-css-gradient)** (`HTML` • ★ 0) — Live Dual-Tone CSS Gradient Generator & One-Click Copy
-- **[arnabx-json-studio](https://github.com/arnabdas789/arnabx-json-studio)** (`HTML` • ★ 0) — 🧬 High-Speed JSON Formatter, Minifier, Size Analyzer & YAML Exporter
-- **[arnabx-markdown-pad](https://github.com/arnabdas789/arnabx-markdown-pad)** (`HTML` • ★ 0) — Distraction-free Markdown word counter.
-- **[arnabx-developer-hub](https://github.com/arnabdas789/arnabx-developer-hub)** (`JavaScript` • ★ 0) — Arnabx Developer Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
+- **[awesome-browser-dev-tools](https://github.com/arnabdas789/awesome-browser-dev-tools)** (`Code` • ★ 0) — Curated list of zero-dependency browser-based developer utilities
+- **[arnabx-glass-ui-studio](https://github.com/arnabdas789/arnabx-glass-ui-studio)** (`HTML` • ★ 0) — Design frosted-glass CSS cards and copy clean CSS code.
+- **[arnabx-typing-arena](https://github.com/arnabdas789/arnabx-typing-arena)** (`HTML` • ★ 0) — Measure real-time typing speed (WPM) and accuracy.
+- **[arnabx-github-card-maker](https://github.com/arnabdas789/arnabx-github-card-maker)** (`HTML` • ★ 0) — Instant GitHub Profile README Badge Generator
+- **[arnabx-profile-pulse-action](https://github.com/arnabdas789/arnabx-profile-pulse-action)** (`Code` • ★ 0) — Reusable zero-dependency GitHub Action for live profile telemetry
+- **[arnabx-cipher-vault](https://github.com/arnabdas789/arnabx-cipher-vault)** (`HTML` • ★ 0) — Encrypt and decrypt sensitive text using WebCrypto PBKDF2 + AES-256-GCM in the browser.
+- **[das-x-arnab](https://github.com/arnabdas789/das-x-arnab)** (`JavaScript` • ★ 0) — Das X Arnab — ArnabX Lightweight Open-Source Ecosystem Module
 - **[arnabx-ai-agent-hub](https://github.com/arnabdas789/arnabx-ai-agent-hub)** (`JavaScript` • ★ 0) — Arnabx Ai Agent Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
-- **[das-x-arnab](https://github.com/arnabdas789/das-x-arnab)** (`JavaScript` • ★ 0) — Das X Arnab — ArnabX Autonomous Open-Source Ecosystem Module
-- **[awesome-github-profile-templates](https://github.com/arnabdas789/awesome-github-profile-templates)** (`HTML` • ★ 0) — Multi-Tool GitHub Profile Suite: 1-Click Templates, Live README Builder & Badge Vault
-- **[arnabx-zk-vault-notes](https://github.com/arnabdas789/arnabx-zk-vault-notes)** (`Code` • ★ 0) — ArnabX ZK Vault Notes — Client-Side Encrypted Zero-Knowledge Note & Secret Manager
-- **[arnabx-pr-sentinel](https://github.com/arnabdas789/arnabx-pr-sentinel)** (`HTML` • ★ 0) — ArnabX PR Sentinel — Automated Code Quality, Security & Pull Request Audit Engine
-- **[arnab-x-zkp](https://github.com/arnabdas789/arnab-x-zkp)** (`JavaScript` • ★ 0) — ARNAB × ZKP — Pure BigInt secp256k1 Elliptic Curve Arithmetic, Schnorr Zero-Knowledge Proofs & Pedersen Commitments
-- **[arnab-x-wasm](https://github.com/arnabdas789/arnab-x-wasm)** (`JavaScript` • ★ 0) — ARNAB × WASM — Spec-Compliant WebAssembly (.wasm) Binary Emitter, LEB128 Encoder & Native V8 Execution Engine
-- **[arnab-x-vm](https://github.com/arnabdas789/arnab-x-vm)** (`JavaScript` • ★ 0) — ARNAB × VM — Zero-Dependency Bytecode Compiler, Stack Virtual Machine & Mark-and-Sweep Garbage Collector
-- **[arnab-x-sql](https://github.com/arnabdas789/arnab-x-sql)** (`JavaScript` • ★ 0) — ARNAB × SQL — MVCC Snapshot-Isolated Relational SQL Engine & B+Tree Range Index
-- **[arnab-x-lag](https://github.com/arnabdas789/arnab-x-lag)** (`JavaScript` • ★ 0) — ARNAB × LAG — Distributed Raft Consensus Engine, Checksummed WAL & Chaos Fault Simulator
-- **[arnab-x-kv](https://github.com/arnabdas789/arnab-x-kv)** (`JavaScript` • ★ 0) — ARNAB × KV — Log-Structured Merge-Tree (LSM) Storage Engine with Bloom Filters, SSTables & Leveled Compaction
-- **[arnab-x-crdt](https://github.com/arnabdas789/arnab-x-crdt)** (`JavaScript` • ★ 0) — ARNAB × CRDT — Conflict-Free Replicated Data Types (Vector Clocks, LWW-Map, RGA Sequence & Merkle Anti-Entropy Sync)
-- **[waifu-agent-office](https://github.com/arnabdas789/waifu-agent-office)** (`Code` • ★ 0) — Watch your AI coding agents work as chibi characters in a cozy office. Claude Code, Codex and more. Runs locally.
+- **[arnabx-developer-hub](https://github.com/arnabdas789/arnabx-developer-hub)** (`JavaScript` • ★ 0) — Arnabx Developer Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
+- **[arnabx-json-minifier](https://github.com/arnabdas789/arnabx-json-minifier)** (`HTML` • ★ 0) — Instant browser-based JSON formatter, validator, and minifier.
+- **[arnabx-slug-forge](https://github.com/arnabdas789/arnabx-slug-forge)** (`HTML` • ★ 0) — Convert any text into kebab-case, camelCase, snake_case, and UPPER_CASE.
+- **[arnabx-base64-pro](https://github.com/arnabdas789/arnabx-base64-pro)** (`HTML` • ★ 0) — Safe UTF-8 Base64 encoding and decoding tool in pure JavaScript.
+- **[arnabx-jwt-decoder](https://github.com/arnabdas789/arnabx-jwt-decoder)** (`HTML` • ★ 0) — Decode JWT headers and payloads offline without sending tokens to any server.
+- **[arnabx-entropy-pass](https://github.com/arnabdas789/arnabx-entropy-pass)** (`HTML` • ★ 0) — Generate high-entropy passwords using Web Crypto API.
+- **[arnabx-sha256-live](https://github.com/arnabdas789/arnabx-sha256-live)** (`HTML` • ★ 0) — Compute instant SHA-256 digests in the browser.
+- **[arnabx-url-inspector](https://github.com/arnabdas789/arnabx-url-inspector)** (`HTML` • ★ 0) — Break down complex URLs into protocol, host, path, and JSON query params.
 - **[reporelief](https://github.com/arnabdas789/reporelief)** (`Code` • ★ 0) — Turn repository maintenance into an actionable plan. Local-first CLI + browser workbench for docs, testing gaps, change impact and CI readiness. Zero dependencies.
+- **[waifu-agent-office](https://github.com/arnabdas789/waifu-agent-office)** (`Code` • ★ 0) — Watch your AI coding agents work as chibi characters in a cozy office. Claude Code, Codex and more. Runs locally.
+- **[arnabx-regex-lab](https://github.com/arnabdas789/arnabx-regex-lab)** (`HTML` • ★ 0) — Live JavaScript Regex Tester
+- **[arnabx-timestamp-tool](https://github.com/arnabdas789/arnabx-timestamp-tool)** (`HTML` • ★ 0) — Unix & ISO Timestamp Converter
+- **[arnabx-url-parser](https://github.com/arnabdas789/arnabx-url-parser)** (`HTML` • ★ 0) — URL & Query String Inspector
+- **[arnab-x-crdt](https://github.com/arnabdas789/arnab-x-crdt)** (`JavaScript` • ★ 0) — ARNAB × CRDT — Conflict-Free Replicated Data Types (Vector Clocks, LWW-Map, RGA Sequence & Merkle Anti-Entropy Sync)
+- **[arnab-x-kv](https://github.com/arnabdas789/arnab-x-kv)** (`JavaScript` • ★ 0) — ARNAB × KV — Log-Structured Merge-Tree (LSM) Storage Engine with Bloom Filters, SSTables & Leveled Compaction
+- **[arnab-x-lag](https://github.com/arnabdas789/arnab-x-lag)** (`JavaScript` • ★ 0) — ARNAB × LAG — Distributed Raft Consensus Engine, Checksummed WAL & Chaos Fault Simulator
+- **[arnab-x-sql](https://github.com/arnabdas789/arnab-x-sql)** (`JavaScript` • ★ 0) — ARNAB × SQL — MVCC Snapshot-Isolated Relational SQL Engine & B+Tree Range Index
+- **[arnab-x-vm](https://github.com/arnabdas789/arnab-x-vm)** (`JavaScript` • ★ 0) — ARNAB × VM — Zero-Dependency Bytecode Compiler, Stack Virtual Machine & Mark-and-Sweep Garbage Collector
+- **[arnab-x-wasm](https://github.com/arnabdas789/arnab-x-wasm)** (`JavaScript` • ★ 0) — ARNAB × WASM — Spec-Compliant WebAssembly (.wasm) Binary Emitter, LEB128 Encoder & Native V8 Execution Engine
+- **[arnab-x-zkp](https://github.com/arnabdas789/arnab-x-zkp)** (`JavaScript` • ★ 0) — ARNAB × ZKP — Pure BigInt secp256k1 Elliptic Curve Arithmetic, Schnorr Zero-Knowledge Proofs & Pedersen Commitments
+- **[awesome-github-profile-templates](https://github.com/arnabdas789/awesome-github-profile-templates)** (`HTML` • ★ 0) — Multi-Tool GitHub Profile Suite: 1-Click Templates, Live README Builder & Badge Vault
+- **[arnabx-pr-sentinel](https://github.com/arnabdas789/arnabx-pr-sentinel)** (`HTML` • ★ 0) — ArnabX PR Sentinel — Automated Code Quality, Security & Pull Request Audit Engine
+- **[arnabx-json-studio](https://github.com/arnabdas789/arnabx-json-studio)** (`HTML` • ★ 0) — 🧬 High-Speed JSON Formatter, Minifier, Size Analyzer & YAML Exporter
+- **[arnabx-base64-codec](https://github.com/arnabdas789/arnabx-base64-codec)** (`HTML` • ★ 0) — Instant Client-Side Base64 & URI Encoder/Decoder
+- **[arnabx-sha256-hasher](https://github.com/arnabdas789/arnabx-sha256-hasher)** (`HTML` • ★ 0) — Client-Side SHA-256 & SHA-512 Hash Studio
+- **[arnabx-uuid-gen](https://github.com/arnabdas789/arnabx-uuid-gen)** (`HTML` • ★ 0) — Instant Cryptographic UUID v4 Generator
+- **[arnabx-zk-vault-notes](https://github.com/arnabdas789/arnabx-zk-vault-notes)** (`Code` • ★ 0) — ArnabX ZK Vault Notes — Client-Side Encrypted Zero-Knowledge Note & Secret Manager
+- **[arnabx-markdown-pad](https://github.com/arnabdas789/arnabx-markdown-pad)** (`HTML` • ★ 0) — Distraction-free Markdown word counter.
+- **[arnabx-qr-forge](https://github.com/arnabdas789/arnabx-qr-forge)** (`HTML` • ★ 0) — 📱 Instant High-Resolution QR Code & Payload Matrix Generator
+- **[arnabx-color-lab](https://github.com/arnabdas789/arnabx-color-lab)** (`HTML` • ★ 0) — HEX & RGB Color Studio
+- **[arnabx-css-gradient](https://github.com/arnabdas789/arnabx-css-gradient)** (`HTML` • ★ 0) — Live Dual-Tone CSS Gradient Generator & One-Click Copy
+- **[arnabx-diff-checker](https://github.com/arnabdas789/arnabx-diff-checker)** (`HTML` • ★ 0) — Side-by-Side Text Diff Utility
+- **[arnabx-jwt-inspector](https://github.com/arnabdas789/arnabx-jwt-inspector)** (`HTML` • ★ 0) — Client-Side JWT Payload Decoder
+- **[arnabx-lorem-generator](https://github.com/arnabdas789/arnabx-lorem-generator)** (`HTML` • ★ 0) — Instant Placeholder Text Generator
+- **[arnabx-pomodoro-focus](https://github.com/arnabdas789/arnabx-pomodoro-focus)** (`HTML` • ★ 0) — 25-Min Deep Work Focus Timer
 - **[arnabdas789.github.io](https://github.com/arnabdas789/arnabdas789.github.io)** (`HTML` • ★ 0) — Arnab Das - Developer Portfolio
 - **[kanban-task-manager](https://github.com/arnabdas789/kanban-task-manager)** (`HTML` • ★ 0) — Drag-and-drop workflow & agile task board for daily productivity
 - **[arnabx-algo-lab](https://github.com/arnabdas789/arnabx-algo-lab)** (`HTML` • ★ 0) — Interactive Computer Science & Algorithms Visualizer: Live Sorting Animations, Binary Search Tracer & Big-O Bench
