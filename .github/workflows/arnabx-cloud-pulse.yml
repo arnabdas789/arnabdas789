@@ -1,0 +1,26 @@
+name: ArnabX Cloud Autonomous Pulse
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cloud-worker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync Live GitHub Telemetry
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          USER_JSON=$(gh api users/arnabdas789)
+          REPOS=$(echo "$USER_JSON" | jq -r '.public_repos')
+          FOLLOWERS=$(echo "$USER_JSON" | jq -r '.followers')
+          STARS=$(gh api "users/arnabdas789/repos?per_page=100" --jq '[.[].stargazers_count] | add')
+          echo "Cloud Pulse UTC: $(date -u) | Repos: $REPOS | Stars: $STARS | Followers: $FOLLOWERS" > CLOUD_HEARTBEAT.txt
+          git config user.name "ArnabX Cloud Bot"
+          git config user.email "arnabdas789@github.com"
+          git add CLOUD_HEARTBEAT.txt
+          git commit -m "chore(cloud): autonomous 6h pulse sync" || exit 0
+          git push
