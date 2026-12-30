@@ -1,4 +1,4 @@
-# Arnab Das (@arnabdas789) Web Projects
+# ArnabX Autonomous Ecosystem (@arnabdas789)
 - [arnabx-ai-agent-hub](https://arnabdas789.github.io/arnabx-ai-agent-hub/): Arnabx Ai Agent Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
 - [arnabx-developer-hub](https://arnabdas789.github.io/arnabx-developer-hub/): Arnabx Developer Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
 - [arnabx-json-minifier](https://arnabdas789.github.io/arnabx-json-minifier/): Instant browser-based JSON formatter, validator, and minifier.
