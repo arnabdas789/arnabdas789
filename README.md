@@ -1,3 +1,5 @@
+![ArnabX V1Z Live Pulse](./assets/v1z-live-pulse.svg)
+
 <!-- ARNABX-MASTER-START -->
 <p align="center">
   <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/arnabx-master-hero.svg" width="100%" alt="ARNABX Master Hero"/></a>
