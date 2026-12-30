@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T09:07:48.136087+00:00",
-  "total_public_repos": 111,
+  "updated_at": "2026-12-30T10:11:47.115643+00:00",
+  "total_public_repos": 112,
   "total_stars": 55,
   "featured_projects": [
     {
@@ -636,24 +636,53 @@
       ]
     },
     {
-      "name": "arnabx-ai-agent-hub",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "description": "Arnabx Ai Agent Hub \u2014 ArnabX Project",
-      "repo_url": "https://github.com/arnabdas789/arnabx-ai-agent-hub",
-      "demo_url": "https://github.com/arnabdas789/arnabx-ai-agent-hub",
-      "topics": []
-    },
-    {
       "name": "arnabx-developer-hub",
       "stars": 0,
       "forks": 0,
       "language": "JavaScript",
-      "description": "Arnabx Developer Hub \u2014 ArnabX Project",
+      "description": "Arnabx Developer Hub \u2014 Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.",
       "repo_url": "https://github.com/arnabdas789/arnabx-developer-hub",
       "demo_url": "https://github.com/arnabdas789/arnabx-developer-hub",
-      "topics": []
+      "topics": [
+        "arnabx-ecosystem",
+        "developer-tools",
+        "javascript",
+        "open-source",
+        "web-app"
+      ]
+    },
+    {
+      "name": "arnabx-ai-agent-hub",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "description": "Arnabx Ai Agent Hub \u2014 Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.",
+      "repo_url": "https://github.com/arnabdas789/arnabx-ai-agent-hub",
+      "demo_url": "https://github.com/arnabdas789/arnabx-ai-agent-hub",
+      "topics": [
+        "arnabx-ecosystem",
+        "developer-tools",
+        "javascript",
+        "open-source",
+        "web-app"
+      ]
+    },
+    {
+      "name": "arnabx-markdown-pad",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Distraction-free Markdown word counter.",
+      "repo_url": "https://github.com/arnabdas789/arnabx-markdown-pad",
+      "demo_url": "https://arnabdas789.github.io/arnabx-markdown-pad/",
+      "topics": [
+        "arnabx-ecosystem",
+        "developer-tools",
+        "html5",
+        "javascript",
+        "open-source",
+        "web-app"
+      ]
     },
     {
       "name": "das-x-arnab",
@@ -673,28 +702,6 @@
         "systems-programming",
         "telemetry",
         "zero-dependency"
-      ]
-    },
-    {
-      "name": "awesome-github-profile-templates",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "description": "Multi-Tool GitHub Profile Suite: 1-Click Templates, Live README Builder & Badge Vault",
-      "repo_url": "https://github.com/arnabdas789/awesome-github-profile-templates",
-      "demo_url": "https://arnabdas789.github.io/awesome-github-profile-templates/",
-      "topics": [
-        "arnabx-ecosystem",
-        "awesome",
-        "github-profile-readme",
-        "hacktoberfest",
-        "javascript",
-        "markdown",
-        "open-source",
-        "portfolio",
-        "readme-generator",
-        "templates",
-        "web-app"
       ]
     }
   ]
