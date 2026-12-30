@@ -211,8 +211,8 @@
 </details>
 
 <!-- ARNABX-LIVE-PULSE:START -->
-### ⚡ Live GitHub & Open-Source Metrics
+### ⚡ Live GitHub & Project Stats
 - **Public Repositories:** `140` | **Total Stars:** `55` | **Followers:** `33`
-- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
-- **Latest Open-Source Web Apps:** [arnabx-base64-pro](https://github.com{s}) • [arnabx-entropy-pass](https://github.com{s}) • [arnabx-sha256-live](https://github.com{s}) • [arnabx-url-inspector](https://github.com{s}) • [arnabx-cipher-vault](https://github.com{s})
+- **Live Tools Hub:** [Explore All Web Apps →](https://arnabdas789.github.io/arnabdas789/tools.html)
+- **Recent Web Projects:** [arnabx-color-contrast-pro](https://github.com/arnabdas789/arnabx-color-contrast-pro) • [awesome-browser-dev-tools](https://github.com/arnabdas789/awesome-browser-dev-tools) • [arnabdas789](https://github.com/arnabdas789/arnabdas789) • [arnabx-glass-ui-studio](https://github.com/arnabdas789/arnabx-glass-ui-studio) • [arnabx-typing-arena](https://github.com/arnabdas789/arnabx-typing-arena)
 <!-- ARNABX-LIVE-PULSE:END -->
