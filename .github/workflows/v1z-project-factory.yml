@@ -1,0 +1,22 @@
+name: ArnabX 24x7 Autonomous Multi-Project Factory
+
+on:
+  schedule:
+    - cron: '45 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-ship:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build & Deploy Next Autonomous Web Project
+        env:
+          PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
+        run: python3 scripts/worker_omega_project_factory.py
