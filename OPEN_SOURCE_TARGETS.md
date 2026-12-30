@@ -1,17 +1,18 @@
 # 🎯 Live Open-Source Contribution Targets (Auto-Updated by 100K Swarm)
 
-- **[Ulises647/Handestro]** [Keep the sign controller’s release lock after an invalid timestamp](https://github.com/Ulises647/Handestro/issues/65)
-- **[Ulises647/Handestro]** [Prevent invalid timestamps from triggering a two-hand shortcut](https://github.com/Ulises647/Handestro/issues/64)
-- **[Ulises647/Handestro]** [Let the contributor import test handle a growing task list](https://github.com/Ulises647/Handestro/issues/63)
-- **[Ulises647/Handestro]** [Make the session guide available offline in the Windows ZIP](https://github.com/Ulises647/Handestro/issues/62)
-- **[Ulises647/Handestro]** [Ship the runnable example linked from the gesture package README](https://github.com/Ulises647/Handestro/issues/61)
-- **[Ulises647/Handestro]** [Reject unknown and repeated options in the offline asset checker](https://github.com/Ulises647/Handestro/issues/60)
-- **[Ulises647/Handestro]** [Respect reduced motion in the Studio practice model](https://github.com/Ulises647/Handestro/issues/59)
-- **[TheOrcDev/orc-blood]** [Add multi-hit wall-penetrating raycasts (Ray.all, Ray.all_balls)](https://github.com/TheOrcDev/orc-blood/issues/165)
-- **[TheOrcDev/orc-blood]** [Add prerequisite-graph skill and perk tree (kit.SkillTree)](https://github.com/TheOrcDev/orc-blood/issues/163)
-- **[Ulises647/Handestro]** [Include the current page and zoom in accessible toolbar names](https://github.com/Ulises647/Handestro/issues/58)
-- **[TheOrcDev/orc-blood]** [Add input sequence combos and timed QTE/struggle prompts (kit.Combo, kit.Prompt)](https://github.com/TheOrcDev/orc-blood/issues/161)
-- **[Ulises647/Handestro]** [Refresh a page-jump error when the page count or language changes](https://github.com/Ulises647/Handestro/issues/57)
+- **[laaielichter/HalluciForge]** [[Beginner] Recognise definitions in Elixir modules with a dot in the name](https://github.com/laaielichter/HalluciForge/issues/144)
+- **[davgross/homeless-in-slo-resource-guide]** [Investigate Family Reach’s Resource Navigator service and add it to the guide if suitable](https://github.com/davgross/homeless-in-slo-resource-guide/issues/547)
+- **[davgross/homeless-in-slo-resource-guide]** [Investigate the Triage Cancer program and add it to the guide if suitable](https://github.com/davgross/homeless-in-slo-resource-guide/issues/563)
+- **[davgross/homeless-in-slo-resource-guide]** [Investigate the Joe’s House program and add it to the guide if suitable](https://github.com/davgross/homeless-in-slo-resource-guide/issues/562)
+- **[jafarweb/jm-api-contract-lab]** [Add regression tests for OpenAPI 3.1 schema compatibility](https://github.com/jafarweb/jm-api-contract-lab/issues/2)
+- **[ch-bas/rocketbox-threejs]** [Nine small breakages of `demo/avatars.js` pass the demo's unit tests](https://github.com/ch-bas/rocketbox-threejs/issues/388)
+- **[ch-bas/rocketbox-threejs]** [`npm run demo:build -- --help` prints a stack trace, and a bare `--base` is called an unknown argument](https://github.com/ch-bas/rocketbox-threejs/issues/387)
+- **[ch-bas/rocketbox-threejs]** [The wiki and the npm README list the examples without the loader from a CDN](https://github.com/ch-bas/rocketbox-threejs/issues/386)
+- **[ch-bas/rocketbox-threejs]** [`new FaceExpression(avatar.scene)` is accepted, and fails only later inside `set('happy')`](https://github.com/ch-bas/rocketbox-threejs/issues/384)
+- **[ch-bas/rocketbox-threejs]** [`startForEnd` and `placementAfter` return NaN positions for `{ position: [x, y, z] }` or a missing `yaw`](https://github.com/ch-bas/rocketbox-threejs/issues/383)
+- **[ch-bas/rocketbox-threejs]** [`attachToHand` with a glTF or `undefined` as the object returns normally and leaves an empty holder](https://github.com/ch-bas/rocketbox-threejs/issues/385)
+- **[davgross/homeless-in-slo-resource-guide]** [Find out what disqualifies applicants in the Limbs for Life criminal background check](https://github.com/davgross/homeless-in-slo-resource-guide/issues/561)
 
 ## 🔍 Top Repositories Needing Topic/Description Boost
 
+- `arnabx-color-contrast-pro` — Add description & GitHub topics for higher search discovery
