@@ -25,7 +25,15 @@
 
 <!-- ARNABX-SEASON6-START -->
 <p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/season6-master-hero.svg" width="100%" alt="ARNABX Season 6 Master Hero"/></a>
+
+---
+
+<details>
+<summary><b>⚡ EXPAND FULL TELEMETRY, BENCHMARKS & SEASON ARCHIVE (30+ HUDs)</b></summary>
+
+<br/>
+
+<a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/season6-master-hero.svg" width="100%" alt="ARNABX Season 6 Master Hero"/></a>
 </p>
 
 ## 🚀 Featured Projects (Live Demos & Source Code)
@@ -175,5 +183,7 @@
 </details>
 
 ![ArnabX Quantum Closing Deck](https://raw.githubusercontent.com/arnabdas789/arnabdas789/main/assets/footer-hud.svg)
+
+</details>
 
 </details>
