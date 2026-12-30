@@ -1,3 +1,5 @@
+![ArnabX Omega Worker Fleet](./assets/v1z-omega-workers.svg)
+
 ![ArnabX 100K Swarm](./assets/v1z-100k-swarm.svg)
 
 ![ArnabX V1Z Live Pulse](./assets/v1z-live-pulse.svg)
