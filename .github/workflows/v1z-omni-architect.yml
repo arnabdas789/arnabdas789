@@ -1,0 +1,24 @@
+name: ArnabX 1.5B Omni-Agent Multi-Project Fleet
+on:
+  schedule:
+    - cron: '25 */2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  omni-architect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run 1.5B-Cycle Omni-Agent Multi-Project Fleet
+        env:
+          PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
+        run: |
+          python3 scripts/worker_omni_architect.py
+          git config user.name "arnabx-omni-architect"
+          git config user.email "bot@arnabdas789.github.io"
+          git add OMNI_FLEET_LEDGER.md
+          git diff --staged --quiet || (git commit -m "chore(omni): update 1.5B multi-project engineering ledger" && git pull --rebase origin main && git push origin main)
