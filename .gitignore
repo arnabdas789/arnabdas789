@@ -1,3 +1,8 @@
 backups/
 arnabx-ai-agent-hub/
 arnabx-developer-hub/
+
+swarm-1m-state/
+watchdog-state/
+status.sh
+arnabx-*.js
