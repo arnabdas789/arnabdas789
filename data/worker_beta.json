@@ -1,6 +1,6 @@
 {
   "sims": 20000000,
-  "pi_est": 3.141733,
+  "pi_est": 3.141381,
   "hot_topics": [
     "ai",
     "javascript",
@@ -9,5 +9,5 @@
     "awesome-list",
     "claude-code"
   ],
-  "elapsed": 3.7
+  "elapsed": 1.56
 }
