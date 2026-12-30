@@ -35,6 +35,6 @@ jobs:
           md = md.includes("<!-- ARNABX-LIVE-PULSE:START -->") ? md.replace(/\n?<!-- ARNABX-LIVE-PULSE:START -->[\s\S]*?<!-- ARNABX-LIVE-PULSE:END -->\n?/, b) : md.trimEnd() + "\n" + b;
           fs.writeFileSync("README.md", md);
           '
-          git config user.name "Arnab Das" && git config user.email "arnabdas789@github.com"
+          git config user.name "Arnab Das" && git config user.email "209691218+arnabdas789@github.com"
           git add README.md && git commit -m "chore(cloud): fleet license & telemetry sync" || exit 0
           git push
