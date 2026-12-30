@@ -1,0 +1,51 @@
+name: ArnabX V1Z 24x7 Cloud Telemetry
+
+on:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  v1z-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Single V1Z Compute Cycle
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - << 'PY'
+          import scripts.v1z_autonomous_growth_daemon as d
+          import time, json, hashlib
+          from datetime import datetime, timezone
+          from concurrent.futures import ProcessPoolExecutor
+
+          stats = d.fetch_github_stats()
+          start_t = time.time()
+          chunk = 50_000_000 // d.WORKERS
+          with ProcessPoolExecutor(max_workers=d.WORKERS) as ex:
+              digests = [f.result() for f in [ex.submit(d.hash_worker, chunk, f"cloud-{i}") for i in range(d.WORKERS)]]
+          merkle = hashlib.sha256("".join(digests).encode()).hexdigest().upper()
+          with ProcessPoolExecutor(max_workers=d.WORKERS) as ex:
+              rows = list(ex.map(d.fractal_row_worker, range(800), [800]*800))
+          f_hash = hashlib.md5(str(sum(rows)).encode()).hexdigest().upper()
+          elapsed = time.time() - start_t
+          d.generate_telemetry_svg("CLOUD", stats, merkle, f_hash, elapsed)
+          PY
+
+      - name: Commit & Push Cloud Telemetry
+        run: |
+          git config user.name "arnabx-bot"
+          git config user.email "bot@arnabdas789.github.io"
+          git add assets/v1z-live-pulse.svg
+          git diff --staged --quiet || (git commit -m "chore(v1z-cloud): update live telemetry SVG" && git pull --rebase origin main && git push origin main)
