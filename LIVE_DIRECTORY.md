@@ -1,5 +1,5 @@
-# 🌐 ArnabX Live Ecosystem Directory (115 Repositories)
-_Auto-maintained 24/7 • Last Sync: 2026-12-30 10:09 UTC_
+# 🌐 ArnabX Live Ecosystem Directory (122 Repositories)
+_Auto-maintained 24/7 • Last Sync: 2026-12-30 10:23 UTC_
 
 - **[arnabdas789](https://github.com/arnabdas789/arnabdas789)** (`HTML` • ★ 3) — This is my profile 
 - **[snake-game](https://github.com/arnabdas789/snake-game)** (`HTML` • ★ 3) — 🐍 Classic arcade Snake game with progressive speed levels & high-score tracking
@@ -34,9 +34,18 @@ _Auto-maintained 24/7 • Last Sync: 2026-12-30 10:09 UTC_
 - **[code-editor-pro](https://github.com/arnabdas789/code-editor-pro)** (`HTML` • ★ 1) — code-editor-pro built with HTML, CSS and JavaScript
 - **[ai-chatbot](https://github.com/arnabdas789/ai-chatbot)** (`HTML` • ★ 1) — ai-chatbot built with HTML, CSS and JavaScript
 - **[age-calculator](https://github.com/arnabdas789/age-calculator)** (`HTML` • ★ 1) — Age calculator built with JavaScript
+- **[arnabx-lorem-generator](https://github.com/arnabdas789/arnabx-lorem-generator)** (`HTML` • ★ 0) — Instant Placeholder Text Generator
+- **[arnabx-color-lab](https://github.com/arnabdas789/arnabx-color-lab)** (`HTML` • ★ 0) — HEX & RGB Color Studio
+- **[arnabx-diff-checker](https://github.com/arnabdas789/arnabx-diff-checker)** (`HTML` • ★ 0) — Side-by-Side Text Diff Utility
+- **[arnabx-pomodoro-focus](https://github.com/arnabdas789/arnabx-pomodoro-focus)** (`HTML` • ★ 0) — 25-Min Deep Work Focus Timer
+- **[arnabx-jwt-inspector](https://github.com/arnabdas789/arnabx-jwt-inspector)** (`HTML` • ★ 0) — Client-Side JWT Payload Decoder
+- **[arnabx-qr-forge](https://github.com/arnabdas789/arnabx-qr-forge)** (`HTML` • ★ 0) — 📱 Instant High-Resolution QR Code & Payload Matrix Generator
+- **[arnabx-base64-codec](https://github.com/arnabdas789/arnabx-base64-codec)** (`HTML` • ★ 0) — Instant Client-Side Base64 & URI Encoder/Decoder
+- **[arnabx-css-gradient](https://github.com/arnabdas789/arnabx-css-gradient)** (`HTML` • ★ 0) — Live Dual-Tone CSS Gradient Generator & One-Click Copy
+- **[arnabx-json-studio](https://github.com/arnabdas789/arnabx-json-studio)** (`HTML` • ★ 0) — 🧬 High-Speed JSON Formatter, Minifier, Size Analyzer & YAML Exporter
 - **[arnabx-markdown-pad](https://github.com/arnabdas789/arnabx-markdown-pad)** (`HTML` • ★ 0) — Distraction-free Markdown word counter.
-- **[arnabx-ai-agent-hub](https://github.com/arnabdas789/arnabx-ai-agent-hub)** (`JavaScript` • ★ 0) — ArnabX Ecosystem Module
-- **[arnabx-developer-hub](https://github.com/arnabdas789/arnabx-developer-hub)** (`JavaScript` • ★ 0) — ArnabX Ecosystem Module
+- **[arnabx-developer-hub](https://github.com/arnabdas789/arnabx-developer-hub)** (`JavaScript` • ★ 0) — Arnabx Developer Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
+- **[arnabx-ai-agent-hub](https://github.com/arnabdas789/arnabx-ai-agent-hub)** (`JavaScript` • ★ 0) — Arnabx Ai Agent Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
 - **[das-x-arnab](https://github.com/arnabdas789/das-x-arnab)** (`JavaScript` • ★ 0) — Das X Arnab — ArnabX Autonomous Open-Source Ecosystem Module
 - **[awesome-github-profile-templates](https://github.com/arnabdas789/awesome-github-profile-templates)** (`HTML` • ★ 0) — Multi-Tool GitHub Profile Suite: 1-Click Templates, Live README Builder & Badge Vault
 - **[arnabx-zk-vault-notes](https://github.com/arnabdas789/arnabx-zk-vault-notes)** (`Code` • ★ 0) — ArnabX ZK Vault Notes — Client-Side Encrypted Zero-Knowledge Note & Secret Manager
@@ -95,13 +104,11 @@ _Auto-maintained 24/7 • Last Sync: 2026-12-30 10:09 UTC_
 - **[arnabx-elliptic-curve](https://github.com/arnabdas789/arnabx-elliptic-curve)** (`HTML` • ★ 0) — 🔐 Elliptic Curve Cryptography Lab
 - **[arnabx-md-studio](https://github.com/arnabdas789/arnabx-md-studio)** (`HTML` • ★ 0) — Real-time Markdown-to-HTML compiler & live preview studio.
 - **[arnabx-ip-subnet](https://github.com/arnabdas789/arnabx-ip-subnet)** (`HTML` • ★ 0) — CIDR notation, network mask, host range & broadcast telemetry tool
-- **[arnabx-json-studio](https://github.com/arnabdas789/arnabx-json-studio)** (`HTML` • ★ 0) — 🧬 High-Speed JSON Formatter, Minifier, Size Analyzer & YAML Exporter
 - **[arnabx-markdown-studio](https://github.com/arnabdas789/arnabx-markdown-studio)** (`HTML` • ★ 0) — 📝 Real-Time GitHub Markdown Editor, Live Preview & Telemetry Studio
 - **[arnabx-lsm-memtable](https://github.com/arnabdas789/arnabx-lsm-memtable)** (`HTML` • ★ 0) — 💾 LSM-Tree MemTable & SSTable Compaction Engine
 - **[arnabx-nexus](https://github.com/arnabdas789/arnabx-nexus)** (`HTML` • ★ 0) — All-in-One Modular Developer & Productivity Multi-App Platform
 - **[arnabx-parser-lab](https://github.com/arnabdas789/arnabx-parser-lab)** (`HTML` • ★ 0) — 3-in-1 Browser Parsing Studio: Live Regex Pattern Tester, Deep URL Query Decompiler & CSV-to-JSON Converter
 - **[arnabx-perf-lab](https://github.com/arnabdas789/arnabx-perf-lab)** (`HTML` • ★ 0) — Browser FPS frame-rate, JS execution & Core Vitals benchmark.
-- **[arnabx-qr-forge](https://github.com/arnabdas789/arnabx-qr-forge)** (`HTML` • ★ 0) — 📱 Instant High-Resolution QR Code & Payload Matrix Generator
 - **[arnabx-raft-consensus](https://github.com/arnabdas789/arnabx-raft-consensus)** (`HTML` • ★ 0) — 🗳️ Distributed Raft Leader Election & Quorum Simulator
 - **[arnabx-skip-list](https://github.com/arnabdas789/arnabx-skip-list)** (`HTML` • ★ 0) — 🪜 Probabilistic Multi-Level Skip List Analyzer
 - **[arnabx-svg-forge](https://github.com/arnabdas789/arnabx-svg-forge)** (`HTML` • ★ 0) — Custom SVG status badge & repo banner generator with 1-click code copy.

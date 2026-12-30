@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T10:11:47.115643+00:00",
-  "total_public_repos": 112,
+  "updated_at": "2026-12-30T10:23:20.917541+00:00",
+  "total_public_repos": 119,
   "total_stars": 55,
   "featured_projects": [
     {
@@ -636,45 +636,13 @@
       ]
     },
     {
-      "name": "arnabx-developer-hub",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "description": "Arnabx Developer Hub \u2014 Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.",
-      "repo_url": "https://github.com/arnabdas789/arnabx-developer-hub",
-      "demo_url": "https://github.com/arnabdas789/arnabx-developer-hub",
-      "topics": [
-        "arnabx-ecosystem",
-        "developer-tools",
-        "javascript",
-        "open-source",
-        "web-app"
-      ]
-    },
-    {
-      "name": "arnabx-ai-agent-hub",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "description": "Arnabx Ai Agent Hub \u2014 Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.",
-      "repo_url": "https://github.com/arnabdas789/arnabx-ai-agent-hub",
-      "demo_url": "https://github.com/arnabdas789/arnabx-ai-agent-hub",
-      "topics": [
-        "arnabx-ecosystem",
-        "developer-tools",
-        "javascript",
-        "open-source",
-        "web-app"
-      ]
-    },
-    {
-      "name": "arnabx-markdown-pad",
+      "name": "arnabx-lorem-generator",
       "stars": 0,
       "forks": 0,
       "language": "HTML",
-      "description": "Distraction-free Markdown word counter.",
-      "repo_url": "https://github.com/arnabdas789/arnabx-markdown-pad",
-      "demo_url": "https://arnabdas789.github.io/arnabx-markdown-pad/",
+      "description": "Instant Placeholder Text Generator",
+      "repo_url": "https://github.com/arnabdas789/arnabx-lorem-generator",
+      "demo_url": "https://arnabdas789.github.io/arnabx-lorem-generator/",
       "topics": [
         "arnabx-ecosystem",
         "developer-tools",
@@ -685,23 +653,54 @@
       ]
     },
     {
-      "name": "das-x-arnab",
+      "name": "arnabx-color-lab",
       "stars": 0,
       "forks": 0,
-      "language": "JavaScript",
-      "description": "Das X Arnab \u2014 ArnabX Autonomous Open-Source Ecosystem Module",
-      "repo_url": "https://github.com/arnabdas789/das-x-arnab",
-      "demo_url": "https://arnabdas789.github.io/das-x-arnab/",
+      "language": "HTML",
+      "description": "HEX & RGB Color Studio",
+      "repo_url": "https://github.com/arnabdas789/arnabx-color-lab",
+      "demo_url": "https://arnabdas789.github.io/arnabx-color-lab/",
       "topics": [
         "arnabx-ecosystem",
-        "ast",
-        "benchmark",
+        "developer-tools",
+        "html5",
         "javascript",
         "open-source",
-        "swarm",
-        "systems-programming",
-        "telemetry",
-        "zero-dependency"
+        "web-app"
+      ]
+    },
+    {
+      "name": "arnabx-diff-checker",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Side-by-Side Text Diff Utility",
+      "repo_url": "https://github.com/arnabdas789/arnabx-diff-checker",
+      "demo_url": "https://arnabdas789.github.io/arnabx-diff-checker/",
+      "topics": [
+        "arnabx-ecosystem",
+        "developer-tools",
+        "html5",
+        "javascript",
+        "open-source",
+        "web-app"
+      ]
+    },
+    {
+      "name": "arnabx-pomodoro-focus",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "description": "25-Min Deep Work Focus Timer",
+      "repo_url": "https://github.com/arnabdas789/arnabx-pomodoro-focus",
+      "demo_url": "https://arnabdas789.github.io/arnabx-pomodoro-focus/",
+      "topics": [
+        "arnabx-ecosystem",
+        "developer-tools",
+        "html5",
+        "javascript",
+        "open-source",
+        "web-app"
       ]
     }
   ]
