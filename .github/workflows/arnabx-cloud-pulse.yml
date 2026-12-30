@@ -31,10 +31,10 @@ jobs:
           const stars = repos.reduce((s, r) => s + (r.stargazers_count || 0), 0);
           const latest = repos.slice(0, 5).map(r => `[${r.name}](${r.html_url})`).join(" • ");
           let md = fs.readFileSync("README.md", "utf8");
-          const b = `\n<!-- ARNABX-LIVE-PULSE:START -->\n### ⚡ Live Autonomous Ecosystem Telemetry\n- **Public Repositories:** \`${user.public_repos}\` | **Total Stars:** \`${stars}\` | **Followers:** \`${user.followers}\`\n- **Live Tools Hub:** [Explore All Autonomous Web Apps →](${domain}/arnabdas789/tools.html)\n- **Latest Active Repos:** ${latest}\n<!-- ARNABX-LIVE-PULSE:END -->\n`;
+          const b = `\n<!-- ARNABX-LIVE-PULSE:START -->\n### ⚡ Live developer Ecosystem Telemetry\n- **Public Repositories:** \`${user.public_repos}\` | **Total Stars:** \`${stars}\` | **Followers:** \`${user.followers}\`\n- **Live Tools Hub:** [Explore All developer Web Apps →](${domain}/arnabdas789/tools.html)\n- **Latest Active Repos:** ${latest}\n<!-- ARNABX-LIVE-PULSE:END -->\n`;
           md = md.includes("<!-- ARNABX-LIVE-PULSE:START -->") ? md.replace(/\n?<!-- ARNABX-LIVE-PULSE:START -->[\s\S]*?<!-- ARNABX-LIVE-PULSE:END -->\n?/, b) : md.trimEnd() + "\n" + b;
           fs.writeFileSync("README.md", md);
           '
-          git config user.name "ArnabX Cloud" && git config user.email "arnabdas789@github.com"
+          git config user.name "Arnab Das" && git config user.email "arnabdas789@github.com"
           git add README.md && git commit -m "chore(cloud): fleet license & telemetry sync" || exit 0
           git push
