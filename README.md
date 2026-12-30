@@ -1,4 +1,4 @@
-[![Community](https://shields.io🌟_Community_Spotlight-00f5d4?style=for-the-badge&logoColor=black)](https://github.comCOMMUNITY_SPOTLIGHT.md) [![Mentions](https://shields.io🎯_Mention_%26_PR_Radar-f43f5e?style=for-the-badge&logoColor=white)](https://github.comMENTION_AND_PR_RADAR.md) [![Apex](https://shields.io🧠_Apex_Supervisor_Log-a855f7?style=for-the-badge&logoColor=white)](https://github.comAPEX_OPERATIONS_LOG.md)
+[![Community](https://img.shields.io/badge/Community_Spotlight-00f5d4?style=for-the-badge&logoColor=black)](COMMUNITY_SPOTLIGHT.md) [![Mentions](https://img.shields.io/badge/Mention_%26_PR_Radar-f43f5e?style=for-the-badge&logoColor=white)](MENTION_AND_PR_RADAR.md) [![Apex](https://img.shields.io/badge/Apex_Supervisor_Log-a855f7?style=for-the-badge&logoColor=white)](APEX_OPERATIONS_LOG.md)
 
 <div align="center">
 
