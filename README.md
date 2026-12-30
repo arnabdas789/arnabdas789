@@ -5,6 +5,7 @@
 [![Targets](https://shields.io🎯_Open_Source_Targets-a855f7?style=for-the-badge&logoColor=white)](./OPEN_SOURCE_TARGETS.md)
 [![Trends](https://shields.io📡_Trending_Radar-fbbf24?style=for-the-badge&logoColor=black)](./TRENDING_RADAR.md)
 [![Audit](https://shields.io🛡️_Health_&_Security_Audit-10b981?style=for-the-badge&logoColor=black)](./SECURITY_AND_HEALTH_AUDIT.md)
+[![Network](https://shields.io🤝_Collaborators_Network-f43f5e?style=for-the-badge&logoColor=white)](./COLLABORATORS_NETWORK.md)
 
 </div>
 
