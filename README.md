@@ -1,4 +1,4 @@
-[![Community](https://img.shields.io/badge/Community_Spotlight-00f5d4?style=for-the-badge&logoColor=black)](COMMUNITY_SPOTLIGHT.md) [![Mentions](https://img.shields.io/badge/Mention_%26_PR_Radar-f43f5e?style=for-the-badge&logoColor=white)](MENTION_AND_PR_RADAR.md) [![Apex](https://img.shields.io/badge/Apex_Supervisor_Log-a855f7?style=for-the-badge&logoColor=white)](APEX_OPERATIONS_LOG.md)
+[![Community](https://img.shields.io/badge/Community_Spotlight-00f5d4?style=for-the-badge&logoColor=black)](COMMUNITY_SPOTLIGHT.md) [![Mentions](https://img.shields.io/badge/Mention_%26_PR_Radar-f43f5e?style=for-the-badge&logoColor=white)](MENTION_AND_PR_RADAR.md) [![Apex](https://img.shields.io/badge/Apex_Supervisor_Log-a855f7?style=for-the-badge&logoColor=white)](APEX_OPERATIONS_LOG.md) [![Sovereign](https://img.shields.io/badge/Sovereign_500M_Report-f59e0b?style=for-the-badge&logoColor=black)](SOVEREIGN_ARCHITECT_REPORT.md)
 
 <div align="center">
 
