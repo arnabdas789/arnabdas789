@@ -1,3 +1,13 @@
+<div align="center">
+
+[![Portfolio](https://shields.io🌐_Live_Portfolio-00f5d4?style=for-the-badge&logoColor=black)](https://github.io)
+[![Directory](https://shields.io📂_114+_Repo_Directory-38bdf8?style=for-the-badge&logoColor=black)](./LIVE_DIRECTORY.md)
+[![Targets](https://shields.io🎯_Open_Source_Targets-a855f7?style=for-the-badge&logoColor=white)](./OPEN_SOURCE_TARGETS.md)
+[![Trends](https://shields.io📡_Trending_Radar-fbbf24?style=for-the-badge&logoColor=black)](./TRENDING_RADAR.md)
+[![Audit](https://shields.io🛡️_Health_&_Security_Audit-10b981?style=for-the-badge&logoColor=black)](./SECURITY_AND_HEALTH_AUDIT.md)
+
+</div>
+
 ![ArnabX Omega Worker Fleet](./assets/v1z-omega-workers.svg)
 
 ![ArnabX 100K Swarm](./assets/v1z-100k-swarm.svg)
