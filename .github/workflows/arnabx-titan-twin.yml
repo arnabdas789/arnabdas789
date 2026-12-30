@@ -1,0 +1,32 @@
+name: ARNABX TITAN TWIN
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  titan-twin:
+    name: Isolated Titan Worker Audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Commander
+        run: python scripts/arnabx_titan_commander.py
+
+      - name: Run Repair Master
+        run: python scripts/arnabx_titan_repair_master.py
+
+      - name: Cross-verify both Masters
+        run: python scripts/arnabx_titan_twin_verifier.py
