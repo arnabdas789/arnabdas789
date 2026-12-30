@@ -1,4 +1,4 @@
-# ArnabX Autonomous Ecosystem (@arnabdas789)
+# Arnab Das (@arnabdas789) Web Projects
 - [arnabx-profile-pulse-action](https://arnabdas789.github.io/arnabx-profile-pulse-action/): Reusable zero-dependency GitHub Action for live profile telemetry
 - [arnabx-cipher-vault](https://arnabdas789.github.io/arnabx-cipher-vault/): Encrypt and decrypt sensitive text using WebCrypto PBKDF2 + AES-256-GCM in the browser.
 - [arnabx-ai-agent-hub](https://arnabdas789.github.io/arnabx-ai-agent-hub/): Arnabx Ai Agent Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
