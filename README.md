@@ -14,6 +14,11 @@
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
 | :--- | :--- | :--- | :--- |
+| **[AI Voice Command Hub](https://arnabdas789.github.io/arnabdas789/ai-command-hub.html)** | Voice & Instant Search Across 172+ Repositories | `Speech API / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/ai-command-hub.html) |
+| **[Neural Ecosystem Mesh](https://arnabdas789.github.io/arnabdas789/neural-mesh.html)** | Interactive 2D Physics Graph of Live Projects | `HTML5 Canvas` | [Live App →](https://arnabdas789.github.io/arnabdas789/neural-mesh.html) |
+| **[Live Code Sandbox IDE](https://arnabdas789.github.io/arnabdas789/code-sandbox.html)** | Real-Time HTML, CSS & JS Compiler & Preview | `Sandbox / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/code-sandbox.html) |
+| **[WebAudio Synthesizer](https://arnabdas789.github.io/arnabdas789/audio-synth.html)** | Polyphonic Piano & Multi-Waveform Synth | `WebAudio API` | [Live App →](https://arnabdas789.github.io/arnabdas789/audio-synth.html) |
+| **[Vector Sketchpad Pro](https://arnabdas789.github.io/arnabdas789/whiteboard-pro.html)** | Touch & Mouse Whiteboard with PNG Exporter | `Canvas / PNG` | [Live App →](https://arnabdas789.github.io/arnabdas789/whiteboard-pro.html) |
 | **[JSON → TypeScript Studio](https://arnabdas789.github.io/arnabdas789/json-to-ts.html)** | Instant Client-Side JSON to TS Interface Generator | `TypeScript / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/json-to-ts.html) |
 | **[Live REST API Tester](https://arnabdas789.github.io/arnabdas789/api-tester.html)** | Browser HTTP Client for GET, POST, PUT & DELETE | `Fetch API / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/api-tester.html) |
 | **[AES-256 Secret Vault](https://arnabdas789.github.io/arnabdas789/password-vault.html)** | Zero-Knowledge PBKDF2 + AES-256-GCM Encryptor | `WebCrypto / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/password-vault.html) |
