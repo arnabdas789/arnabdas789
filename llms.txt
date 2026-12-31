@@ -1,8 +1,4 @@
-# Arnab Das (@arnabdas789) — Open-Source Web Projects (57+ Live Apps)
-> Portfolio: https://arnabdas789.github.io/arnabdas789/
-> Directory: https://arnabdas789.github.io/arnabdas789/tools.html
-> Season 2 Studio: https://arnabdas789.github.io/arnabdas789/season2.html
-
+# Arnab Das (@arnabdas789) Web Projects
 - [arnabx-micro-util-447](https://arnabdas789.github.io/arnabx-micro-util-447/): Lightweight lightweight developer string, hash, and JSON helper #447.
 - [arnabx-micro-util-446](https://arnabdas789.github.io/arnabx-micro-util-446/): Lightweight lightweight developer string, hash, and JSON helper #446.
 - [arnabx-micro-util-445](https://arnabdas789.github.io/arnabx-micro-util-445/): Lightweight lightweight developer string, hash, and JSON helper #445.
