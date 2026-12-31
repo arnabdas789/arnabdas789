@@ -1,0 +1,13 @@
+{
+  "auditedAtUTC": "2026-12-31T16:44:04.801Z",
+  "totalRepositories": 200,
+  "sampledLiveEndpoints200OK": 59,
+  "merkleRootSHA256": "3ddd61e6e501298304d7d836d025f72ef68b0b535f1b29e0c5a8de198ec07bd7",
+  "proofOfWork": {
+    "difficulty": "6-zeros",
+    "nonce": 82874142,
+    "hash": "0000005565562abcc354a1c4a3613add906406b5ca36437357507ff2814b110f",
+    "computeSeconds": 472.69
+  },
+  "monteCarloTrials": 1000000
+}
