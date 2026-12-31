@@ -1,8 +1,22 @@
-# Arnab Das (@arnabdas789) — Open-Source Web Projects (94+ Live Apps)
-> Portfolio: https://arnabdas789.github.io/arnabdas789/
-> Directory: https://arnabdas789.github.io/arnabdas789/tools.html
-> Season 2 Studio: https://arnabdas789.github.io/arnabdas789/season2.html
-
+# Arnab Das (@arnabdas789) Web Projects
+- [arnabx-micro-util-671](https://arnabdas789.github.io/arnabx-micro-util-671/): Lightweight lightweight developer string, hash, and JSON helper #671.
+- [arnabx-micro-util-670](https://arnabdas789.github.io/arnabx-micro-util-670/): Lightweight lightweight developer string, hash, and JSON helper #670.
+- [arnabx-micro-util-669](https://arnabdas789.github.io/arnabx-micro-util-669/): Lightweight lightweight developer string, hash, and JSON helper #669.
+- [arnabx-micro-util-672](https://arnabdas789.github.io/arnabx-micro-util-672/): Lightweight lightweight developer string, hash, and JSON helper #672.
+- [arnabx-sql-sandbox](https://arnabdas789.github.io/arnabx-sql-sandbox/): 🗄️ Interactive In-Memory SQL Query Engine & Data Table Inspector
+- [arnabx-markdown-studio](https://arnabdas789.github.io/arnabx-markdown-studio/): 📝 Real-Time GitHub Markdown Editor, Live Preview & Telemetry Studio
+- [arnabx-http-client](https://arnabdas789.github.io/arnabx-http-client/): 🌐 Browser-Based REST API & Webhook Tester with Latency Telemetry
+- [arnabx-css-alchemy](https://arnabdas789.github.io/arnabx-css-alchemy/): 🎨 Interactive Glassmorphism, Mesh Gradient & Box-Shadow CSS Generator
+- [arnabx-cron-architect](https://arnabdas789.github.io/arnabx-cron-architect/): ⏱️ Visual Cron Schedule Builder & Next-Execution Simulator
+- [arnabx-jwt-auditor](https://arnabdas789.github.io/arnabx-jwt-auditor/): 🔐 Cryptographic JWT Decoder, Expiry Countdown & Security Auditor
+- [arnabx-crypto-vault](https://arnabdas789.github.io/arnabx-crypto-vault/): 🛡️ Web Crypto API SHA-256 / SHA-512 Hash & Base64 Security Engine
+- [arnabx-css-gradient](https://arnabdas789.github.io/arnabx-css-gradient/): Live Dual-Tone CSS Gradient Generator & One-Click Copy
+- [arnabx-jwt-inspector](https://arnabdas789.github.io/arnabx-jwt-inspector/): Client-Side JWT Payload Decoder
+- [arnabx-pomodoro-focus](https://arnabdas789.github.io/arnabx-pomodoro-focus/): 25-Min Deep Work Focus Timer
+- [arnabx-diff-checker](https://arnabdas789.github.io/arnabx-diff-checker/): Side-by-Side Text Diff Utility
+- [arnabx-lorem-generator](https://arnabdas789.github.io/arnabx-lorem-generator/): Instant Placeholder Text Generator
+- [arnabx-color-lab](https://arnabdas789.github.io/arnabx-color-lab/): HEX & RGB Color Studio
+- [arnabx-qr-forge](https://arnabdas789.github.io/arnabx-qr-forge/): 📱 Instant High-Resolution QR Code & Payload Matrix Generator
 - [arnabx-markdown-pad](https://arnabdas789.github.io/arnabx-markdown-pad/): Distraction-free Markdown word counter.
 - [arnabx-zk-vault-notes](https://arnabdas789.github.io/arnabx-zk-vault-notes/): ArnabX ZK Vault Notes — Client-Side Encrypted Zero-Knowledge Note & Secret Manager
 - [arnabx-lorem-forge](https://arnabdas789.github.io/arnabx-lorem-forge/): Generate clean paragraphs of placeholder copy for UI mockups.
@@ -44,7 +58,6 @@
 - [arnabx-text-metrics](https://arnabdas789.github.io/arnabx-text-metrics/): Analyze UTF-8 byte size, word count, and estimated AI tokens.
 - [arnabx-binary-ascii](https://arnabdas789.github.io/arnabx-binary-ascii/): Convert plain ASCII/UTF-8 strings into 8-bit binary and hex.
 - [arnabx-hex-rgb-conv](https://arnabdas789.github.io/arnabx-hex-rgb-conv/): Convert CSS HEX color codes into RGB values.
-- [arnabx-micro-util-672](https://arnabdas789.github.io/arnabx-micro-util-672/): Autonomous lightweight developer string, hash, and JSON helper #672.
 - [arnabx-color-contrast-pro](https://arnabdas789.github.io/arnabx-color-contrast-pro/): Check foreground and background hex color contrast ratios instantly.
 - [arnabx-json-tree-viewer](https://arnabdas789.github.io/arnabx-json-tree-viewer/): Format, validate, and minify JSON payloads in the browser.
 - [arnabx-micro-util-443](https://arnabdas789.github.io/arnabx-micro-util-443/): Lightweight lightweight developer string, hash, and JSON helper #443.
@@ -54,9 +67,6 @@
 - [arnabx-micro-util-447](https://arnabdas789.github.io/arnabx-micro-util-447/): Lightweight lightweight developer string, hash, and JSON helper #447.
 - [arnabx-micro-util-584](https://arnabdas789.github.io/arnabx-micro-util-584/): Lightweight lightweight developer string, hash, and JSON helper #584.
 - [arnabx-micro-util-585](https://arnabdas789.github.io/arnabx-micro-util-585/): Lightweight lightweight developer string, hash, and JSON helper #585.
-- [arnabx-micro-util-669](https://arnabdas789.github.io/arnabx-micro-util-669/): Autonomous lightweight developer string, hash, and JSON helper #669.
-- [arnabx-micro-util-670](https://arnabdas789.github.io/arnabx-micro-util-670/): Autonomous lightweight developer string, hash, and JSON helper #670.
-- [arnabx-micro-util-671](https://arnabdas789.github.io/arnabx-micro-util-671/): Autonomous lightweight developer string, hash, and JSON helper #671.
 - [arnabx-micro-util-673](https://arnabdas789.github.io/arnabx-micro-util-673/): Autonomous lightweight developer string, hash, and JSON helper #673.
 - [arnabx-lorenz-attractor](https://arnabdas789.github.io/arnabx-lorenz-attractor/): 🦋 Chaos Theory Lorenz Trajectory
 - [arnabx-nand-alu](https://arnabdas789.github.io/arnabx-nand-alu/): 🔌 4-Bit ALU Carry-Lookahead Adder
@@ -86,14 +96,3 @@
 - [arnabx-regex-lab](https://arnabdas789.github.io/arnabx-regex-lab/): Live JavaScript Regex Tester
 - [arnabx-developer-hub](https://arnabdas789.github.io/arnabx-developer-hub/): Arnabx Developer Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
 - [arnabx-ai-agent-hub](https://arnabdas789.github.io/arnabx-ai-agent-hub/): Arnabx Ai Agent Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
-- [arnabx-cipher-vault](https://arnabdas789.github.io/arnabx-cipher-vault/): Encrypt and decrypt sensitive text using WebCrypto PBKDF2 + AES-256-GCM in the browser.
-- [arnabx-profile-pulse-action](https://arnabdas789.github.io/arnabx-profile-pulse-action/): Reusable zero-dependency GitHub Action for live profile telemetry
-- [arnabx-github-card-maker](https://arnabdas789.github.io/arnabx-github-card-maker/): Instant GitHub Profile README Badge Generator
-- [arnabx-eigen-power](https://arnabdas789.github.io/arnabx-eigen-power/): 🧮 Matrix Eigenvalue Power Solver
-- [arnabx-dijkstra-router](https://arnabdas789.github.io/arnabx-dijkstra-router/): 🛰️ Dijkstra Graph Shortest-Path
-- [arnabx-diffie-hellman](https://arnabdas789.github.io/arnabx-diffie-hellman/): 🤝 Diffie-Hellman Key Exchange Shared Secret Lab
-- [arnabx-crc32-hardware](https://arnabdas789.github.io/arnabx-crc32-hardware/): 🛡️ IEEE 802.3 CRC-32 Checksum
-- [arnabx-bezier-spline](https://arnabdas789.github.io/arnabx-bezier-spline/): ✒️ Cubic Bézier Spline Evaluator
-- [arnabx-astar-heuristic](https://arnabdas789.github.io/arnabx-astar-heuristic/): 🧭 A* Pathfinding f(n)=g(n)+h(n) Heuristic Evaluator
-- [arnabx-typing-arena](https://arnabdas789.github.io/arnabx-typing-arena/): Measure real-time typing speed (WPM) and accuracy.
-- [arnabx-glass-ui-studio](https://arnabdas789.github.io/arnabx-glass-ui-studio/): Design frosted-glass CSS cards and copy clean CSS code.
