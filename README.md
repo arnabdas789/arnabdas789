@@ -9,7 +9,7 @@
 
 ### 📊 Live GitHub Stats
 - **Public Repositories:** `172` | **Live Web Tools:** `63` | **Total Stars:** `45` | **Followers:** `33`
-- **Newest Live Releases:** [arnabx-micro-util-593](https://arnabdas789.github.io/arnabx-micro-util-593/) • [arnabx-micro-util-592](https://arnabdas789.github.io/arnabx-micro-util-592/) • [arnabx-micro-util-591](https://arnabdas789.github.io/arnabx-micro-util-591/) • [arnabx-micro-util-590](https://arnabdas789.github.io/arnabx-micro-util-590/) • [arnabx-micro-util-589](https://arnabdas789.github.io/arnabx-micro-util-589/) • [arnabx-micro-util-586](https://arnabdas789.github.io/arnabx-micro-util-586/)
+- **Newest Live Releases:** [arnabx-micro-util-585](https://arnabdas789.github.io/arnabx-micro-util-585/) • [arnabx-micro-util-584](https://arnabdas789.github.io/arnabx-micro-util-584/) • [arnabx-micro-util-593](https://arnabdas789.github.io/arnabx-micro-util-593/) • [arnabx-micro-util-592](https://arnabdas789.github.io/arnabx-micro-util-592/) • [arnabx-micro-util-591](https://arnabdas789.github.io/arnabx-micro-util-591/) • [arnabx-micro-util-590](https://arnabdas789.github.io/arnabx-micro-util-590/)
 
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
@@ -29,11 +29,3 @@
 
 ---
 ⭐ **Star your favorite repositories** or open a PR to contribute new zero-dependency tools!
-
-<!-- ARNABX-LIVE-PULSE:START -->
-### ⚡ Live GitHub & Open-Source Metrics
-- **Public Repositories:** `172` | **Total Stars:** `45` | **Followers:** `33`
-- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
-- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
-- **Latest Open-Source Web Apps:** [arnabx-base64-pro](https://github.com{s}) • [arnabx-entropy-pass](https://github.com{s}) • [arnabx-sha256-live](https://github.com{s}) • [arnabx-url-inspector](https://github.com{s}) • [arnabx-cipher-vault](https://github.com{s})
-<!-- ARNABX-LIVE-PULSE:END -->
