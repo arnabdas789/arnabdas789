@@ -14,6 +14,8 @@
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
 | :--- | :--- | :--- | :--- |
+| **[Data Lens Chart Visualizer](https://arnabdas789.github.io/arnabdas789/data-lens.html)** | Instant CSV & JSON to HTML5 Canvas Chart Engine | `Canvas / Data` | [Live App →](https://arnabdas789.github.io/arnabdas789/data-lens.html) |
+| **[Developer Code Typing Arena](https://arnabdas789.github.io/arnabdas789/code-typer.html)** | Live WPM & Accuracy Coding Speed Benchmark | `JavaScript` | [Live App →](https://arnabdas789.github.io/arnabdas789/code-typer.html) |
 | **[CSS Layout Architect](https://arnabdas789.github.io/arnabdas789/layout-architect.html)** | Interactive Flexbox & Grid Visual CSS Generator | `CSS3 / UI` | [Live App →](https://arnabdas789.github.io/arnabdas789/layout-architect.html) |
 | **[Neon 2048 Sliding Puzzle](https://arnabdas789.github.io/arnabdas789/neon-2048.html)** | Touch-Swipe & Keyboard 2048 Arcade Game | `HTML5 / Game` | [Live App →](https://arnabdas789.github.io/arnabdas789/neon-2048.html) |
 | **[Focus Zen Audio & Timer](https://arnabdas789.github.io/arnabdas789/focus-zen.html)** | Deep Work Pomodoro Timer + WebAudio Brown Noise | `WebAudio / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/focus-zen.html) |
