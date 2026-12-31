@@ -1,5 +1,5 @@
-# 🌐 ArnabX Live Ecosystem Directory (141 Repositories)
-_Auto-maintained 24/7 • Last Sync: 2026-12-30 23:26 UTC_
+# 🌐 ArnabX Live Ecosystem Directory (142 Repositories)
+_Auto-maintained 24/7 • Last Sync: 2026-12-31 05:47 UTC_
 
 - **[arnabdas789](https://github.com/arnabdas789/arnabdas789)** (`HTML` • ★ 3) — Official Developer Portfolio & Live Directory of 60+ Browser Web Tools
 - **[arnab78](https://github.com/arnabdas789/arnab78)** (`HTML` • ★ 3) — My personal website and JavaScript games built with HTML CSS and JavaScript
@@ -34,6 +34,7 @@ _Auto-maintained 24/7 • Last Sync: 2026-12-30 23:26 UTC_
 - **[weather-app](https://github.com/arnabdas789/weather-app)** (`HTML` • ★ 1) — Live weather app with city search, built with HTML, CSS & JavaScript
 - **[nexus-dev-command-center](https://github.com/arnabdas789/nexus-dev-command-center)** (`HTML` • ★ 1) — All-in-one developer workspace with Pomodoro, weather, GitHub stats & music
 - **[github-readme-generator](https://github.com/arnabdas789/github-readme-generator)** (`HTML` • ★ 1) — Instant Markdown profile builder with Shields.io badges & analytics cards
+- **[arnabx-json-tree-viewer](https://github.com/arnabdas789/arnabx-json-tree-viewer)** (`HTML` • ★ 0) — Format, validate, and minify JSON payloads in the browser.
 - **[arnabx-color-contrast-pro](https://github.com/arnabdas789/arnabx-color-contrast-pro)** (`HTML` • ★ 0) — Check foreground and background hex color contrast ratios instantly.
 - **[awesome-browser-dev-tools](https://github.com/arnabdas789/awesome-browser-dev-tools)** (`Code` • ★ 0) — Curated list of zero-dependency browser-based developer utilities
 - **[arnabx-glass-ui-studio](https://github.com/arnabdas789/arnabx-glass-ui-studio)** (`HTML` • ★ 0) — Design frosted-glass CSS cards and copy clean CSS code.
