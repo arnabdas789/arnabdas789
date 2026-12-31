@@ -22,6 +22,7 @@
 **Full-Stack Web Developer** building fast, zero-dependency, client-side browser tools & open-source web applications.
 
 - 🌐 **Portfolio & Live Hub:** [https://arnabdas789.github.io/arnabdas789/](https://arnabdas789.github.io/arnabdas789/)
+- 🎬 **Cinematic Web Portfolio:** [Launch Cinematic Experience →](https://arnabdas789.github.io/arnab78-cinematic/)
 - ⚡ **Interactive Tools Directory (99+ Apps):** [Explore All Tools →](https://arnabdas789.github.io/arnabdas789/tools.html)
 - 🚀 **Season 2 Productivity, Games & Design Studio:** [Launch Season 2 →](https://arnabdas789.github.io/arnabdas789/season2.html)
 - 📦 **Curated Awesome List:** [awesome-browser-dev-tools](https://github.com/arnabdas789/awesome-browser-dev-tools)
