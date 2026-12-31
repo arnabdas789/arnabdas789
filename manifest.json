@@ -1,9 +1,10 @@
 {
-  "name": "Arnab Das — Developer Tools & Web Apps",
-  "short_name": "ArnabX Tools",
-  "start_url": "/arnabdas789/tools.html",
+  "name": "ArnabX DevTools & Web Apps Hub",
+  "short_name": "ArnabX",
+  "start_url": "/arnabdas789/",
+  "scope": "/arnabdas789/",
   "display": "standalone",
   "background_color": "#0d1117",
   "theme_color": "#58a6ff",
-  "description": "60+ zero-dependency browser developer tools, security utilities & web apps by Arnab Das."
+  "description": "Zero-dependency client-side browser developer tools and interactive web apps by Arnab Das."
 }
