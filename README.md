@@ -3,13 +3,13 @@
 **Full-Stack Web Developer** building fast, zero-dependency, client-side browser tools & open-source web applications.
 
 - 🌐 **Portfolio & Live Hub:** [https://arnabdas789.github.io/arnabdas789/](https://arnabdas789.github.io/arnabdas789/)
-- ⚡ **Interactive Tools Directory (78+ Apps):** [Explore All Tools →](https://arnabdas789.github.io/arnabdas789/tools.html)
+- ⚡ **Interactive Tools Directory (97+ Apps):** [Explore All Tools →](https://arnabdas789.github.io/arnabdas789/tools.html)
 - 🚀 **Season 2 Productivity, Games & Design Studio:** [Launch Season 2 →](https://arnabdas789.github.io/arnabdas789/season2.html)
 - 📦 **Curated Awesome List:** [awesome-browser-dev-tools](https://github.com/arnabdas789/awesome-browser-dev-tools)
 
 ### 📊 Live GitHub Stats
-- **Public Repositories:** `172` | **Live Web Tools:** `78` | **Total Stars:** `20` | **Followers:** `33`
-- **Newest Live Releases:** [arnabx-lorenz-attractor](https://arnabdas789.github.io/arnabx-lorenz-attractor/) • [arnabx-nand-alu](https://arnabdas789.github.io/arnabx-nand-alu/) • [arnabx-base58-bitcoin](https://arnabdas789.github.io/arnabx-base58-bitcoin/) • [arnabx-token-bucket](https://arnabdas789.github.io/arnabx-token-bucket/) • [arnabx-yaml-json](https://arnabdas789.github.io/arnabx-yaml-json/) • [arnabx-uuid-lab](https://arnabdas789.github.io/arnabx-uuid-lab/)
+- **Public Repositories:** `181` | **Live Web Tools:** `97` | **Total Stars:** `0` | **Followers:** `33`
+- **Newest Live Releases:** [arnabx-sql-sandbox](https://arnabdas789.github.io/arnabx-sql-sandbox/) • [arnabx-markdown-studio](https://arnabdas789.github.io/arnabx-markdown-studio/) • [arnabx-http-client](https://arnabdas789.github.io/arnabx-http-client/) • [arnabx-css-alchemy](https://arnabdas789.github.io/arnabx-css-alchemy/) • [arnabx-cron-architect](https://arnabdas789.github.io/arnabx-cron-architect/) • [arnabx-jwt-auditor](https://arnabdas789.github.io/arnabx-jwt-auditor/)
 
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
@@ -29,11 +29,3 @@
 
 ---
 ⭐ **Star your favorite repositories** or open a PR to contribute new zero-dependency tools!
-
-<!-- ARNABX-LIVE-PULSE:START -->
-### ⚡ Live GitHub & Open-Source Metrics
-- **Public Repositories:** `181` | **Total Stars:** `4` | **Followers:** `33`
-- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
-- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
-- **Latest Open-Source Web Apps:** [arnabx-base64-pro](https://github.com{s}) • [arnabx-entropy-pass](https://github.com{s}) • [arnabx-sha256-live](https://github.com{s}) • [arnabx-url-inspector](https://github.com{s}) • [arnabx-cipher-vault](https://github.com{s})
-<!-- ARNABX-LIVE-PULSE:END -->
