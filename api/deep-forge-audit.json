@@ -1,113 +1,91 @@
 {
   "engine": "TITAN-OMEGA-DEEP-FORGE",
-  "executedAtUTC": "2026-12-31T11:16:25.230Z",
-  "durationSec": "11.81",
+  "executedAtUTC": "2026-12-31T11:17:20.168Z",
+  "durationSec": "12.24",
   "summary": {
     "publicRepos": 191,
     "totalProbed": 200,
-    "onlineCount": 197,
-    "offlineCount": 3,
-    "uptimePct": "98.50%",
-    "avgLatencyMs": 495,
+    "onlineCount": 200,
+    "offlineCount": 0,
+    "uptimePct": "100.00%",
+    "avgLatencyMs": 525,
     "healedPages": 0,
     "createdIndexes": 0,
     "seoUpdated": 0
   },
   "fastestEndpoints": [
     {
-      "name": "hub/simon-pulse.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/simon-pulse.html",
+      "name": "hub/mines-grid.html",
+      "url": "https://arnabdas789.github.io/arnabdas789/mines-grid.html",
       "code": 200,
-      "ms": 230,
+      "ms": 265,
       "ok": true
     },
     {
-      "name": "hub/showcase.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/showcase.html",
+      "name": "hub/password-vault.html",
+      "url": "https://arnabdas789.github.io/arnabdas789/password-vault.html",
       "code": 200,
-      "ms": 231,
+      "ms": 296,
       "ok": true
     },
     {
-      "name": "hub/season2.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/season2.html",
+      "name": "hub/pixel-forge.html",
+      "url": "https://arnabdas789.github.io/arnabdas789/pixel-forge.html",
       "code": 200,
-      "ms": 234,
+      "ms": 299,
       "ok": true
     },
     {
-      "name": "hub/star-defender.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/star-defender.html",
+      "name": "hub/graph-pathfinder.html",
+      "url": "https://arnabdas789.github.io/arnabdas789/graph-pathfinder.html",
       "code": 200,
-      "ms": 234,
+      "ms": 300,
       "ok": true
     },
     {
-      "name": "hub/mega-showcase.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/mega-showcase.html",
+      "name": "hub/jwt-forge.html",
+      "url": "https://arnabdas789.github.io/arnabdas789/jwt-forge.html",
       "code": 200,
-      "ms": 235,
+      "ms": 300,
       "ok": true
     }
   ],
   "slowestEndpoints": [
     {
-      "name": "arnabx-parser-lab",
-      "url": "https://arnabdas789.github.io/arnabx-parser-lab/",
+      "name": "arnabx-qubit-bloch",
+      "url": "https://arnabdas789.github.io/arnabx-qubit-bloch/",
       "code": 200,
-      "ms": 723,
+      "ms": 1103,
       "ok": true
     },
     {
-      "name": "arnabx-micro-util-792",
-      "url": "https://arnabdas789.github.io/arnabx-micro-util-792/",
+      "name": "arnabx-micro-util-676",
+      "url": "https://arnabdas789.github.io/arnabx-micro-util-676/",
       "code": 200,
-      "ms": 715,
+      "ms": 767,
       "ok": true
     },
     {
-      "name": "arnabx-docs",
-      "url": "https://arnabdas789.github.io/arnabx-docs/",
+      "name": "arnabx-micro-util-674",
+      "url": "https://arnabdas789.github.io/arnabx-micro-util-674/",
       "code": 200,
-      "ms": 712,
+      "ms": 751,
       "ok": true
     },
     {
-      "name": "arnabx-devcli",
-      "url": "https://arnabdas789.github.io/arnabx-devcli/",
+      "name": "arnabx-kalman-filter",
+      "url": "https://arnabdas789.github.io/arnabx-kalman-filter/",
       "code": 200,
-      "ms": 705,
+      "ms": 750,
       "ok": true
     },
     {
-      "name": "arnabx-micro-util-669",
-      "url": "https://arnabdas789.github.io/arnabx-micro-util-669/",
+      "name": "arnabx-micro-util-678",
+      "url": "https://arnabdas789.github.io/arnabx-micro-util-678/",
       "code": 200,
-      "ms": 704,
+      "ms": 749,
       "ok": true
     }
   ],
-  "non200Endpoints": [
-    {
-      "name": "hub/ai-neural-studio.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/ai-neural-studio.html",
-      "code": 404,
-      "ms": 329,
-      "ok": false
-    },
-    {
-      "name": "hub/quantum-cipher-lab.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/quantum-cipher-lab.html",
-      "code": 404,
-      "ms": 289,
-      "ok": false
-    },
-    {
-      "name": "hub/voice-terminal-os.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/voice-terminal-os.html",
-      "code": 404,
-      "ms": 290,
-      "ok": false
-    }
-  ]
+  "non200Endpoints": []
 }
