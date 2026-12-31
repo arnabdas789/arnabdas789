@@ -1,8 +1,11 @@
 # 🎯 Open-Source Mention & PR Visibility Radar
-_Auto-Refreshed by 100K Swarm at 2026-12-31 01:00 UTC_
+_Auto-Refreshed by 100K Swarm at 2026-12-31 09:20 UTC_
 
 Contribute to these active issues to earn organic `@arnabdas789` mentions, PR merges, and profile followers:
 
+- **[sis-inf/ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric/issues/2149)** — fix(utils): usar ErrorParametros en la ejecución en paralelo
+- **[sis-inf/ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric/issues/2148)** — fix(utils): usar errores propios en el parser de expresiones
+- **[sis-inf/ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric/issues/2088)** — test(funcionales): quitar la variable y sin uso en runge_kutta.test.js
 - **[Pratyush-Panda-2006/CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/8527)** — [travel-odyssey] Implement dark-light-toggle in dedicated modular files (#6339)
 - **[Pratyush-Panda-2006/CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/8514)** — [podcast-audio-stream] Implement dark-light-toggle in dedicated modular files (#6368)
 - **[Pratyush-Panda-2006/CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/8509)** — [nonprofit-impact] Implement dark-light-toggle in dedicated modular files (#6380)
@@ -15,6 +18,3 @@ Contribute to these active issues to earn organic `@arnabdas789` mentions, PR me
 - **[Pratyush-Panda-2006/CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE/issues/6380)** — [nonprofit-impact] Implement persistent theme contrast toggle & system preference syn
 - **[Pratyush-Panda-2006/CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE/issues/6392)** — [automotive-hypercar] Implement persistent theme contrast toggle & system preference 
 - **[Pratyush-Panda-2006/CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE/issues/6404)** — [ai-voice-studio] Implement persistent theme contrast toggle & system preference sync
-- **[Pratyush-Panda-2006/CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/8478)** — [renewable-microgrid] Implement dark-light-toggle in dedicated modular files (#6528)
-- **[Pratyush-Panda-2006/CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE/issues/6495)** — [smart-iot-nexus] Implement persistent theme contrast toggle & system preference sync
-- **[Pratyush-Panda-2006/CAREERFORGE](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/8487)** — [smart-iot-nexus] Implement dark-light-toggle in dedicated modular files (#6495)
