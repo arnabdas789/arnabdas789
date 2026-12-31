@@ -14,6 +14,8 @@
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
 | :--- | :--- | :--- | :--- |
+| **[Screen & Audio Recorder Studio](https://arnabdas789.github.io/arnabdas789/screen-recorder.html)** | Browser MediaRecorder Screen Capture & .webm Export | `MediaRecorder` | [Live App →](https://arnabdas789.github.io/arnabdas789/screen-recorder.html) |
+| **[Star Defender Space Arcade](https://arnabdas789.github.io/arnabdas789/star-defender.html)** | Touch & Mouse 2D Space Shooter Arcade Game | `HTML5 Canvas` | [Live App →](https://arnabdas789.github.io/arnabdas789/star-defender.html) |
 | **[ATS Developer Resume Forge](https://arnabdas789.github.io/arnabdas789/resume-forge.html)** | Live Resume Builder & 1-Click PDF Exporter | `Print / PDF` | [Live App →](https://arnabdas789.github.io/arnabdas789/resume-forge.html) |
 | **[Live Crypto & INR Market Pulse](https://arnabdas789.github.io/arnabdas789/market-pulse.html)** | Real-Time USD & INR Crypto Telemetry Dashboard | `Live API / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/market-pulse.html) |
 | **[AI Voice Command Hub](https://arnabdas789.github.io/arnabdas789/ai-command-hub.html)** | Voice & Instant Search Across 172+ Repositories | `Speech API / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/ai-command-hub.html) |
