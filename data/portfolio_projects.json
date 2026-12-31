@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T23:40:05.027331+00:00",
-  "total_public_repos": 138,
+  "updated_at": "2026-12-31T06:27:10.271294+00:00",
+  "total_public_repos": 139,
   "total_stars": 55,
   "featured_projects": [
     {
@@ -657,6 +657,16 @@
       ]
     },
     {
+      "name": "arnabx-json-tree-viewer",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Format, validate, and minify JSON payloads in the browser.",
+      "repo_url": "https://github.com/arnabdas789/arnabx-json-tree-viewer",
+      "demo_url": "https://arnabdas789.github.io/arnabx-json-tree-viewer/",
+      "topics": []
+    },
+    {
       "name": "arnabx-color-contrast-pro",
       "stars": 0,
       "forks": 0,
@@ -697,21 +707,6 @@
         "generator",
         "glassmorphism",
         "ui-design"
-      ]
-    },
-    {
-      "name": "arnabx-typing-arena",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "description": "Measure real-time typing speed (WPM) and accuracy.",
-      "repo_url": "https://github.com/arnabdas789/arnabx-typing-arena",
-      "demo_url": "https://arnabdas789.github.io/arnabx-typing-arena/",
-      "topics": [
-        "game",
-        "javascript",
-        "typing-test",
-        "wpm"
       ]
     }
   ]

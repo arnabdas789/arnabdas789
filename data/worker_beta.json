@@ -3,11 +3,11 @@
   "pi_est": 3.141381,
   "hot_topics": [
     "ai",
+    "claude-code",
     "javascript",
     "python",
     "ai-agents",
-    "awesome-list",
-    "claude-code"
+    "awesome-list"
   ],
-  "elapsed": 1.73
+  "elapsed": 2.12
 }
