@@ -14,6 +14,8 @@
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
 | :--- | :--- | :--- | :--- |
+| **[CSS Layout Architect](https://arnabdas789.github.io/arnabdas789/layout-architect.html)** | Interactive Flexbox & Grid Visual CSS Generator | `CSS3 / UI` | [Live App →](https://arnabdas789.github.io/arnabdas789/layout-architect.html) |
+| **[Neon 2048 Sliding Puzzle](https://arnabdas789.github.io/arnabdas789/neon-2048.html)** | Touch-Swipe & Keyboard 2048 Arcade Game | `HTML5 / Game` | [Live App →](https://arnabdas789.github.io/arnabdas789/neon-2048.html) |
 | **[Focus Zen Audio & Timer](https://arnabdas789.github.io/arnabdas789/focus-zen.html)** | Deep Work Pomodoro Timer + WebAudio Brown Noise | `WebAudio / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/focus-zen.html) |
 | **[16×16 Pixel Art Studio](https://arnabdas789.github.io/arnabdas789/pixel-forge.html)** | Interactive Sprite Grid Editor with 256px PNG Export | `Canvas / PNG` | [Live App →](https://arnabdas789.github.io/arnabdas789/pixel-forge.html) |
 | **[Screen & Audio Recorder Studio](https://arnabdas789.github.io/arnabdas789/screen-recorder.html)** | Browser MediaRecorder Screen Capture & .webm Export | `MediaRecorder` | [Live App →](https://arnabdas789.github.io/arnabdas789/screen-recorder.html) |
