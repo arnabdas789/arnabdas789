@@ -1,17 +1,17 @@
 # 🎯 Live Open-Source Contribution Targets (Auto-Updated by 100K Swarm)
 
-- **[open-telemetry/opentelemetry.io]** [[pt] Localize content/en/docs/zero-code/java/spring-boot-starter/_index.md](https://github.com/open-telemetry/opentelemetry.io/issues/7117)
-- **[sTUNTOW/openhalal]** [Translate the explanations](https://github.com/sTUNTOW/openhalal/issues/5)
-- **[blowhorn-ai/blowhorn-site]** [[Website] "How it works" labels are unreadable in light mode](https://github.com/blowhorn-ai/blowhorn-site/issues/1435)
-- **[nohov/hai-dictionary]** [Add keyboard shortcut cheat sheet dialog](https://github.com/nohov/hai-dictionary/issues/5)
-- **[codemonkey800/serv]** [Flaky test: help_lists_the_flag_and_its_variable](https://github.com/codemonkey800/serv/issues/192)
-- **[codemonkey800/serv]** [Error messages show backslashes in URL paths on Windows](https://github.com/codemonkey800/serv/issues/191)
+- **[mchittineni/certops]** [The app never shows a question's id, so nobody can report a wrong answer the way the form asks](https://github.com/mchittineni/certops/issues/115)
 - **[cogvera-labs/next-expo-supabase-agent-harness]** [`update --rollback` leaves `tools/agents.lock.json` as the update wrote it, so `prompts` reds on a tree nobody edited](https://github.com/cogvera-labs/next-expo-supabase-agent-harness/issues/271)
 - **[cogvera-labs/next-expo-supabase-agent-harness]** [The header comment in installer/cli.mjs gives the old `npx github:` command; hold it to docs/cli.md](https://github.com/cogvera-labs/next-expo-supabase-agent-harness/issues/273)
-- **[m3nt41/webedithor]** [Add a quick testing guide for first-time contributors](https://github.com/m3nt41/webedithor/issues/1)
-- **[SOCRAMbt/AI-OFFICE]** [🇧🇷 O escritório fala português? Translate the README](https://github.com/SOCRAMbt/AI-OFFICE/issues/71)
-- **[SOCRAMbt/AI-OFFICE]** [🪤 A second example project: one where it is easy to cheat](https://github.com/SOCRAMbt/AI-OFFICE/issues/68)
-- **[SOCRAMbt/AI-OFFICE]** [📖 "Hooks are not running", and other things the office says when it refuses](https://github.com/SOCRAMbt/AI-OFFICE/issues/67)
+- **[Ch4ms-Dev/study-alto]** [Independently verify geometry exercise 1 — Maths 2026 normal session](https://github.com/Ch4ms-Dev/study-alto/issues/9)
+- **[nvk681/Gumo]** [Respect `Crawl-delay` in robots.txt](https://github.com/nvk681/Gumo/issues/9)
+- **[nvk681/Gumo]** [Support logging in to Elasticsearch](https://github.com/nvk681/Gumo/issues/8)
+- **[nvk681/Gumo]** [Add a `crawler.userAgent` option](https://github.com/nvk681/Gumo/issues/7)
+- **[nvk681/Gumo]** [Read pages that are not UTF-8](https://github.com/nvk681/Gumo/issues/6)
+- **[nvk681/Gumo]** [Pages with the same title overwrite each other's output files](https://github.com/nvk681/Gumo/issues/5)
+- **[flisk-sh/chat]** [docs(llms.txt): the file is 387 bytes with 3 links, calls Chat 'built for developers', and omits /ja/, plugins and the API key page](https://github.com/flisk-sh/chat/issues/630)
+- **[betterbohol/better-bohol]** [Make articles easier to read](https://github.com/betterbohol/better-bohol/issues/113)
+- **[LeoBernazzoli/co-op]** [With a Windows contrast theme the board page loses its marks: who is who, and changed or planned](https://github.com/LeoBernazzoli/co-op/issues/705)
 
 ## 🔍 Top Repositories Needing Topic/Description Boost
 
