@@ -1,0 +1,13 @@
+{
+  "engine": "TITAN-APEX-OMNI-V12",
+  "durationSec": "11.88",
+  "publicRepos": 188,
+  "standaloneHtmlApps": 53,
+  "totalEndpointsProbed": 197,
+  "live200Count": 197,
+  "uptimePct": "100.00%",
+  "avgLatencyMs": 353,
+  "totalDownloadedKB": 563,
+  "sha512FilesVerified": 170,
+  "indexNowHttp": 422
+}
