@@ -1,17 +1,18 @@
 # 🎯 Live Open-Source Contribution Targets (Auto-Updated by 100K Swarm)
 
-- **[IsmaelMartinez/teams-for-linux]** [Warn when camera override mode has no width or height](https://github.com/IsmaelMartinez/teams-for-linux/issues/3477)
-- **[matrixlolz/howtoundo]** [Show the typo suggestion on the website too](https://github.com/matrixlolz/howtoundo/issues/66)
-- **[betterbohol/better-bohol]** [Show our error page when the login page, header or admin crashes](https://github.com/betterbohol/better-bohol/issues/66)
-- **[HanJaemin-kr/node-red-contrib-vibration]** [bench: report ambiguous CSV column names instead of picking the first match](https://github.com/HanJaemin-kr/node-red-contrib-vibration/issues/85)
-- **[JohnKotrolos/ha-device-floorplan]** [Washing machine and dishwasher not showing values](https://github.com/JohnKotrolos/ha-device-floorplan/issues/47)
-- **[betterbohol/better-bohol]** [Pin GitHub Actions to exact versions](https://github.com/betterbohol/better-bohol/issues/90)
-- **[betterbohol/better-bohol]** [Keep dependencies up to date automatically](https://github.com/betterbohol/better-bohol/issues/53)
-- **[betterbohol/better-bohol]** [Keep the search when choosing a section on legal pages](https://github.com/betterbohol/better-bohol/issues/89)
-- **[moizycodes/moizy-open-source-issues]** [Resumable File Upload Manager with Chunk Tracking](https://github.com/moizycodes/moizy-open-source-issues/issues/262)
-- **[TGW-Innovators/EventBuddy-TGW]** [[Docs]:](https://github.com/TGW-Innovators/EventBuddy-TGW/issues/409)
-- **[betterbohol/better-bohol]** [Show the emergency hotline on the home page](https://github.com/betterbohol/better-bohol/issues/97)
-- **[TGW-Innovators/EventBuddy-TGW]** [[Docs]:](https://github.com/TGW-Innovators/EventBuddy-TGW/issues/408)
+- **[LeoBernazzoli/co-op]** [The board page says "1 files in the code graph"](https://github.com/LeoBernazzoli/co-op/issues/675)
+- **[LeoBernazzoli/co-op]** [A React component typed as React.FC<Props>: a prop that is now required is not told](https://github.com/LeoBernazzoli/co-op/issues/674)
+- **[nxtg-ai/forge-plugin]** [project-tests: a Ruby project with RSpec gets no test command](https://github.com/nxtg-ai/forge-plugin/issues/294)
+- **[nxtg-ai/forge-plugin]** [project-tests: PHPUnit in a bin-dir of its own counts as not installed](https://github.com/nxtg-ai/forge-plugin/issues/293)
+- **[jugalo1713/claude-tetris]** [El color de la J no esta bien, Debería ser un azul palido](https://github.com/jugalo1713/claude-tetris/issues/4)
+- **[vietIT2002/enterprise-admin-ui]** [Add an en-US locale profile](https://github.com/vietIT2002/enterprise-admin-ui/issues/241)
+- **[vietIT2002/enterprise-admin-ui]** [Add a pl-PL locale profile](https://github.com/vietIT2002/enterprise-admin-ui/issues/239)
+- **[vietIT2002/enterprise-admin-ui]** [Add a zh-TW locale profile](https://github.com/vietIT2002/enterprise-admin-ui/issues/236)
+- **[vietIT2002/enterprise-admin-ui]** [Add an sv-SE locale profile](https://github.com/vietIT2002/enterprise-admin-ui/issues/233)
+- **[vietIT2002/enterprise-admin-ui]** [Add an nl-NL locale profile](https://github.com/vietIT2002/enterprise-admin-ui/issues/226)
+- **[vietIT2002/enterprise-admin-ui]** [Add a de-CH locale profile](https://github.com/vietIT2002/enterprise-admin-ui/issues/214)
+- **[vietIT2002/enterprise-admin-ui]** [Add a th-TH locale profile](https://github.com/vietIT2002/enterprise-admin-ui/issues/199)
 
 ## 🔍 Top Repositories Needing Topic/Description Boost
 
+- `arnab78-cinematic` — Add description & GitHub topics for higher search discovery
