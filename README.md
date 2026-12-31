@@ -52,7 +52,7 @@
 
 <!-- ARNABX-LIVE-PULSE:START -->
 ### ⚡ Live GitHub & Project Stats
-- **Public Repositories:** `200` | **Total Stars:** `0` | **Followers:** `33`
+- **Public Repositories:** `200` | **Total Stars:** `0` | **Followers:** `32`
 - **Live Tools Hub:** [Explore All Web Apps →](https://arnabdas789.github.io/arnabdas789/tools.html)
-- **Recent Web Projects:** [arnab78-cinematic](https://github.com/arnabdas789/arnab78-cinematic) • [arnabx-webaudio-synth](https://github.com/arnabdas789/arnabx-webaudio-synth) • [arnabx-apex-ai-kernel](https://github.com/arnabdas789/arnabx-apex-ai-kernel) • [arnabx-micro-util-893](https://github.com/arnabdas789/arnabx-micro-util-893) • [arnabx-micro-util-892](https://github.com/arnabdas789/arnabx-micro-util-892)
+- **Recent Web Projects:** [arnabx-apex-ai-kernel](https://github.com/arnabdas789/arnabx-apex-ai-kernel) • [arnab78-cinematic](https://github.com/arnabdas789/arnab78-cinematic) • [arnabx-webaudio-synth](https://github.com/arnabdas789/arnabx-webaudio-synth) • [arnabx-micro-util-893](https://github.com/arnabdas789/arnabx-micro-util-893) • [arnabx-micro-util-892](https://github.com/arnabdas789/arnabx-micro-util-892)
 <!-- ARNABX-LIVE-PULSE:END -->
