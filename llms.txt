@@ -1,4 +1,8 @@
-# Arnab Das (@arnabdas789) Web Projects
+# Arnab Das (@arnabdas789) — Open-Source Web Projects (97+ Live Apps)
+> Portfolio: https://arnabdas789.github.io/arnabdas789/
+> Directory: https://arnabdas789.github.io/arnabdas789/tools.html
+> Season 2 Studio: https://arnabdas789.github.io/arnabdas789/season2.html
+
 - [arnabx-zk-vault-notes](https://arnabdas789.github.io/arnabx-zk-vault-notes/): ArnabX ZK Vault Notes — Client-Side Encrypted Zero-Knowledge Note & Secret Manager
 - [arnabx-micro-util-673](https://arnabdas789.github.io/arnabx-micro-util-673/): Lightweight lightweight developer string, hash, and JSON helper #673.
 - [arnabx-micro-util-671](https://arnabdas789.github.io/arnabx-micro-util-671/): Lightweight lightweight developer string, hash, and JSON helper #671.
