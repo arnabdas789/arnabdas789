@@ -1,127 +1,91 @@
 {
   "engine": "TITAN-OMEGA-DEEP-FORGE",
-  "executedAtUTC": "2026-12-31T10:15:27.773Z",
-  "durationSec": "24.12",
+  "executedAtUTC": "2026-12-31T10:17:35.632Z",
+  "durationSec": "9.59",
   "summary": {
     "publicRepos": 172,
     "totalProbed": 145,
-    "onlineCount": 140,
-    "offlineCount": 5,
-    "uptimePct": "96.55%",
-    "avgLatencyMs": 567,
+    "onlineCount": 145,
+    "offlineCount": 0,
+    "uptimePct": "100.00%",
+    "avgLatencyMs": 554,
     "healedPages": 0,
     "createdIndexes": 0,
-    "seoUpdated": 8
+    "seoUpdated": 0
   },
   "fastestEndpoints": [
     {
-      "name": "arnabx-zero-knowledge",
-      "url": "https://arnabdas789.github.io/arnabx-zero-knowledge/",
+      "name": "arnabx-json-studio",
+      "url": "https://arnabdas789.github.io/arnabx-json-studio/",
       "code": 200,
-      "ms": 450,
+      "ms": 447,
+      "ok": true
+    },
+    {
+      "name": "arnabx-uuid-gen",
+      "url": "https://arnabdas789.github.io/arnabx-uuid-gen/",
+      "code": 200,
+      "ms": 454,
       "ok": true
     },
     {
       "name": "arnabx-bplus-tree",
       "url": "https://arnabdas789.github.io/arnabx-bplus-tree/",
       "code": 200,
-      "ms": 451,
+      "ms": 463,
       "ok": true
     },
     {
-      "name": "arnabx-huffman-tree",
-      "url": "https://arnabdas789.github.io/arnabx-huffman-tree/",
+      "name": "arnabx-developer-hub",
+      "url": "https://arnabdas789.github.io/arnabx-developer-hub/",
       "code": 200,
-      "ms": 452,
+      "ms": 464,
       "ok": true
     },
     {
-      "name": "arnabx-micro-util-447",
-      "url": "https://arnabdas789.github.io/arnabx-micro-util-447/",
+      "name": "arnabx-micro-util-19",
+      "url": "https://arnabdas789.github.io/arnabx-micro-util-19/",
       "code": 200,
-      "ms": 454,
-      "ok": true
-    },
-    {
-      "name": "arnabx-text-metrics",
-      "url": "https://arnabdas789.github.io/arnabx-text-metrics/",
-      "code": 200,
-      "ms": 454,
+      "ms": 467,
       "ok": true
     }
   ],
   "slowestEndpoints": [
     {
-      "name": "hub/index.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/index.html",
+      "name": "arnabx-devlog",
+      "url": "https://arnabdas789.github.io/arnabx-devlog/",
       "code": 200,
-      "ms": 790,
+      "ms": 855,
       "ok": true
     },
     {
-      "name": "arnabx-micro-util-450",
-      "url": "https://arnabdas789.github.io/arnabx-micro-util-450/",
+      "name": "arnabx-regex-lab",
+      "url": "https://arnabdas789.github.io/arnabx-regex-lab/",
       "code": 200,
-      "ms": 746,
+      "ms": 708,
       "ok": true
     },
     {
-      "name": "arnabx-micro-util-442",
-      "url": "https://arnabdas789.github.io/arnabx-micro-util-442/",
+      "name": "arnabx-ai-agent-hub",
+      "url": "https://arnabdas789.github.io/arnabx-ai-agent-hub/",
       "code": 200,
-      "ms": 744,
+      "ms": 705,
       "ok": true
     },
     {
-      "name": "arnabx-dijkstra-router",
-      "url": "https://arnabdas789.github.io/arnabx-dijkstra-router/",
+      "name": "arnabx-cipher-vault",
+      "url": "https://arnabdas789.github.io/arnabx-cipher-vault/",
       "code": 200,
-      "ms": 729,
+      "ms": 703,
       "ok": true
     },
     {
-      "name": "arnabx-micro-util-441",
-      "url": "https://arnabdas789.github.io/arnabx-micro-util-441/",
+      "name": "arnabx-cloud-studio",
+      "url": "https://arnabdas789.github.io/arnabx-cloud-studio/",
       "code": 200,
-      "ms": 726,
+      "ms": 703,
       "ok": true
     }
   ],
-  "non200Endpoints": [
-    {
-      "name": "hub/cron-crontab-lab.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/cron-crontab-lab.html",
-      "code": 404,
-      "ms": 619,
-      "ok": false
-    },
-    {
-      "name": "hub/diff-merge-engine.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/diff-merge-engine.html",
-      "code": 404,
-      "ms": 556,
-      "ok": false
-    },
-    {
-      "name": "hub/graph-pathfinder.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/graph-pathfinder.html",
-      "code": 404,
-      "ms": 642,
-      "ok": false
-    },
-    {
-      "name": "hub/qr-barcode-studio.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/qr-barcode-studio.html",
-      "code": 404,
-      "ms": 584,
-      "ok": false
-    },
-    {
-      "name": "hub/wasm-hex-inspector.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/wasm-hex-inspector.html",
-      "code": 404,
-      "ms": 516,
-      "ok": false
-    }
-  ]
+  "non200Endpoints": []
 }
