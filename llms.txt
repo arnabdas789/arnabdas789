@@ -1,9 +1,18 @@
-# Arnab Das (@arnabdas789) Web Projects
+# Arnab Das (@arnabdas789) — Open-Source Web Projects (99+ Live Apps)
+> Portfolio: https://arnabdas789.github.io/arnabdas789/
+> Directory: https://arnabdas789.github.io/arnabdas789/tools.html
+> Season 2 Studio: https://arnabdas789.github.io/arnabdas789/season2.html
+
+- [arnabx-micro-util-789](https://arnabdas789.github.io/arnabx-micro-util-789/): Autonomous lightweight developer string, hash, and JSON helper #789.
+- [arnabx-micro-util-790](https://arnabdas789.github.io/arnabx-micro-util-790/): Autonomous lightweight developer string, hash, and JSON helper #790.
+- [arnabx-micro-util-791](https://arnabdas789.github.io/arnabx-micro-util-791/): Autonomous lightweight developer string, hash, and JSON helper #791.
+- [arnabx-micro-util-792](https://arnabdas789.github.io/arnabx-micro-util-792/): Autonomous lightweight developer string, hash, and JSON helper #792.
+- [arnabx-micro-util-793](https://arnabdas789.github.io/arnabx-micro-util-793/): Autonomous lightweight developer string, hash, and JSON helper #793.
+- [arnabx-micro-util-784](https://arnabdas789.github.io/arnabx-micro-util-784/): Autonomous lightweight developer string, hash, and JSON helper #784.
+- [arnabx-micro-util-785](https://arnabdas789.github.io/arnabx-micro-util-785/): Autonomous lightweight developer string, hash, and JSON helper #785.
 - [arnabx-micro-util-788](https://arnabdas789.github.io/arnabx-micro-util-788/): Autonomous lightweight developer string, hash, and JSON helper #788.
 - [arnabx-micro-util-787](https://arnabdas789.github.io/arnabx-micro-util-787/): Autonomous lightweight developer string, hash, and JSON helper #787.
 - [arnabx-micro-util-786](https://arnabdas789.github.io/arnabx-micro-util-786/): Autonomous lightweight developer string, hash, and JSON helper #786.
-- [arnabx-micro-util-785](https://arnabdas789.github.io/arnabx-micro-util-785/): Autonomous lightweight developer string, hash, and JSON helper #785.
-- [arnabx-micro-util-784](https://arnabdas789.github.io/arnabx-micro-util-784/): Autonomous lightweight developer string, hash, and JSON helper #784.
 - [arnabx-profile-pulse-action](https://arnabdas789.github.io/arnabx-profile-pulse-action/): Reusable zero-dependency GitHub Action for live profile telemetry
 - [arnabx-zk-vault-notes](https://arnabdas789.github.io/arnabx-zk-vault-notes/): ArnabX ZK Vault Notes — Client-Side Encrypted Zero-Knowledge Note & Secret Manager
 - [arnabx-micro-util-673](https://arnabdas789.github.io/arnabx-micro-util-673/): Lightweight lightweight developer string, hash, and JSON helper #673.
@@ -93,7 +102,3 @@
 - [arnabx-simplex-solver](https://arnabdas789.github.io/arnabx-simplex-solver/): 📐 Linear Programming Optimizer
 - [arnabx-zero-knowledge](https://arnabdas789.github.io/arnabx-zero-knowledge/): 🕵️ Schnorr Zero-Knowledge Proof Commitment Verifier
 - [arnabx-rayleigh-noise](https://arnabdas789.github.io/arnabx-rayleigh-noise/): 🏔️ Procedural Terrain Noise Engine
-- [arnabx-qubit-bloch](https://arnabdas789.github.io/arnabx-qubit-bloch/): ⚛️ Quantum Qubit Hadamard & State Vector Simulator
-- [arnabx-qr-decomposition](https://arnabdas789.github.io/arnabx-qr-decomposition/): 📐 Gram-Schmidt Orthogonal Vector Projection Lab
-- [arnabx-kalman-filter](https://arnabdas789.github.io/arnabx-kalman-filter/): 📡 1D Kalman Sensor Fusion Filter
-- [arnabx-markov-decision](https://arnabdas789.github.io/arnabx-markov-decision/): 🤖 Reinforcement Learning Bellman Value-Iteration
