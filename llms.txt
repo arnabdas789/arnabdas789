@@ -1,16 +1,12 @@
-# Arnab Das (@arnabdas789) — Open-Source Web Projects (99+ Live Apps)
-> Portfolio: https://arnabdas789.github.io/arnabdas789/
-> Directory: https://arnabdas789.github.io/arnabdas789/tools.html
-> Season 2 Studio: https://arnabdas789.github.io/arnabdas789/season2.html
-
+# Arnab Das (@arnabdas789) Web Projects
+- [arnabx-micro-util-788](https://arnabdas789.github.io/arnabx-micro-util-788/): Lightweight lightweight developer string, hash, and JSON helper #788.
+- [arnabx-micro-util-785](https://arnabdas789.github.io/arnabx-micro-util-785/): Lightweight lightweight developer string, hash, and JSON helper #785.
+- [arnabx-micro-util-784](https://arnabdas789.github.io/arnabx-micro-util-784/): Lightweight lightweight developer string, hash, and JSON helper #784.
+- [arnabx-micro-util-793](https://arnabdas789.github.io/arnabx-micro-util-793/): Lightweight lightweight developer string, hash, and JSON helper #793.
 - [arnabx-micro-util-792](https://arnabdas789.github.io/arnabx-micro-util-792/): Lightweight lightweight developer string, hash, and JSON helper #792.
 - [arnabx-micro-util-791](https://arnabdas789.github.io/arnabx-micro-util-791/): Lightweight lightweight developer string, hash, and JSON helper #791.
 - [arnabx-micro-util-790](https://arnabdas789.github.io/arnabx-micro-util-790/): Lightweight lightweight developer string, hash, and JSON helper #790.
 - [arnabx-micro-util-789](https://arnabdas789.github.io/arnabx-micro-util-789/): Lightweight lightweight developer string, hash, and JSON helper #789.
-- [arnabx-micro-util-793](https://arnabdas789.github.io/arnabx-micro-util-793/): Autonomous lightweight developer string, hash, and JSON helper #793.
-- [arnabx-micro-util-784](https://arnabdas789.github.io/arnabx-micro-util-784/): Autonomous lightweight developer string, hash, and JSON helper #784.
-- [arnabx-micro-util-785](https://arnabdas789.github.io/arnabx-micro-util-785/): Autonomous lightweight developer string, hash, and JSON helper #785.
-- [arnabx-micro-util-788](https://arnabdas789.github.io/arnabx-micro-util-788/): Autonomous lightweight developer string, hash, and JSON helper #788.
 - [arnabx-micro-util-787](https://arnabdas789.github.io/arnabx-micro-util-787/): Autonomous lightweight developer string, hash, and JSON helper #787.
 - [arnabx-micro-util-786](https://arnabdas789.github.io/arnabx-micro-util-786/): Autonomous lightweight developer string, hash, and JSON helper #786.
 - [arnabx-profile-pulse-action](https://arnabdas789.github.io/arnabx-profile-pulse-action/): Reusable zero-dependency GitHub Action for live profile telemetry
