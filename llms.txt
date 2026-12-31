@@ -1,8 +1,10 @@
-# Arnab Das (@arnabdas789) — Open-Source Web Projects (97+ Live Apps)
-> Portfolio: https://arnabdas789.github.io/arnabdas789/
-> Directory: https://arnabdas789.github.io/arnabdas789/tools.html
-> Season 2 Studio: https://arnabdas789.github.io/arnabdas789/season2.html
-
+# Arnab Das (@arnabdas789) Web Projects
+- [arnabx-micro-util-788](https://arnabdas789.github.io/arnabx-micro-util-788/): Autonomous lightweight developer string, hash, and JSON helper #788.
+- [arnabx-micro-util-787](https://arnabdas789.github.io/arnabx-micro-util-787/): Autonomous lightweight developer string, hash, and JSON helper #787.
+- [arnabx-micro-util-786](https://arnabdas789.github.io/arnabx-micro-util-786/): Autonomous lightweight developer string, hash, and JSON helper #786.
+- [arnabx-micro-util-785](https://arnabdas789.github.io/arnabx-micro-util-785/): Autonomous lightweight developer string, hash, and JSON helper #785.
+- [arnabx-micro-util-784](https://arnabdas789.github.io/arnabx-micro-util-784/): Autonomous lightweight developer string, hash, and JSON helper #784.
+- [arnabx-profile-pulse-action](https://arnabdas789.github.io/arnabx-profile-pulse-action/): Reusable zero-dependency GitHub Action for live profile telemetry
 - [arnabx-zk-vault-notes](https://arnabdas789.github.io/arnabx-zk-vault-notes/): ArnabX ZK Vault Notes — Client-Side Encrypted Zero-Knowledge Note & Secret Manager
 - [arnabx-micro-util-673](https://arnabdas789.github.io/arnabx-micro-util-673/): Lightweight lightweight developer string, hash, and JSON helper #673.
 - [arnabx-micro-util-671](https://arnabdas789.github.io/arnabx-micro-util-671/): Lightweight lightweight developer string, hash, and JSON helper #671.
@@ -95,8 +97,3 @@
 - [arnabx-qr-decomposition](https://arnabdas789.github.io/arnabx-qr-decomposition/): 📐 Gram-Schmidt Orthogonal Vector Projection Lab
 - [arnabx-kalman-filter](https://arnabdas789.github.io/arnabx-kalman-filter/): 📡 1D Kalman Sensor Fusion Filter
 - [arnabx-markov-decision](https://arnabdas789.github.io/arnabx-markov-decision/): 🤖 Reinforcement Learning Bellman Value-Iteration
-- [arnabx-url-parser](https://arnabdas789.github.io/arnabx-url-parser/): URL & Query String Inspector
-- [arnabx-timestamp-tool](https://arnabdas789.github.io/arnabx-timestamp-tool/): Unix & ISO Timestamp Converter
-- [arnabx-regex-lab](https://arnabdas789.github.io/arnabx-regex-lab/): Live JavaScript Regex Tester
-- [arnabx-developer-hub](https://arnabdas789.github.io/arnabx-developer-hub/): Arnabx Developer Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
-- [arnabx-ai-agent-hub](https://arnabdas789.github.io/arnabx-ai-agent-hub/): Arnabx Ai Agent Hub — Built by Arnab Das (@arnabdas789) in JAVASCRIPT as part of ArnabX Ecosystem.
