@@ -9,11 +9,14 @@
 
 ### 📊 Live GitHub Stats
 - **Public Repositories:** `162` | **Live Web Tools:** `57` | **Total Stars:** `53` | **Followers:** `33`
-- **Newest Live Releases:** [arnabx-micro-util-449](https://arnabdas789.github.io/arnabx-micro-util-449/) • [arnabx-micro-util-450](https://arnabdas789.github.io/arnabx-micro-util-450/) • [arnabx-micro-util-442](https://arnabdas789.github.io/arnabx-micro-util-442/) • [arnabx-micro-util-441](https://arnabdas789.github.io/arnabx-micro-util-441/) • [arnabx-micro-util-448](https://arnabdas789.github.io/arnabx-micro-util-448/) • [arnabx-micro-util-443](https://arnabdas789.github.io/arnabx-micro-util-443/)
+- **Newest Live Releases:** [arnabx-micro-util-445](https://arnabdas789.github.io/arnabx-micro-util-445/) • [arnabx-micro-util-444](https://arnabdas789.github.io/arnabx-micro-util-444/) • [arnabx-micro-util-448](https://arnabdas789.github.io/arnabx-micro-util-448/) • [arnabx-micro-util-443](https://arnabdas789.github.io/arnabx-micro-util-443/) • [arnabx-micro-util-449](https://arnabdas789.github.io/arnabx-micro-util-449/) • [arnabx-micro-util-450](https://arnabdas789.github.io/arnabx-micro-util-450/)
 
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
 | :--- | :--- | :--- | :--- |
+| **[JSON → TypeScript Studio](https://github.com/arnabdas789/JSON → TypeScript Studio)** | Instant Client-Side JSON to TS Interface Generator | `TypeScript / JS` | [Live App →](https://arnabdas789.github.io/JSON → TypeScript Studio/) |
+| **[Live REST API Tester](https://github.com/arnabdas789/Live REST API Tester)** | Browser HTTP Client for GET, POST, PUT & DELETE | `Fetch API / JS` | [Live App →](https://arnabdas789.github.io/Live REST API Tester/) |
+| **[AES-256 Secret Vault](https://github.com/arnabdas789/AES-256 Secret Vault)** | Zero-Knowledge PBKDF2 + AES-256-GCM Encryptor | `WebCrypto / JS` | [Live App →](https://arnabdas789.github.io/AES-256 Secret Vault/) |
 | **[arnabx-cipher-vault](https://github.com/arnabdas789/arnabx-cipher-vault)** | AES-256-GCM Client-Side WebCrypto Encryptor | `WebCrypto / JS` | [Live App →](https://arnabdas789.github.io/arnabx-cipher-vault/) |
 | **[arnabx-markdown-studio](https://github.com/arnabdas789/arnabx-markdown-studio)** | Split-Pane Live Markdown IDE & HTML Exporter | `HTML / JS` | [Live App →](https://arnabdas789.github.io/arnabx-markdown-studio/) |
 | **[arnabx-regex-lab](https://github.com/arnabdas789/arnabx-regex-lab)** | Real-Time RegEx Pattern Matcher & Debugger | `JavaScript` | [Live App →](https://arnabdas789.github.io/arnabx-regex-lab/) |
@@ -23,10 +26,3 @@
 
 ---
 ⭐ **Star your favorite repositories** or open a PR to contribute new zero-dependency tools!
-
-<!-- ARNABX-LIVE-PULSE:START -->
-### ⚡ Live GitHub & Open-Source Metrics
-- **Public Repositories:** `162` | **Total Stars:** `53` | **Followers:** `33`
-- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
-- **Latest Open-Source Web Apps:** [arnabx-base64-pro](https://github.com{s}) • [arnabx-entropy-pass](https://github.com{s}) • [arnabx-sha256-live](https://github.com{s}) • [arnabx-url-inspector](https://github.com{s}) • [arnabx-cipher-vault](https://github.com{s})
-<!-- ARNABX-LIVE-PULSE:END -->
