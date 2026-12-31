@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:15:26.744970+00:00",
+  "updated_at": "2026-12-31T23:39:07.152642+00:00",
   "total_public_repos": 197,
   "total_stars": 55,
   "featured_projects": [
@@ -657,6 +657,26 @@
       ]
     },
     {
+      "name": "arnabx-apex-ai-kernel",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Universal 100K AI Agents & 1M Skills Kernel for Claude, Codex & Gemini with TDD, Security & MLOps Enforcement",
+      "repo_url": "https://github.com/arnabdas789/arnabx-apex-ai-kernel",
+      "demo_url": "https://arnabdas789.github.io/arnabx-apex-ai-kernel/",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "gemini",
+        "javascript",
+        "mlops",
+        "multi-agent",
+        "security-architecture",
+        "tdd"
+      ]
+    },
+    {
       "name": "arnab78-cinematic",
       "stars": 0,
       "forks": 0,
@@ -687,26 +707,6 @@
         "synthesizer",
         "web-app",
         "webaudio"
-      ]
-    },
-    {
-      "name": "arnabx-apex-ai-kernel",
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "description": "Universal 100K AI Agents & 1M Skills Kernel for Claude, Codex & Gemini with TDD, Security & MLOps Enforcement",
-      "repo_url": "https://github.com/arnabdas789/arnabx-apex-ai-kernel",
-      "demo_url": "https://arnabdas789.github.io/arnabx-apex-ai-kernel/",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "gemini",
-        "javascript",
-        "mlops",
-        "multi-agent",
-        "security-architecture",
-        "tdd"
       ]
     },
     {
