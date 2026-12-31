@@ -1,8 +1,9 @@
-# Arnab Das (@arnabdas789) — Open-Source Web Projects (53+ Live Apps)
-> Portfolio: https://arnabdas789.github.io/arnabdas789/
-> Directory: https://arnabdas789.github.io/arnabdas789/tools.html
-> Season 2 Studio: https://arnabdas789.github.io/arnabdas789/season2.html
-
+# Arnab Das (@arnabdas789) Web Projects
+- [arnabx-micro-util-445](https://arnabdas789.github.io/arnabx-micro-util-445/): Autonomous lightweight developer string, hash, and JSON helper #445.
+- [arnabx-micro-util-444](https://arnabdas789.github.io/arnabx-micro-util-444/): Autonomous lightweight developer string, hash, and JSON helper #444.
+- [arnabx-micro-util-443](https://arnabdas789.github.io/arnabx-micro-util-443/): Autonomous lightweight developer string, hash, and JSON helper #443.
+- [arnabx-micro-util-442](https://arnabdas789.github.io/arnabx-micro-util-442/): Autonomous lightweight developer string, hash, and JSON helper #442.
+- [arnabx-micro-util-441](https://arnabdas789.github.io/arnabx-micro-util-441/): Autonomous lightweight developer string, hash, and JSON helper #441.
 - [arnabx-micro-util-19](https://arnabdas789.github.io/arnabx-micro-util-19/): Lightweight lightweight developer string, hash, and JSON helper #19.
 - [arnabx-micro-util-20](https://arnabdas789.github.io/arnabx-micro-util-20/): Lightweight lightweight developer string, hash, and JSON helper #20.
 - [arnabx-eigen-power](https://arnabdas789.github.io/arnabx-eigen-power/): 🧮 Matrix Eigenvalue Power Solver
@@ -52,7 +53,3 @@
 - [arnabx-pomodoro-focus](https://arnabdas789.github.io/arnabx-pomodoro-focus/): 25-Min Deep Work Focus Timer
 - [arnabx-jwt-inspector](https://arnabdas789.github.io/arnabx-jwt-inspector/): Client-Side JWT Payload Decoder
 - [arnabx-css-gradient](https://arnabdas789.github.io/arnabx-css-gradient/): Live Dual-Tone CSS Gradient Generator & One-Click Copy
-- [arnabx-algo-lab](https://arnabdas789.github.io/arnabx-algo-lab/): Interactive Computer Science & Algorithms Visualizer: Live Sorting Animations, Binary Search Tracer & Big-O Bench
-- [arnabx-crypto-vault](https://arnabdas789.github.io/arnabx-crypto-vault/): 🛡️ Web Crypto API SHA-256 / SHA-512 Hash & Base64 Security Engine
-- [arnabx-cyber-vault](https://arnabdas789.github.io/arnabx-cyber-vault/): 4-in-1 Browser Cryptography & Security Lab: Web Crypto SHA-256/512 Hasher, Password Entropy & Cipher Tools
-- [arnabx-jwt-lab](https://arnabdas789.github.io/arnabx-jwt-lab/): Client-side JWT token header/payload decoder & expiration inspector.
