@@ -1,8 +1,9 @@
-# Arnab Das (@arnabdas789) — Open-Source Web Projects (57+ Live Apps)
-> Portfolio: https://arnabdas789.github.io/arnabdas789/
-> Directory: https://arnabdas789.github.io/arnabdas789/tools.html
-> Season 2 Studio: https://arnabdas789.github.io/arnabdas789/season2.html
-
+# Arnab Das (@arnabdas789) Web Projects
+- [arnabx-micro-util-588](https://arnabdas789.github.io/arnabx-micro-util-588/): Autonomous lightweight developer string, hash, and JSON helper #588.
+- [arnabx-micro-util-587](https://arnabdas789.github.io/arnabx-micro-util-587/): Autonomous lightweight developer string, hash, and JSON helper #587.
+- [arnabx-micro-util-586](https://arnabdas789.github.io/arnabx-micro-util-586/): Autonomous lightweight developer string, hash, and JSON helper #586.
+- [arnabx-micro-util-585](https://arnabdas789.github.io/arnabx-micro-util-585/): Autonomous lightweight developer string, hash, and JSON helper #585.
+- [arnabx-micro-util-584](https://arnabdas789.github.io/arnabx-micro-util-584/): Autonomous lightweight developer string, hash, and JSON helper #584.
 - [arnabx-micro-util-447](https://arnabdas789.github.io/arnabx-micro-util-447/): Lightweight lightweight developer string, hash, and JSON helper #447.
 - [arnabx-micro-util-446](https://arnabdas789.github.io/arnabx-micro-util-446/): Lightweight lightweight developer string, hash, and JSON helper #446.
 - [arnabx-micro-util-445](https://arnabdas789.github.io/arnabx-micro-util-445/): Lightweight lightweight developer string, hash, and JSON helper #445.
@@ -56,7 +57,3 @@
 - [arnabx-zk-vault-notes](https://arnabdas789.github.io/arnabx-zk-vault-notes/): ArnabX ZK Vault Notes — Client-Side Encrypted Zero-Knowledge Note & Secret Manager
 - [arnabx-markdown-pad](https://arnabdas789.github.io/arnabx-markdown-pad/): Distraction-free Markdown word counter.
 - [arnabx-qr-forge](https://arnabdas789.github.io/arnabx-qr-forge/): 📱 Instant High-Resolution QR Code & Payload Matrix Generator
-- [arnabx-color-lab](https://arnabdas789.github.io/arnabx-color-lab/): HEX & RGB Color Studio
-- [arnabx-lorem-generator](https://arnabdas789.github.io/arnabx-lorem-generator/): Instant Placeholder Text Generator
-- [arnabx-diff-checker](https://arnabdas789.github.io/arnabx-diff-checker/): Side-by-Side Text Diff Utility
-- [arnabx-pomodoro-focus](https://arnabdas789.github.io/arnabx-pomodoro-focus/): 25-Min Deep Work Focus Timer
