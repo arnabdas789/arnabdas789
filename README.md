@@ -2,7 +2,6 @@
 
 **Full-Stack Web Developer** building fast, zero-dependency, client-side browser tools & open-source web applications.
 
-- 🌟 **All-56 Mega App & Game Showcase:** [Launch Interactive Directory →](https://arnabdas789.github.io/arnabdas789/mega-showcase.html)
 - 🌐 **Portfolio & Live Hub:** [https://arnabdas789.github.io/arnabdas789/](https://arnabdas789.github.io/arnabdas789/)
 - ⚡ **Interactive Tools Directory (99+ Apps):** [Explore All Tools →](https://arnabdas789.github.io/arnabdas789/tools.html)
 - 🚀 **Season 2 Productivity, Games & Design Studio:** [Launch Season 2 →](https://arnabdas789.github.io/arnabdas789/season2.html)
@@ -10,12 +9,11 @@
 
 ### 📊 Live GitHub Stats
 - **Public Repositories:** `191` | **Live Web Tools:** `99` | **Total Stars:** `0` | **Followers:** `33`
-- **Newest Live Releases:** [arnabx-micro-util-792](https://arnabdas789.github.io/arnabx-micro-util-792/) • [arnabx-micro-util-791](https://arnabdas789.github.io/arnabx-micro-util-791/) • [arnabx-micro-util-790](https://arnabdas789.github.io/arnabx-micro-util-790/) • [arnabx-micro-util-789](https://arnabdas789.github.io/arnabx-micro-util-789/) • [arnabx-micro-util-793](https://arnabdas789.github.io/arnabx-micro-util-793/) • [arnabx-micro-util-784](https://arnabdas789.github.io/arnabx-micro-util-784/)
+- **Newest Live Releases:** [arnabx-micro-util-788](https://arnabdas789.github.io/arnabx-micro-util-788/) • [arnabx-micro-util-785](https://arnabdas789.github.io/arnabx-micro-util-785/) • [arnabx-micro-util-784](https://arnabdas789.github.io/arnabx-micro-util-784/) • [arnabx-micro-util-793](https://arnabdas789.github.io/arnabx-micro-util-793/) • [arnabx-micro-util-792](https://arnabdas789.github.io/arnabx-micro-util-792/) • [arnabx-micro-util-791](https://arnabdas789.github.io/arnabx-micro-util-791/)
 
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
 | :--- | :--- | :--- | :--- |
-| **[🌟 All-56 Mega App & Game Showcase](https://arnabdas789.github.io/arnabdas789/mega-showcase.html)** | Searchable Directory of All 56 Zero-Dependency HTML5 Apps & Games | `PWA / Showcase` | [Launch Showcase →](https://arnabdas789.github.io/arnabdas789/mega-showcase.html) |
 | **[JSON → TypeScript Studio](https://arnabdas789.github.io/arnabdas789/json-to-ts.html)** | Instant Client-Side JSON to TS Interface Generator | `TypeScript / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/json-to-ts.html) |
 | **[Live REST API Tester](https://arnabdas789.github.io/arnabdas789/api-tester.html)** | Browser HTTP Client for GET, POST, PUT & DELETE | `Fetch API / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/api-tester.html) |
 | **[AES-256 Secret Vault](https://arnabdas789.github.io/arnabdas789/password-vault.html)** | Zero-Knowledge PBKDF2 + AES-256-GCM Encryptor | `WebCrypto / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/password-vault.html) |
@@ -31,11 +29,3 @@
 
 ---
 ⭐ **Star your favorite repositories** or open a PR to contribute new zero-dependency tools!
-
-<!-- ARNABX-LIVE-PULSE:START -->
-### ⚡ Live GitHub & Open-Source Metrics
-- **Public Repositories:** `191` | **Total Stars:** `0` | **Followers:** `33`
-- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
-- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
-- **Latest Open-Source Web Apps:** [arnabx-base64-pro](https://github.com{s}) • [arnabx-entropy-pass](https://github.com{s}) • [arnabx-sha256-live](https://github.com{s}) • [arnabx-url-inspector](https://github.com{s}) • [arnabx-cipher-vault](https://github.com{s})
-<!-- ARNABX-LIVE-PULSE:END -->
