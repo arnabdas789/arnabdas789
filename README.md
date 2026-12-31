@@ -31,9 +31,8 @@
 ⭐ **Star your favorite repositories** or open a PR to contribute new zero-dependency tools!
 
 <!-- ARNABX-LIVE-PULSE:START -->
-### ⚡ Live GitHub & Open-Source Metrics
-- **Public Repositories:** `172` | **Total Stars:** `20` | **Followers:** `33`
-- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
-- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
-- **Latest Open-Source Web Apps:** [arnabx-base64-pro](https://github.com{s}) • [arnabx-entropy-pass](https://github.com{s}) • [arnabx-sha256-live](https://github.com{s}) • [arnabx-url-inspector](https://github.com{s}) • [arnabx-cipher-vault](https://github.com{s})
+### ⚡ Live GitHub & Project Stats
+- **Public Repositories:** `177` | **Total Stars:** `5` | **Followers:** `33`
+- **Live Tools Hub:** [Explore All Web Apps →](https://arnabdas789.github.io/arnabdas789/tools.html)
+- **Recent Web Projects:** [arnabx-regex-forge](https://github.com/arnabdas789/arnabx-regex-forge) • [arnabx-uuid-gen](https://github.com/arnabdas789/arnabx-uuid-gen) • [arnabx-sha256-hasher](https://github.com/arnabdas789/arnabx-sha256-hasher) • [arnabx-base64-codec](https://github.com/arnabdas789/arnabx-base64-codec) • [arnabx-json-studio](https://github.com/arnabdas789/arnabx-json-studio)
 <!-- ARNABX-LIVE-PULSE:END -->
