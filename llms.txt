@@ -1,8 +1,6 @@
-# Arnab Das (@arnabdas789) — Open-Source Web Projects (97+ Live Apps)
-> Portfolio: https://arnabdas789.github.io/arnabdas789/
-> Directory: https://arnabdas789.github.io/arnabdas789/tools.html
-> Season 2 Studio: https://arnabdas789.github.io/arnabdas789/season2.html
-
+# Arnab Das (@arnabdas789) Web Projects
+- [arnabx-zk-vault-notes](https://arnabdas789.github.io/arnabx-zk-vault-notes/): ArnabX ZK Vault Notes — Client-Side Encrypted Zero-Knowledge Note & Secret Manager
+- [arnabx-micro-util-673](https://arnabdas789.github.io/arnabx-micro-util-673/): Lightweight lightweight developer string, hash, and JSON helper #673.
 - [arnabx-micro-util-671](https://arnabdas789.github.io/arnabx-micro-util-671/): Lightweight lightweight developer string, hash, and JSON helper #671.
 - [arnabx-micro-util-670](https://arnabdas789.github.io/arnabx-micro-util-670/): Lightweight lightweight developer string, hash, and JSON helper #670.
 - [arnabx-micro-util-669](https://arnabdas789.github.io/arnabx-micro-util-669/): Lightweight lightweight developer string, hash, and JSON helper #669.
@@ -22,7 +20,6 @@
 - [arnabx-color-lab](https://arnabdas789.github.io/arnabx-color-lab/): HEX & RGB Color Studio
 - [arnabx-qr-forge](https://arnabdas789.github.io/arnabx-qr-forge/): 📱 Instant High-Resolution QR Code & Payload Matrix Generator
 - [arnabx-markdown-pad](https://arnabdas789.github.io/arnabx-markdown-pad/): Distraction-free Markdown word counter.
-- [arnabx-zk-vault-notes](https://arnabdas789.github.io/arnabx-zk-vault-notes/): ArnabX ZK Vault Notes — Client-Side Encrypted Zero-Knowledge Note & Secret Manager
 - [arnabx-lorem-forge](https://arnabdas789.github.io/arnabx-lorem-forge/): Generate clean paragraphs of placeholder copy for UI mockups.
 - [arnabx-json-minifier](https://arnabdas789.github.io/arnabx-json-minifier/): Instant browser-based JSON formatter, validator, and minifier.
 - [arnabx-slug-forge](https://arnabdas789.github.io/arnabx-slug-forge/): Convert any text into kebab-case, camelCase, snake_case, and UPPER_CASE.
@@ -71,7 +68,6 @@
 - [arnabx-micro-util-447](https://arnabdas789.github.io/arnabx-micro-util-447/): Lightweight lightweight developer string, hash, and JSON helper #447.
 - [arnabx-micro-util-584](https://arnabdas789.github.io/arnabx-micro-util-584/): Lightweight lightweight developer string, hash, and JSON helper #584.
 - [arnabx-micro-util-585](https://arnabdas789.github.io/arnabx-micro-util-585/): Lightweight lightweight developer string, hash, and JSON helper #585.
-- [arnabx-micro-util-673](https://arnabdas789.github.io/arnabx-micro-util-673/): Autonomous lightweight developer string, hash, and JSON helper #673.
 - [arnabx-lorenz-attractor](https://arnabdas789.github.io/arnabx-lorenz-attractor/): 🦋 Chaos Theory Lorenz Trajectory
 - [arnabx-nand-alu](https://arnabdas789.github.io/arnabx-nand-alu/): 🔌 4-Bit ALU Carry-Lookahead Adder
 - [arnabx-base58-bitcoin](https://arnabdas789.github.io/arnabx-base58-bitcoin/): 🪙 Cryptographic Base58Check Encoder
