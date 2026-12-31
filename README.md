@@ -9,7 +9,7 @@
 
 ### 📊 Live GitHub Stats
 - **Public Repositories:** `181` | **Live Web Tools:** `97` | **Total Stars:** `0` | **Followers:** `33`
-- **Newest Live Releases:** [arnabx-sql-sandbox](https://arnabdas789.github.io/arnabx-sql-sandbox/) • [arnabx-markdown-studio](https://arnabdas789.github.io/arnabx-markdown-studio/) • [arnabx-http-client](https://arnabdas789.github.io/arnabx-http-client/) • [arnabx-css-alchemy](https://arnabdas789.github.io/arnabx-css-alchemy/) • [arnabx-cron-architect](https://arnabdas789.github.io/arnabx-cron-architect/) • [arnabx-jwt-auditor](https://arnabdas789.github.io/arnabx-jwt-auditor/)
+- **Newest Live Releases:** [arnabx-micro-util-671](https://arnabdas789.github.io/arnabx-micro-util-671/) • [arnabx-micro-util-670](https://arnabdas789.github.io/arnabx-micro-util-670/) • [arnabx-micro-util-669](https://arnabdas789.github.io/arnabx-micro-util-669/) • [arnabx-micro-util-672](https://arnabdas789.github.io/arnabx-micro-util-672/) • [arnabx-sql-sandbox](https://arnabdas789.github.io/arnabx-sql-sandbox/) • [arnabx-markdown-studio](https://arnabdas789.github.io/arnabx-markdown-studio/)
 
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
@@ -29,10 +29,3 @@
 
 ---
 ⭐ **Star your favorite repositories** or open a PR to contribute new zero-dependency tools!
-
-<!-- ARNABX-LIVE-PULSE:START -->
-### ⚡ Live GitHub & Open-Source Metrics
-- **Public Repositories:** `181` | **Total Stars:** `0` | **Followers:** `33`
-- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
-- **Latest Open-Source Web Apps:** [arnabx-base64-pro](https://github.com{s}) • [arnabx-entropy-pass](https://github.com{s}) • [arnabx-sha256-live](https://github.com{s}) • [arnabx-url-inspector](https://github.com{s}) • [arnabx-cipher-vault](https://github.com{s})
-<!-- ARNABX-LIVE-PULSE:END -->
