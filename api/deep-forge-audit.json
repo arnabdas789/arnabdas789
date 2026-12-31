@@ -1,89 +1,89 @@
 {
   "engine": "TITAN-OMEGA-DEEP-FORGE",
-  "executedAtUTC": "2026-12-31T11:03:14.019Z",
-  "durationSec": "27.16",
+  "executedAtUTC": "2026-12-31T11:04:24.386Z",
+  "durationSec": "11.75",
   "summary": {
     "publicRepos": 191,
     "totalProbed": 197,
-    "onlineCount": 192,
-    "offlineCount": 5,
-    "uptimePct": "97.46%",
-    "avgLatencyMs": 537,
+    "onlineCount": 196,
+    "offlineCount": 1,
+    "uptimePct": "99.49%",
+    "avgLatencyMs": 536,
     "healedPages": 0,
     "createdIndexes": 0,
-    "seoUpdated": 5
+    "seoUpdated": 0
   },
   "fastestEndpoints": [
     {
-      "name": "arnabx-nexus",
-      "url": "https://arnabdas789.github.io/arnabx-nexus/",
+      "name": "arnabx-webhook-lab",
+      "url": "https://arnabdas789.github.io/arnabx-webhook-lab/",
       "code": 200,
-      "ms": 303,
+      "ms": 310,
       "ok": true
     },
     {
-      "name": "arnabx-docs",
-      "url": "https://arnabdas789.github.io/arnabx-docs/",
+      "name": "arnabx-color-studio",
+      "url": "https://arnabdas789.github.io/arnabx-color-studio/",
       "code": 200,
-      "ms": 314,
+      "ms": 330,
       "ok": true
     },
     {
       "name": "arnabx-ecosystem-hub",
       "url": "https://arnabdas789.github.io/arnabx-ecosystem-hub/",
       "code": 200,
-      "ms": 327,
+      "ms": 332,
       "ok": true
     },
     {
-      "name": "arnabx-git-graph",
-      "url": "https://arnabdas789.github.io/arnabx-git-graph/",
+      "name": "arnabx-devcli",
+      "url": "https://arnabdas789.github.io/arnabx-devcli/",
       "code": 200,
-      "ms": 328,
+      "ms": 339,
       "ok": true
     },
     {
-      "name": "arnabx-time-zone",
-      "url": "https://arnabdas789.github.io/arnabx-time-zone/",
+      "name": "arnabx-devlog",
+      "url": "https://arnabdas789.github.io/arnabx-devlog/",
       "code": 200,
-      "ms": 338,
+      "ms": 351,
       "ok": true
     }
   ],
   "slowestEndpoints": [
     {
-      "name": "hub/code-sandbox.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/code-sandbox.html",
+      "name": "arnabx-micro-util-20",
+      "url": "https://arnabdas789.github.io/arnabx-micro-util-20/",
       "code": 200,
-      "ms": 690,
+      "ms": 697,
       "ok": true
     },
     {
-      "name": "hub/typing-pro.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/typing-pro.html",
+      "name": "hub/ai-command-hub.html",
+      "url": "https://arnabdas789.github.io/arnabdas789/ai-command-hub.html",
       "code": 200,
-      "ms": 678,
+      "ms": 688,
       "ok": true
     },
     {
-      "name": "hub/brick-neon.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/brick-neon.html",
+      "name": "arnabx-qr-forge",
+      "url": "https://arnabdas789.github.io/arnabx-qr-forge/",
       "code": 200,
-      "ms": 668,
+      "ms": 679,
       "ok": true
     },
     {
-      "name": "arnabx-qubit-bloch",
-      "url": "https://arnabdas789.github.io/arnabx-qubit-bloch/",
+      "name": "arnabx-micro-util-589",
+      "url": "https://arnabdas789.github.io/arnabx-micro-util-589/",
       "code": 200,
-      "ms": 667,
+      "ms": 651,
       "ok": true
     },
     {
-      "name": "hub/css-grid-lab.html",
-      "url": "https://arnabdas789.github.io/arnabdas789/css-grid-lab.html",
+      "name": "arnabx-micro-util-784",
+      "url": "https://arnabdas789.github.io/arnabx-micro-util-784/",
       "code": 200,
-      "ms": 664,
+      "ms": 642,
       "ok": true
     }
   ],
@@ -92,35 +92,7 @@
       "name": "hub/mega-showcase.html",
       "url": "https://arnabdas789.github.io/arnabdas789/mega-showcase.html",
       "code": 404,
-      "ms": 500,
-      "ok": false
-    },
-    {
-      "name": "arnabx-micro-util-793",
-      "url": "https://arnabdas789.github.io/arnabx-micro-util-793/",
-      "code": 404,
-      "ms": 492,
-      "ok": false
-    },
-    {
-      "name": "arnabx-micro-util-792",
-      "url": "https://arnabdas789.github.io/arnabx-micro-util-792/",
-      "code": 404,
-      "ms": 589,
-      "ok": false
-    },
-    {
-      "name": "arnabx-micro-util-791",
-      "url": "https://arnabdas789.github.io/arnabx-micro-util-791/",
-      "code": 404,
-      "ms": 594,
-      "ok": false
-    },
-    {
-      "name": "arnabx-micro-util-790",
-      "url": "https://arnabdas789.github.io/arnabx-micro-util-790/",
-      "code": 404,
-      "ms": 607,
+      "ms": 585,
       "ok": false
     }
   ]
