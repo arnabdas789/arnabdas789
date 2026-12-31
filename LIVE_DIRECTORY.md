@@ -1,5 +1,5 @@
-# 🌐 ArnabX Live Ecosystem Directory (197 Repositories)
-_Auto-maintained 24/7 • Last Sync: 2026-12-31 14:10 UTC_
+# 🌐 ArnabX Live Ecosystem Directory (200 Repositories)
+_Auto-maintained 24/7 • Last Sync: 2026-12-31 21:16 UTC_
 
 - **[arnabdas789](https://github.com/arnabdas789/arnabdas789)** (`HTML` • ★ 3) — Official Developer Portfolio & Live Directory of 60+ Browser Web Tools
 - **[arnab78](https://github.com/arnabdas789/arnab78)** (`HTML` • ★ 3) — My personal website and JavaScript games built with HTML CSS and JavaScript
@@ -34,6 +34,9 @@ _Auto-maintained 24/7 • Last Sync: 2026-12-31 14:10 UTC_
 - **[weather-app](https://github.com/arnabdas789/weather-app)** (`HTML` • ★ 1) — Live weather app with city search, built with HTML, CSS & JavaScript
 - **[nexus-dev-command-center](https://github.com/arnabdas789/nexus-dev-command-center)** (`HTML` • ★ 1) — All-in-one developer workspace with Pomodoro, weather, GitHub stats & music
 - **[github-readme-generator](https://github.com/arnabdas789/github-readme-generator)** (`HTML` • ★ 1) — Instant Markdown profile builder with Shields.io badges & analytics cards
+- **[arnabx-apex-ai-kernel](https://github.com/arnabdas789/arnabx-apex-ai-kernel)** (`HTML` • ★ 0) — Universal 100K AI Agents & 1M Skills Kernel for Claude, Codex & Gemini with TDD, Security & MLOps Enforcement
+- **[arnab78-cinematic](https://github.com/arnabdas789/arnab78-cinematic)** (`HTML` • ★ 0) — Interactive cinematic web showcase and motion experience by Arnab Das
+- **[arnabx-webaudio-synth](https://github.com/arnabdas789/arnabx-webaudio-synth)** (`HTML` • ★ 0) — Zero-dependency browser synthesizer powered by native WebAudio API oscillators.
 - **[arnabx-micro-util-893](https://github.com/arnabdas789/arnabx-micro-util-893)** (`HTML` • ★ 0) — Autonomous lightweight developer string, hash, and JSON helper #893.
 - **[arnabx-micro-util-892](https://github.com/arnabdas789/arnabx-micro-util-892)** (`HTML` • ★ 0) — Lightweight lightweight developer string, hash, and JSON helper #892.
 - **[arnabx-micro-util-891](https://github.com/arnabdas789/arnabx-micro-util-891)** (`HTML` • ★ 0) — Lightweight lightweight developer string, hash, and JSON helper #891.
