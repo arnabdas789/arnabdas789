@@ -14,6 +14,8 @@
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
 | :--- | :--- | :--- | :--- |
+| **[ATS Developer Resume Forge](https://arnabdas789.github.io/arnabdas789/resume-forge.html)** | Live Resume Builder & 1-Click PDF Exporter | `Print / PDF` | [Live App →](https://arnabdas789.github.io/arnabdas789/resume-forge.html) |
+| **[Live Crypto & INR Market Pulse](https://arnabdas789.github.io/arnabdas789/market-pulse.html)** | Real-Time USD & INR Crypto Telemetry Dashboard | `Live API / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/market-pulse.html) |
 | **[AI Voice Command Hub](https://arnabdas789.github.io/arnabdas789/ai-command-hub.html)** | Voice & Instant Search Across 172+ Repositories | `Speech API / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/ai-command-hub.html) |
 | **[Neural Ecosystem Mesh](https://arnabdas789.github.io/arnabdas789/neural-mesh.html)** | Interactive 2D Physics Graph of Live Projects | `HTML5 Canvas` | [Live App →](https://arnabdas789.github.io/arnabdas789/neural-mesh.html) |
 | **[Live Code Sandbox IDE](https://arnabdas789.github.io/arnabdas789/code-sandbox.html)** | Real-Time HTML, CSS & JS Compiler & Preview | `Sandbox / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/code-sandbox.html) |
