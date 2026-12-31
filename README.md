@@ -29,3 +29,11 @@
 
 ---
 ⭐ **Star your favorite repositories** or open a PR to contribute new zero-dependency tools!
+
+<!-- ARNABX-LIVE-PULSE:START -->
+### ⚡ Live GitHub & Open-Source Metrics
+- **Public Repositories:** `172` | **Total Stars:** `20` | **Followers:** `33`
+- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
+- **Live Interactive Tools Hub:** [Launch All Autonomous Web Apps →](https://arnabdas789.github.io)
+- **Latest Open-Source Web Apps:** [arnabx-base64-pro](https://github.com{s}) • [arnabx-entropy-pass](https://github.com{s}) • [arnabx-sha256-live](https://github.com{s}) • [arnabx-url-inspector](https://github.com{s}) • [arnabx-cipher-vault](https://github.com{s})
+<!-- ARNABX-LIVE-PULSE:END -->
