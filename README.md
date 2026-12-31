@@ -14,6 +14,12 @@
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
 | :--- | :--- | :--- | :--- |
+| **[JSON → TypeScript Studio](https://arnabdas789.github.io/arnabdas789/json-to-ts.html)** | Instant Client-Side JSON to TS Interface Generator | `TypeScript / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/json-to-ts.html) |
+| **[Live REST API Tester](https://arnabdas789.github.io/arnabdas789/api-tester.html)** | Browser HTTP Client for GET, POST, PUT & DELETE | `Fetch API / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/api-tester.html) |
+| **[AES-256 Secret Vault](https://arnabdas789.github.io/arnabdas789/password-vault.html)** | Zero-Knowledge PBKDF2 + AES-256-GCM Encryptor | `WebCrypto / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/password-vault.html) |
+| **[Visual SQL Schema Builder](https://arnabdas789.github.io/arnabdas789/sql-designer.html)** | Design Relational Tables & Generate SQL DDL | `SQL / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/sql-designer.html) |
+| **[Real-Time JWT Decoder](https://arnabdas789.github.io/arnabdas789/jwt-forge.html)** | Offline JWT Header & Claims Payload Inspector | `Security / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/jwt-forge.html) |
+| **[SVG Badge & Wave Studio](https://arnabdas789.github.io/arnabdas789/svg-studio.html)** | Interactive Gradient SVG Badge & Code Generator | `SVG / UI` | [Live App →](https://arnabdas789.github.io/arnabdas789/svg-studio.html) |
 | **[JSON → TypeScript Studio](https://github.com/arnabdas789/JSON → TypeScript Studio)** | Instant Client-Side JSON to TS Interface Generator | `TypeScript / JS` | [Live App →](https://arnabdas789.github.io/JSON → TypeScript Studio/) |
 | **[Live REST API Tester](https://github.com/arnabdas789/Live REST API Tester)** | Browser HTTP Client for GET, POST, PUT & DELETE | `Fetch API / JS` | [Live App →](https://arnabdas789.github.io/Live REST API Tester/) |
 | **[AES-256 Secret Vault](https://github.com/arnabdas789/AES-256 Secret Vault)** | Zero-Knowledge PBKDF2 + AES-256-GCM Encryptor | `WebCrypto / JS` | [Live App →](https://arnabdas789.github.io/AES-256 Secret Vault/) |
