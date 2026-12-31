@@ -1,0 +1,711 @@
+{
+  "report": {
+    "engine": "TITAN-COLOSSUS-V11",
+    "elapsedSec": "56.51",
+    "totalEndpointsProbed": 165,
+    "live200Count": 161,
+    "uptimePct": "97.58%",
+    "totalHtmlDownloadedKB": 443,
+    "seoEnrichedRepos": 25,
+    "sha512FilesHashed": 121
+  },
+  "topFastest": [
+    {
+      "name": "arnabx-raft-consensus",
+      "url": "https://arnabdas789.github.io/arnabx-raft-consensus/",
+      "code": 200,
+      "bytes": 1350,
+      "ms": 290,
+      "ok": true,
+      "seoReady": true
+    },
+    {
+      "name": "arnabx-bplus-tree",
+      "url": "https://arnabdas789.github.io/arnabx-bplus-tree/",
+      "code": 200,
+      "bytes": 832,
+      "ms": 297,
+      "ok": true,
+      "seoReady": true
+    },
+    {
+      "name": "arnabx-ai-agent-hub",
+      "url": "https://arnabdas789.github.io/arnabx-ai-agent-hub/",
+      "code": 200,
+      "bytes": 843,
+      "ms": 299,
+      "ok": true,
+      "seoReady": true
+    },
+    {
+      "name": "hub/mines-grid.html",
+      "url": "https://arnabdas789.github.io/arnabdas789/mines-grid.html",
+      "code": 200,
+      "bytes": 285,
+      "ms": 301,
+      "ok": true,
+      "seoReady": false
+    },
+    {
+      "name": "arnabx-skip-list",
+      "url": "https://arnabdas789.github.io/arnabx-skip-list/",
+      "code": 200,
+      "bytes": 1321,
+      "ms": 302,
+      "ok": true,
+      "seoReady": true
+    },
+    {
+      "name": "arnabx-ip-subnet",
+      "url": "https://arnabdas789.github.io/arnabx-ip-subnet/",
+      "code": 200,
+      "bytes": 329,
+      "ms": 302,
+      "ok": true,
+      "seoReady": false
+    },
+    {
+      "name": "arnabx-base-conv",
+      "url": "https://arnabdas789.github.io/arnabx-base-conv/",
+      "code": 200,
+      "bytes": 358,
+      "ms": 303,
+      "ok": true,
+      "seoReady": false
+    },
+    {
+      "name": "arnabx-micro-util-448",
+      "url": "https://arnabdas789.github.io/arnabx-micro-util-448/",
+      "code": 200,
+      "bytes": 1342,
+      "ms": 303,
+      "ok": true,
+      "seoReady": true
+    },
+    {
+      "name": "arnabx-glass-ui-studio",
+      "url": "https://arnabdas789.github.io/arnabx-glass-ui-studio/",
+      "code": 200,
+      "bytes": 1551,
+      "ms": 304,
+      "ok": true,
+      "seoReady": true
+    },
+    {
+      "name": "arnabx-json-studio",
+      "url": "https://arnabdas789.github.io/arnabx-json-studio/",
+      "code": 200,
+      "bytes": 1003,
+      "ms": 304,
+      "ok": true,
+      "seoReady": true
+    }
+  ],
+  "sha512List": [
+    {
+      "file": ".arnabx-v3-check.js",
+      "bytes": 7849,
+      "sha512": "c1ae64927c973262d3feb0b7"
+    },
+    {
+      "file": ".v3-diagnostic.js",
+      "bytes": 7845,
+      "sha512": "ce975d980d3c61cd6316a636"
+    },
+    {
+      "file": "api-tester.html",
+      "bytes": 2639,
+      "sha512": "87d4f54d0c005ead3ca4cdd7"
+    },
+    {
+      "file": "arnabx-404-annihilator.js",
+      "bytes": 4710,
+      "sha512": "6f6d971cedbb8327a26b885e"
+    },
+    {
+      "file": "arnabx-apex-core.js",
+      "bytes": 3136,
+      "sha512": "7673aa0608fadced49bf5cd2"
+    },
+    {
+      "file": "arnabx-auto-fix.py",
+      "bytes": 3952,
+      "sha512": "13bbb764fc408ee0a37301df"
+    },
+    {
+      "file": "arnabx-auto-ops.js",
+      "bytes": 988,
+      "sha512": "2d2db3012a3473ecd9b9ea77"
+    },
+    {
+      "file": "arnabx-colossus-audit.js",
+      "bytes": 5558,
+      "sha512": "eb5b196336afec9e14ed55d9"
+    },
+    {
+      "file": "arnabx-conversion-booster.js",
+      "bytes": 2388,
+      "sha512": "f93cdf752c05c37526192e30"
+    },
+    {
+      "file": "arnabx-deep-forge.js",
+      "bytes": 8409,
+      "sha512": "bedeac45df3e6c8f9ca17d37"
+    },
+    {
+      "file": "arnabx-ecosystem-graph.js",
+      "bytes": 4251,
+      "sha512": "bc5ca6508b4bc30951c3da01"
+    },
+    {
+      "file": "arnabx-fleet-commander.js",
+      "bytes": 2511,
+      "sha512": "dfd18e170d421daa289c6e96"
+    },
+    {
+      "file": "arnabx-future-horizon.js",
+      "bytes": 1753,
+      "sha512": "939d0f4cb6bec78f8e972331"
+    },
+    {
+      "file": "arnabx-git-healer.js",
+      "bytes": 1686,
+      "sha512": "ebd03c27bf6bc1196b41a310"
+    },
+    {
+      "file": "arnabx-global-launchpad.js",
+      "bytes": 4138,
+      "sha512": "aaae96b2cc08e39898243139"
+    },
+    {
+      "file": "arnabx-growth-accelerator.js",
+      "bytes": 2235,
+      "sha512": "c3789bab6d5b8f841efc3873"
+    },
+    {
+      "file": "arnabx-growth-engine.js",
+      "bytes": 1576,
+      "sha512": "7d99ea3b7b73432dade7ee25"
+    },
+    {
+      "file": "arnabx-growth-worker.js",
+      "bytes": 4955,
+      "sha512": "647e68468e99057c0fb2c1fd"
+    },
+    {
+      "file": "arnabx-guardian.js",
+      "bytes": 2062,
+      "sha512": "cfc0179bc62d8191ac2d1138"
+    },
+    {
+      "file": "arnabx-image-healer.js",
+      "bytes": 2715,
+      "sha512": "d873a1c8120c814217afd2ab"
+    },
+    {
+      "file": "arnabx-long-repair-121-150.py",
+      "bytes": 5137,
+      "sha512": "e3ad3bac5c006d88bbc62d53"
+    },
+    {
+      "file": "arnabx-long-repair.py",
+      "bytes": 5068,
+      "sha512": "4687a398d1b3fb2df9d894f8"
+    },
+    {
+      "file": "arnabx-master-supervisor.js",
+      "bytes": 2660,
+      "sha512": "91364fa18ce515c260a78c1b"
+    },
+    {
+      "file": "arnabx-million-swarm.js",
+      "bytes": 2403,
+      "sha512": "2016d1e9d2289d8fea7898c7"
+    },
+    {
+      "file": "arnabx-omega-apex.js",
+      "bytes": 9005,
+      "sha512": "b8609f1bbb59e3b616606118"
+    },
+    {
+      "file": "arnabx-omni-brain.js",
+      "bytes": 2818,
+      "sha512": "e4aeeb073a9604be2639c1c3"
+    },
+    {
+      "file": "arnabx-opportunity-radar.js",
+      "bytes": 1441,
+      "sha512": "6e07fe42fcb9ed8561bba501"
+    },
+    {
+      "file": "arnabx-orchestrator.js",
+      "bytes": 2612,
+      "sha512": "22165037111aa53ff00e4ab5"
+    },
+    {
+      "file": "arnabx-pro-blueprints.js",
+      "bytes": 13046,
+      "sha512": "98f4da6a4fc26abf1dc67888"
+    },
+    {
+      "file": "arnabx-pro-suite.js",
+      "bytes": 3725,
+      "sha512": "292e84216522ded0d7814b1e"
+    },
+    {
+      "file": "arnabx-profile-polisher.js",
+      "bytes": 1700,
+      "sha512": "23b11ff2c138e32559316719"
+    },
+    {
+      "file": "arnabx-project-factory.js",
+      "bytes": 9895,
+      "sha512": "fb1c740daffd75216ac64821"
+    },
+    {
+      "file": "arnabx-pwa-indexnow.js",
+      "bytes": 2558,
+      "sha512": "d380842aaa6f5655fa9baba1"
+    },
+    {
+      "file": "arnabx-pwa-worker.js",
+      "bytes": 2373,
+      "sha512": "b99fd299e20581fe7af63779"
+    },
+    {
+      "file": "arnabx-quantum-velocity.js",
+      "bytes": 2904,
+      "sha512": "879cca102766c02a7b2c4c19"
+    },
+    {
+      "file": "arnabx-risk-shield.js",
+      "bytes": 2213,
+      "sha512": "6c33fb0f519c5b8deba5b32d"
+    },
+    {
+      "file": "arnabx-season2-studio.js",
+      "bytes": 9278,
+      "sha512": "8e62e95282358d33547bfd7e"
+    },
+    {
+      "file": "arnabx-self-upgrader.js",
+      "bytes": 2084,
+      "sha512": "c612c639b25dfa857ac206d5"
+    },
+    {
+      "file": "arnabx-seo-authority.js",
+      "bytes": 2279,
+      "sha512": "a66d516884d28a3d26aa7ca6"
+    },
+    {
+      "file": "arnabx-star-magnet.js",
+      "bytes": 4254,
+      "sha512": "c451262997f696072a8df80a"
+    },
+    {
+      "file": "arnabx-titan-kernel.js",
+      "bytes": 3898,
+      "sha512": "32c29a661f3d7858dca636ad"
+    },
+    {
+      "file": "arnabx-turbo-blitz.js",
+      "bytes": 5108,
+      "sha512": "418a43895167d3dc19e35417"
+    },
+    {
+      "file": "arnabx-ultra-hard.js",
+      "bytes": 2950,
+      "sha512": "ed455a593ab86fb4f49f962a"
+    },
+    {
+      "file": "arnabx-ultra-parallel-pool.js",
+      "bytes": 3927,
+      "sha512": "fd9da2f129b6d04ece0e5a0e"
+    },
+    {
+      "file": "arnabx-ultra-pro-worker.js",
+      "bytes": 9256,
+      "sha512": "52a7c4b38f59123fa5ccb854"
+    },
+    {
+      "file": "arnabx-uptime-observatory.js",
+      "bytes": 4587,
+      "sha512": "47db8fb633f4c760deaf3111"
+    },
+    {
+      "file": "arnabx-viral-engine.js",
+      "bytes": 4651,
+      "sha512": "fe4ff85ac8869cb3fbdc128d"
+    },
+    {
+      "file": "arnabx-watchdog.js",
+      "bytes": 1494,
+      "sha512": "2048c67c96d132d29a3842a5"
+    },
+    {
+      "file": "arnabx-web-audit.py",
+      "bytes": 5851,
+      "sha512": "0b3fd7914623c8d5dec52c71"
+    },
+    {
+      "file": "arnabx_10yr_deep_manifest.json",
+      "bytes": 38720,
+      "sha512": "30d0260efe6ee093fca702da"
+    },
+    {
+      "file": "arnabx_deep_telemetry.json",
+      "bytes": 521,
+      "sha512": "79b88419b32443e2d99d1718"
+    },
+    {
+      "file": "arnabx_global_manifest.json",
+      "bytes": 817,
+      "sha512": "6b307dbc8ddd40eeb7f68168"
+    },
+    {
+      "file": "arnabx_hyper_topology.json",
+      "bytes": 32248,
+      "sha512": "544c30a7029885ba6c8e8833"
+    },
+    {
+      "file": "arnabx_master_audit.json",
+      "bytes": 2208,
+      "sha512": "1ad0756ab6b75647bc7c4e2d"
+    },
+    {
+      "file": "arnabx_v1b_titanium_audit.json",
+      "bytes": 17901,
+      "sha512": "823372c301322e40170ffa19"
+    },
+    {
+      "file": "arnabx_v1q_quadrillion_manifest.json",
+      "bytes": 541,
+      "sha512": "50323d641de82982b56e02f1"
+    },
+    {
+      "file": "arnabx_v1s_sextillion_manifest.json",
+      "bytes": 25648,
+      "sha512": "fb10dd60af869a99b890515e"
+    },
+    {
+      "file": "arnabx_v1t_trillion_manifest.json",
+      "bytes": 20998,
+      "sha512": "97517bf155d06532928dd982"
+    },
+    {
+      "file": "arnabx_v20b_infinity_manifest.json",
+      "bytes": 20728,
+      "sha512": "aa476255a58295ec7791c379"
+    },
+    {
+      "file": "arnabx_v50m_ast_audit.json",
+      "bytes": 2400,
+      "sha512": "e0cc4bbbf101c4196f2ad6d6"
+    },
+    {
+      "file": "auto-image-repair.py",
+      "bytes": 3671,
+      "sha512": "607da3b5abe70ccc1fb7286f"
+    },
+    {
+      "file": "base64-codec.html",
+      "bytes": 303,
+      "sha512": "7ad988342552e5c7621c4315"
+    },
+    {
+      "file": "brick-neon.html",
+      "bytes": 288,
+      "sha512": "f2083d478c4d76399251a245"
+    },
+    {
+      "file": "ci_matrix.json",
+      "bytes": 1262,
+      "sha512": "3024b8cc5905dba27f716819"
+    },
+    {
+      "file": "color-palette.html",
+      "bytes": 288,
+      "sha512": "4e6d13fd32cf8de34d6da714"
+    },
+    {
+      "file": "cron-crontab-lab.html",
+      "bytes": 2999,
+      "sha512": "abf613b94d808b35cbe69f97"
+    },
+    {
+      "file": "css-grid-lab.html",
+      "bytes": 375,
+      "sha512": "6721e7cd66da3fde428ef882"
+    },
+    {
+      "file": "cyber-snake.html",
+      "bytes": 2573,
+      "sha512": "816b2305bd604beae4d9d1db"
+    },
+    {
+      "file": "diff-merge-engine.html",
+      "bytes": 2237,
+      "sha512": "e4320b70dfaf0ed25d7e1ac4"
+    },
+    {
+      "file": "google69d58d08ed1963bc.html",
+      "bytes": 54,
+      "sha512": "4a65ae1b47d78018ded14660"
+    },
+    {
+      "file": "graph-pathfinder.html",
+      "bytes": 2693,
+      "sha512": "dcc61a7cd0b1918d4f919c98"
+    },
+    {
+      "file": "graph.html",
+      "bytes": 24857,
+      "sha512": "f22aaeb08da967aab65569a3"
+    },
+    {
+      "file": "hmac-lab.html",
+      "bytes": 451,
+      "sha512": "7e3dabb232a65f594028652c"
+    },
+    {
+      "file": "index.html",
+      "bytes": 153086,
+      "sha512": "eb0a3156054e7c0f7630c460"
+    },
+    {
+      "file": "json-to-ts.html",
+      "bytes": 1851,
+      "sha512": "ff7113f606bb5c686d93e5f7"
+    },
+    {
+      "file": "jwt-forge.html",
+      "bytes": 2099,
+      "sha512": "8955efd66b02edbff8984b13"
+    },
+    {
+      "file": "manifest.json",
+      "bytes": 332,
+      "sha512": "98af47c2de0b8c9f333c286f"
+    },
+    {
+      "file": "marathon-worker.js",
+      "bytes": 3627,
+      "sha512": "09d68aa958cc80cff1623707"
+    },
+    {
+      "file": "markdown-pad.html",
+      "bytes": 288,
+      "sha512": "33f06371016192e96c425766"
+    },
+    {
+      "file": "memory-matrix.html",
+      "bytes": 2191,
+      "sha512": "2b8f056bc9abb6b1295988a2"
+    },
+    {
+      "file": "mesh_graph.json",
+      "bytes": 12241,
+      "sha512": "10751e42f1b7d85a7b7424f4"
+    },
+    {
+      "file": "mines-grid.html",
+      "bytes": 285,
+      "sha512": "1a9b1a88bf875e0f6e4a0370"
+    },
+    {
+      "file": "neon-pong.html",
+      "bytes": 2119,
+      "sha512": "373c656bfd0adf65f7622cc8"
+    },
+    {
+      "file": "password-vault.html",
+      "bytes": 3144,
+      "sha512": "af776d9dccb786ff05f84d09"
+    },
+    {
+      "file": "pomodoro-pro.html",
+      "bytes": 325,
+      "sha512": "7ee53cd299c43943527f760a"
+    },
+    {
+      "file": "qr-barcode-studio.html",
+      "bytes": 1649,
+      "sha512": "6208f7e46c90332ba5a7eb5e"
+    },
+    {
+      "file": "regex-live.html",
+      "bytes": 377,
+      "sha512": "30e8d7fc2eb5c5563254ecfa"
+    },
+    {
+      "file": "repair-broken-svg.py",
+      "bytes": 1165,
+      "sha512": "28df01b4d97515d2573f060c"
+    },
+    {
+      "file": "season10-rerun.js",
+      "bytes": 1661,
+      "sha512": "9ae005dc0f1af60eebee9ba4"
+    },
+    {
+      "file": "season11-long.js",
+      "bytes": 1636,
+      "sha512": "75df672c54664f9bbbc53851"
+    },
+    {
+      "file": "season12-long.js",
+      "bytes": 1254,
+      "sha512": "63027c2fd880e9f1da335352"
+    },
+    {
+      "file": "season13-long.js",
+      "bytes": 1033,
+      "sha512": "c355e9c11d13990efae24d3b"
+    },
+    {
+      "file": "season14-integration.js",
+      "bytes": 3840,
+      "sha512": "42708f5c3f4b70a327a670c0"
+    },
+    {
+      "file": "season15-integrity-audit.js",
+      "bytes": 4014,
+      "sha512": "de22e44eb9ef849c3ab0de92"
+    },
+    {
+      "file": "season2-engine.js",
+      "bytes": 16893,
+      "sha512": "bada4d13a81ea9ce92b35a52"
+    },
+    {
+      "file": "season2.html",
+      "bytes": 4548,
+      "sha512": "4ba9cd7ba3b915d429010044"
+    },
+    {
+      "file": "season3-engine.js",
+      "bytes": 16916,
+      "sha512": "a48a3709ecca31d5f4ba2b84"
+    },
+    {
+      "file": "season4-engine.js",
+      "bytes": 16916,
+      "sha512": "db39ff517fc641911c8a783c"
+    },
+    {
+      "file": "season5-auditor.js",
+      "bytes": 16967,
+      "sha512": "55a307793035a2027ebaabee"
+    },
+    {
+      "file": "season5-deep-forensic.js",
+      "bytes": 3310,
+      "sha512": "916dc84e75f57868e094cc29"
+    },
+    {
+      "file": "season6-engine.js",
+      "bytes": 16987,
+      "sha512": "a953f9e4b5e6d305a88c7931"
+    },
+    {
+      "file": "season7-observatory.js",
+      "bytes": 3910,
+      "sha512": "3ba7d7af85e9a0535426bc86"
+    },
+    {
+      "file": "season8-scanner.js",
+      "bytes": 5881,
+      "sha512": "4ee06fa97cc2ff0ac20c6189"
+    },
+    {
+      "file": "season9-live.js",
+      "bytes": 1736,
+      "sha512": "efe2f66f50e515085c800545"
+    },
+    {
+      "file": "showcase.html",
+      "bytes": 9012,
+      "sha512": "c5d56a339bf209f85687050a"
+    },
+    {
+      "file": "simon-pulse.html",
+      "bytes": 265,
+      "sha512": "d8680bd91e2dd57a99299068"
+    },
+    {
+      "file": "sql-designer.html",
+      "bytes": 2192,
+      "sha512": "a6c9af234afb8531e452d607"
+    },
+    {
+      "file": "status.html",
+      "bytes": 5766,
+      "sha512": "1e53a54a157b910516987af8"
+    },
+    {
+      "file": "svg-studio.html",
+      "bytes": 2357,
+      "sha512": "887c07335579799e3befba04"
+    },
+    {
+      "file": "sw.js",
+      "bytes": 953,
+      "sha512": "75fe7e9fbb7904dc94f89ce0"
+    },
+    {
+      "file": "tetris-mini.html",
+      "bytes": 286,
+      "sha512": "0b89d7577364e88396ac9ea6"
+    },
+    {
+      "file": "tools.html",
+      "bytes": 34996,
+      "sha512": "409fce74f08e01f9f1677678"
+    },
+    {
+      "file": "topology.json",
+      "bytes": 11043,
+      "sha512": "0465f42bcb96f584c9abae2f"
+    },
+    {
+      "file": "typing-pro.html",
+      "bytes": 297,
+      "sha512": "de7975de78164737e790a021"
+    },
+    {
+      "file": "unit-conv.html",
+      "bytes": 304,
+      "sha512": "2a1892e43b6ea5ea106bda51"
+    },
+    {
+      "file": "url-parser.html",
+      "bytes": 313,
+      "sha512": "2569e55026e5e5ce11015718"
+    },
+    {
+      "file": "uuid-forge.html",
+      "bytes": 290,
+      "sha512": "3b028f7ff4d3479e2be94760"
+    },
+    {
+      "file": "v3-hard-stress.js",
+      "bytes": 5519,
+      "sha512": "75663dec3dcc88b031ddc2f5"
+    },
+    {
+      "file": "verify-web-links.py",
+      "bytes": 1323,
+      "sha512": "071e599622006ba0c0d3e903"
+    },
+    {
+      "file": "wasm-hex-inspector.html",
+      "bytes": 2598,
+      "sha512": "825509c649b2ea04640b94fb"
+    },
+    {
+      "file": "worker.js",
+      "bytes": 510,
+      "sha512": "7fdc9699f4f120df3180556e"
+    }
+  ]
+}
