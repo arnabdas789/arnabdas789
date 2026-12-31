@@ -14,6 +14,8 @@
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
 | :--- | :--- | :--- | :--- |
+| **[Focus Zen Audio & Timer](https://arnabdas789.github.io/arnabdas789/focus-zen.html)** | Deep Work Pomodoro Timer + WebAudio Brown Noise | `WebAudio / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/focus-zen.html) |
+| **[16×16 Pixel Art Studio](https://arnabdas789.github.io/arnabdas789/pixel-forge.html)** | Interactive Sprite Grid Editor with 256px PNG Export | `Canvas / PNG` | [Live App →](https://arnabdas789.github.io/arnabdas789/pixel-forge.html) |
 | **[Screen & Audio Recorder Studio](https://arnabdas789.github.io/arnabdas789/screen-recorder.html)** | Browser MediaRecorder Screen Capture & .webm Export | `MediaRecorder` | [Live App →](https://arnabdas789.github.io/arnabdas789/screen-recorder.html) |
 | **[Star Defender Space Arcade](https://arnabdas789.github.io/arnabdas789/star-defender.html)** | Touch & Mouse 2D Space Shooter Arcade Game | `HTML5 Canvas` | [Live App →](https://arnabdas789.github.io/arnabdas789/star-defender.html) |
 | **[ATS Developer Resume Forge](https://arnabdas789.github.io/arnabdas789/resume-forge.html)** | Live Resume Builder & 1-Click PDF Exporter | `Print / PDF` | [Live App →](https://arnabdas789.github.io/arnabdas789/resume-forge.html) |
