@@ -1,4 +1,8 @@
-# Arnab Das (@arnabdas789) Web Projects
+# Arnab Das (@arnabdas789) — Open-Source Web Projects (53+ Live Apps)
+> Portfolio: https://arnabdas789.github.io/arnabdas789/
+> Directory: https://arnabdas789.github.io/arnabdas789/tools.html
+> Season 2 Studio: https://arnabdas789.github.io/arnabdas789/season2.html
+
 - [arnabx-micro-util-19](https://arnabdas789.github.io/arnabx-micro-util-19/): Lightweight lightweight developer string, hash, and JSON helper #19.
 - [arnabx-micro-util-20](https://arnabdas789.github.io/arnabx-micro-util-20/): Lightweight lightweight developer string, hash, and JSON helper #20.
 - [arnabx-eigen-power](https://arnabdas789.github.io/arnabx-eigen-power/): 🧮 Matrix Eigenvalue Power Solver
