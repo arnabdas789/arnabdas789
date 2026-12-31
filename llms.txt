@@ -1,8 +1,12 @@
-# Arnab Das (@arnabdas789) — Open-Source Web Projects (76+ Live Apps)
-> Portfolio: https://arnabdas789.github.io/arnabdas789/
-> Directory: https://arnabdas789.github.io/arnabdas789/tools.html
-> Season 2 Studio: https://arnabdas789.github.io/arnabdas789/season2.html
-
+# Arnab Das (@arnabdas789) Web Projects
+- [arnabx-lorenz-attractor](https://arnabdas789.github.io/arnabx-lorenz-attractor/): 🦋 Chaos Theory Lorenz Trajectory
+- [arnabx-nand-alu](https://arnabdas789.github.io/arnabx-nand-alu/): 🔌 4-Bit ALU Carry-Lookahead Adder
+- [arnabx-base58-bitcoin](https://arnabdas789.github.io/arnabx-base58-bitcoin/): 🪙 Cryptographic Base58Check Encoder
+- [arnabx-token-bucket](https://arnabdas789.github.io/arnabx-token-bucket/): 🪣 Distributed API Rate-Limiter Token Bucket Engine
+- [arnabx-yaml-json](https://arnabdas789.github.io/arnabx-yaml-json/): 🚀 Arnabx Yaml Json — Part of the 31-Pillar ArnabX Open-Source Ecosystem
+- [arnabx-uuid-lab](https://arnabdas789.github.io/arnabx-uuid-lab/): Bulk UUID v1/v4 generator, validator & cryptographic identifier studio
+- [arnabx-skip-list](https://arnabdas789.github.io/arnabx-skip-list/): 🪜 Probabilistic Multi-Level Skip List Analyzer
+- [arnabx-raft-consensus](https://arnabdas789.github.io/arnabx-raft-consensus/): 🗳️ Distributed Raft Leader Election & Quorum Simulator
 - [arnabx-lsm-memtable](https://arnabdas789.github.io/arnabx-lsm-memtable/): 💾 LSM-Tree MemTable & SSTable Compaction Engine
 - [arnabx-ip-subnet](https://arnabdas789.github.io/arnabx-ip-subnet/): CIDR notation, network mask, host range & broadcast telemetry tool
 - [arnabx-elliptic-curve](https://arnabdas789.github.io/arnabx-elliptic-curve/): 🔐 Elliptic Curve Cryptography Lab
@@ -73,9 +77,3 @@
 - [arnabx-html-escape](https://arnabdas789.github.io/arnabx-html-escape/): Safely escape raw HTML tags to prevent XSS in templates.
 - [arnabx-cron-preview](https://arnabdas789.github.io/arnabx-cron-preview/): Parse 5-field cron expressions into readable field breakdowns.
 - [arnabx-css-minifier](https://arnabdas789.github.io/arnabx-css-minifier/): Strip comments and extra whitespace from CSS stylesheets.
-- [arnabx-pr-sentinel](https://arnabdas789.github.io/arnabx-pr-sentinel/): ArnabX PR Sentinel — Automated Code Quality, Security & Pull Request Audit Engine
-- [arnabx-json-studio](https://arnabdas789.github.io/arnabx-json-studio/): 🧬 High-Speed JSON Formatter, Minifier, Size Analyzer & YAML Exporter
-- [arnabx-base64-codec](https://arnabdas789.github.io/arnabx-base64-codec/): Instant Client-Side Base64 & URI Encoder/Decoder
-- [arnabx-sha256-hasher](https://arnabdas789.github.io/arnabx-sha256-hasher/): Client-Side SHA-256 & SHA-512 Hash Studio
-- [arnabx-uuid-gen](https://arnabdas789.github.io/arnabx-uuid-gen/): Instant Cryptographic UUID v4 Generator
-- [arnabx-zk-vault-notes](https://arnabdas789.github.io/arnabx-zk-vault-notes/): ArnabX ZK Vault Notes — Client-Side Encrypted Zero-Knowledge Note & Secret Manager
