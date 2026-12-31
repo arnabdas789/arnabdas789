@@ -25,13 +25,13 @@
   <!-- Right Live Telemetry & Equalizer -->
   <text x="340" y="48" fill="#67e8f9" font-family="monospace" font-weight="800" font-size="13" letter-spacing="3">ARNABX NEURAL COMMAND // REAL-TIME ENGINE</text>
   <text x="340" y="84" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="30">CYBERNETIC ECOSYSTEM REACTOR</text>
-  <text x="1164" y="48" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="800" font-size="13">● SYNCED: 2026-12-30 23:36 UTC</text>
+  <text x="1164" y="48" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="800" font-size="13">● SYNCED: 2026-12-31 06:11 UTC</text>
 
   <!-- 4 Live KPI Boxes -->
   <g transform="translate(340,104)">
     <rect width="195" height="68" rx="12" fill="#07172e" stroke="#22d3ee" stroke-opacity="0.5"/>
     <text x="16" y="24" fill="#7dd3fc" font-family="monospace" font-size="11">REPOSITORIES</text>
-    <text x="16" y="52" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="24">141 LIVE</text>
+    <text x="16" y="52" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="24">142 LIVE</text>
 
     <rect x="210" width="195" height="68" rx="12" fill="#07172e" stroke="#c084fc" stroke-opacity="0.5"/>
     <text x="226" y="24" fill="#d8b4fe" font-family="monospace" font-size="11">GITHUB STARS</text>
@@ -51,149 +51,149 @@
     <rect x="36" y="196" width="584" height="104" rx="12" fill="#050f1f" stroke="#1e3a5f"/>
     <text x="50" y="216" fill="#94a3b8" font-family="monospace" font-size="11">LIVE NEURAL PULSE // CONTINUOUS COMMIT &amp; BUILD TELEMETRY</text>
     
-    <rect x="36" y="247" width="10" height="43" rx="3" fill="#22d3ee" fill-opacity="0.85">
-      <animate attributeName="height" values="43;69;43" dur="1.20s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="247;221;247" dur="1.20s" repeatCount="indefinite"/>
+    <rect x="36" y="246" width="10" height="44" rx="3" fill="#22d3ee" fill-opacity="0.85">
+      <animate attributeName="height" values="44;69;44" dur="1.20s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="246;221;246" dur="1.20s" repeatCount="indefinite"/>
     </rect>
-    <rect x="52" y="228" width="10" height="62" rx="3" fill="#c084fc" fill-opacity="0.85">
-      <animate attributeName="height" values="62;34;62" dur="1.55s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="228;256;228" dur="1.55s" repeatCount="indefinite"/>
+    <rect x="52" y="227" width="10" height="63" rx="3" fill="#c084fc" fill-opacity="0.85">
+      <animate attributeName="height" values="63;34;63" dur="1.55s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="227;256;227" dur="1.55s" repeatCount="indefinite"/>
     </rect>
-    <rect x="68" y="267" width="10" height="23" rx="3" fill="#34d399" fill-opacity="0.85">
-      <animate attributeName="height" values="23;63;23" dur="1.90s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="267;227;267" dur="1.90s" repeatCount="indefinite"/>
+    <rect x="68" y="266" width="10" height="24" rx="3" fill="#34d399" fill-opacity="0.85">
+      <animate attributeName="height" values="24;63;24" dur="1.90s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="266;227;266" dur="1.90s" repeatCount="indefinite"/>
     </rect>
-    <rect x="84" y="248" width="10" height="42" rx="3" fill="#22d3ee" fill-opacity="0.85">
-      <animate attributeName="height" values="42;28;42" dur="2.25s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="248;262;248" dur="2.25s" repeatCount="indefinite"/>
+    <rect x="84" y="247" width="10" height="43" rx="3" fill="#22d3ee" fill-opacity="0.85">
+      <animate attributeName="height" values="43;28;43" dur="2.25s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="247;262;247" dur="2.25s" repeatCount="indefinite"/>
     </rect>
-    <rect x="100" y="229" width="10" height="61" rx="3" fill="#c084fc" fill-opacity="0.85">
-      <animate attributeName="height" values="61;57;61" dur="2.60s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="229;233;229" dur="2.60s" repeatCount="indefinite"/>
+    <rect x="100" y="228" width="10" height="62" rx="3" fill="#c084fc" fill-opacity="0.85">
+      <animate attributeName="height" values="62;57;62" dur="2.60s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="228;233;228" dur="2.60s" repeatCount="indefinite"/>
     </rect>
-    <rect x="116" y="268" width="10" height="22" rx="3" fill="#34d399" fill-opacity="0.85">
-      <animate attributeName="height" values="22;22;22" dur="1.20s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="268;268;268" dur="1.20s" repeatCount="indefinite"/>
+    <rect x="116" y="267" width="10" height="23" rx="3" fill="#34d399" fill-opacity="0.85">
+      <animate attributeName="height" values="23;22;23" dur="1.20s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="267;268;267" dur="1.20s" repeatCount="indefinite"/>
     </rect>
-    <rect x="132" y="249" width="10" height="41" rx="3" fill="#22d3ee" fill-opacity="0.85">
-      <animate attributeName="height" values="41;51;41" dur="1.55s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="249;239;249" dur="1.55s" repeatCount="indefinite"/>
+    <rect x="132" y="248" width="10" height="42" rx="3" fill="#22d3ee" fill-opacity="0.85">
+      <animate attributeName="height" values="42;51;42" dur="1.55s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="248;239;248" dur="1.55s" repeatCount="indefinite"/>
     </rect>
-    <rect x="148" y="230" width="10" height="60" rx="3" fill="#c084fc" fill-opacity="0.85">
-      <animate attributeName="height" values="60;16;60" dur="1.90s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="230;274;230" dur="1.90s" repeatCount="indefinite"/>
+    <rect x="148" y="229" width="10" height="61" rx="3" fill="#c084fc" fill-opacity="0.85">
+      <animate attributeName="height" values="61;16;61" dur="1.90s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="229;274;229" dur="1.90s" repeatCount="indefinite"/>
     </rect>
-    <rect x="164" y="269" width="10" height="21" rx="3" fill="#34d399" fill-opacity="0.85">
-      <animate attributeName="height" values="21;45;21" dur="2.25s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="269;245;269" dur="2.25s" repeatCount="indefinite"/>
+    <rect x="164" y="268" width="10" height="22" rx="3" fill="#34d399" fill-opacity="0.85">
+      <animate attributeName="height" values="22;45;22" dur="2.25s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="268;245;268" dur="2.25s" repeatCount="indefinite"/>
     </rect>
-    <rect x="180" y="250" width="10" height="40" rx="3" fill="#22d3ee" fill-opacity="0.85">
-      <animate attributeName="height" values="40;74;40" dur="2.60s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="250;216;250" dur="2.60s" repeatCount="indefinite"/>
+    <rect x="180" y="249" width="10" height="41" rx="3" fill="#22d3ee" fill-opacity="0.85">
+      <animate attributeName="height" values="41;74;41" dur="2.60s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="249;216;249" dur="2.60s" repeatCount="indefinite"/>
     </rect>
-    <rect x="196" y="231" width="10" height="59" rx="3" fill="#c084fc" fill-opacity="0.85">
-      <animate attributeName="height" values="59;39;59" dur="1.20s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="231;251;231" dur="1.20s" repeatCount="indefinite"/>
+    <rect x="196" y="230" width="10" height="60" rx="3" fill="#c084fc" fill-opacity="0.85">
+      <animate attributeName="height" values="60;39;60" dur="1.20s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="230;251;230" dur="1.20s" repeatCount="indefinite"/>
     </rect>
-    <rect x="212" y="270" width="10" height="20" rx="3" fill="#34d399" fill-opacity="0.85">
-      <animate attributeName="height" values="20;68;20" dur="1.55s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="270;222;270" dur="1.55s" repeatCount="indefinite"/>
+    <rect x="212" y="269" width="10" height="21" rx="3" fill="#34d399" fill-opacity="0.85">
+      <animate attributeName="height" values="21;68;21" dur="1.55s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="269;222;269" dur="1.55s" repeatCount="indefinite"/>
     </rect>
-    <rect x="228" y="251" width="10" height="39" rx="3" fill="#22d3ee" fill-opacity="0.85">
-      <animate attributeName="height" values="39;33;39" dur="1.90s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="251;257;251" dur="1.90s" repeatCount="indefinite"/>
+    <rect x="228" y="250" width="10" height="40" rx="3" fill="#22d3ee" fill-opacity="0.85">
+      <animate attributeName="height" values="40;33;40" dur="1.90s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="250;257;250" dur="1.90s" repeatCount="indefinite"/>
     </rect>
-    <rect x="244" y="232" width="10" height="58" rx="3" fill="#c084fc" fill-opacity="0.85">
-      <animate attributeName="height" values="58;62;58" dur="2.25s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="232;228;232" dur="2.25s" repeatCount="indefinite"/>
+    <rect x="244" y="231" width="10" height="59" rx="3" fill="#c084fc" fill-opacity="0.85">
+      <animate attributeName="height" values="59;62;59" dur="2.25s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="231;228;231" dur="2.25s" repeatCount="indefinite"/>
     </rect>
-    <rect x="260" y="271" width="10" height="19" rx="3" fill="#34d399" fill-opacity="0.85">
-      <animate attributeName="height" values="19;27;19" dur="2.60s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="271;263;271" dur="2.60s" repeatCount="indefinite"/>
+    <rect x="260" y="270" width="10" height="20" rx="3" fill="#34d399" fill-opacity="0.85">
+      <animate attributeName="height" values="20;27;20" dur="2.60s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="270;263;270" dur="2.60s" repeatCount="indefinite"/>
     </rect>
-    <rect x="276" y="252" width="10" height="38" rx="3" fill="#22d3ee" fill-opacity="0.85">
-      <animate attributeName="height" values="38;56;38" dur="1.20s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="252;234;252" dur="1.20s" repeatCount="indefinite"/>
+    <rect x="276" y="251" width="10" height="39" rx="3" fill="#22d3ee" fill-opacity="0.85">
+      <animate attributeName="height" values="39;56;39" dur="1.20s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="251;234;251" dur="1.20s" repeatCount="indefinite"/>
     </rect>
-    <rect x="292" y="233" width="10" height="57" rx="3" fill="#c084fc" fill-opacity="0.85">
-      <animate attributeName="height" values="57;21;57" dur="1.55s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="233;269;233" dur="1.55s" repeatCount="indefinite"/>
+    <rect x="292" y="232" width="10" height="58" rx="3" fill="#c084fc" fill-opacity="0.85">
+      <animate attributeName="height" values="58;21;58" dur="1.55s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="232;269;232" dur="1.55s" repeatCount="indefinite"/>
     </rect>
-    <rect x="308" y="272" width="10" height="18" rx="3" fill="#34d399" fill-opacity="0.85">
-      <animate attributeName="height" values="18;50;18" dur="1.90s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="272;240;272" dur="1.90s" repeatCount="indefinite"/>
+    <rect x="308" y="271" width="10" height="19" rx="3" fill="#34d399" fill-opacity="0.85">
+      <animate attributeName="height" values="19;50;19" dur="1.90s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="271;240;271" dur="1.90s" repeatCount="indefinite"/>
     </rect>
-    <rect x="324" y="253" width="10" height="37" rx="3" fill="#22d3ee" fill-opacity="0.85">
-      <animate attributeName="height" values="37;15;37" dur="2.25s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="253;275;253" dur="2.25s" repeatCount="indefinite"/>
+    <rect x="324" y="252" width="10" height="38" rx="3" fill="#22d3ee" fill-opacity="0.85">
+      <animate attributeName="height" values="38;15;38" dur="2.25s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="252;275;252" dur="2.25s" repeatCount="indefinite"/>
     </rect>
-    <rect x="340" y="234" width="10" height="56" rx="3" fill="#c084fc" fill-opacity="0.85">
-      <animate attributeName="height" values="56;44;56" dur="2.60s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="234;246;234" dur="2.60s" repeatCount="indefinite"/>
+    <rect x="340" y="233" width="10" height="57" rx="3" fill="#c084fc" fill-opacity="0.85">
+      <animate attributeName="height" values="57;44;57" dur="2.60s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="233;246;233" dur="2.60s" repeatCount="indefinite"/>
     </rect>
-    <rect x="356" y="215" width="10" height="75" rx="3" fill="#34d399" fill-opacity="0.85">
-      <animate attributeName="height" values="75;73;75" dur="1.20s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="215;217;215" dur="1.20s" repeatCount="indefinite"/>
+    <rect x="356" y="272" width="10" height="18" rx="3" fill="#34d399" fill-opacity="0.85">
+      <animate attributeName="height" values="18;73;18" dur="1.20s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="272;217;272" dur="1.20s" repeatCount="indefinite"/>
     </rect>
-    <rect x="372" y="254" width="10" height="36" rx="3" fill="#22d3ee" fill-opacity="0.85">
-      <animate attributeName="height" values="36;38;36" dur="1.55s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="254;252;254" dur="1.55s" repeatCount="indefinite"/>
+    <rect x="372" y="253" width="10" height="37" rx="3" fill="#22d3ee" fill-opacity="0.85">
+      <animate attributeName="height" values="37;38;37" dur="1.55s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="253;252;253" dur="1.55s" repeatCount="indefinite"/>
     </rect>
-    <rect x="388" y="235" width="10" height="55" rx="3" fill="#c084fc" fill-opacity="0.85">
-      <animate attributeName="height" values="55;67;55" dur="1.90s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="235;223;235" dur="1.90s" repeatCount="indefinite"/>
+    <rect x="388" y="234" width="10" height="56" rx="3" fill="#c084fc" fill-opacity="0.85">
+      <animate attributeName="height" values="56;67;56" dur="1.90s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="234;223;234" dur="1.90s" repeatCount="indefinite"/>
     </rect>
-    <rect x="404" y="216" width="10" height="74" rx="3" fill="#34d399" fill-opacity="0.85">
-      <animate attributeName="height" values="74;32;74" dur="2.25s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="216;258;216" dur="2.25s" repeatCount="indefinite"/>
+    <rect x="404" y="215" width="10" height="75" rx="3" fill="#34d399" fill-opacity="0.85">
+      <animate attributeName="height" values="75;32;75" dur="2.25s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="215;258;215" dur="2.25s" repeatCount="indefinite"/>
     </rect>
-    <rect x="420" y="255" width="10" height="35" rx="3" fill="#22d3ee" fill-opacity="0.85">
-      <animate attributeName="height" values="35;61;35" dur="2.60s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="255;229;255" dur="2.60s" repeatCount="indefinite"/>
+    <rect x="420" y="254" width="10" height="36" rx="3" fill="#22d3ee" fill-opacity="0.85">
+      <animate attributeName="height" values="36;61;36" dur="2.60s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="254;229;254" dur="2.60s" repeatCount="indefinite"/>
     </rect>
-    <rect x="436" y="236" width="10" height="54" rx="3" fill="#c084fc" fill-opacity="0.85">
-      <animate attributeName="height" values="54;26;54" dur="1.20s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="236;264;236" dur="1.20s" repeatCount="indefinite"/>
+    <rect x="436" y="235" width="10" height="55" rx="3" fill="#c084fc" fill-opacity="0.85">
+      <animate attributeName="height" values="55;26;55" dur="1.20s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="235;264;235" dur="1.20s" repeatCount="indefinite"/>
     </rect>
-    <rect x="452" y="217" width="10" height="73" rx="3" fill="#34d399" fill-opacity="0.85">
-      <animate attributeName="height" values="73;55;73" dur="1.55s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="217;235;217" dur="1.55s" repeatCount="indefinite"/>
+    <rect x="452" y="216" width="10" height="74" rx="3" fill="#34d399" fill-opacity="0.85">
+      <animate attributeName="height" values="74;55;74" dur="1.55s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="216;235;216" dur="1.55s" repeatCount="indefinite"/>
     </rect>
-    <rect x="468" y="256" width="10" height="34" rx="3" fill="#22d3ee" fill-opacity="0.85">
-      <animate attributeName="height" values="34;20;34" dur="1.90s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="256;270;256" dur="1.90s" repeatCount="indefinite"/>
+    <rect x="468" y="255" width="10" height="35" rx="3" fill="#22d3ee" fill-opacity="0.85">
+      <animate attributeName="height" values="35;20;35" dur="1.90s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="255;270;255" dur="1.90s" repeatCount="indefinite"/>
     </rect>
-    <rect x="484" y="237" width="10" height="53" rx="3" fill="#c084fc" fill-opacity="0.85">
-      <animate attributeName="height" values="53;49;53" dur="2.25s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="237;241;237" dur="2.25s" repeatCount="indefinite"/>
+    <rect x="484" y="236" width="10" height="54" rx="3" fill="#c084fc" fill-opacity="0.85">
+      <animate attributeName="height" values="54;49;54" dur="2.25s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="236;241;236" dur="2.25s" repeatCount="indefinite"/>
     </rect>
-    <rect x="500" y="218" width="10" height="72" rx="3" fill="#34d399" fill-opacity="0.85">
-      <animate attributeName="height" values="72;14;72" dur="2.60s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="218;276;218" dur="2.60s" repeatCount="indefinite"/>
+    <rect x="500" y="217" width="10" height="73" rx="3" fill="#34d399" fill-opacity="0.85">
+      <animate attributeName="height" values="73;14;73" dur="2.60s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="217;276;217" dur="2.60s" repeatCount="indefinite"/>
     </rect>
-    <rect x="516" y="257" width="10" height="33" rx="3" fill="#22d3ee" fill-opacity="0.85">
-      <animate attributeName="height" values="33;43;33" dur="1.20s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="257;247;257" dur="1.20s" repeatCount="indefinite"/>
+    <rect x="516" y="256" width="10" height="34" rx="3" fill="#22d3ee" fill-opacity="0.85">
+      <animate attributeName="height" values="34;43;34" dur="1.20s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="256;247;256" dur="1.20s" repeatCount="indefinite"/>
     </rect>
-    <rect x="532" y="238" width="10" height="52" rx="3" fill="#c084fc" fill-opacity="0.85">
-      <animate attributeName="height" values="52;72;52" dur="1.55s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="238;218;238" dur="1.55s" repeatCount="indefinite"/>
+    <rect x="532" y="237" width="10" height="53" rx="3" fill="#c084fc" fill-opacity="0.85">
+      <animate attributeName="height" values="53;72;53" dur="1.55s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="237;218;237" dur="1.55s" repeatCount="indefinite"/>
     </rect>
-    <rect x="548" y="219" width="10" height="71" rx="3" fill="#34d399" fill-opacity="0.85">
-      <animate attributeName="height" values="71;37;71" dur="1.90s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="219;253;219" dur="1.90s" repeatCount="indefinite"/>
+    <rect x="548" y="218" width="10" height="72" rx="3" fill="#34d399" fill-opacity="0.85">
+      <animate attributeName="height" values="72;37;72" dur="1.90s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="218;253;218" dur="1.90s" repeatCount="indefinite"/>
     </rect>
-    <rect x="564" y="258" width="10" height="32" rx="3" fill="#22d3ee" fill-opacity="0.85">
-      <animate attributeName="height" values="32;66;32" dur="2.25s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="258;224;258" dur="2.25s" repeatCount="indefinite"/>
+    <rect x="564" y="257" width="10" height="33" rx="3" fill="#22d3ee" fill-opacity="0.85">
+      <animate attributeName="height" values="33;66;33" dur="2.25s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="257;224;257" dur="2.25s" repeatCount="indefinite"/>
     </rect>
-    <rect x="580" y="239" width="10" height="51" rx="3" fill="#c084fc" fill-opacity="0.85">
-      <animate attributeName="height" values="51;31;51" dur="2.60s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="239;259;239" dur="2.60s" repeatCount="indefinite"/>
+    <rect x="580" y="238" width="10" height="52" rx="3" fill="#c084fc" fill-opacity="0.85">
+      <animate attributeName="height" values="52;31;52" dur="2.60s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="238;259;238" dur="2.60s" repeatCount="indefinite"/>
     </rect>
-    <rect x="596" y="220" width="10" height="70" rx="3" fill="#34d399" fill-opacity="0.85">
-      <animate attributeName="height" values="70;60;70" dur="1.20s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="220;230;220" dur="1.20s" repeatCount="indefinite"/>
+    <rect x="596" y="219" width="10" height="71" rx="3" fill="#34d399" fill-opacity="0.85">
+      <animate attributeName="height" values="71;60;71" dur="1.20s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="219;230;219" dur="1.20s" repeatCount="indefinite"/>
     </rect>
   </g>
 </svg>
