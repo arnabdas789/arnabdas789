@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T06:27:10.271294+00:00",
-  "total_public_repos": 139,
+  "updated_at": "2026-12-31T17:15:26.744970+00:00",
+  "total_public_repos": 197,
   "total_stars": 55,
   "featured_projects": [
     {
@@ -657,56 +657,73 @@
       ]
     },
     {
-      "name": "arnabx-json-tree-viewer",
+      "name": "arnab78-cinematic",
       "stars": 0,
       "forks": 0,
       "language": "HTML",
-      "description": "Format, validate, and minify JSON payloads in the browser.",
-      "repo_url": "https://github.com/arnabdas789/arnabx-json-tree-viewer",
-      "demo_url": "https://arnabdas789.github.io/arnabx-json-tree-viewer/",
-      "topics": []
-    },
-    {
-      "name": "arnabx-color-contrast-pro",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "description": "Check foreground and background hex color contrast ratios instantly.",
-      "repo_url": "https://github.com/arnabdas789/arnabx-color-contrast-pro",
-      "demo_url": "https://arnabdas789.github.io/arnabx-color-contrast-pro/",
-      "topics": []
-    },
-    {
-      "name": "awesome-browser-dev-tools",
-      "stars": 0,
-      "forks": 0,
-      "language": "Web",
-      "description": "Curated list of zero-dependency browser-based developer utilities",
-      "repo_url": "https://github.com/arnabdas789/awesome-browser-dev-tools",
-      "demo_url": "https://arnabdas789.github.io/awesome-browser-dev-tools/",
+      "description": "Interactive cinematic web showcase and motion experience by Arnab Das",
+      "repo_url": "https://github.com/arnabdas789/arnab78-cinematic",
+      "demo_url": "https://arnabdas789.github.io/arnab78-cinematic/",
       "topics": [
-        "awesome",
-        "awesome-list",
         "developer-tools",
-        "html5",
         "javascript",
         "open-source",
         "web-app"
       ]
     },
     {
-      "name": "arnabx-glass-ui-studio",
+      "name": "arnabx-webaudio-synth",
       "stars": 0,
       "forks": 0,
       "language": "HTML",
-      "description": "Design frosted-glass CSS cards and copy clean CSS code.",
-      "repo_url": "https://github.com/arnabdas789/arnabx-glass-ui-studio",
-      "demo_url": "https://arnabdas789.github.io/arnabx-glass-ui-studio/",
+      "description": "Zero-dependency browser synthesizer powered by native WebAudio API oscillators.",
+      "repo_url": "https://github.com/arnabdas789/arnabx-webaudio-synth",
+      "demo_url": "https://arnabdas789.github.io/arnabx-webaudio-synth/",
       "topics": [
-        "css",
-        "generator",
-        "glassmorphism",
-        "ui-design"
+        "developer-tools",
+        "javascript",
+        "music",
+        "open-source",
+        "synthesizer",
+        "web-app",
+        "webaudio"
+      ]
+    },
+    {
+      "name": "arnabx-apex-ai-kernel",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "description": "Universal 100K AI Agents & 1M Skills Kernel for Claude, Codex & Gemini with TDD, Security & MLOps Enforcement",
+      "repo_url": "https://github.com/arnabdas789/arnabx-apex-ai-kernel",
+      "demo_url": "https://arnabdas789.github.io/arnabx-apex-ai-kernel/",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "gemini",
+        "javascript",
+        "mlops",
+        "multi-agent",
+        "security-architecture",
+        "tdd"
+      ]
+    },
+    {
+      "name": "arnabx-micro-util-893",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "description": "Autonomous lightweight developer string, hash, and JSON helper #893.",
+      "repo_url": "https://github.com/arnabdas789/arnabx-micro-util-893",
+      "demo_url": "https://arnabdas789.github.io/arnabx-micro-util-893/",
+      "topics": [
+        "css3",
+        "developer-tools",
+        "html5",
+        "javascript",
+        "open-source",
+        "web-app"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "repos": 142,
-  "missing_license": 2,
+  "repos": 200,
+  "missing_license": 0,
   "primes": 788059,
-  "elapsed": 25.88
+  "elapsed": 12.18
 }
