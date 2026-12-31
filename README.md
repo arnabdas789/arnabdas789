@@ -14,6 +14,8 @@
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
 | :--- | :--- | :--- | :--- |
+| **[Matrix & Programmer Calc](https://arnabdas789.github.io/arnabdas789/matrix-calc.html)** | 2×2 Matrix Determinant & DEC/HEX/BIN/OCT Studio | `Math / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/matrix-calc.html) |
+| **[Atmos Live Weather Hub](https://arnabdas789.github.io/arnabdas789/atmos-pulse.html)** | Real-Time Temperature, Humidity & Wind Telemetry | `Open-Meteo API` | [Live App →](https://arnabdas789.github.io/arnabdas789/atmos-pulse.html) |
 | **[Data Lens Chart Visualizer](https://arnabdas789.github.io/arnabdas789/data-lens.html)** | Instant CSV & JSON to HTML5 Canvas Chart Engine | `Canvas / Data` | [Live App →](https://arnabdas789.github.io/arnabdas789/data-lens.html) |
 | **[Developer Code Typing Arena](https://arnabdas789.github.io/arnabdas789/code-typer.html)** | Live WPM & Accuracy Coding Speed Benchmark | `JavaScript` | [Live App →](https://arnabdas789.github.io/arnabdas789/code-typer.html) |
 | **[CSS Layout Architect](https://arnabdas789.github.io/arnabdas789/layout-architect.html)** | Interactive Flexbox & Grid Visual CSS Generator | `CSS3 / UI` | [Live App →](https://arnabdas789.github.io/arnabdas789/layout-architect.html) |
