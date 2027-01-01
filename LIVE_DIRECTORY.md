@@ -1,5 +1,5 @@
-# 🌐 ArnabX Live Ecosystem Directory (208 Repositories)
-_Auto-maintained 24/7 • Last Sync: 2027-01-01 10:51 UTC_
+# 🌐 ArnabX Live Ecosystem Directory (200 Repositories)
+_Auto-maintained 24/7 • Last Sync: 2027-01-01 02:33 UTC_
 
 - **[arnabdas789](https://github.com/arnabdas789/arnabdas789)** (`HTML` • ★ 3) — Official Developer Portfolio & Live Directory of 60+ Browser Web Tools
 - **[arnab78](https://github.com/arnabdas789/arnab78)** (`HTML` • ★ 3) — My personal website and JavaScript games built with HTML CSS and JavaScript
@@ -34,14 +34,6 @@ _Auto-maintained 24/7 • Last Sync: 2027-01-01 10:51 UTC_
 - **[weather-app](https://github.com/arnabdas789/weather-app)** (`HTML` • ★ 1) — Live weather app with city search, built with HTML, CSS & JavaScript
 - **[nexus-dev-command-center](https://github.com/arnabdas789/nexus-dev-command-center)** (`HTML` • ★ 1) — All-in-one developer workspace with Pomodoro, weather, GitHub stats & music
 - **[github-readme-generator](https://github.com/arnabdas789/github-readme-generator)** (`HTML` • ★ 1) — Instant Markdown profile builder with Shields.io badges & analytics cards
-- **[awesome-wasm](https://github.com/arnabdas789/awesome-wasm)** (`Code` • ★ 0) — 😎 Curated list of awesome things regarding the WebAssembly (wasm) ecosystem.
-- **[arnabx-json-diff-viewer](https://github.com/arnabdas789/arnabx-json-diff-viewer)** (`HTML` • ★ 0) — Client-Side JSON Tree & Structural Diff Inspector
-- **[arnabx-css-clamp-gen](https://github.com/arnabdas789/arnabx-css-clamp-gen)** (`HTML` • ★ 0) — Responsive CSS Clamp() Fluid Typography Generator
-- **[anime-pilot](https://github.com/arnabdas789/anime-pilot)** (`Code` • ★ 0) — An anime character built from code in Clay Engine
-- **[arnabx-procedural-pilot](https://github.com/arnabdas789/arnabx-procedural-pilot)** (`HTML` • ★ 0) — Zero-dependency browser 3D procedural anime character studio with parametric coat lofting, spring physics, and shader eyes
-- **[arnabx-c23-forge](https://github.com/arnabdas789/arnabx-c23-forge)** (`Python` • ★ 0) — Zero-dependency C23 & C++23 compiler with compile-time plugins, JSON diagnostics, and live WebAssembly execution
-- **[arnabx-subnet-cidr-calc](https://github.com/arnabdas789/arnabx-subnet-cidr-calc)** (`HTML` • ★ 0) — IPv4 Subnet & CIDR Calculator
-- **[arnabx-cron-explainer](https://github.com/arnabdas789/arnabx-cron-explainer)** (`HTML` • ★ 0) — Visual Cron Expression Parser & Next-Run Simulator
 - **[arnabx-apex-ai-kernel](https://github.com/arnabdas789/arnabx-apex-ai-kernel)** (`HTML` • ★ 0) — Universal 100K AI Agents & 1M Skills Kernel for Claude, Codex & Gemini with TDD, Security & MLOps Enforcement
 - **[arnab78-cinematic](https://github.com/arnabdas789/arnab78-cinematic)** (`HTML` • ★ 0) — Interactive cinematic web showcase and motion experience by Arnab Das
 - **[arnabx-webaudio-synth](https://github.com/arnabdas789/arnabx-webaudio-synth)** (`HTML` • ★ 0) — Zero-dependency browser synthesizer powered by native WebAudio API oscillators.
