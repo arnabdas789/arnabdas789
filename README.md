@@ -19,7 +19,7 @@
 
 # Hi, I'm Arnab Das ([@arnabdas789](https://github.com/arnabdas789)) 👋
 
-**Full-Stack Web Developer** building fast, zero-dependency, client-side browser tools & open-source web applications.
+**Full-Stack Web Developer** ❤️ building fast, zero-dependency, client-side browser tools & open-source web applications.
 
 - 🌐 **Portfolio & Live Hub:** [https://arnabdas789.github.io/arnabdas789/](https://arnabdas789.github.io/arnabdas789/)
 - 🎬 **Cinematic Web Portfolio:** [Launch Cinematic Experience →](https://arnabdas789.github.io/arnab78-cinematic/)
