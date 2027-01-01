@@ -1,20 +1,17 @@
 # 🎯 Live Open-Source Contribution Targets (Auto-Updated by 100K Swarm)
 
-- **[davgross/homeless-in-slo-resource-guide]** [Add a subsection on how to get transcripts of past tax returns](https://github.com/davgross/homeless-in-slo-resource-guide/issues/577)
-- **[gabri83/rubber-duck]** [Add an OpenAI compatible brain](https://github.com/gabri83/rubber-duck/issues/2)
-- **[jeremyjia/Games]** [多人聊天室程序](https://github.com/jeremyjia/Games/issues/37)
-- **[Eshita-Badhe/PrepIQ]** [Add confirmation feedback before clearing all feedback entries](https://github.com/Eshita-Badhe/PrepIQ/issues/57)
-- **[Nirbhay71/Feel-your-project]** [Add a Next.js demo app](https://github.com/Nirbhay71/Feel-your-project/issues/9)
-- **[Eshita-Badhe/PrepIQ]** [Add keyboard support to the draggable calendar popup](https://github.com/Eshita-Badhe/PrepIQ/issues/56)
-- **[Eshita-Badhe/PrepIQ]** [Add unit tests for the dummy study plan generator](https://github.com/Eshita-Badhe/PrepIQ/issues/54)
-- **[Eshita-Badhe/PrepIQ]** [Add unit tests for username normalization logic](https://github.com/Eshita-Badhe/PrepIQ/issues/53)
-- **[Eshita-Badhe/PrepIQ]** [Extract and test password strength validation logic](https://github.com/Eshita-Badhe/PrepIQ/issues/52)
-- **[Eshita-Badhe/PrepIQ]** [Add clear reset and no-results behavior to News app filtering](https://github.com/Eshita-Badhe/PrepIQ/issues/51)
-- **[Eshita-Badhe/PrepIQ]** [Add keyboard support to desktop icons and Start menu program tiles](https://github.com/Eshita-Badhe/PrepIQ/issues/50)
-- **[hpoenixf/fundlix-eval]** [[Starter · Easy] Give reviewers a runnable glossary for native outcome versus Eval state](https://github.com/hpoenixf/fundlix-eval/issues/25)
+- **[LeoBernazzoli/co-op]** [Java: what a case of a switch names (case Circle c -> c.radius()) is not followed](https://github.com/LeoBernazzoli/co-op/issues/736)
+- **[berlinstold/euro-office-zotero-plugin]** [Translations: help wanted](https://github.com/berlinstold/euro-office-zotero-plugin/issues/8)
+- **[betterbohol/better-bohol]** [Fall back safely when the browser blocks storage in the admin](https://github.com/betterbohol/better-bohol/issues/82)
+- **[LeoBernazzoli/co-op]** [A Rust file that borrows a variable called `raw` is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/778)
+- **[LeoBernazzoli/co-op]** [A Python file with "lazy import" (Python 3.15) is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/777)
+- **[LeoBernazzoli/co-op]** [One Go method with type parameters of its own (Go 1.27), and nothing is told about its whole package](https://github.com/LeoBernazzoli/co-op/issues/776)
+- **[LeoBernazzoli/co-op]** [coop-server invite takes a web page, or two addresses in one, for the repository, and the person does not get in](https://github.com/LeoBernazzoli/co-op/issues/732)
+- **[LeoBernazzoli/co-op]** [In a git worktree, coop status says to delete .git/coop/client-id, and there is no such file](https://github.com/LeoBernazzoli/co-op/issues/734)
+- **[AGhaith/bardi]** [Translate the README into German](https://github.com/AGhaith/bardi/issues/415)
+- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://heritage.ecoledesponts.fr/ark:/12148/btv1b10484829h](https://github.com/stdlib-js/stdlib/issues/18129)
+- **[stdlib-js/stdlib]** [Fix broken Markdown link: http://www.moshier.net/#Cephes](https://github.com/stdlib-js/stdlib/issues/18128)
+- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/contributing/using_ai_tools.md](https://github.com/stdlib-js/stdlib/issues/18127)
 
 ## 🔍 Top Repositories Needing Topic/Description Boost
 
-- `anime-pilot` — Add description & GitHub topics for higher search discovery
-- `arnabx-zero-audit` — Add description & GitHub topics for higher search discovery
-- `awesome-wasm` — Add description & GitHub topics for higher search discovery
