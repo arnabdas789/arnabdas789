@@ -1,0 +1,28 @@
+name: ArnabX 24x7 Omega Worker
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  execute-omega-queue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run Omega Worker & Audit
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/arnabx_omega_worker.py
+      - name: Commit Verified Report & DB State
+        run: |
+          git config user.name "arnabx-omega-bot"
+          git config user.email "bot@arnabdas789.github.io"
+          git add DAILY_PRODUCTIVITY_REPORT.md data/omega_queue.db data/github_metrics.json
+          git commit -m "chore(omega): verified task batch & daily productivity audit" || exit 0
+          git push

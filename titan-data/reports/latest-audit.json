@@ -1,0 +1,371 @@
+{
+  "worker": "ARNABX TITAN REPAIR MASTER",
+  "created_at": "2026-12-30T16:08:29.047341+00:00",
+  "mode": "read_only",
+  "files_checked": 60,
+  "findings": [
+    {
+      "file": "scripts/apply_v100000_profile_upgrade.py",
+      "status": "readable",
+      "bytes": 12043,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/arnabx_titan_commander.py",
+      "status": "readable",
+      "bytes": 1809,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/arnabx_titan_repair_master.py",
+      "status": "readable",
+      "bytes": 1688,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/arnabx_titan_twin_verifier.py",
+      "status": "readable",
+      "bytes": 3020,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/arnabx_v2_ultra_repair.py",
+      "status": "readable",
+      "bytes": 15737,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/ast_topology_engine.py",
+      "status": "readable",
+      "bytes": 2384,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/build_mesh.py",
+      "status": "readable",
+      "bytes": 2471,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/build_v10000_part1.py",
+      "status": "readable",
+      "bytes": 9956,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/build_v10000_part2.py",
+      "status": "readable",
+      "bytes": 3206,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/build_v8000.py",
+      "status": "readable",
+      "bytes": 8405,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/build_v9000.py",
+      "status": "readable",
+      "bytes": 7037,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/fleet_ci_matrix.py",
+      "status": "readable",
+      "bytes": 5319,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/fleet_health_check.py",
+      "status": "readable",
+      "bytes": 2455,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/issue_hunter.py",
+      "status": "readable",
+      "bytes": 955,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/omni_v12000.py",
+      "status": "readable",
+      "bytes": 9514,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/render_hud_svg.py",
+      "status": "readable",
+      "bytes": 2958,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/render_v13_hud.py",
+      "status": "readable",
+      "bytes": 3858,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/season2_oss_impact.py",
+      "status": "readable",
+      "bytes": 5068,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/sync_ecosystem.py",
+      "status": "readable",
+      "bytes": 4589,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/sync_mentions.py",
+      "status": "readable",
+      "bytes": 9181,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/sync_v7000.py",
+      "status": "readable",
+      "bytes": 10172,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/titan_omega_build.py",
+      "status": "readable",
+      "bytes": 2590,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/update_ecosystem.py",
+      "status": "readable",
+      "bytes": 1420,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/update_readme.py",
+      "status": "readable",
+      "bytes": 1097,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/update_telemetry.py",
+      "status": "readable",
+      "bytes": 675,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/upgrade_web.py",
+      "status": "readable",
+      "bytes": 5687,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v100000_infinity_overhaul.py",
+      "status": "readable",
+      "bytes": 12098,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v100b_final_omega_engine.py",
+      "status": "readable",
+      "bytes": 11113,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v10m_genesis_hypercore.py",
+      "status": "readable",
+      "bytes": 14613,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v14000_week_overhaul.py",
+      "status": "readable",
+      "bytes": 11277,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v15000_month_overhaul.py",
+      "status": "readable",
+      "bytes": 11282,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v1b_titanium_singularity.py",
+      "status": "readable",
+      "bytes": 21141,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v1m_10year_magnum_opus.py",
+      "status": "readable",
+      "bytes": 17430,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v1q_quadrillion_engine.py",
+      "status": "readable",
+      "bytes": 14713,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v1s_sextillion_engine.py",
+      "status": "readable",
+      "bytes": 18172,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v1t_trillion_zero_sleep_engine.py",
+      "status": "readable",
+      "bytes": 16327,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v1z_100k_swarm_engine.py",
+      "status": "readable",
+      "bytes": 7346,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v1z_autonomous_growth_daemon.py",
+      "status": "readable",
+      "bytes": 9048,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v1z_autonomous_maintainer.py",
+      "status": "readable",
+      "bytes": 3185,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v20000_year_singularity.py",
+      "status": "readable",
+      "bytes": 14634,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v20b_stage1_history_compiler.py",
+      "status": "readable",
+      "bytes": 16069,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v250000_quantum_singularity.py",
+      "status": "readable",
+      "bytes": 11514,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v260000_portal_upgrade.py",
+      "status": "readable",
+      "bytes": 3893,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v300000_singularity_overdrive.py",
+      "status": "readable",
+      "bytes": 6158,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v400000_terminal_overdrive.py",
+      "status": "readable",
+      "bytes": 4603,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/v50m_cosmic_compute_overhaul.py",
+      "status": "readable",
+      "bytes": 16625,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_100k_organic_growth.py",
+      "status": "readable",
+      "bytes": 5800,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_100k_titan_growth.py",
+      "status": "readable",
+      "bytes": 5211,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_alpha_security_auditor.py",
+      "status": "readable",
+      "bytes": 2716,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_apex_supervisor.py",
+      "status": "readable",
+      "bytes": 5896,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_beta_trend_radar.py",
+      "status": "readable",
+      "bytes": 2729,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_delta_portfolio_syncer.py",
+      "status": "readable",
+      "bytes": 2274,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_epsilon_network_graph.py",
+      "status": "readable",
+      "bytes": 2595,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_gamma_readme_architect.py",
+      "status": "readable",
+      "bytes": 5367,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_hyperion_parallel_engine.py",
+      "status": "readable",
+      "bytes": 6163,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_omega_project_factory.py",
+      "status": "readable",
+      "bytes": 5133,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_omni_architect.py",
+      "status": "readable",
+      "bytes": 6695,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_sovereign_architect.py",
+      "status": "readable",
+      "bytes": 6629,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_titan_multi_project_upgrader.py",
+      "status": "readable",
+      "bytes": 5632,
+      "repair_required": false
+    },
+    {
+      "file": "scripts/worker_zeta_growth_booster.py",
+      "status": "readable",
+      "bytes": 2942,
+      "repair_required": false
+    }
+  ],
+  "automatic_repairs": 0,
+  "existing_files_modified": false,
+  "approval_required_before_any_repair": true
+}

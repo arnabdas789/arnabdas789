@@ -1,0 +1,15 @@
+{
+  "worker_id": "titan-d76e735b7e18",
+  "role": "test-planner",
+  "purpose": "Create test plans without changing production code",
+  "created_at": "2026-12-30T16:07:35.338655+00:00",
+  "status": "proposal_only",
+  "permissions": [
+    "read_repository",
+    "write_own_proposal"
+  ],
+  "may_modify_existing_workers": false,
+  "may_delete_files": false,
+  "may_execute_generated_code": false,
+  "requires_human_approval_for_activation": true
+}
