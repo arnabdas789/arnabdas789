@@ -27,6 +27,6 @@ jobs:
           git config user.email "bot@arnabdas789.github.io"
           git fetch origin main
           git reset --soft origin/main
-          git add DAILY_PRODUCTIVITY_REPORT.md data/github_metrics.json
+          git add -f DAILY_PRODUCTIVITY_REPORT.md data/github_metrics.json
           git commit -m "chore(omega): verified task batch & daily productivity audit" || exit 0
           git push origin main
