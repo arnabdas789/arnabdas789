@@ -80,3 +80,7 @@ ultra-pro-logs/
 ultra-pro-reports/
 v3-hard-reports/
 web-audit-reports/
+
+.backup/
+.cache/
+.sandbox_test/
