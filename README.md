@@ -1,10 +1,10 @@
-<p align="center"><img src="./assets/raytraced-banner.svg?v=1798812574" width="100%"/></p>
-<p align="center"><img src="./assets/achievements-bar.svg?v=1798812574" width="100%"/></p>
-<p align="center"><img src="./assets/procedural-terrain-city.svg?v=1798812574" width="100%"/></p>
-<p align="center"><img src="./assets/physics-galaxy.svg?v=1798812574" width="100%"/></p>
-<p align="center"><img src="./assets/commit-heatmap-dna.svg?v=1798812574" width="100%"/></p>
+<p align="center"><img src="./assets/raytraced-banner.svg?v=1798812629" width="100%"/></p>
+<p align="center"><img src="./assets/achievements-bar.svg?v=1798812629" width="100%"/></p>
+<p align="center"><img src="./assets/procedural-terrain-city.svg?v=1798812629" width="100%"/></p>
+<p align="center"><img src="./assets/physics-galaxy.svg?v=1798812629" width="100%"/></p>
+<p align="center"><img src="./assets/commit-heatmap-dna.svg?v=1798812629" width="100%"/></p>
 
-### 🛡️ Merkle-Verified Repository Leaderboard (`Root: c69d4dc6be340bb2...`)
+### 🛡️ Merkle-Verified Repository Leaderboard (`Root: 493f9d91c3835de5...`)
 
 | Repository | Architecture | Stars | Health |
 | :--- | :--- | :---: | :---: |
@@ -24,4 +24,4 @@
 | [**notes-app**](https://github.com/arnabdas789/notes-app) | Notes app, save notes in browser, built with HTML, | ⭐ 1 | **100/100** |
 | [**pomodoro-timer**](https://github.com/arnabdas789/pomodoro-timer) | Pomodoro timer, 25 min focus 5 min break, built wi | ⭐ 1 | **100/100** |
 
-<p align="center"><sub>10-Part Sovereign Quantum Engine • AST + Raytracer + N-Body Physics + Merkle Proof • 01 Jan 2027 • 07:39 PM IST</sub></p>
+<p align="center"><sub>10-Part Sovereign Quantum Engine • AST + Raytracer + N-Body Physics + Merkle Proof • 01 Jan 2027 • 07:40 PM IST</sub></p>
