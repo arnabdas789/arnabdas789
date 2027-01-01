@@ -126,6 +126,7 @@ async def worker_loop(worker_id: int, conn: sqlite3.Connection, batch_limit: int
     return completed_count
 
 def track_github_stars_forks():
+    import urllib.request
     prev = {"stars": 0, "forks": 0}
     if os.path.exists(METRICS_PATH):
         try:
@@ -133,23 +134,33 @@ def track_github_stars_forks():
                 prev = json.load(f)
         except Exception:
             pass
-    res = subprocess.run(
-        f"gh api users/{GITHUB_USER}/repos --paginate --slurp --jq '[.[][] | {{s: .stargazers_count, f: .forks_count}}]'",
-        shell=True, capture_output=True, text=True
-    )
-    if res.returncode == 0 and res.stdout.strip():
-        try:
-            items = json.loads(res.stdout)
-            stars = sum(x.get("s", 0) for x in items)
-            forks = sum(x.get("f", 0) for x in items)
-            delta_s = stars - prev.get("stars", stars)
-            delta_f = forks - prev.get("forks", forks)
-            with open(METRICS_PATH, "w") as f:
-                json.dump({"stars": stars, "forks": forks, "updated": datetime.now(timezone.utc).isoformat()}, f)
-            return stars, forks, delta_s, delta_f
-        except Exception:
-            pass
-    return prev.get("stars", 0), prev.get("forks", 0), 0, 0
+    stars, forks, page = 0, 0, 1
+    token = os.getenv("GITHUB_TOKEN", "")
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "ArnabX-Omega-Worker"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    try:
+        while True:
+            url = f"https://github.com{GITHUB_USER}/repos?per_page=100&page={page}"
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                items = json.loads(resp.read().decode())
+            if not items:
+                break
+            stars += sum(x.get("stargazers_count", 0) for x in items)
+            forks += sum(x.get("forks_count", 0) for x in items)
+            if len(items) < 100:
+                break
+            page += 1
+        delta_s = stars - prev.get("stars", stars)
+        delta_f = forks - prev.get("forks", forks)
+        with open(METRICS_PATH, "w") as f:
+            json.dump({"stars": stars, "forks": forks, "updated": datetime.now(timezone.utc).isoformat()}, f)
+        return stars, forks, delta_s, delta_f
+    except Exception:
+        with open(METRICS_PATH, "w") as f:
+            json.dump(prev, f)
+        return prev.get("stars", 0), prev.get("forks", 0), 0, 0
 
 def generate_daily_report(conn: sqlite3.Connection):
     cur = conn.cursor()

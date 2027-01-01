@@ -17,7 +17,6 @@ jobs:
           python-version: '3.11'
       - name: Run Omega Worker & Audit
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/arnabx_omega_worker.py
       - name: Commit Verified Report & Metrics
@@ -27,6 +26,7 @@ jobs:
           git config user.email "bot@arnabdas789.github.io"
           git fetch origin main
           git reset --soft origin/main
-          git add -f DAILY_PRODUCTIVITY_REPORT.md data/github_metrics.json
+          git add -f DAILY_PRODUCTIVITY_REPORT.md
+          [ -f data/github_metrics.json ] && git add -f data/github_metrics.json
           git commit -m "chore(omega): verified task batch & daily productivity audit" || exit 0
           git push origin main
