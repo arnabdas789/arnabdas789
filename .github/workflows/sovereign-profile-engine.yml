@@ -1,4 +1,4 @@
-name: Sovereign 8-Part 10x Profile Engine
+name: Sovereign 10-Part Quantum Engine
 
 on:
   push:
@@ -6,7 +6,7 @@ on:
     paths-ignore:
       - 'README.md'
       - 'assets/**'
-      - 'data/sovereign_cache.json'
+      - 'data/**'
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
@@ -15,24 +15,24 @@ permissions:
   contents: write
 
 jobs:
-  build-8part-profile:
+  quantum-profile:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Run 8-Part Sovereign Profile Generator with Auto-Retry
+      - name: Run 10-Part Quantum Engine (Self-Healing + Checkpoint Resume)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_ACCOUNTS: arnabdas789
+          GH_USER: arnabdas789
         run: |
-          for i in 1 2 3; do
-            python3 scripts/build_sovereign_profile.py && break || sleep 10
+          for attempt in 1 2 3; do
+            python3 scripts/sovereign_10x_quantum.py && break || sleep 10
           done
-      - name: Commit & Push All 8-Part Assets
+      - name: Commit & Push Quantum Assets
         run: |
           git config user.name "arnabdas789"
           git config user.email "okoho190@gmail.com"
-          git add assets/isometric-3d-city.svg assets/achievements-bar.svg assets/commit-heatmap-dna.svg assets/repo-galaxy-map.svg data/sovereign_cache.json README.md
-          git diff --staged --quiet || (git commit -m "chore(auto): sync 8-part 3D city, IST heatmap & galaxy map [skip ci]" && git push)
+          git add assets/raytraced-banner.svg assets/procedural-terrain-city.svg assets/physics-galaxy.svg data/quantum_cache_arnabdas789.json README.md
+          git diff --staged --quiet || (git commit -m "chore(quantum): update raytraced banner, terrain city & physics galaxy [skip ci]" && git push)
