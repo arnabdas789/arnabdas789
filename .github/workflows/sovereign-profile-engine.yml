@@ -1,4 +1,4 @@
-name: Sovereign 10x Profile Engine
+name: Sovereign 8-Part 10x Profile Engine
 
 on:
   push:
@@ -15,14 +15,14 @@ permissions:
   contents: write
 
 jobs:
-  build-10x-profile:
+  build-8part-profile:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Run 10x GraphQL & Pure-Math SVG Engine
+      - name: Run 8-Part Sovereign Profile Generator with Auto-Retry
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_ACCOUNTS: arnabdas789
@@ -30,9 +30,9 @@ jobs:
           for i in 1 2 3; do
             python3 scripts/build_sovereign_profile.py && break || sleep 10
           done
-      - name: Commit & Push Updated Profile
+      - name: Commit & Push All 8-Part Assets
         run: |
           git config user.name "arnabdas789"
           git config user.email "okoho190@gmail.com"
-          git add assets/isometric-3d-city.svg assets/commit-heatmap-dna.svg assets/repo-galaxy-map.svg data/sovereign_cache.json README.md
-          git diff --staged --quiet || (git commit -m "chore(auto): update 3D city, DNA heatmap & galaxy map [skip ci]" && git push)
+          git add assets/isometric-3d-city.svg assets/achievements-bar.svg assets/commit-heatmap-dna.svg assets/repo-galaxy-map.svg data/sovereign_cache.json README.md
+          git diff --staged --quiet || (git commit -m "chore(auto): sync 8-part 3D city, IST heatmap & galaxy map [skip ci]" && git push)

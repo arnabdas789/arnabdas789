@@ -1,32 +1,33 @@
 <svg width="860" height="175" viewBox="0 0 860 175" fill="none" xmlns="http://www.w3.org/2000/svg">
   <rect x="2" y="2" width="856" height="171" rx="16" fill="#070B14" stroke="#1E293B" stroke-width="2"/>
-  <text x="28" y="34" fill="#38BDF8" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="2">ARNABX // VERIFIED TROPHY VAULT</text>
-  <line x1="28" y1="46" x2="832" y2="46" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="26" y="33" fill="#34D399" font-family="monospace" font-size="12" font-weight="bold">API-VERIFIED TROPHY VAULT // LIVE GRAPHQL AUDIT</text>
+  <text x="834" y="33" text-anchor="end" fill="#64748B" font-family="monospace" font-size="11">0 MERGED PRs • 55 STARS</text>
+  <line x1="26" y1="45" x2="834" y2="45" stroke="#1E293B" stroke-width="1.5"/>
 
-  <circle cx="90" cy="102" r="35" fill="#0F172A" stroke="#E2E8F0" stroke-width="3"/>
-  <path d="M77 107 C79 91, 91 83, 100 82 C96 91, 96 99, 101 107 Z" fill="#F8FAFC"/>
-  <path d="M70 112 Q80 107 90 112 T110 112" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" fill="none"/>
-  <rect x="103" y="116" width="30" height="18" rx="9" fill="#E2E8F0"/>
-  <text x="118" y="129" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="11" font-weight="bold">x3</text>
-  <text x="90" y="154" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="11" font-weight="bold">PULL SHARK</text>
+  <circle cx="95" cy="100" r="34" fill="#0F172A" stroke="#E2E8F0" stroke-width="3"/>
+  <path d="M82 105 C84 89, 96 81, 105 80 C101 89, 101 97, 106 105 Z" fill="#F8FAFC"/>
+  <path d="M75 110 Q85 105 95 110 T115 110" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <rect x="108" y="114" width="32" height="18" rx="9" fill="#E2E8F0"/>
+  <text x="124" y="127" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="11" font-weight="bold">LOCKED</text>
+  <text x="95" y="153" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="11" font-weight="bold">PULL SHARK</text>
 
-  <circle cx="290" cy="102" r="35" fill="#0F172A" stroke="#4ADE80" stroke-width="3"/>
-  <path d="M272 110 C272 93, 290 85, 308 94 C308 111, 290 119, 272 110 Z" stroke="#F8FAFC" stroke-width="2.5" fill="#1E293B"/>
-  <circle cx="283" cy="103" r="5" fill="#4ADE80"/>
-  <circle cx="297" cy="101" r="5" fill="#4ADE80"/>
-  <rect x="303" y="116" width="30" height="18" rx="9" fill="#4ADE80"/>
-  <text x="318" y="129" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="11" font-weight="bold">x3</text>
-  <text x="290" y="154" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="11" font-weight="bold">PAIR DEV</text>
+  <circle cx="295" cy="100" r="34" fill="#0F172A" stroke="#4ADE80" stroke-width="3"/>
+  <path d="M277 108 C277 91, 295 83, 313 92 C313 109, 295 117, 277 108 Z" stroke="#F8FAFC" stroke-width="2.5" fill="#1E293B"/>
+  <circle cx="288" cy="101" r="5" fill="#4ADE80"/>
+  <circle cx="302" cy="99" r="5" fill="#4ADE80"/>
+  <rect x="304" y="114" width="44" height="18" rx="9" fill="#4ADE80"/>
+  <text x="326" y="127" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="10" font-weight="bold">ACTIVE</text>
+  <text x="295" y="153" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="11" font-weight="bold">PAIR DEV</text>
 
-  <polygon points="500,67 533,83 533,121 500,137 467,121 467,83" fill="#0F172A" stroke="#38BDF8" stroke-width="3"/>
-  <circle cx="488" cy="89" r="4" fill="#E0F2FE"/>
-  <polygon points="476,116 496,90 509,106 516,97 525,116" fill="#38BDF8"/>
-  <polygon points="496,90 490,98 496,100 501,97" fill="#F8FAFC"/>
-  <text x="500" y="154" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="bold">CODE VAULT</text>
+  <polygon points="500,66 533,82 533,118 500,134 467,118 467,82" fill="#0F172A" stroke="#38BDF8" stroke-width="3"/>
+  <path d="M488 102 L497 111 L514 91" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="510" y="114" width="44" height="18" rx="9" fill="#38BDF8"/>
+  <text x="532" y="127" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="10" font-weight="bold">YOLO</text>
+  <text x="500" y="153" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="bold">FAST MERGE</text>
 
-  <circle cx="710" cy="102" r="35" fill="#271C04" stroke="#FACC15" stroke-width="3"/>
-  <polygon points="710,81 716,94 730,96 720,106 722,120 710,113 698,120 700,106 690,96 704,94" fill="#FACC15"/>
-  <rect x="723" y="116" width="30" height="18" rx="9" fill="#FACC15"/>
-  <text x="738" y="129" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="11" font-weight="bold">x4</text>
-  <text x="710" y="154" text-anchor="middle" fill="#FDE047" font-family="monospace" font-size="11" font-weight="bold">STARSTRUCK</text>
+  <circle cx="710" cy="100" r="34" fill="#271C04" stroke="#FACC15" stroke-width="3"/>
+  <polygon points="710,79 716,92 730,94 720,104 722,118 710,111 698,118 700,104 690,94 704,92" fill="#FACC15"/>
+  <rect x="721" y="114" width="38" height="18" rx="9" fill="#FACC15"/>
+  <text x="740" y="127" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="10" font-weight="bold">x1</text>
+  <text x="710" y="153" text-anchor="middle" fill="#FDE047" font-family="monospace" font-size="11" font-weight="bold">STARSTRUCK</text>
 </svg>
