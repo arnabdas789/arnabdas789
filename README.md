@@ -29,6 +29,22 @@
 
 <p align="center"><img src="./assets/raytraced-1080p.png" alt="1920x1080 Raytraced Render" width="100%"/></p>
 
+
+### 🌌 Extreme 7-Stage Quantum Compute Proof (`Completed in 459.45s • Checkpoint-Verified`)
+
+| Stage | Extreme Workload | Verified Output / Proof |
+| :--- | :--- | :--- |
+| **01** | **Monte-Carlo Path Tracer (`1,000` SPP)** | [assets/pathtraced-1000spp.png](./assets/pathtraced-1000spp.png) (`5.41s`) |
+| **02** | **Mandelbrot 8K Deep Zoom (`7680×4320`, `10k` iter)** | [assets/mandelbrot-8k-zoom.png](./assets/mandelbrot-8k-zoom.png) (`33,173,184` escaped px) |
+| **03** | **$\pi$ Chudnovsky (`10,00,000` Digits)** | Tail: `...22090106105779458151` • SHA-256: `130203eb055a962b...` |
+| **04** | **5,000-Star N-Body Physics Galaxy** | `5,000` interacting stars simulated (`1.06s`) |
+| **05** | **10 Crore (`100,000,000`) SHA-256 Chain** | `fe70126673ce8806c2dbaac5...` (`10M`-step checkpoints) |
+| **06** | **Full Commit-by-Commit Tree Audit** | `1,756` commits • `7,946` Git objects |
+| **07** | **Unified 20,000-Frame Cine-Canvas** | [assets/unified-20k-cine.svg](./assets/unified-20k-cine.svg) (DNA + 365d City + 5k Galaxy) |
+
+<p align="center"><img src="./assets/unified-20k-cine.svg" alt="Unified 20,000-Frame Cine-Canvas" width="100%"/></p>
+<p align="center"><img src="./assets/pathtraced-1000spp.png" alt="1000 SPP Path Traced Render" width="49%"/> <img src="./assets/mandelbrot-8k-zoom.png" alt="8K Mandelbrot Deep Zoom" width="49%"/></p>
+
 ### 🛡️ Merkle-Verified Repository Leaderboard (`Root: 493f9d91c3835de5...`)
 
 | Repository | Architecture | Stars | Health |

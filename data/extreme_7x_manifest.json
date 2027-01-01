@@ -1,0 +1,39 @@
+{
+  "synced_ist": "01 Jan 2027 \u2022 08:02 PM IST",
+  "total_runtime_sec": 459.45,
+  "part1_pathtracer": {
+    "sec": 5.41,
+    "spp": 1000,
+    "res": "960x320"
+  },
+  "part2_mandelbrot_8k": {
+    "sec": 313.14,
+    "virtual_8k_pixels": 33177600,
+    "max_iter": 10000,
+    "escaped_8k": 33173184
+  },
+  "part3_pi_1m_digits": {
+    "sec": 24.44,
+    "digits": 1000000,
+    "tail_20": "22090106105779458151",
+    "sha256": "130203eb055a962b8441af76c22b75627ec18c672a485904e567f59251e8ee18"
+  },
+  "part4_galaxy_5k_stars": {
+    "sec": 1.06,
+    "stars": 5000
+  },
+  "part5_hash_chain_100m": {
+    "sec": 114.9,
+    "rounds": 100000000,
+    "final_hash": "fe70126673ce8806c2dbaac56bc8f5e4c06ee071740e5c421f6ea8fb5e46c128"
+  },
+  "part6_all_commits_audit": {
+    "sec": 0.46,
+    "commits_audited": 1756,
+    "total_git_objects": 7946
+  },
+  "part7_unified_20k_cine": {
+    "sec": 0.03,
+    "frames": 20000
+  }
+}
