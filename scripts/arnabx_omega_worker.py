@@ -7,7 +7,7 @@ import subprocess
 import time
 from datetime import datetime, timezone
 
-BASE_DIR = os.path.expanduser("~/arnabx-titan-twin-build")
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB_PATH = os.path.join(BASE_DIR, "data", "omega_queue.db")
 REPORT_PATH = os.path.join(BASE_DIR, "DAILY_PRODUCTIVITY_REPORT.md")
 METRICS_PATH = os.path.join(BASE_DIR, "data", "github_metrics.json")

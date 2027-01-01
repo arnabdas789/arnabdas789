@@ -19,10 +19,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/arnabx_omega_worker.py
-      - name: Commit Verified Report & DB State
+      - name: Commit Verified Report & Metrics
         run: |
           git config user.name "arnabx-omega-bot"
           git config user.email "bot@arnabdas789.github.io"
-          git add DAILY_PRODUCTIVITY_REPORT.md data/omega_queue.db data/github_metrics.json
+          git add DAILY_PRODUCTIVITY_REPORT.md data/github_metrics.json
           git commit -m "chore(omega): verified task batch & daily productivity audit" || exit 0
           git push
