@@ -1,17 +1,20 @@
 # 🎯 Live Open-Source Contribution Targets (Auto-Updated by 100K Swarm)
 
-- **[LeoBernazzoli/co-op]** [Java: what a case of a switch names (case Circle c -> c.radius()) is not followed](https://github.com/LeoBernazzoli/co-op/issues/736)
-- **[berlinstold/euro-office-zotero-plugin]** [Translations: help wanted](https://github.com/berlinstold/euro-office-zotero-plugin/issues/8)
-- **[betterbohol/better-bohol]** [Fall back safely when the browser blocks storage in the admin](https://github.com/betterbohol/better-bohol/issues/82)
-- **[LeoBernazzoli/co-op]** [A Rust file that borrows a variable called `raw` is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/778)
-- **[LeoBernazzoli/co-op]** [A Python file with "lazy import" (Python 3.15) is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/777)
-- **[LeoBernazzoli/co-op]** [One Go method with type parameters of its own (Go 1.27), and nothing is told about its whole package](https://github.com/LeoBernazzoli/co-op/issues/776)
-- **[LeoBernazzoli/co-op]** [coop-server invite takes a web page, or two addresses in one, for the repository, and the person does not get in](https://github.com/LeoBernazzoli/co-op/issues/732)
-- **[LeoBernazzoli/co-op]** [In a git worktree, coop status says to delete .git/coop/client-id, and there is no such file](https://github.com/LeoBernazzoli/co-op/issues/734)
-- **[AGhaith/bardi]** [Translate the README into German](https://github.com/AGhaith/bardi/issues/415)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://heritage.ecoledesponts.fr/ark:/12148/btv1b10484829h](https://github.com/stdlib-js/stdlib/issues/18129)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: http://www.moshier.net/#Cephes](https://github.com/stdlib-js/stdlib/issues/18128)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/contributing/using_ai_tools.md](https://github.com/stdlib-js/stdlib/issues/18127)
+- **[andrewolf288/claude-tetris]** [El color d ela J no esta bien debería ser pálido!!](https://github.com/andrewolf288/claude-tetris/issues/4)
+- **[EricJunior1/savewise-statement-importer]** [Accept a leading UTF-8 BOM in CLI mapping JSON](https://github.com/EricJunior1/savewise-statement-importer/issues/103)
+- **[LeoBernazzoli/co-op]** [On Windows, a plan that names src\app\page.tsx does not tell teammates about it, and src\index.ts can name another file](https://github.com/LeoBernazzoli/co-op/issues/952)
+- **[Helldaybreak/src-hunter]** [Docs: first 30 minutes walkthrough](https://github.com/Helldaybreak/src-hunter/issues/20)
+- **[Helldaybreak/src-hunter]** [Extend a playbook: mobile / LLM](https://github.com/Helldaybreak/src-hunter/issues/19)
+- **[Helldaybreak/src-hunter]** [Secret-scanning CI with gitleaks](https://github.com/Helldaybreak/src-hunter/issues/18)
+- **[Helldaybreak/src-hunter]** [Validate every JSON under references/payloader/](https://github.com/Helldaybreak/src-hunter/issues/17)
+- **[Helldaybreak/src-hunter]** [Add an English index for references/playbooks/](https://github.com/Helldaybreak/src-hunter/issues/16)
+- **[MeridionLabs/NodeFlow]** [[CI] Create welcome-bot.yml greeting first-time contributors with setup checklist](https://github.com/MeridionLabs/NodeFlow/issues/75)
+- **[kalamiohq/kalamio]** [Short-post comments: reply previews always show 0 likes, and Share does nothing](https://github.com/kalamiohq/kalamio/issues/264)
+- **[alessiocapelli9-max/envshroud]** [Add Zed editor and VS Code Copilot MCP snippets to docs/mcp.md](https://github.com/alessiocapelli9-max/envshroud/issues/14)
+- **[MeridionLabs/NodeFlow]** [[Test] Add unit tests for seeded Mulberry32 PRNG determinism and distribution](https://github.com/MeridionLabs/NodeFlow/issues/29)
 
 ## 🔍 Top Repositories Needing Topic/Description Boost
 
+- `anime-pilot` — Add description & GitHub topics for higher search discovery
+- `arnabx-zero-audit` — Add description & GitHub topics for higher search discovery
+- `awesome-wasm` — Add description & GitHub topics for higher search discovery
