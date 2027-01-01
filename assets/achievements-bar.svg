@@ -1,0 +1,59 @@
+<svg width="860" height="175" viewBox="0 0 860 175" fill="none" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="860" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="856" height="171" rx="16" fill="url(#bg)" stroke="#1E293B" stroke-width="2"/>
+  <text x="28" y="34" fill="#94A3B8" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="2">ARNABX // VERIFIED TROPHY VAULT</text>
+  <line x1="28" y1="46" x2="832" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Badge 1: Pull Shark -->
+  <g transform="translate(45, 62)">
+    <circle cx="45" cy="40" r="34" fill="#1E293B" stroke="url(#silver)" stroke-width="3"/>
+    <text x="45" y="47" text-anchor="middle" font-size="28">🦈</text>
+    <rect x="58" y="54" width="30" height="18" rx="9" fill="#E2E8F0"/>
+    <text x="73" y="67" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="11" font-weight="bold">x3</text>
+    <text x="45" y="92" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="11" font-weight="bold">PULL SHARK</text>
+  </g>
+
+  <!-- Badge 2: Pair Extraordinaire -->
+  <g transform="translate(245, 62)">
+    <circle cx="45" cy="40" r="34" fill="#1E293B" stroke="url(#silver)" stroke-width="3"/>
+    <text x="45" y="47" text-anchor="middle" font-size="28">🫛</text>
+    <rect x="58" y="54" width="30" height="18" rx="9" fill="#E2E8F0"/>
+    <text x="73" y="67" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="11" font-weight="bold">x3</text>
+    <text x="45" y="92" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="11" font-weight="bold">PAIR DEV</text>
+  </g>
+
+  <!-- Badge 3: Ecosystem Vault -->
+  <g transform="translate(455, 62)">
+    <polygon points="45,6 77,22 77,58 45,74 13,58 13,22" fill="#0F172A" stroke="url(#cyan)" stroke-width="3"/>
+    <text x="45" y="47" text-anchor="middle" font-size="26">🏔️</text>
+    <text x="45" y="92" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="bold">CODE VAULT</text>
+  </g>
+
+  <!-- Badge 4: Starstruck -->
+  <g transform="translate(665, 62)">
+    <circle cx="45" cy="40" r="34" fill="#271C04" stroke="url(#gold)" stroke-width="3"/>
+    <text x="45" y="47" text-anchor="middle" font-size="28">🤩</text>
+    <rect x="58" y="54" width="30" height="18" rx="9" fill="#FACC15"/>
+    <text x="73" y="67" text-anchor="middle" fill="#0F172A" font-family="sans-serif" font-size="11" font-weight="bold">x4</text>
+    <text x="45" y="92" text-anchor="middle" fill="#FDE047" font-family="monospace" font-size="11" font-weight="bold">STARSTRUCK</text>
+  </g>
+</svg>
