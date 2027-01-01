@@ -45,6 +45,18 @@
 <p align="center"><img src="./assets/unified-20k-cine.svg" alt="Unified 20,000-Frame Cine-Canvas" width="100%"/></p>
 <p align="center"><img src="./assets/pathtraced-1000spp.png" alt="1000 SPP Path Traced Render" width="49%"/> <img src="./assets/mandelbrot-8k-zoom.png" alt="8K Mandelbrot Deep Zoom" width="49%"/></p>
 
+
+### 🏆 20-Stage Hard Compute Pipeline (`Completed in 192.8s • 2,00,00,000 Chained Hashes`)
+
+- **Hash Chains (Stages 1, 7, 13, 18, 20):** `20L -> 30L -> 40L -> 50L -> 60L` (`20,000,000` total SHA-256 rounds) • Final Seal: `dfd41e1046f06371efec5ec8...`
+- **Prime Sieves (Stages 2, 9, 15):** `20,000` (`2262` primes) -> `30,000` (`3245` primes) -> `40,000` (`4203` primes, Peak `39989`)
+- **BigInt Fibonacci (Stages 5, 11, 17):** `F(200,000)` (`41,798` digits) -> `F(300,000)` (`62,696` digits) -> `F(400,000)` (`83,595` digits, SHA-256 `0cbd4c14b015ae42`)
+- **Mandelbrot Progressive Zoom (Stages 3, 8, 14, 19):** `800×600` -> `1000×750` -> `1200×900` -> [1600×1200 Ultra Zoom](./assets/mandelbrot-s19-1600x1200.png) (`1,905,868` escaped px)
+- **N-Body Galaxies & Full AST (Stages 4, 6, 10, 12, 16):** `300 -> 400 -> 500` Stars ([assets/galaxy-s16-500stars.svg](./assets/galaxy-s16-500stars.svg)) • `621` files (`122,672` lines) • `155` Py-Fn & `9267` JS-Fn
+
+<p align="center"><img src="./assets/galaxy-s16-500stars.svg" alt="Stage 16 500-Star Galaxy" width="100%"/></p>
+<p align="center"><img src="./assets/mandelbrot-s19-1600x1200.png" alt="Stage 19 1600x1200 Mandelbrot" width="100%"/></p>
+
 ### 🛡️ Merkle-Verified Repository Leaderboard (`Root: 493f9d91c3835de5...`)
 
 | Repository | Architecture | Stars | Health |

@@ -1,0 +1,175 @@
+{
+  "synced_ist": "01 Jan 2027 \u2022 08:16 PM IST",
+  "total_runtime_sec": 192.8,
+  "total_chained_hashes": 20000000,
+  "final_seal_hash": "dfd41e1046f06371efec5ec8cd6b894bc5dccbd78e543ae530f597c35f19d96e",
+  "stages": [
+    {
+      "stage": 1,
+      "label": "Hash Chain 20 Lakh (2,000,000)",
+      "sec": 1.99,
+      "out": "e5964be2387c15d656d9"
+    },
+    {
+      "stage": 2,
+      "label": "Prime Sieve 20,000",
+      "sec": 0.0,
+      "out": {
+        "count": 2262,
+        "peak": 19997
+      }
+    },
+    {
+      "stage": 3,
+      "label": "Mandelbrot 800x600",
+      "sec": 21.71,
+      "out": {
+        "escaped": 302721
+      }
+    },
+    {
+      "stage": 4,
+      "label": "N-Body Galaxy 300 Stars",
+      "sec": 0.03,
+      "out": {
+        "stars": 300,
+        "sample_count": 300
+      }
+    },
+    {
+      "stage": 5,
+      "label": "Fibonacci F(200,000)",
+      "sec": 0.03,
+      "out": {
+        "digits": 41798,
+        "tail": "6259408175853125",
+        "sha256": "062e98f54e513c96"
+      }
+    },
+    {
+      "stage": 6,
+      "label": "Full Repo File & Byte Scan",
+      "sec": 0.06,
+      "out": {
+        "files": 621,
+        "bytes": 20205637,
+        "lines": 122672
+      }
+    },
+    {
+      "stage": 7,
+      "label": "Hash Chain 30 Lakh (3,000,000)",
+      "sec": 2.91,
+      "out": "eb77929c6dd5420a74e2"
+    },
+    {
+      "stage": 8,
+      "label": "Mandelbrot Zoom 1000x750",
+      "sec": 19.65,
+      "out": {
+        "escaped": 733632
+      }
+    },
+    {
+      "stage": 9,
+      "label": "Prime Sieve 30,000",
+      "sec": 0.0,
+      "out": {
+        "count": 3245,
+        "peak": 29989
+      }
+    },
+    {
+      "stage": 10,
+      "label": "N-Body Galaxy 400 Stars",
+      "sec": 0.05,
+      "out": {
+        "stars": 400,
+        "sample_count": 200
+      }
+    },
+    {
+      "stage": 11,
+      "label": "Fibonacci F(300,000)",
+      "sec": 0.05,
+      "out": {
+        "digits": 62696,
+        "tail": "1233670979600000",
+        "sha256": "81ea0b4cfd47342e"
+      }
+    },
+    {
+      "stage": 12,
+      "label": "Multi-Repo AST Code Scan",
+      "sec": 0.59,
+      "out": {
+        "py_funcs": 155,
+        "py_classes": 2,
+        "js_funcs": 9267,
+        "html_tags": 18810
+      }
+    },
+    {
+      "stage": 13,
+      "label": "Hash Chain 40 Lakh (4,000,000)",
+      "sec": 3.88,
+      "out": "e4039e19cfa3895c5be2"
+    },
+    {
+      "stage": 14,
+      "label": "Mandelbrot 1200x900",
+      "sec": 33.23,
+      "out": {
+        "escaped": 1068540
+      }
+    },
+    {
+      "stage": 15,
+      "label": "Prime Sieve 40,000",
+      "sec": 0.0,
+      "out": {
+        "count": 4203,
+        "peak": 39989
+      }
+    },
+    {
+      "stage": 16,
+      "label": "N-Body Galaxy 500 Stars",
+      "sec": 0.08,
+      "out": {
+        "stars": 500,
+        "rendered_nodes": 250
+      }
+    },
+    {
+      "stage": 17,
+      "label": "Fibonacci F(400,000)",
+      "sec": 0.07,
+      "out": {
+        "digits": 83595,
+        "tail": "6383715033346875",
+        "sha256": "0cbd4c14b015ae42"
+      }
+    },
+    {
+      "stage": 18,
+      "label": "Hash Chain 50 Lakh (5,000,000)",
+      "sec": 4.84,
+      "out": "ed536db5825cbd83ff23"
+    },
+    {
+      "stage": 19,
+      "label": "Mandelbrot Ultra 1600x1200",
+      "sec": 97.81,
+      "out": {
+        "escaped": 1905868
+      }
+    },
+    {
+      "stage": 20,
+      "label": "Final Hash Seal 60 Lakh (6,000,000)",
+      "sec": 5.8,
+      "out": "dfd41e1046f06371efec5ec8cd6b894bc5dccbd78e543ae530f597c35f19d96e"
+    }
+  ]
+}
