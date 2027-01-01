@@ -86,9 +86,9 @@
 
 <!-- ARNABX-LIVE-PULSE:START -->
 ### ⚡ Live GitHub & Project Stats
-- **Public Repositories:** `209` | **Total Stars:** `0` | **Followers:** `31`
+- **Public Repositories:** `209` | **Total Stars:** `1` | **Followers:** `31`
 - **Live Tools Hub:** [Explore All Web Apps →](https://arnabdas789.github.io/arnabdas789/tools.html)
-- **Recent Web Projects:** [arnabx-zero-audit](https://github.com/arnabdas789/arnabx-zero-audit) • [awesome-wasm](https://github.com/arnabdas789/awesome-wasm) • [arnabx-json-diff-viewer](https://github.com/arnabdas789/arnabx-json-diff-viewer) • [arnabx-css-clamp-gen](https://github.com/arnabdas789/arnabx-css-clamp-gen) • [anime-pilot](https://github.com/arnabdas789/anime-pilot)
+- **Recent Web Projects:** [arnabx-c23-forge](https://github.com/arnabdas789/arnabx-c23-forge) • [arnabx-zero-audit](https://github.com/arnabdas789/arnabx-zero-audit) • [awesome-wasm](https://github.com/arnabdas789/awesome-wasm) • [arnabx-json-diff-viewer](https://github.com/arnabdas789/arnabx-json-diff-viewer) • [arnabx-css-clamp-gen](https://github.com/arnabdas789/arnabx-css-clamp-gen)
 <!-- ARNABX-LIVE-PULSE:END -->
 
 <!-- ARNABX-20-MISSIONS:START -->
