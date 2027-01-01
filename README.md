@@ -1,3 +1,17 @@
+<!-- V250000-QUANTUM-START -->
+<p align="center">
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v250000-quantum-banner.svg" width="100%" alt="ARNABX V250000 Quantum Banner"/></a>
+</p>
+<p align="center">
+  <img src="assets/v250000-lang-matrix.svg" width="100%" alt="V250000 Language Telemetry"/>
+</p>
+<p align="center">
+  <a href="https://github.com/arnabdas789?tab=repositories"><img src="assets/v250000-architecture-mesh.svg" width="100%" alt="V250000 8-Core Systems Mesh"/></a>
+</p>
+<p align="center"><img src="assets/v300000-contribution-pulse.svg" width="100%" alt="V300000 Commit Velocity Pulse"/></p>
+<p align="center"><img src="assets/v400000-command-terminal.svg" width="100%" alt="V400000 Live Command Terminal"/></p>
+<!-- V250000-QUANTUM-END -->
+
 <p align="center"><img src="./assets/raytraced-banner.svg?v=1798812629" width="100%"/></p>
 <p align="center"><img src="./assets/achievements-bar.svg?v=1798812629" width="100%"/></p>
 <p align="center"><img src="./assets/procedural-terrain-city.svg?v=1798812629" width="100%"/></p>
