@@ -17,6 +17,7 @@ jobs:
           python-version: '3.11'
       - name: Run Omega Worker & Audit
         env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/arnabx_omega_worker.py
       - name: Commit Verified Report & Metrics
