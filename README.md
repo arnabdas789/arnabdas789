@@ -1,67 +1,35 @@
-<p align="center"><img src="./assets/hero-cyber-os.svg?v=100" alt="ArnabX Cyber OS Header" width="100%"/></p>
+<p align="center"><img src="./assets/hero-cyber-os.svg?v=1798810642" alt="ArnabX Cyber OS Header" width="100%"/></p>
 <p align="center"><img src="./assets/achievements-bar.svg?v=100" alt="ArnabX Trophy Vault" width="100%"/></p>
-<p align="center"><img src="./assets/tech-stack-hud.svg?v=100" alt="ArnabX Tech Stack HUD" width="100%"/></p>
+<p align="center"><img src="./assets/sovereign-stats-3d.svg?v=1798810642" alt="Self-Hosted 3D Stats" width="100%"/></p>
 
-<p align="center">
-  <img src="assets/v7000-cyber-core.svg" alt="ArnabX V7000 Cybernetic Ecosystem Reactor" width="100%" />
-  <img src="assets/v7000-tech-dna.svg" alt="ArnabX V7000 Tech DNA Matrix" width="100%" />
-</p>
+### 🚀 Sovereign Ecosystem Command Links
 
-<!-- V250000-QUANTUM-START -->
-<p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v250000-quantum-banner.svg" width="100%" alt="ARNABX V250000 Quantum Banner"/></a>
-</p>
-<p align="center">
-  <img src="assets/v250000-lang-matrix.svg" width="100%" alt="V250000 Language Telemetry"/>
-</p>
-<p align="center">
-  <a href="https://github.com/arnabdas789?tab=repositories"><img src="assets/v250000-architecture-mesh.svg" width="100%" alt="V250000 8-Core Systems Mesh"/></a>
-</p>
-<p align="center"><img src="assets/v300000-contribution-pulse.svg" width="100%" alt="V300000 Commit Velocity Pulse"/></p>
-<p align="center"><img src="assets/v400000-command-terminal.svg" width="100%" alt="V400000 Live Command Terminal"/></p>
-<!-- V250000-QUANTUM-END -->
-
-# Hi, I'm Arnab Das ([@arnabdas789](https://github.com/arnabdas789)) 👋
-
-**Full-Stack Web Developer** ❤️ building fast, zero-dependency, client-side browser tools & open-source web applications.
-
-- 🌐 **Portfolio & Live Hub:** [https://arnabdas789.github.io/arnabdas789/](https://arnabdas789.github.io/arnabdas789/)
-- 🎬 **Cinematic Web Portfolio:** [Launch Cinematic Experience →](https://arnabdas789.github.io/arnab78-cinematic/)
-- ⚡ **Interactive Tools Directory (99+ Apps):** [Explore All Tools →](https://arnabdas789.github.io/arnabdas789/tools.html)
-- 🚀 **Season 2 Productivity, Games & Design Studio:** [Launch Season 2 →](https://arnabdas789.github.io/arnabdas789/season2.html)
-- 📦 **Curated Awesome List:** [awesome-browser-dev-tools](https://github.com/arnabdas789/awesome-browser-dev-tools)
-
-### 🔥 Featured Web Applications
-| Project | Description | Stack | Demo |
-| :--- | :--- | :--- | :--- |
-| **[JSON → TypeScript Studio](https://arnabdas789.github.io/arnabdas789/json-to-ts.html)** | Instant Client-Side JSON to TS Interface Generator | `TypeScript / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/json-to-ts.html) |
-| **[Live REST API Tester](https://arnabdas789.github.io/arnabdas789/api-tester.html)** | Browser HTTP Client for GET, POST, PUT & DELETE | `Fetch API / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/api-tester.html) |
-| **[AES-256 Secret Vault](https://arnabdas789.github.io/arnabdas789/password-vault.html)** | Zero-Knowledge PBKDF2 + AES-256-GCM Encryptor | `WebCrypto / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/password-vault.html) |
-| **[Visual SQL Schema Builder](https://arnabdas789.github.io/arnabdas789/sql-designer.html)** | Design Relational Tables & Generate SQL DDL | `SQL / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/sql-designer.html) |
-| **[Real-Time JWT Decoder](https://arnabdas789.github.io/arnabdas789/jwt-forge.html)** | Offline JWT Header & Claims Payload Inspector | `Security / JS` | [Live App →](https://arnabdas789.github.io/arnabdas789/jwt-forge.html) |
-| **[SVG Badge & Wave Studio](https://arnabdas789.github.io/arnabdas789/svg-studio.html)** | Interactive Gradient SVG Badge & Code Generator | `SVG / UI` | [Live App →](https://arnabdas789.github.io/arnabdas789/svg-studio.html) |
-| **[arnabx-cipher-vault](https://github.com/arnabdas789/arnabx-cipher-vault)** | AES-256-GCM Client-Side WebCrypto Encryptor | `WebCrypto / JS` | [Live App →](https://arnabdas789.github.io/arnabx-cipher-vault/) |
-| **[arnabx-markdown-studio](https://github.com/arnabdas789/arnabx-markdown-studio)** | Split-Pane Live Markdown IDE & HTML Exporter | `HTML / JS` | [Live App →](https://arnabdas789.github.io/arnabx-markdown-studio/) |
-| **[arnabx-regex-lab](https://github.com/arnabdas789/arnabx-regex-lab)** | Real-Time RegEx Pattern Matcher & Debugger | `JavaScript` | [Live App →](https://arnabdas789.github.io/arnabx-regex-lab/) |
-| **[arnabx-github-card-maker](https://github.com/arnabdas789/arnabx-github-card-maker)** | Instant GitHub Profile Badge & Card Generator | `GitHub API` | [Live App →](https://arnabdas789.github.io/arnabx-github-card-maker/) |
-| **[arnabx-typing-arena](https://github.com/arnabdas789/arnabx-typing-arena)** | Live WPM Typing Speed & Accuracy Arena | `Interactive App` | [Live App →](https://arnabdas789.github.io/arnabx-typing-arena/) |
-| **[arnabx-glass-ui-studio](https://github.com/arnabdas789/arnabx-glass-ui-studio)** | CSS Glassmorphism Backdrop & Code Studio | `CSS3 / UI` | [Live App →](https://arnabdas789.github.io/arnabx-glass-ui-studio/) |
+- 🌐 **Live Portfolio & Cyber-HUD:** [arnabdas789.github.io/arnabdas789](https://arnabdas789.github.io/arnabdas789/)
+- ⚡ **All-in-One Tools Showcase:** [mega-showcase.html](https://github.io)
+- 🕒 **Auto-Engine Status:** Updated every 6 hours automatically (`2027-01-01 13:37 UTC`)
 
 ---
-⭐ **Star your favorite repositories** or open a PR to contribute new zero-dependency tools!
 
-<!-- ARNABX-LIVE-PULSE:START -->
-### 🛡️ Live Verified Ecosystem Audit
-- **Public Repositories:** 200 | **Verified Stars:** 55 | **Verified Forks:** 3
-- **Audit Ledger:** [View Real-Evidence Productivity & SHA-256 Verification Report →](./DAILY_PRODUCTIVITY_REPORT.md) *(Last synced: `2027-01-01T06:59:31.051848+00:00`)*
-<!-- ARNABX_REAL_EVIDENCE_END -->
+### 🛡️ Auto-Audited Repository Health Leaderboard (Top 15)
 
-<!-- ARNABX_100X_ECOSYSTEM_START -->
-### 🚀 100x Zero-Dependency Browser Engines & Open-Source Impact
+| Repository | Architecture / Description | Stack | Stars | Health Score |
+| :--- | :--- | :--- | :---: | :---: |
+| [**arnabdas789**](https://github.com/arnabdas789/arnabdas789) | Official Developer Portfolio & Live Directory of 60+ Brows | `HTML` | ⭐ 3 | **100/100 (A+)** |
+| [**arnab78**](https://github.com/arnabdas789/arnab78) | My personal website and JavaScript games built with HTML C | `HTML` | ⭐ 3 | **100/100 (A+)** |
+| [**stopwatch**](https://github.com/arnabdas789/stopwatch) | Built with HTML, CSS & JavaScript by Arnab Das | `HTML` | ⭐ 3 | **100/100 (A+)** |
+| [**calculator**](https://github.com/arnabdas789/calculator) | Built with HTML, CSS & JavaScript by Arnab Das | `HTML` | ⭐ 3 | **100/100 (A+)** |
+| [**digital-clock**](https://github.com/arnabdas789/digital-clock) | Built with HTML, CSS & JavaScript by Arnab Das | `HTML` | ⭐ 3 | **100/100 (A+)** |
+| [**bmi-calculator**](https://github.com/arnabdas789/bmi-calculator) | Built with HTML, CSS & JavaScript by Arnab Das | `HTML` | ⭐ 3 | **100/100 (A+)** |
+| [**color-picker**](https://github.com/arnabdas789/color-picker) | Built with HTML, CSS & JavaScript by Arnab Das | `HTML` | ⭐ 3 | **100/100 (A+)** |
+| [**quote-generator**](https://github.com/arnabdas789/quote-generator) | 💬 Dynamic developer & inspirational quote generator with o | `HTML` | ⭐ 3 | **100/100 (A+)** |
+| [**password-generator**](https://github.com/arnabdas789/password-generator) | High-entropy password studio with strength analyzer & cust | `HTML` | ⭐ 3 | **100/100 (A+)** |
+| [**snake-game**](https://github.com/arnabdas789/snake-game) | 🐍 Classic arcade Snake game with progressive speed levels  | `HTML` | ⭐ 3 | **100/100 (A+)** |
+| [**todo-app**](https://github.com/arnabdas789/todo-app) | ✅ Minimalist task & productivity manager with local storag | `HTML` | ⭐ 3 | **100/100 (A+)** |
+| [**expense-tracker**](https://github.com/arnabdas789/expense-tracker) | Smart personal finance, budget tracking & real-time analyt | `HTML` | ⭐ 1 | **100/100 (A+)** |
+| [**quiz-app**](https://github.com/arnabdas789/quiz-app) | Quiz game with score, built with HTML, CSS & JavaScript | `HTML` | ⭐ 1 | **100/100 (A+)** |
+| [**notes-app**](https://github.com/arnabdas789/notes-app) | Notes app, save notes in browser, built with HTML, CSS & J | `HTML` | ⭐ 1 | **100/100 (A+)** |
+| [**pomodoro-timer**](https://github.com/arnabdas789/pomodoro-timer) | Pomodoro timer, 25 min focus 5 min break, built with HTML, | `HTML` | ⭐ 1 | **100/100 (A+)** |
 
-| Flagship Engine | Architecture & Capabilities | Live App |
-| :--- | :--- | :--- |
-| **ArnabX C23 Forge v2.0** | Zero-Dependency C23/C++23 Compiler, AST X-Ray, WASM Hex/WAT & Shareable Cartridges | [Launch IDE →](https://arnabdas789.github.io/arnabx-c23-forge/) |
-| **ArnabX Procedural Pilot v2.0** | Code-Built 3D Anime Studio, Spring Physics, Cel Themes & One-Line `sdk.js` Embed | [Launch Studio →](https://arnabdas789.github.io/arnabx-procedural-pilot/) |
-| **ArnabX Zero-Audit** | Live GitHub Repository Dependency Bloat, Footprint & Readiness Scorecard | [Launch Audit →](https://arnabdas789.github.io/arnabx-zero-audit/) |
-<!-- ARNABX_100X_ECOSYSTEM_END -->
+---
+
+<p align="center"><sub>Generated autonomously by <code>scripts/build_sovereign_profile.py</code> • Zero external badge servers</sub></p>

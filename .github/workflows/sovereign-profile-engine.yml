@@ -1,0 +1,32 @@
+name: Sovereign Profile Auto-Builder
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run Sovereign Profile Generator with Auto-Retry
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_ACCOUNTS: arnabdas789
+        run: |
+          for i in 1 2 3; do
+            python3 scripts/build_sovereign_profile.py && break || sleep 10
+          done
+      - name: Commit & Push Updated Profile
+        run: |
+          git config user.name "arnabdas789"
+          git config user.email "okoho190@gmail.com"
+          git add assets/hero-cyber-os.svg assets/sovereign-stats-3d.svg README.md
+          git diff --staged --quiet || (git commit -m "chore(auto): update 3D stats & repo health table [skip ci]" && git push)
