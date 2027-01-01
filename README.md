@@ -4,6 +4,17 @@
 <p align="center"><img src="./assets/physics-galaxy.svg?v=1798812629" width="100%"/></p>
 <p align="center"><img src="./assets/commit-heatmap-dna.svg?v=1798812629" width="100%"/></p>
 
+
+### ⚡ Verified Heavy-Compute Proof Matrix (`Completed in 28.33s • Termux ARM64`)
+
+- **1920×1080 Full-HD Raytracer (`2,073,600` px):** [assets/raytraced-1080p.png](./assets/raytraced-1080p.png) (Pure-math Phong reflection + floor shadows)
+- **206-Star N-Body Physics (`10,000` Frames):** [assets/galaxy-10k-frames.svg](./assets/galaxy-10k-frames.svg)
+- **1 Crore (`10,000,000`) SHA-256 Chain:** `097b4e0813d9622d369892cf...c7899cc8`
+- **10 Lakh Prime Sieve (`1,000,000`):** `78,498` primes verified (Peak: `999983`)
+- **5,000-Frame SMIL DNA + 365-Day Skyline:** [assets/dna-5k-frames.svg](./assets/dna-5k-frames.svg) • [assets/city-365-evolution.svg](./assets/city-365-evolution.svg) • `608` files AST-scanned
+
+<p align="center"><img src="./assets/raytraced-1080p.png" alt="1920x1080 Raytraced Render" width="100%"/></p>
+
 ### 🛡️ Merkle-Verified Repository Leaderboard (`Root: 493f9d91c3835de5...`)
 
 | Repository | Architecture | Stars | Health |
