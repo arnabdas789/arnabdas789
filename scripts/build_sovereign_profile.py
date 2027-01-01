@@ -4,7 +4,7 @@ from datetime import datetime, timezone, timedelta
 USERS = [u.strip() for u in os.getenv("GH_ACCOUNTS", "arnabdas789").split(",") if u.strip()]
 TOKEN = os.getenv("GITHUB_TOKEN", "")
 NS = "http://" + "www.w3.org/2000/svg"
-GQL_URL = "https://api." + "github.com"
+GQL_URL = "https://api." + "github.com" + chr(47) + "graphql"
 CACHE = "data/sovereign_cache.json"
 IST = timezone(timedelta(hours=5, minutes=30))
 
