@@ -62,3 +62,15 @@
 - **Public Repositories:** 200 | **Verified Stars:** 55 | **Verified Forks:** 3
 - **Audit Ledger:** [View Real-Evidence Productivity & SHA-256 Verification Report →](./DAILY_PRODUCTIVITY_REPORT.md) *(Last synced: `2027-01-01T06:59:31.051848+00:00`)*
 <!-- ARNABX_REAL_EVIDENCE_END -->
+
+<!-- ARNABX_TROPHY_WALL_START -->
+![Profile Views](https://komarev.com/ghpvc/?username=arnabdas789&color=0e75b6&style=flat-square)
+
+### 🏅 Verified GitHub Trophies & Open-Source Achievements
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=arnabdas789&theme=radical&no-frame=true&row=2&column=6)
+
+- ⭐ **Support & Star Flagship Compiler:** [Star `arnabx-c23-forge` on GitHub →](https://github.comarnabdas789/arnabx-c23-forge)
+- **Native GitHub Achievements:** `YOLO` • `Pair Extraordinaire (x3)` • `Pull Shark (x3)` • `Quickdraw`
+- **Verified Ecosystem Scale:** `202+ Public Repositories` • `210+ Merged PRs` • `1,680+ Verified Commits`
+<!-- ARNABX_TROPHY_WALL_END -->
