@@ -134,7 +134,7 @@ def track_github_stars_forks():
         except Exception:
             pass
     res = subprocess.run(
-        f"gh api users/{GITHUB_USER}/repos --paginate --jq '[.[] | {{s: .stargazers_count, f: .forks_count}}]'",
+        f"gh api users/{GITHUB_USER}/repos --paginate --slurp --jq '[.[][] | {s: .stargazers_count, f: .forks_count}]'",
         shell=True, capture_output=True, text=True
     )
     if res.returncode == 0 and res.stdout.strip():
