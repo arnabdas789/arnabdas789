@@ -21,4 +21,4 @@ jobs:
           git config user.name "ArnabX DevOps Bot"
           git config user.email "bot@github.com"
           git add README.md DAILY.md portfolio/index.html
-          git diff --quiet && git diff --staged --quiet || (git commit -m "ci(bot): auto-sync README, DAILY log & portfolio" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "ci(bot): auto-sync README, DAILY log & portfolio" && git pull --rebase --autostash origin main && git push)

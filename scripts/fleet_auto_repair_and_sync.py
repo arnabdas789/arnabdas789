@@ -101,19 +101,7 @@ def repair_fleet_repos():
                 repaired_readmes += 1
                 print(f"  [README CREATED] {full}")
 
-        # 3. Re-trigger any failed GitHub Actions workflows
-        run_code, runs_out, _ = run_gh([
-            "run", "list", "-R", full, "--status", "failure", "--limit", "3", "--json", "databaseId,workflowName"
-        ])
-        if run_code == 0 and runs_out:
-            for wf_run in json.loads(runs_out):
-                rid = str(wf_run["databaseId"])
-                r_rc, _, _ = run_gh(["run", "rerun", rid, "-R", full, "--failed"])
-                if r_rc == 0:
-                    repaired_builds += 1
-                    print(f"  [BUILD RE-TRIGGERED] {full} -> {wf_run['workflowName']} (#{rid})")
-
-    print(f"[FLEET REPAIR COMPLETE] Missing READMEs Created: {repaired_readmes} | Failed Builds Re-triggered: {repaired_builds}")
+            print(f"[FLEET REPAIR COMPLETE] Missing READMEs Created: {repaired_readmes} | Failed Builds Re-triggered: {repaired_builds}")
 
 if __name__ == "__main__":
     sync_profile_readme()
