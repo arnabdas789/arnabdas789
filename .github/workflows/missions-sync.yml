@@ -31,7 +31,7 @@ jobs:
           git config user.email "${{ github.repository_owner }}@github.com"
           git add README.md assets/ docs/ scripts/ .github/ EXECUTION_REPORT.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore(missions): verified 20-missions telemetry & report sync"
+            git commit -m "chore(missions): verified telemetry sync [skip vercel]"
             for i in 1 2 3 4; do
               git pull --rebase origin main && git push origin main && break || sleep 4
             done
