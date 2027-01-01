@@ -1,6 +1,6 @@
-<p align="center"><img src="./assets/hero-cyber-os.svg?v=10" alt="ArnabX Cyber OS Header" width="100%"/></p>
-<p align="center"><img src="./assets/achievements-bar.svg?v=3" alt="ArnabX Trophy Vault" width="100%"/></p>
-<p align="center"><img src="./assets/tech-stack-hud.svg?v=10" alt="ArnabX Tech Stack HUD" width="100%"/></p>
+<p align="center"><img src="./assets/hero-cyber-os.svg?v=100" alt="ArnabX Cyber OS Header" width="100%"/></p>
+<p align="center"><img src="./assets/achievements-bar.svg?v=100" alt="ArnabX Trophy Vault" width="100%"/></p>
+<p align="center"><img src="./assets/tech-stack-hud.svg?v=100" alt="ArnabX Tech Stack HUD" width="100%"/></p>
 
 <p align="center">
   <img src="assets/v7000-cyber-core.svg" alt="ArnabX V7000 Cybernetic Ecosystem Reactor" width="100%" />
@@ -31,10 +31,6 @@
 - 🚀 **Season 2 Productivity, Games & Design Studio:** [Launch Season 2 →](https://arnabdas789.github.io/arnabdas789/season2.html)
 - 📦 **Curated Awesome List:** [awesome-browser-dev-tools](https://github.com/arnabdas789/awesome-browser-dev-tools)
 
-### 📊 Live GitHub Stats
-- **Public Repositories:** `197` | **Live Web Tools:** `99` | **Total Stars:** `0` | **Followers:** `33`
-- **Newest Live Releases:** [arnabx-micro-util-893](https://arnabdas789.github.io/arnabx-micro-util-893/) • [arnabx-micro-util-892](https://arnabdas789.github.io/arnabx-micro-util-892/) • [arnabx-micro-util-891](https://arnabdas789.github.io/arnabx-micro-util-891/) • [arnabx-micro-util-890](https://arnabdas789.github.io/arnabx-micro-util-890/) • [arnabx-micro-util-888](https://arnabdas789.github.io/arnabx-micro-util-888/) • [arnabx-micro-util-889](https://arnabdas789.github.io/arnabx-micro-util-889/)
-
 ### 🔥 Featured Web Applications
 | Project | Description | Stack | Demo |
 | :--- | :--- | :--- | :--- |
@@ -55,13 +51,6 @@
 ⭐ **Star your favorite repositories** or open a PR to contribute new zero-dependency tools!
 
 <!-- ARNABX-LIVE-PULSE:START -->
-### ⚡ Live GitHub & Project Stats
-- **Public Repositories:** `200` | **Total Stars:** `0` | **Followers:** `32`
-- **Live Tools Hub:** [Explore All Web Apps →](https://arnabdas789.github.io/arnabdas789/tools.html)
-- **Recent Web Projects:** [arnabx-apex-ai-kernel](https://github.com/arnabdas789/arnabx-apex-ai-kernel) • [arnab78-cinematic](https://github.com/arnabdas789/arnab78-cinematic) • [arnabx-webaudio-synth](https://github.com/arnabdas789/arnabx-webaudio-synth) • [arnabx-micro-util-893](https://github.com/arnabdas789/arnabx-micro-util-893) • [arnabx-micro-util-892](https://github.com/arnabdas789/arnabx-micro-util-892)
-<!-- ARNABX-LIVE-PULSE:END -->
-
-<!-- ARNABX_REAL_EVIDENCE_START -->
 ### 🛡️ Live Verified Ecosystem Audit
 - **Public Repositories:** 200 | **Verified Stars:** 55 | **Verified Forks:** 3
 - **Audit Ledger:** [View Real-Evidence Productivity & SHA-256 Verification Report →](./DAILY_PRODUCTIVITY_REPORT.md) *(Last synced: `2027-01-01T06:59:31.051848+00:00`)*
