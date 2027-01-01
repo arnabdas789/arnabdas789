@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T23:39:07.152642+00:00",
-  "total_public_repos": 197,
-  "total_stars": 55,
+  "updated_at": "2027-01-01T23:42:03.521664+00:00",
+  "total_public_repos": 204,
+  "total_stars": 56,
   "featured_projects": [
     {
       "name": "arnab78",
@@ -218,6 +218,24 @@
         "open-source",
         "portfolio",
         "web-app"
+      ]
+    },
+    {
+      "name": "arnabx-c23-forge",
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "description": "Zero-dependency C23 & C++23 compiler with compile-time plugins, JSON diagnostics, and live WebAssembly execution",
+      "repo_url": "https://github.com/arnabdas789/arnabx-c23-forge",
+      "demo_url": "https://arnabdas789.github.io/arnabx-c23-forge/",
+      "topics": [
+        "c23",
+        "compiler",
+        "cpp23",
+        "devtools",
+        "wasm",
+        "webassembly",
+        "zero-dependency"
       ]
     },
     {
@@ -657,73 +675,45 @@
       ]
     },
     {
-      "name": "arnabx-apex-ai-kernel",
+      "name": "arnabx-zero-audit",
       "stars": 0,
       "forks": 0,
       "language": "HTML",
-      "description": "Universal 100K AI Agents & 1M Skills Kernel for Claude, Codex & Gemini with TDD, Security & MLOps Enforcement",
-      "repo_url": "https://github.com/arnabdas789/arnabx-apex-ai-kernel",
-      "demo_url": "https://arnabdas789.github.io/arnabx-apex-ai-kernel/",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "gemini",
-        "javascript",
-        "mlops",
-        "multi-agent",
-        "security-architecture",
-        "tdd"
-      ]
+      "description": "Zero-dependency GitHub repo bloat & open-source readiness scorecard",
+      "repo_url": "https://github.com/arnabdas789/arnabx-zero-audit",
+      "demo_url": "https://arnabdas789.github.io/arnabx-zero-audit/",
+      "topics": []
     },
     {
-      "name": "arnab78-cinematic",
+      "name": "arnabx-json-diff-viewer",
       "stars": 0,
       "forks": 0,
       "language": "HTML",
-      "description": "Interactive cinematic web showcase and motion experience by Arnab Das",
-      "repo_url": "https://github.com/arnabdas789/arnab78-cinematic",
-      "demo_url": "https://arnabdas789.github.io/arnab78-cinematic/",
+      "description": "Client-Side JSON Tree & Structural Diff Inspector",
+      "repo_url": "https://github.com/arnabdas789/arnabx-json-diff-viewer",
+      "demo_url": "https://github.com/arnabdas789/arnabx-json-diff-viewer",
       "topics": [
         "developer-tools",
+        "diff",
         "javascript",
-        "open-source",
+        "json",
         "web-app"
       ]
     },
     {
-      "name": "arnabx-webaudio-synth",
+      "name": "arnabx-css-clamp-gen",
       "stars": 0,
       "forks": 0,
       "language": "HTML",
-      "description": "Zero-dependency browser synthesizer powered by native WebAudio API oscillators.",
-      "repo_url": "https://github.com/arnabdas789/arnabx-webaudio-synth",
-      "demo_url": "https://arnabdas789.github.io/arnabx-webaudio-synth/",
+      "description": "Responsive CSS Clamp() Fluid Typography Generator",
+      "repo_url": "https://github.com/arnabdas789/arnabx-css-clamp-gen",
+      "demo_url": "https://github.com/arnabdas789/arnabx-css-clamp-gen",
       "topics": [
-        "developer-tools",
-        "javascript",
-        "music",
-        "open-source",
-        "synthesizer",
-        "web-app",
-        "webaudio"
-      ]
-    },
-    {
-      "name": "arnabx-micro-util-893",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "description": "Autonomous lightweight developer string, hash, and JSON helper #893.",
-      "repo_url": "https://github.com/arnabdas789/arnabx-micro-util-893",
-      "demo_url": "https://arnabdas789.github.io/arnabx-micro-util-893/",
-      "topics": [
-        "css3",
-        "developer-tools",
-        "html5",
-        "javascript",
-        "open-source",
-        "web-app"
+        "css",
+        "devtools",
+        "frontend",
+        "typography",
+        "web-design"
       ]
     }
   ]

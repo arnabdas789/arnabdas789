@@ -1,5 +1,5 @@
 # 📡 Worker Beta: Global GitHub Trend Radar & Monte Carlo Forecast
-_Updated: 2026-12-31 23:39 UTC | 20M Sims pi=3.141381 | Time: 1.63s_
+_Updated: 2027-01-01 23:42 UTC | 20M Sims pi=3.141381 | Time: 1.8s_
 
 ## 🔥 Hot Viral Topics to Build & Tag Right Now
 
@@ -18,13 +18,13 @@ _Updated: 2026-12-31 23:39 UTC | 20M Sims pi=3.141381 | Time: 1.63s_
 
 ## ⭐ Top Active Repositories This Month
 
-- **codecrafters-io/build-your-own-x** (★ 572,623) — Master programming by recreating your favorite technologies from scratch.
-- **morluto/rea** (★ 518,343) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- **public-apis/public-apis** (★ 507,592) — A collective list of free APIs
-- **freeCodeCamp/freeCodeCamp** (★ 460,761) — freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
-- **EbookFoundation/free-programming-books** (★ 404,642) — :books: Freely available programming books
-- **openclaw/openclaw** (★ 397,209) — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
-- **nilbuild/developer-roadmap** (★ 374,866) — Interactive roadmaps, guides and other educational content to help developers grow in their careers.
-- **mattpocock/skills** (★ 363,572) — Skills for Real Engineers. Straight from my .agents directory.
-- **awesome-selfhosted/awesome-selfhosted** (★ 351,948) — A list of Free Software network services and web applications which can be hosted on your own servers
-- **obra/superpowers** (★ 346,566) — An agentic skills framework & software development methodology that works.
+- **codecrafters-io/build-your-own-x** (★ 572,872) — Master programming by recreating your favorite technologies from scratch.
+- **morluto/rea** (★ 519,438) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+- **public-apis/public-apis** (★ 507,826) — A collective list of free APIs
+- **freeCodeCamp/freeCodeCamp** (★ 460,797) — freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
+- **EbookFoundation/free-programming-books** (★ 404,679) — :books: Freely available programming books
+- **openclaw/openclaw** (★ 397,254) — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
+- **nilbuild/developer-roadmap** (★ 374,903) — Interactive roadmaps, guides and other educational content to help developers grow in their careers.
+- **mattpocock/skills** (★ 364,774) — Skills for Real Engineers. Straight from my .agents directory.
+- **awesome-selfhosted/awesome-selfhosted** (★ 352,256) — A list of Free Software network services and web applications which can be hosted on your own servers
+- **obra/superpowers** (★ 346,982) — An agentic skills framework & software development methodology that works.
