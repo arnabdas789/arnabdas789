@@ -1,8 +1,11 @@
-name: ArnabX 20-Missions Auto-Sync
+name: ArnabX Hardened 20-Missions Sync
 on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
+concurrency:
+  group: missions-sync-${{ github.ref }}
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -10,17 +13,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Execute 20-Missions Engine
+      - name: Run Hardened 20-Missions Engine
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET_USER: ${{ github.repository_owner }}
         run: python3 scripts/build_20_missions.py
-      - name: Commit & Push Telemetry
+      - name: Conflict-Free Rebase & Push
         run: |
-          git config user.name "arnabdas789"
-          git config user.email "arnabdas789@github.com"
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner }}@github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "chore(missions): auto-sync 20-missions telemetry & portfolio"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(missions): sync verified telemetry & cache"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push origin main && break || sleep 3
+            done
+          fi

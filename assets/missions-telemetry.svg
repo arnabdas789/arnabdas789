@@ -12,7 +12,7 @@
   <rect width="900" height="210" rx="14" fill="url(#bg)" stroke="#1f2937" stroke-width="2"/>
   <rect x="0" y="0" width="900" height="4" fill="url(#accent)"/>
   <text x="30" y="42" fill="#00f5d4" font-family="monospace" font-size="18" font-weight="bold">ARNABX // 20-MISSIONS COMMAND TELEMETRY</text>
-  <text x="30" y="65" fill="#9ca3af" font-family="monospace" font-size="12">MERKLE ROOT: E3B0C44298FC1C149AFBF4C8 | SYNC: 2027-01-01 14:57 UTC</text>
+  <text x="30" y="65" fill="#9ca3af" font-family="monospace" font-size="12">MERKLE ROOT: E3B0C44298FC1C149AFBF4C8 | SYNC: 2027-01-01 14:59 UTC</text>
   <g font-family="monospace">
     <rect x="30" y="88" width="195" height="90" rx="8" fill="#111827" stroke="#00f5d4" stroke-opacity="0.4"/>
     <text x="45" y="115" fill="#9ca3af" font-size="12">ECOSYSTEM REPOS</text>
