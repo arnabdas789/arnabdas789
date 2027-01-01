@@ -85,3 +85,15 @@
 - **Live Tools Hub:** [Explore All Web Apps →](https://arnabdas789.github.io/arnabdas789/tools.html)
 - **Recent Web Projects:** [arnabx-zero-audit](https://github.com/arnabdas789/arnabx-zero-audit) • [awesome-wasm](https://github.com/arnabdas789/awesome-wasm) • [arnabx-json-diff-viewer](https://github.com/arnabdas789/arnabx-json-diff-viewer) • [arnabx-css-clamp-gen](https://github.com/arnabdas789/arnabx-css-clamp-gen) • [anime-pilot](https://github.com/arnabdas789/anime-pilot)
 <!-- ARNABX-LIVE-PULSE:END -->
+
+<!-- ARNABX-20-MISSIONS:START -->
+![ArnabX 20-Missions Telemetry](./assets/missions-telemetry.svg)
+
+| Mission Module | Live Status | Endpoint |
+| :--- | :--- | :--- |
+| **365-Day Streak & Merkle Telemetry** | `ACTIVE (E3B0C44298FC1C149AFBF4C8)` | [Telemetry SVG](./assets/missions-telemetry.svg) |
+| **Big-Tech & Space OSS PR Radar** | `0 PRs (0 Tier-1)` | [GitHub PRs](https://github.comarnabdas789) |
+| **3D Tilt Portfolio + 0+ Demos** | `DEPLOYED` | [Interactive Matrix](https://arnabdas789.github.io/arnabdas789/) |
+| **Self-Updating AI Resume** | `SYNCED (2027-01-01)` | [View Resume](./docs/resume/README.md) |
+| **Cyber / CTF Recon Lab** | `ONLINE` | [Launch Lab](https://arnabdas789.github.io/arnabdas789/cyber-lab/) |
+<!-- ARNABX-20-MISSIONS:END -->

@@ -1,0 +1,33 @@
+<svg xmlns="http://w3.org" width="900" height="210" viewBox="0 0 900 210">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#7b2cbf"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="210" rx="14" fill="url(#bg)" stroke="#1f2937" stroke-width="2"/>
+  <rect x="0" y="0" width="900" height="4" fill="url(#accent)"/>
+  <text x="30" y="42" fill="#00f5d4" font-family="monospace" font-size="18" font-weight="bold">ARNABX // 20-MISSIONS COMMAND TELEMETRY</text>
+  <text x="30" y="65" fill="#9ca3af" font-family="monospace" font-size="12">MERKLE ROOT: E3B0C44298FC1C149AFBF4C8 | SYNC: 2027-01-01 14:57 UTC</text>
+  <g font-family="monospace">
+    <rect x="30" y="88" width="195" height="90" rx="8" fill="#111827" stroke="#00f5d4" stroke-opacity="0.4"/>
+    <text x="45" y="115" fill="#9ca3af" font-size="12">ECOSYSTEM REPOS</text>
+    <text x="45" y="152" fill="#ffffff" font-size="28" font-weight="bold">0</text>
+
+    <rect x="245" y="88" width="195" height="90" rx="8" fill="#111827" stroke="#00f5d4" stroke-opacity="0.4"/>
+    <text x="260" y="115" fill="#9ca3af" font-size="12">LIVE WEB DEMOS</text>
+    <text x="260" y="152" fill="#00f5d4" font-size="28" font-weight="bold">0+</text>
+
+    <rect x="460" y="88" width="195" height="90" rx="8" fill="#111827" stroke="#00f5d4" stroke-opacity="0.4"/>
+    <text x="475" y="115" fill="#9ca3af" font-size="12">TOTAL STARS</text>
+    <text x="475" y="152" fill="#fbbf24" font-size="28" font-weight="bold">0</text>
+
+    <rect x="675" y="88" width="195" height="90" rx="8" fill="#111827" stroke="#00f5d4" stroke-opacity="0.4"/>
+    <text x="690" y="115" fill="#9ca3af" font-size="12">OSS RADAR PRs</text>
+    <text x="690" y="152" fill="#a78bfa" font-size="28" font-weight="bold">0 (0 Tier-1)</text>
+  </g>
+</svg>

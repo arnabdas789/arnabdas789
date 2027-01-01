@@ -1,0 +1,26 @@
+name: ArnabX 20-Missions Auto-Sync
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Execute 20-Missions Engine
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build_20_missions.py
+      - name: Commit & Push Telemetry
+        run: |
+          git config user.name "arnabdas789"
+          git config user.email "arnabdas789@github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "chore(missions): auto-sync 20-missions telemetry & portfolio"
+          git push
