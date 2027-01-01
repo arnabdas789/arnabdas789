@@ -25,7 +25,8 @@ jobs:
           rm -f data/omega_queue.db*
           git config user.name "arnabx-omega-bot"
           git config user.email "bot@arnabdas789.github.io"
+          git fetch origin main
+          git reset --soft origin/main
           git add DAILY_PRODUCTIVITY_REPORT.md data/github_metrics.json
           git commit -m "chore(omega): verified task batch & daily productivity audit" || exit 0
-          git pull --rebase -X theirs origin main
           git push origin main
