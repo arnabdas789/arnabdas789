@@ -53,3 +53,5 @@ CLOUD_HEARTBEAT.txt
 archive/
 api/
 assets/apex-live-badge.svg
+
+data/*.db*
