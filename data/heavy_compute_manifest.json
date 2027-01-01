@@ -1,0 +1,12 @@
+{
+  "synced_ist": "01 Jan 2027 \u2022 07:47 PM IST",
+  "total_runtime_sec": 28.33,
+  "raytraced_1080p_pixels": 2073600,
+  "galaxy_frames": 10000,
+  "ast_files_scanned": 608,
+  "hash_chain_10m_proof": "097b4e0813d9622d369892cfbf9a599e065a6ff50849e05268af938ac7899cc8",
+  "primes_under_1m": 78498,
+  "largest_prime_under_1m": 999983,
+  "dna_frames": 5000,
+  "dag_commits_indexed": 1900
+}
