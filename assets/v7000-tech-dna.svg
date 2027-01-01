@@ -10,7 +10,7 @@
   
     <g transform="translate(34,96)">
       <text x="0" y="16" fill="#f8fafc" font-family="monospace" font-weight="900" font-size="14">HTML</text>
-      <text x="610" y="16" text-anchor="end" fill="#22d3ee" font-family="monospace" font-weight="800" font-size="13">182 REPOS (92%)</text>
+      <text x="610" y="16" text-anchor="end" fill="#22d3ee" font-family="monospace" font-weight="800" font-size="13">182 REPOS (91%)</text>
       <rect x="0" y="24" width="610" height="10" rx="5" fill="#0b1d36"/>
       <rect x="0" y="24" width="460" height="10" rx="5" fill="#22d3ee">
         <animate attributeName="width" from="0" to="460" dur="1.2s" fill="freeze"/>
@@ -26,7 +26,7 @@
     </g>
     <g transform="translate(34,184)">
       <text x="0" y="16" fill="#f8fafc" font-family="monospace" font-weight="900" font-size="14">PYTHON</text>
-      <text x="610" y="16" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="800" font-size="13">2 REPOS (1%)</text>
+      <text x="610" y="16" text-anchor="end" fill="#34d399" font-family="monospace" font-weight="800" font-size="13">3 REPOS (1%)</text>
       <rect x="0" y="24" width="610" height="10" rx="5" fill="#0b1d36"/>
       <rect x="0" y="24" width="40" height="10" rx="5" fill="#34d399">
         <animate attributeName="width" from="0" to="40" dur="1.2s" fill="freeze"/>
