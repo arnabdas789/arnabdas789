@@ -1,11 +1,11 @@
 import asyncio
+import base64
 import hashlib
 import json
 import os
 import re
 import sqlite3
-import urllib.error
-import urllib.request
+import subprocess
 from datetime import datetime, timezone
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -16,17 +16,11 @@ GITHUB_USER = "arnabdas789"
 
 os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
 
-def gh_get(url: str):
-    token = os.getenv("GITHUB_TOKEN", "")
-    headers = {
-        "Accept": "application/vnd.github+json",
-        "User-Agent": "ArnabX-Real-Evidence-Auditor"
-    }
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+def run_gh(args_list):
+    res = subprocess.run(["gh"] + args_list, capture_output=True, text=True)
+    if res.returncode != 0:
+        raise RuntimeError(res.stderr.strip() or "gh command failed")
+    return res.stdout
 
 def init_db():
     conn = sqlite3.connect(DB_PATH, timeout=30)
@@ -53,41 +47,34 @@ def init_db():
     return conn
 
 def discover_real_repos():
-    repos = []
-    page = 1
-    while True:
-        url = f"https://github.com{GITHUB_USER}/repos?per_page=100&page={page}"
-        items = gh_get(url)
-        if not items:
-            break
-        repos.extend(items)
-        if len(items) < 100:
-            break
-        page += 1
-    return repos
+    raw = run_gh([
+        "repo", "list", GITHUB_USER,
+        "--limit", "250",
+        "--visibility", "public",
+        "--json", "nameWithOwner,description,homepageUrl,repositoryTopics,stargazerCount,forkCount,defaultBranchRef"
+    ])
+    return json.loads(raw)
 
 def discover_real_tasks(conn, repos):
     cur = conn.cursor()
     discovered = []
 
-    # 1. Real GitHub Public Repo Metadata & README Tasks
     for r in repos:
-        full_name = r.get("full_name", "")
+        full_name = r.get("nameWithOwner", "")
         if not full_name:
             continue
+        topics = [t.get("name", "") for t in (r.get("repositoryTopics") or [])]
         meta_payload = json.dumps({
             "full_name": full_name,
             "description": bool(r.get("description")),
-            "homepage": r.get("homepage") or "",
-            "topics": r.get("topics") or [],
-            "default_branch": r.get("default_branch") or "main",
-            "stars": r.get("stargazers_count", 0),
-            "forks": r.get("forks_count", 0)
+            "homepage": r.get("homepageUrl") or "",
+            "topics": topics,
+            "stars": r.get("stargazerCount", 0),
+            "forks": r.get("forkCount", 0)
         })
         tid = f"REPO-{hashlib.sha256(full_name.encode()).hexdigest()[:12].upper()}"
         discovered.append((tid, "REPO_METADATA_README_AUDIT", full_name, meta_payload))
 
-    # 2. Real Local Asset SHA-256 Hash & Broken-Link Checks
     valid_exts = (".html", ".svg", ".js", ".py", ".json", ".md")
     skip_dirs = {".git", "node_modules", "__pycache__", "recovery-backup"}
     for root, dirs, files in os.walk(BASE_DIR):
@@ -107,7 +94,6 @@ def discover_real_tasks(conn, repos):
                 l_tid = f"LINK-{hashlib.sha256(rel_path.encode()).hexdigest()[:12].upper()}"
                 discovered.append((l_tid, "REAL_BROKEN_LINK_AUDIT", rel_path, ""))
 
-    # Zero-duplicate insertion (existing completed tasks stay untouched)
     cur.executemany(
         "INSERT OR IGNORE INTO tasks (task_id, task_type, target, evidence) VALUES (?, ?, ?, ?)",
         discovered
@@ -115,22 +101,18 @@ def discover_real_tasks(conn, repos):
     conn.commit()
     return len(discovered)
 
-async def execute_real_task(row):
+def execute_sync_task(row):
     task_id, task_type, target, seed_data = row
     start_ts = datetime.now(timezone.utc).isoformat()
 
     if task_type == "REPO_METADATA_README_AUDIT":
         meta = json.loads(seed_data)
-        branch = meta["default_branch"]
-        readme_url = f"https://githubusercontent.com{target}/{branch}/README.md"
         readme_ok = False
         readme_bytes = 0
         try:
-            req = urllib.request.Request(readme_url, headers={"User-Agent": "ArnabX-Auditor"})
-            with urllib.request.urlopen(req, timeout=10) as resp:
-                body = resp.read()
-                readme_ok = resp.status == 200 and len(body) > 0
-                readme_bytes = len(body)
+            out = run_gh(["api", f"repos/{target}/readme", "--jq", ".size"])
+            readme_bytes = int(out.strip() or "0")
+            readme_ok = readme_bytes > 0
         except Exception:
             readme_ok = False
 
@@ -162,7 +144,6 @@ async def execute_real_task(row):
         with open(abs_path, "r", encoding="utf-8", errors="ignore") as f:
             content = f.read()
 
-        # Extract local relative links in href="..." or src="..." or markdown ](...)
         raw_links = re.findall(r'(?:href|src)=["\']([^"\'#]+)["\']|\]\(([^)#\s]+)\)', content)
         flat_links = [a or b for a, b in raw_links if (a or b)]
         local_links = [
@@ -202,11 +183,12 @@ async def process_batch(conn, batch_size: int = 150):
     if not claimed:
         return 0
 
-    sem = asyncio.Semaphore(15)
+    loop = asyncio.get_running_loop()
+    sem = asyncio.Semaphore(12)
 
     async def bound_exec(row):
         async with sem:
-            return await execute_real_task(row)
+            return await loop.run_in_executor(None, execute_sync_task, row)
 
     results = await asyncio.gather(*(bound_exec(r) for r in claimed), return_exceptions=True)
     completed = 0
@@ -233,8 +215,8 @@ def update_star_fork_metrics(repos):
                 prev = json.load(f)
         except Exception:
             pass
-    stars = sum(r.get("stargazers_count", 0) for r in repos)
-    forks = sum(r.get("forks_count", 0) for r in repos)
+    stars = sum(r.get("stargazerCount", 0) for r in repos)
+    forks = sum(r.get("forkCount", 0) for r in repos)
     delta_s = stars - prev.get("stars", stars)
     delta_f = forks - prev.get("forks", forks)
     with open(METRICS_PATH, "w") as f:
@@ -294,7 +276,6 @@ async def main():
     conn = init_db()
     repos = discover_real_repos()
     discover_real_tasks(conn, repos)
-    # Process all pending real tasks in batches until queue is fully verified
     total_run = 0
     while True:
         done = await process_batch(conn, 150)
