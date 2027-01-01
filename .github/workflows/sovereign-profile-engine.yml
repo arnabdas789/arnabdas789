@@ -1,4 +1,4 @@
-name: Sovereign Profile Auto-Builder
+name: Sovereign 10x Profile Engine
 
 on:
   schedule:
@@ -9,14 +9,14 @@ permissions:
   contents: write
 
 jobs:
-  build-profile:
+  build-10x-profile:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Run Sovereign Profile Generator with Auto-Retry
+      - name: Run 10x GraphQL & Pure-Math SVG Engine
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_ACCOUNTS: arnabdas789
@@ -28,5 +28,5 @@ jobs:
         run: |
           git config user.name "arnabdas789"
           git config user.email "okoho190@gmail.com"
-          git add assets/hero-cyber-os.svg assets/sovereign-stats-3d.svg README.md
-          git diff --staged --quiet || (git commit -m "chore(auto): update 3D stats & repo health table [skip ci]" && git push)
+          git add assets/isometric-3d-city.svg assets/commit-heatmap-dna.svg assets/repo-galaxy-map.svg data/sovereign_cache.json README.md
+          git diff --staged --quiet || (git commit -m "chore(auto): update 3D city, DNA heatmap & galaxy map [skip ci]" && git push)
