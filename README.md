@@ -1,4 +1,6 @@
-<p align="center"><img src="./assets/achievements-bar.svg?v=2" alt="ArnabX Trophy Vault" width="100%"/></p>
+<p align="center"><img src="./assets/hero-cyber-os.svg?v=10" alt="ArnabX Cyber OS Header" width="100%"/></p>
+<p align="center"><img src="./assets/achievements-bar.svg?v=3" alt="ArnabX Trophy Vault" width="100%"/></p>
+<p align="center"><img src="./assets/tech-stack-hud.svg?v=10" alt="ArnabX Tech Stack HUD" width="100%"/></p>
 
 <p align="center">
   <img src="assets/v7000-cyber-core.svg" alt="ArnabX V7000 Cybernetic Ecosystem Reactor" width="100%" />
