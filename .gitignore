@@ -55,3 +55,28 @@ api/
 assets/apex-live-badge.svg
 
 data/*.db*
+
+# ArnabX Local Telemetry, Backups & Reports
+*.bak
+*.bak-*
+*.healthy.bak
+*.log
+*.pid
+__pycache__/
+.arnabx-v3-check.js
+.v3-diagnostic.js
+10k-mission/
+auto-image-reports/
+deep-audit-reports/
+growth-worker-data/
+long-repair-121-150-logs/
+long-repair-121-150-reports/
+long-repair-reports/
+recovery-backup/
+season15-integrity-reports/
+season5-deep-reports/
+ultra-pro-checkpoints/
+ultra-pro-logs/
+ultra-pro-reports/
+v3-hard-reports/
+web-audit-reports/
