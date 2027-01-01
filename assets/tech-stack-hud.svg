@@ -1,0 +1,21 @@
+<svg width="860" height="115" viewBox="0 0 860 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="856" height="111" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="2"/>
+  <text x="26" y="30" fill="#94A3B8" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="2">CORE EXECUTION MATRIX // ZERO-DEPENDENCY STACK</text>
+  <rect x="26" y="46" width="124" height="44" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="88" y="73" text-anchor="middle" fill="#E0F2FE" font-family="monospace" font-size="13" font-weight="bold">TypeScript</text>
+
+  <rect x="164" y="46" width="124" height="44" rx="8" fill="#0F172A" stroke="#FACC15" stroke-width="1.5"/>
+  <text x="226" y="73" text-anchor="middle" fill="#FEF08A" font-family="monospace" font-size="13" font-weight="bold">JavaScript</text>
+
+  <rect x="302" y="46" width="124" height="44" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="364" y="73" text-anchor="middle" fill="#EDE9FE" font-family="monospace" font-size="13" font-weight="bold">C23 / WASM</text>
+
+  <rect x="440" y="46" width="124" height="44" rx="8" fill="#0F172A" stroke="#34D399" stroke-width="1.5"/>
+  <text x="502" y="73" text-anchor="middle" fill="#D1FAE5" font-family="monospace" font-size="13" font-weight="bold">WebCrypto</text>
+
+  <rect x="578" y="46" width="124" height="44" rx="8" fill="#0F172A" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="640" y="73" text-anchor="middle" fill="#DBEAFE" font-family="monospace" font-size="13" font-weight="bold">Python 3</text>
+
+  <rect x="716" y="46" width="118" height="44" rx="8" fill="#0F172A" stroke="#F472B6" stroke-width="1.5"/>
+  <text x="775" y="73" text-anchor="middle" fill="#FCE7F3" font-family="monospace" font-size="13" font-weight="bold">HTML5/SVG</text>
+</svg>
