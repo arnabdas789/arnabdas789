@@ -74,3 +74,4 @@
 | **ArnabX Procedural Pilot v2.0** | Code-Built 3D Anime Studio, Spring Physics, Cel Themes & One-Line `sdk.js` Embed | [Launch Studio →](https://arnabdas789.github.io/arnabx-procedural-pilot/) |
 | **ArnabX Zero-Audit** | Live GitHub Repository Dependency Bloat, Footprint & Readiness Scorecard | [Launch Audit →](https://arnabdas789.github.io/arnabx-zero-audit/) |
 <!-- ARNABX_100X_ECOSYSTEM_END -->
+<- **Continuous Learning Institute:** Immutable JSONL session summaries & automated audit ledger ( `institute/` Trophy Vault Synced: 2027-01-01T13:01:34Z -->
