@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/achievements-bar.svg" alt="ArnabX Trophy Vault" width="100%"/></p>
+<p align="center"><img src="./assets/achievements-bar.svg?v=2" alt="ArnabX Trophy Vault" width="100%"/></p>
 
 <p align="center">
   <img src="assets/v7000-cyber-core.svg" alt="ArnabX V7000 Cybernetic Ecosystem Reactor" width="100%" />
