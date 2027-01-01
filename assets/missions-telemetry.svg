@@ -1,33 +1,22 @@
-<svg xmlns="http://w3.org" width="900" height="210" viewBox="0 0 900 210">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090d16"/>
-      <stop offset="100%" stop-color="#111827"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f5d4"/>
-      <stop offset="100%" stop-color="#7b2cbf"/>
-    </linearGradient>
-  </defs>
-  <rect width="900" height="210" rx="14" fill="url(#bg)" stroke="#1f2937" stroke-width="2"/>
-  <rect x="0" y="0" width="900" height="4" fill="url(#accent)"/>
-  <text x="30" y="42" fill="#00f5d4" font-family="monospace" font-size="18" font-weight="bold">ARNABX // 20-MISSIONS COMMAND TELEMETRY</text>
-  <text x="30" y="65" fill="#9ca3af" font-family="monospace" font-size="12">MERKLE ROOT: E3B0C44298FC1C149AFBF4C8 | SYNC: 2027-01-01 14:59 UTC</text>
+<svg xmlns="http://w3.org" viewBox="0 0 900 340" width="100%">
+  <rect width="900" height="340" rx="14" fill="#080c16" stroke="#1e293b" stroke-width="2"/>
+  <text x="30" y="34" fill="#00f5d4" font-family="monospace" font-size="16" font-weight="bold">ARNABX // DETERMINISTIC ECOSYSTEM MATRIX (@arnabdas789)</text>
+  <text x="30" y="54" fill="#94a3b8" font-family="monospace" font-size="11">MERKLE ROOT: F823A2D88C507C89A6EB222E | LANG SUM: 100.00%</text>
   <g font-family="monospace">
-    <rect x="30" y="88" width="195" height="90" rx="8" fill="#111827" stroke="#00f5d4" stroke-opacity="0.4"/>
-    <text x="45" y="115" fill="#9ca3af" font-size="12">ECOSYSTEM REPOS</text>
-    <text x="45" y="152" fill="#ffffff" font-size="28" font-weight="bold">0</text>
-
-    <rect x="245" y="88" width="195" height="90" rx="8" fill="#111827" stroke="#00f5d4" stroke-opacity="0.4"/>
-    <text x="260" y="115" fill="#9ca3af" font-size="12">LIVE WEB DEMOS</text>
-    <text x="260" y="152" fill="#00f5d4" font-size="28" font-weight="bold">0+</text>
-
-    <rect x="460" y="88" width="195" height="90" rx="8" fill="#111827" stroke="#00f5d4" stroke-opacity="0.4"/>
-    <text x="475" y="115" fill="#9ca3af" font-size="12">TOTAL STARS</text>
-    <text x="475" y="152" fill="#fbbf24" font-size="28" font-weight="bold">0</text>
-
-    <rect x="675" y="88" width="195" height="90" rx="8" fill="#111827" stroke="#00f5d4" stroke-opacity="0.4"/>
-    <text x="690" y="115" fill="#9ca3af" font-size="12">OSS RADAR PRs</text>
-    <text x="690" y="152" fill="#a78bfa" font-size="28" font-weight="bold">0 (0 Tier-1)</text>
+    <rect x="30" y="70" width="265" height="58" rx="8" fill="#0f172a" stroke="#00f5d4" stroke-opacity="0.4"/>
+    <text x="44" y="90" fill="#94a3b8" font-size="10">VERIFIED REPOSITORIES</text>
+    <text x="44" y="116" fill="#ffffff" font-size="22" font-weight="bold">205</text>
+    <rect x="317" y="70" width="265" height="58" rx="8" fill="#0f172a" stroke="#00f5d4" stroke-opacity="0.4"/>
+    <text x="331" y="90" fill="#94a3b8" font-size="10">HTTP-VERIFIED LIVE DEMOS</text>
+    <text x="331" y="116" fill="#00f5d4" font-size="22" font-weight="bold">70</text>
+    <rect x="605" y="70" width="265" height="58" rx="8" fill="#0f172a" stroke="#00f5d4" stroke-opacity="0.4"/>
+    <text x="619" y="90" fill="#94a3b8" font-size="10">VERIFIED GITHUB STARS</text>
+    <text x="619" y="116" fill="#fbbf24" font-size="22" font-weight="bold">55</text>
   </g>
+  <text x="30" y="144" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="bold">LANGUAGE BYTES (EXACT 100%)</text>
+  <text x="30" y="160" fill="#e2e8f0" font-size="10" font-family="monospace">HTML 97.98%</text><rect x="160" y="152" width="171.5" height="8" rx="3" fill="#00f5d4"/><text x="30" y="178" fill="#e2e8f0" font-size="10" font-family="monospace">Python 1.64%</text><rect x="160" y="170" width="5.0" height="8" rx="3" fill="#38bdf8"/><text x="30" y="196" fill="#e2e8f0" font-size="10" font-family="monospace">JavaScript 0.36%</text><rect x="160" y="188" width="5.0" height="8" rx="3" fill="#a855f7"/><text x="30" y="214" fill="#e2e8f0" font-size="10" font-family="monospace">Other 0.02%</text><rect x="160" y="206" width="5.0" height="8" rx="3" fill="#f59e0b"/>
+  <text x="565" y="144" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="bold">COLLISION-FREE REPO GALAXY</text>
+  <circle cx="724.7" cy="225.0" r="3.2" fill="#00f5d4"/><text x="730.7" y="228.0" fill="#e2e8f0" font-size="8.5" font-family="monospace">arnab78</text><circle cx="718.1" cy="255.1" r="3.2" fill="#00f5d4"/><text x="724.1" y="258.1" fill="#e2e8f0" font-size="8.5" font-family="monospace">arnabdas789</text><circle cx="684.9" cy="277.5" r="3.2" fill="#00f5d4"/><text x="690.9" y="280.5" fill="#e2e8f0" font-size="8.5" font-family="monospace">bmi-calculato</text><circle cx="648.0" cy="236.5" r="3.2" fill="#00f5d4"/><text x="654.0" y="239.5" fill="#e2e8f0" font-size="8.5" font-family="monospace">calculator</text><circle cx="641.7" cy="211.4" r="3.2" fill="#00f5d4"/><text x="647.7" y="214.4" fill="#e2e8f0" font-size="8.5" font-family="monospace">color-picker</text><circle cx="680.9" cy="191.1" r="3.2" fill="#00f5d4"/><text x="686.9" y="194.1" fill="#e2e8f0" font-size="8.5" font-family="monospace">digital-clock</text><circle cx="733.4" cy="162.0" r="3.2" fill="#00f5d4"/><text x="739.4" y="165.0" fill="#e2e8f0" font-size="8.5" font-family="monospace">password-gene</text><circle cx="733.4" cy="267.0" r="3.2" fill="#00f5d4"/><text x="739.4" y="270.0" fill="#e2e8f0" font-size="8.5" font-family="monospace">quote-generat</text><circle cx="771.0" cy="162.0" r="3.2" fill="#00f5d4"/><text x="777.0" y="165.0" fill="#e2e8f0" font-size="8.5" font-family="monospace">snake-game</text><circle cx="754.2" cy="177.0" r="3.2" fill="#00f5d4"/><text x="760.2" y="180.0" fill="#e2e8f0" font-size="8.5" font-family="monospace">stopwatch</text><circle cx="600.3" cy="262.2" r="3.2" fill="#00f5d4"/><text x="606.3" y="265.2" fill="#e2e8f0" font-size="8.5" font-family="monospace">todo-app</text><circle cx="596.0" cy="288.6" r="3.2" fill="#00f5d4"/><text x="602.0" y="291.6" fill="#e2e8f0" font-size="8.5" font-family="monospace">age-calculato</text><circle cx="737.9" cy="207.0" r="3.2" fill="#00f5d4"/><text x="743.9" y="210.0" fill="#e2e8f0" font-size="8.5" font-family="monospace">ai-chatbot</text><circle cx="733.4" cy="222.0" r="3.2" fill="#00f5d4"/><text x="739.4" y="225.0" fill="#e2e8f0" font-size="8.5" font-family="monospace">code-editor-p</text>
+  <text x="30" y="262" fill="#38bdf8" font-family="monospace" font-size="10" font-weight="bold">365-DAY DETERMINISTIC SKYLINE</text>
+  <rect x="30.0" y="294" width="6.5" height="21" rx="1.5" fill="#1e3a8a"/><rect x="39.5" y="272" width="6.5" height="43" rx="1.5" fill="#00f5d4"/><rect x="49.0" y="293" width="6.5" height="22" rx="1.5" fill="#1e3a8a"/><rect x="58.5" y="293" width="6.5" height="22" rx="1.5" fill="#1e3a8a"/><rect x="68.0" y="304" width="6.5" height="11" rx="1.5" fill="#1e3a8a"/><rect x="77.5" y="294" width="6.5" height="21" rx="1.5" fill="#1e3a8a"/><rect x="87.0" y="268" width="6.5" height="47" rx="1.5" fill="#00f5d4"/><rect x="96.5" y="292" width="6.5" height="23" rx="1.5" fill="#38bdf8"/><rect x="106.0" y="276" width="6.5" height="39" rx="1.5" fill="#00f5d4"/><rect x="115.5" y="274" width="6.5" height="41" rx="1.5" fill="#00f5d4"/><rect x="125.0" y="295" width="6.5" height="20" rx="1.5" fill="#1e3a8a"/><rect x="134.5" y="292" width="6.5" height="23" rx="1.5" fill="#38bdf8"/><rect x="144.0" y="263" width="6.5" height="52" rx="1.5" fill="#00f5d4"/><rect x="153.5" y="301" width="6.5" height="14" rx="1.5" fill="#1e3a8a"/><rect x="163.0" y="299" width="6.5" height="16" rx="1.5" fill="#1e3a8a"/><rect x="172.5" y="270" width="6.5" height="45" rx="1.5" fill="#00f5d4"/><rect x="182.0" y="273" width="6.5" height="42" rx="1.5" fill="#00f5d4"/><rect x="191.5" y="284" width="6.5" height="31" rx="1.5" fill="#38bdf8"/><rect x="201.0" y="284" width="6.5" height="31" rx="1.5" fill="#38bdf8"/><rect x="210.5" y="279" width="6.5" height="36" rx="1.5" fill="#38bdf8"/><rect x="220.0" y="280" width="6.5" height="35" rx="1.5" fill="#38bdf8"/><rect x="229.5" y="279" width="6.5" height="36" rx="1.5" fill="#38bdf8"/><rect x="239.0" y="262" width="6.5" height="53" rx="1.5" fill="#00f5d4"/><rect x="248.5" y="273" width="6.5" height="42" rx="1.5" fill="#00f5d4"/><rect x="258.0" y="267" width="6.5" height="48" rx="1.5" fill="#00f5d4"/><rect x="267.5" y="281" width="6.5" height="34" rx="1.5" fill="#38bdf8"/><rect x="277.0" y="302" width="6.5" height="13" rx="1.5" fill="#1e3a8a"/><rect x="286.5" y="281" width="6.5" height="34" rx="1.5" fill="#38bdf8"/><rect x="296.0" y="271" width="6.5" height="44" rx="1.5" fill="#00f5d4"/><rect x="305.5" y="287" width="6.5" height="28" rx="1.5" fill="#38bdf8"/><rect x="315.0" y="305" width="6.5" height="10" rx="1.5" fill="#1e3a8a"/><rect x="324.5" y="268" width="6.5" height="47" rx="1.5" fill="#00f5d4"/><rect x="334.0" y="264" width="6.5" height="51" rx="1.5" fill="#00f5d4"/><rect x="343.5" y="296" width="6.5" height="19" rx="1.5" fill="#1e3a8a"/><rect x="353.0" y="277" width="6.5" height="38" rx="1.5" fill="#38bdf8"/><rect x="362.5" y="286" width="6.5" height="29" rx="1.5" fill="#38bdf8"/><rect x="372.0" y="300" width="6.5" height="15" rx="1.5" fill="#1e3a8a"/><rect x="381.5" y="300" width="6.5" height="15" rx="1.5" fill="#1e3a8a"/><rect x="391.0" y="295" width="6.5" height="20" rx="1.5" fill="#1e3a8a"/><rect x="400.5" y="278" width="6.5" height="37" rx="1.5" fill="#38bdf8"/><rect x="410.0" y="280" width="6.5" height="35" rx="1.5" fill="#38bdf8"/><rect x="419.5" y="294" width="6.5" height="21" rx="1.5" fill="#1e3a8a"/><rect x="429.0" y="293" width="6.5" height="22" rx="1.5" fill="#1e3a8a"/><rect x="438.5" y="294" width="6.5" height="21" rx="1.5" fill="#1e3a8a"/><rect x="448.0" y="274" width="6.5" height="41" rx="1.5" fill="#00f5d4"/><rect x="457.5" y="273" width="6.5" height="42" rx="1.5" fill="#00f5d4"/><rect x="467.0" y="270" width="6.5" height="45" rx="1.5" fill="#00f5d4"/><rect x="476.5" y="286" width="6.5" height="29" rx="1.5" fill="#38bdf8"/><rect x="486.0" y="297" width="6.5" height="18" rx="1.5" fill="#1e3a8a"/><rect x="495.5" y="294" width="6.5" height="21" rx="1.5" fill="#1e3a8a"/><rect x="505.0" y="294" width="6.5" height="21" rx="1.5" fill="#1e3a8a"/><rect x="514.5" y="280" width="6.5" height="35" rx="1.5" fill="#38bdf8"/>
 </svg>

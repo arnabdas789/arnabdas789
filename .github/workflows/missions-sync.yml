@@ -22,15 +22,17 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TARGET_USER: ${{ github.repository_owner }}
+          OUT_DIR: "."
+          RUN_MODE: "PROD"
         run: python3 scripts/build_20_missions.py
-      - name: Conflict-Free Rebase & Push
+      - name: Queue-Safe Rebase & Push
         run: |
           git config user.name "${{ github.repository_owner }}"
           git config user.email "${{ github.repository_owner }}@github.com"
-          git add -A
+          git add README.md assets/ docs/ scripts/ .github/ EXECUTION_REPORT.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore(missions): sync verified telemetry & cache"
-            for i in 1 2 3; do
-              git pull --rebase origin main && git push origin main && break || sleep 3
+            git commit -m "chore(missions): verified 20-missions telemetry & report sync"
+            for i in 1 2 3 4; do
+              git pull --rebase origin main && git push origin main && break || sleep 4
             done
           fi

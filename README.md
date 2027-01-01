@@ -92,13 +92,11 @@
 <!-- ARNABX-LIVE-PULSE:END -->
 
 <!-- ARNABX-20-MISSIONS:START -->
-![ArnabX 20-Missions Telemetry](./assets/missions-telemetry.svg)
+![ArnabX Verified Telemetry](./assets/missions-telemetry.svg)
 
-| Mission Module | Live Status | Endpoint |
-| :--- | :--- | :--- |
-| **365-Day Streak & Merkle Telemetry** | `ACTIVE (E3B0C44298FC1C149AFBF4C8)` | [Telemetry SVG](./assets/missions-telemetry.svg) |
-| **Big-Tech & Space OSS PR Radar** | `0 PRs (0 Tier-1)` | [GitHub PRs](https://github.comarnabdas789) |
-| **3D Tilt Portfolio + 0+ Demos** | `DEPLOYED` | [Interactive Matrix](https://arnabdas789.github.io/arnabdas789/) |
-| **Self-Updating AI Resume** | `SYNCED (2027-01-01)` | [View Resume](./docs/resume/README.md) |
-| **Cyber / CTF Recon Lab** | `ONLINE` | [Launch Lab](https://arnabdas789.github.io/arnabdas789/cyber-lab/) |
+| Verified Proof Metric | Exact Value |
+| :--- | :--- |
+| **Repositories / Live Demos / Stars** | `205` Repos • `70` HTTP-Live Demos • `55` Stars |
+| **Language Byte Audit (100.00%)** | `HTML (97.98%), Python (1.64%), JavaScript (0.36%), Other (0.02%)` |
+| **Deterministic Merkle Root** | `F823A2D88C507C89A6EB222E` |
 <!-- ARNABX-20-MISSIONS:END -->
