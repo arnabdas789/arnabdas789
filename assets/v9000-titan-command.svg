@@ -6,7 +6,7 @@
   <rect width="1280" height="580" rx="26" fill="url(#g1)" stroke="#22d3ee" stroke-width="3"/>
   <rect x="20" y="0" width="1240" height="3" fill="#38bdf8" opacity="0.4"><animate attributeName="y" values="20;555;20" dur="6s" repeatCount="indefinite"/></rect>
   <text x="50" y="52" fill="#34d399" font-family="monospace" font-weight="900" font-size="15">● ARNABX TITAN COMMAND V9000 // ONLINE</text>
-  <text x="1230" y="52" text-anchor="end" fill="#7dd3fc" font-family="monospace" font-weight="800" font-size="14">SYNC: 2027-01-01 15:02 UTC</text>
+  <text x="1230" y="52" text-anchor="end" fill="#7dd3fc" font-family="monospace" font-weight="800" font-size="14">SYNC: 2027-01-01 15:10 UTC</text>
   <text x="640" y="135" text-anchor="middle" fill="#c084fc" font-family="monospace" font-weight="900" font-size="16" letter-spacing="5">SYSTEMS ARCHITECT • AI ENGINEER • FULL-STACK BUILDER</text>
   <text x="640" y="210" text-anchor="middle" fill="url(#g2)" font-family="sans-serif" font-weight="900" font-size="72" letter-spacing="3">ARNAB DAS</text>
   <text x="640" y="250" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="20">Autonomous Neural Agents • 3D Cybernetic HUDs • Distributed Systems</text>
