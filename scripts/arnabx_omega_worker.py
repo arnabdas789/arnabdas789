@@ -228,7 +228,9 @@ def update_star_fork_metrics(repos):
         }, f, indent=2)
     return len(repos), stars, forks, delta_s, delta_f
 
-def generate_honest_report(conn, repo_count, stars, forks, delta_s, delta_f):
+def generate_honest_report(conn, repo_count, stars, forks, delta_s, delta_f)
+    from fleet_auto_repair_and_sync import sync_profile_readme
+    sync_profile_readme():
     cur = conn.cursor()
     cur.execute("SELECT status, COUNT(*) FROM tasks GROUP BY status")
     stats = dict(cur.fetchall())
@@ -284,6 +286,8 @@ async def main():
             break
     repo_count, stars, forks, delta_s, delta_f = update_star_fork_metrics(repos)
     generate_honest_report(conn, repo_count, stars, forks, delta_s, delta_f)
+    from fleet_auto_repair_and_sync import sync_profile_readme
+    sync_profile_readme()
     print(f"[REAL AUDIT COMPLETE] Genuinely executed {total_run} tasks across {repo_count} real repos.")
     conn.close()
 
