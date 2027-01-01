@@ -1,6 +1,12 @@
 name: Sovereign 10x Profile Engine
 
 on:
+  push:
+    branches: [ main ]
+    paths-ignore:
+      - 'README.md'
+      - 'assets/**'
+      - 'data/sovereign_cache.json'
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
