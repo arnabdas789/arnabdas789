@@ -1,17 +1,19 @@
 # 🎯 Live Open-Source Contribution Targets (Auto-Updated by 100K Swarm)
 
-- **[LeoBernazzoli/co-op]** [Java: what a case of a switch names (case Circle c -> c.radius()) is not followed](https://github.com/LeoBernazzoli/co-op/issues/736)
-- **[berlinstold/euro-office-zotero-plugin]** [Translations: help wanted](https://github.com/berlinstold/euro-office-zotero-plugin/issues/8)
-- **[betterbohol/better-bohol]** [Fall back safely when the browser blocks storage in the admin](https://github.com/betterbohol/better-bohol/issues/82)
-- **[LeoBernazzoli/co-op]** [A Rust file that borrows a variable called `raw` is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/778)
-- **[LeoBernazzoli/co-op]** [A Python file with "lazy import" (Python 3.15) is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/777)
-- **[LeoBernazzoli/co-op]** [One Go method with type parameters of its own (Go 1.27), and nothing is told about its whole package](https://github.com/LeoBernazzoli/co-op/issues/776)
-- **[LeoBernazzoli/co-op]** [coop-server invite takes a web page, or two addresses in one, for the repository, and the person does not get in](https://github.com/LeoBernazzoli/co-op/issues/732)
-- **[LeoBernazzoli/co-op]** [In a git worktree, coop status says to delete .git/coop/client-id, and there is no such file](https://github.com/LeoBernazzoli/co-op/issues/734)
-- **[AGhaith/bardi]** [Translate the README into German](https://github.com/AGhaith/bardi/issues/415)
 - **[stdlib-js/stdlib]** [Fix broken Markdown link: https://heritage.ecoledesponts.fr/ark:/12148/btv1b10484829h](https://github.com/stdlib-js/stdlib/issues/18129)
+- **[LeoBernazzoli/co-op]** [A TypeScript file without semicolons is not read when an overload starts with <T>, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/867)
+- **[LeoBernazzoli/co-op]** [In a subfolder, coop merge-check Dockerfile says "nothing to try" for a file that has a conflict](https://github.com/LeoBernazzoli/co-op/issues/866)
+- **[LeoBernazzoli/co-op]** [The relay's log does not say when it stopped, nor when it could not start](https://github.com/LeoBernazzoli/co-op/issues/863)
 - **[stdlib-js/stdlib]** [Fix broken Markdown link: http://www.moshier.net/#Cephes](https://github.com/stdlib-js/stdlib/issues/18128)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/contributing/using_ai_tools.md](https://github.com/stdlib-js/stdlib/issues/18127)
+- **[kttcat/ProjectGO]** [[Littoral] 新項目岸川 The Road Trip, A Mari Usque Ad Mare](https://github.com/kttcat/ProjectGO/issues/383)
+- **[Rohan-Shridhar/npm-stats]** [remove the eyebrow and number badge](https://github.com/Rohan-Shridhar/npm-stats/issues/17)
+- **[antonioprosperi2-svg/beeladybug-wordpress]** [Add a "Pause Log" button to the panel](https://github.com/antonioprosperi2-svg/beeladybug-wordpress/issues/12)
+- **[antonioprosperi2-svg/BeeLadybug-Chrome-Extension]** [Add a "Pause Log" button to the panel](https://github.com/antonioprosperi2-svg/BeeLadybug-Chrome-Extension/issues/10)
+- **[Foundryborne/daggerheart]** [[Feature] Show secondary spellcasting traits for multiclassed character sheets](https://github.com/Foundryborne/daggerheart/issues/1380)
+- **[Yagnik-Trivedi/The-Privacy-Toolkit]** [Don't destroy a note when its link is incomplete](https://github.com/Yagnik-Trivedi/The-Privacy-Toolkit/issues/22)
+- **[antonioprosperi2-svg/BeeLadybug-universal]** [DOM adapter reports a closed language switcher as "clipped"](https://github.com/antonioprosperi2-svg/BeeLadybug-universal/issues/11)
 
 ## 🔍 Top Repositories Needing Topic/Description Boost
 
+- `anime-pilot` — Add description & GitHub topics for higher search discovery
+- `awesome-wasm` — Add description & GitHub topics for higher search discovery
