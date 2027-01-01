@@ -15,11 +15,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Run Omega Worker, Audit & README Sync
+      - name: Run Safe Project Factory, Omega Worker & README Sync
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/arnabx_omega_worker.py
+          GH_TOKEN: ${{ secrets.ARNABX_PAT || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.ARNABX_PAT || secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/daily_project_factory.py || true
+          python3 scripts/arnabx_omega_worker.py
       - name: Commit Verified Report, README & Metrics
         run: |
           rm -f data/omega_queue.db*
@@ -27,7 +29,7 @@ jobs:
           git config user.email "bot@arnabdas789.github.io"
           git fetch origin main
           git reset --soft origin/main
-          git add -f DAILY_PRODUCTIVITY_REPORT.md README.md
+          git add -f DAILY_PRODUCTIVITY_REPORT.md README.md data/project_factory_state.json
           [ -f data/github_metrics.json ] && git add -f data/github_metrics.json
-          git commit -m "chore(omega): verified task batch, live README sync & daily audit" || exit 0
+          git commit -m "chore(omega): verified task batch, project factory & daily audit" || exit 0
           git push origin main
