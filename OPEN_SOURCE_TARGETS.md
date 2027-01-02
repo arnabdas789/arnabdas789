@@ -1,17 +1,21 @@
 # 🎯 Live Open-Source Contribution Targets (Auto-Updated by 100K Swarm)
 
-- **[LeoBernazzoli/co-op]** [Java: what a case of a switch names (case Circle c -> c.radius()) is not followed](https://github.com/LeoBernazzoli/co-op/issues/736)
-- **[berlinstold/euro-office-zotero-plugin]** [Translations: help wanted](https://github.com/berlinstold/euro-office-zotero-plugin/issues/8)
-- **[betterbohol/better-bohol]** [Fall back safely when the browser blocks storage in the admin](https://github.com/betterbohol/better-bohol/issues/82)
-- **[LeoBernazzoli/co-op]** [A Rust file that borrows a variable called `raw` is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/778)
-- **[LeoBernazzoli/co-op]** [A Python file with "lazy import" (Python 3.15) is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/777)
-- **[LeoBernazzoli/co-op]** [One Go method with type parameters of its own (Go 1.27), and nothing is told about its whole package](https://github.com/LeoBernazzoli/co-op/issues/776)
-- **[LeoBernazzoli/co-op]** [coop-server invite takes a web page, or two addresses in one, for the repository, and the person does not get in](https://github.com/LeoBernazzoli/co-op/issues/732)
-- **[LeoBernazzoli/co-op]** [In a git worktree, coop status says to delete .git/coop/client-id, and there is no such file](https://github.com/LeoBernazzoli/co-op/issues/734)
-- **[AGhaith/bardi]** [Translate the README into German](https://github.com/AGhaith/bardi/issues/415)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://heritage.ecoledesponts.fr/ark:/12148/btv1b10484829h](https://github.com/stdlib-js/stdlib/issues/18129)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: http://www.moshier.net/#Cephes](https://github.com/stdlib-js/stdlib/issues/18128)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/contributing/using_ai_tools.md](https://github.com/stdlib-js/stdlib/issues/18127)
+- **[TheVicky1/Hema]** [docs(community): add CODE_OF_CONDUCT.md at repository root](https://github.com/TheVicky1/Hema/issues/369)
+- **[nextcloud/tasks]** [Use colorpicker from vue-components](https://github.com/nextcloud/tasks/issues/820)
+- **[nextcloud/spreed]** [Chat message field has no accessible name](https://github.com/nextcloud/spreed/issues/20397)
+- **[EricJunior1/savewise-statement-importer]** [Require decimal strings in numeric toCsv cells](https://github.com/EricJunior1/savewise-statement-importer/issues/147)
+- **[DiyaGhorpade/BasketWise]** [feat: add dark/light theme toggle button](https://github.com/DiyaGhorpade/BasketWise/issues/1)
+- **[LeoBernazzoli/co-op]** [TypeScript: interface members beginning with `in_` make a file unreadable without semicolons](https://github.com/LeoBernazzoli/co-op/issues/1189)
+- **[MNSBaanu/SmartBee]** [fix: Name the item in Edit and Delete buttons for screen readers](https://github.com/MNSBaanu/SmartBee/issues/18)
+- **[TheLegend92782/kanji-twins]** [Add the word 工作 (こうさく)](https://github.com/TheLegend92782/kanji-twins/issues/30)
+- **[TheLegend92782/kanji-twins]** [Add the word 石頭 (いしあたま)](https://github.com/TheLegend92782/kanji-twins/issues/29)
+- **[TheLegend92782/kanji-twins]** [Add the word 心地 (ここち)](https://github.com/TheLegend92782/kanji-twins/issues/28)
+- **[TheLegend92782/kanji-twins]** [Add the word 気味 (きみ)](https://github.com/TheLegend92782/kanji-twins/issues/27)
+- **[TheLegend92782/kanji-twins]** [Add the word 大方 (おおかた)](https://github.com/TheLegend92782/kanji-twins/issues/25)
 
 ## 🔍 Top Repositories Needing Topic/Description Boost
 
+- `anime-pilot` — Add description & GitHub topics for higher search discovery
+- `arnabx-omega-engine` — Add description & GitHub topics for higher search discovery
+- `arnabx-zero-audit` — Add description & GitHub topics for higher search discovery
+- `awesome-wasm` — Add description & GitHub topics for higher search discovery
