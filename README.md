@@ -1,22 +1,8 @@
-<!-- V250000-QUANTUM-START -->
-<p align="center">
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="assets/v250000-quantum-banner.svg" width="100%" alt="ARNABX V250000 Quantum Banner"/></a>
-</p>
-<p align="center">
-  <img src="assets/v250000-lang-matrix.svg" width="100%" alt="V250000 Language Telemetry"/>
-</p>
-<p align="center">
-  <a href="https://github.com/arnabdas789?tab=repositories"><img src="assets/v250000-architecture-mesh.svg" width="100%" alt="V250000 8-Core Systems Mesh"/></a>
-</p>
-<p align="center"><img src="assets/v300000-contribution-pulse.svg" width="100%" alt="V300000 Commit Velocity Pulse"/></p>
-<p align="center"><img src="assets/v400000-command-terminal.svg" width="100%" alt="V400000 Live Command Terminal"/></p>
-<!-- V250000-QUANTUM-END -->
-
-<p align="center"><img src="./assets/raytraced-banner.svg?v=1798844347" width="100%"/></p>
-<p align="center"><img src="./assets/achievements-bar.svg?v=1798844347" width="100%"/></p>
-<p align="center"><img src="./assets/procedural-terrain-city.svg?v=1798844347" width="100%"/></p>
-<p align="center"><img src="./assets/physics-galaxy.svg?v=1798844347" width="100%"/></p>
-<p align="center"><img src="./assets/commit-heatmap-dna.svg?v=1798844347" width="100%"/></p>
+<p align="center"><img src="./assets/raytraced-banner.svg?v=1798862148" width="100%"/></p>
+<p align="center"><img src="./assets/achievements-bar.svg?v=1798862148" width="100%"/></p>
+<p align="center"><img src="./assets/procedural-terrain-city.svg?v=1798862148" width="100%"/></p>
+<p align="center"><img src="./assets/physics-galaxy.svg?v=1798862148" width="100%"/></p>
+<p align="center"><img src="./assets/commit-heatmap-dna.svg?v=1798862148" width="100%"/></p>
 
 
 ### ⚡ Verified Heavy-Compute Proof Matrix (`Completed in 28.33s • Termux ARM64`)
@@ -28,7 +14,7 @@
 
 <p align="center"><img src="./assets/raytraced-1080p.png" alt="1920x1080 Raytraced Render" width="100%"/></p>
 
-### 🛡️ Merkle-Verified Repository Leaderboard (`Root: f652a5e655b18d10...`)
+### 🛡️ Merkle-Verified Repository Leaderboard (`Root: 2c8eeb77be8fa2cb...`)
 
 | Repository | Architecture | Stars | Health |
 | :--- | :--- | :---: | :---: |
@@ -48,11 +34,4 @@
 | [**notes-app**](https://github.com/arnabdas789/notes-app) | Notes app, save notes in browser, built with HTML, | ⭐ 1 | **100/100** |
 | [**pomodoro-timer**](https://github.com/arnabdas789/pomodoro-timer) | Pomodoro timer, 25 min focus 5 min break, built wi | ⭐ 1 | **100/100** |
 
-<p align="center"><sub>10-Part Sovereign Quantum Engine • AST + Raytracer + N-Body Physics + Merkle Proof • 02 Jan 2027 • 04:29 AM IST</sub></p>
-
-<!-- ARNABX-LIVE-PULSE:START -->
-### ⚡ Live GitHub & Project Stats
-- **Public Repositories:** `209` | **Total Stars:** `1` | **Followers:** `31`
-- **Live Tools Hub:** [Explore All Web Apps →](https://arnabdas789.github.io/arnabdas789/tools.html)
-- **Recent Web Projects:** [arnabx-c23-forge](https://github.com/arnabdas789/arnabx-c23-forge) • [arnabx-zero-audit](https://github.com/arnabdas789/arnabx-zero-audit) • [awesome-wasm](https://github.com/arnabdas789/awesome-wasm) • [arnabx-json-diff-viewer](https://github.com/arnabdas789/arnabx-json-diff-viewer) • [arnabx-css-clamp-gen](https://github.com/arnabdas789/arnabx-css-clamp-gen)
-<!-- ARNABX-LIVE-PULSE:END -->
+<p align="center"><sub>10-Part Sovereign Quantum Engine • AST + Raytracer + N-Body Physics + Merkle Proof • 02 Jan 2027 • 09:25 AM IST</sub></p>
