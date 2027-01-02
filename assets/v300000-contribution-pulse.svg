@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="235" viewBox="0 0 1200 235">
   <rect width="1200" height="235" rx="14" fill="#020617" stroke="#10b981" stroke-opacity="0.45" stroke-width="2"/>
-  <text x="36" y="38" fill="#34d399" font-family="monospace" font-size="16" font-weight="bold">⚡ V300000 LIVE 28-DAY COMMIT VELOCITY &amp; NEURAL PULSE (1785 COMMITS IN 28D)</text>
+  <text x="36" y="38" fill="#34d399" font-family="monospace" font-size="16" font-weight="bold">⚡ V300000 LIVE 28-DAY COMMIT VELOCITY &amp; NEURAL PULSE (1693 COMMITS IN 28D)</text>
   
     <rect x="42" y="66" width="32" height="26" rx="5" fill="#1e293b" opacity="0.5">
       <animate attributeName="opacity" values="0.5;0.45;0.5" dur="1.8s" repeatCount="indefinite"/>
@@ -70,52 +70,52 @@
       <animate attributeName="opacity" values="0.5;0.45;0.5" dur="2.1s" repeatCount="indefinite"/>
     </rect>
     <text x="698" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">0</text>
-    <rect x="722" y="66" width="32" height="26" rx="5" fill="#0284c7" opacity="0.8">
-      <animate attributeName="opacity" values="0.8;0.45;0.8" dur="2.4s" repeatCount="indefinite"/>
+    <rect x="722" y="66" width="32" height="26" rx="5" fill="#1e293b" opacity="0.5">
+      <animate attributeName="opacity" values="0.5;0.45;0.5" dur="2.4s" repeatCount="indefinite"/>
     </rect>
-    <text x="738" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">5</text>
+    <text x="738" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">0</text>
     <rect x="762" y="66" width="32" height="26" rx="5" fill="#0284c7" opacity="0.8">
       <animate attributeName="opacity" values="0.8;0.45;0.8" dur="2.7s" repeatCount="indefinite"/>
     </rect>
-    <text x="778" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">2</text>
+    <text x="778" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">5</text>
     <rect x="802" y="66" width="32" height="26" rx="5" fill="#0284c7" opacity="0.8">
       <animate attributeName="opacity" values="0.8;0.45;0.8" dur="3.0s" repeatCount="indefinite"/>
     </rect>
-    <text x="818" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">45</text>
+    <text x="818" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">2</text>
     <rect x="842" y="66" width="32" height="26" rx="5" fill="#0284c7" opacity="0.8">
       <animate attributeName="opacity" values="0.8;0.45;0.8" dur="1.8s" repeatCount="indefinite"/>
     </rect>
-    <text x="858" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">54</text>
+    <text x="858" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">45</text>
     <rect x="882" y="66" width="32" height="26" rx="5" fill="#0284c7" opacity="0.8">
       <animate attributeName="opacity" values="0.8;0.45;0.8" dur="2.1s" repeatCount="indefinite"/>
     </rect>
-    <text x="898" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">173</text>
+    <text x="898" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">54</text>
     <rect x="922" y="66" width="32" height="26" rx="5" fill="#0284c7" opacity="0.8">
       <animate attributeName="opacity" values="0.8;0.45;0.8" dur="2.4s" repeatCount="indefinite"/>
     </rect>
-    <text x="938" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">158</text>
+    <text x="938" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">173</text>
     <rect x="962" y="66" width="32" height="26" rx="5" fill="#0284c7" opacity="0.8">
       <animate attributeName="opacity" values="0.8;0.45;0.8" dur="2.7s" repeatCount="indefinite"/>
     </rect>
-    <text x="978" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">86</text>
-    <rect x="1002" y="66" width="32" height="26" rx="5" fill="#8b5cf6" opacity="0.9">
-      <animate attributeName="opacity" values="0.9;0.45;0.9" dur="3.0s" repeatCount="indefinite"/>
+    <text x="978" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">158</text>
+    <rect x="1002" y="66" width="32" height="26" rx="5" fill="#0284c7" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;0.45;0.8" dur="3.0s" repeatCount="indefinite"/>
     </rect>
-    <text x="1018" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">291</text>
-    <rect x="1042" y="66" width="32" height="26" rx="5" fill="#10b981" opacity="1.0">
-      <animate attributeName="opacity" values="1.0;0.45;1.0" dur="1.8s" repeatCount="indefinite"/>
+    <text x="1018" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">86</text>
+    <rect x="1042" y="66" width="32" height="26" rx="5" fill="#8b5cf6" opacity="0.9">
+      <animate attributeName="opacity" values="0.9;0.45;0.9" dur="1.8s" repeatCount="indefinite"/>
     </rect>
-    <text x="1058" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">758</text>
-    <rect x="1082" y="66" width="32" height="26" rx="5" fill="#0284c7" opacity="0.8">
-      <animate attributeName="opacity" values="0.8;0.45;0.8" dur="2.1s" repeatCount="indefinite"/>
+    <text x="1058" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">291</text>
+    <rect x="1082" y="66" width="32" height="26" rx="5" fill="#10b981" opacity="1.0">
+      <animate attributeName="opacity" values="1.0;0.45;1.0" dur="2.1s" repeatCount="indefinite"/>
     </rect>
-    <text x="1098" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">164</text>
+    <text x="1098" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">758</text>
     <rect x="1122" y="66" width="32" height="26" rx="5" fill="#0284c7" opacity="0.8">
       <animate attributeName="opacity" values="0.8;0.45;0.8" dur="2.4s" repeatCount="indefinite"/>
     </rect>
-    <text x="1138" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">49</text>
-  <polyline fill="none" stroke="#06b6d4" stroke-width="3" points="58,195 98,195 138,195 178,195 218,195 258,195 298,195 338,195 378,195 418,195 458,195 498,195 538,195 578,195 618,195 658,195 698,195 738,195 778,195 818,191 858,190 898,178 938,180 978,187 1018,167 1058,120 1098,179 1138,191"/>
+    <text x="1138" y="83" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11" font-weight="bold">121</text>
+  <polyline fill="none" stroke="#06b6d4" stroke-width="3" points="58,195 98,195 138,195 178,195 218,195 258,195 298,195 338,195 378,195 418,195 458,195 498,195 538,195 578,195 618,195 658,195 698,195 738,195 778,195 818,195 858,191 898,190 938,178 978,180 1018,187 1058,167 1098,120 1138,184"/>
   <circle r="5" fill="#f43f5e">
-    <animateMotion dur="4s" repeatCount="indefinite" path="M 58,195 L 98,195 L 138,195 L 178,195 L 218,195 L 258,195 L 298,195 L 338,195 L 378,195 L 418,195 L 458,195 L 498,195 L 538,195 L 578,195 L 618,195 L 658,195 L 698,195 L 738,195 L 778,195 L 818,191 L 858,190 L 898,178 L 938,180 L 978,187 L 1018,167 L 1058,120 L 1098,179 L 1138,191"/>
+    <animateMotion dur="4s" repeatCount="indefinite" path="M 58,195 L 98,195 L 138,195 L 178,195 L 218,195 L 258,195 L 298,195 L 338,195 L 378,195 L 418,195 L 458,195 L 498,195 L 538,195 L 578,195 L 618,195 L 658,195 L 698,195 L 738,195 L 778,195 L 818,195 L 858,191 L 898,190 L 938,178 L 978,180 L 1018,187 L 1058,167 L 1098,120 L 1138,184"/>
   </circle>
 </svg>
