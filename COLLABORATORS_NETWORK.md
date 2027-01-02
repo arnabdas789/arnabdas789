@@ -1,16 +1,16 @@
 # 🤝 Worker Epsilon: Developer Collaboration & Network Graph
-_Updated: 2026-12-31 23:39 UTC | 18M Graph Iterations • Centrality: 0.43035 | Time: 1.36s_
+_Updated: 2027-01-02 16:19 UTC | 18M Graph Iterations • Centrality: 0.43035 | Time: 1.22s_
 
 ## 🌟 Recent Community Followers (30 Shown)
 
 - **[@seehiong](https://github.com/seehiong)** — Community Supporter
 - **[@IDouble](https://github.com/IDouble)** — Community Supporter
 - **[@standardgalactic](https://github.com/standardgalactic)** — Community Supporter
-- **[@JohnMwendwa](https://github.com/JohnMwendwa)** — Community Supporter
 - **[@MuhamedHabib](https://github.com/MuhamedHabib)** — Community Supporter
 - **[@vitor1914](https://github.com/vitor1914)** — Community Supporter
 - **[@milsaware](https://github.com/milsaware)** — Community Supporter
 - **[@onyx766](https://github.com/onyx766)** — Community Supporter
+- **[@ntworm](https://github.com/ntworm)** — Community Supporter
 - **[@Nai64](https://github.com/Nai64)** — Community Supporter
 - **[@otaviossousa](https://github.com/otaviossousa)** — Community Supporter
 - **[@super-phantom91](https://github.com/super-phantom91)** — Community Supporter
@@ -21,7 +21,6 @@ _Updated: 2026-12-31 23:39 UTC | 18M Graph Iterations • Centrality: 0.43035 | 
 
 ## 🚀 Active Open-Source Builders to Collaborate With
 
-- **[@guoapp-modules](https://github.com/guoapp-modules)** — Active JS/Web Builder
 - **[@rakyma0228](https://github.com/rakyma0228)** — Active JS/Web Builder
 - **[@ravensclawx](https://github.com/ravensclawx)** — Active JS/Web Builder
 - **[@kevintngo](https://github.com/kevintngo)** — Active JS/Web Builder
@@ -33,3 +32,4 @@ _Updated: 2026-12-31 23:39 UTC | 18M Graph Iterations • Centrality: 0.43035 | 
 - **[@jansensanne](https://github.com/jansensanne)** — Active JS/Web Builder
 - **[@kwameagyeham](https://github.com/kwameagyeham)** — Active JS/Web Builder
 - **[@erikjohygkl](https://github.com/erikjohygkl)** — Active JS/Web Builder
+- **[@ananyasukhumvit](https://github.com/ananyasukhumvit)** — Active JS/Web Builder
