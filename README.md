@@ -1,17 +1,16 @@
-<!-- ARNABX-10X-START -->
 <div align="center">
   <img src="./assets/sovereign-10x-header.svg" alt="ArnabX Sovereign 10x Command" width="100%" />
 </div>
 
-| Quest Milestone | Current Progress | Target Tier | Focus Strategy |
+| Quest Milestone | Current Progress | Target Tier | Live Engine Status |
 | :--- | :--- | :--- | :--- |
-| **Pull Shark** | `x4` (`3` External Merged) | Silver `128` • Gold `1024` | Daily real bug-fix & feature PRs in external repos |
-| **Pair Extraordinaire** | Active Co-Author Pipeline | Silver `24` • Gold `48` | `Co-authored-by` trailers on merged PRs |
-| **Starstruck** | Top Repo: `3★` (`9★` Total) | Default `16` • Silver `512` • Gold `4096` | Flagship zero-dependency web tools & awesome-lists |
-| **Galaxy Brain** | Active Q&A Hunter | Silver `16` • Gold `32` | Verified accepted answers in repo Q&A discussions |
+| **Pull Shark** | `x4` (`3` External Merged) | Silver `128` • Gold `1024` | `0` Local PR Branches Built |
+| **Pair Extraordinaire** | Co-Author Trailer Active | Silver `24` • Gold `48` | Ready for Batch Push |
+| **Starstruck** | Top Repo: `3★` (`9★` Total) | Default `16` • Silver `512` • Gold `4096` | `215` Public Repos Synced |
+| **Galaxy Brain & Security** | Live Telemetry Hunter | Silver `16` • Gold `32` | `0` Code Sinks • `0` Q&A Leads |
 
 <details>
-<summary><b>⚡ Open Full Heavy-Compute Proof Matrix, 1080p Raytracer, 8K Mandelbrot & 215-Repo Leaderboard</b></summary>
+<summary><b>⚡ Open Full Heavy-Compute Proof Matrix, 1080p Raytracer, 8K Mandelbrot & Repo Leaderboard</b></summary>
 <br/>
 
 <p align="center">
@@ -119,4 +118,3 @@
 
 
 </details>
-<!-- ARNABX-10X-END -->
