@@ -1,17 +1,21 @@
 # 🎯 Live Open-Source Contribution Targets (Auto-Updated by 100K Swarm)
 
-- **[LeoBernazzoli/co-op]** [Java: what a case of a switch names (case Circle c -> c.radius()) is not followed](https://github.com/LeoBernazzoli/co-op/issues/736)
-- **[berlinstold/euro-office-zotero-plugin]** [Translations: help wanted](https://github.com/berlinstold/euro-office-zotero-plugin/issues/8)
-- **[betterbohol/better-bohol]** [Fall back safely when the browser blocks storage in the admin](https://github.com/betterbohol/better-bohol/issues/82)
-- **[LeoBernazzoli/co-op]** [A Rust file that borrows a variable called `raw` is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/778)
-- **[LeoBernazzoli/co-op]** [A Python file with "lazy import" (Python 3.15) is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/777)
-- **[LeoBernazzoli/co-op]** [One Go method with type parameters of its own (Go 1.27), and nothing is told about its whole package](https://github.com/LeoBernazzoli/co-op/issues/776)
-- **[LeoBernazzoli/co-op]** [coop-server invite takes a web page, or two addresses in one, for the repository, and the person does not get in](https://github.com/LeoBernazzoli/co-op/issues/732)
-- **[LeoBernazzoli/co-op]** [In a git worktree, coop status says to delete .git/coop/client-id, and there is no such file](https://github.com/LeoBernazzoli/co-op/issues/734)
-- **[AGhaith/bardi]** [Translate the README into German](https://github.com/AGhaith/bardi/issues/415)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://heritage.ecoledesponts.fr/ark:/12148/btv1b10484829h](https://github.com/stdlib-js/stdlib/issues/18129)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: http://www.moshier.net/#Cephes](https://github.com/stdlib-js/stdlib/issues/18128)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/contributing/using_ai_tools.md](https://github.com/stdlib-js/stdlib/issues/18127)
+- **[Big-Con-Gaming/easy-anim]** [Duplicated Frames Do Not Carry Over Durations](https://github.com/Big-Con-Gaming/easy-anim/issues/27)
+- **[find-dev-jobs/find-jobs]** [Limit how large a .docx resume can unpack to](https://github.com/find-dev-jobs/find-jobs/issues/159)
+- **[LeoBernazzoli/co-op]** [Hunt: follow one section of the guide word for word on your system](https://github.com/LeoBernazzoli/co-op/issues/878)
+- **[afnanpvt/ortoch-hq]** [Add another character](https://github.com/afnanpvt/ortoch-hq/issues/2)
+- **[anipiro/kartuli]** [Add ISO 9984 transliteration](https://github.com/anipiro/kartuli/issues/9)
+- **[PStarH/unprompted]** [[Good first issue] Remember the selected connection panel / 记住当前连接面板](https://github.com/PStarH/unprompted/issues/6)
+- **[EricJunior1/savewise-statement-importer]** [Validate inferBalanceGaps before inserting transactions](https://github.com/EricJunior1/savewise-statement-importer/issues/165)
+- **[MeridionLabs/SystemAtlas]** [[Feature]: Add a link to the canvas page on the home page](https://github.com/MeridionLabs/SystemAtlas/issues/81)
+- **[ZohaibAhmedOG/leakveil]** [feat(detector): add Neon API Key detector (napi_...)](https://github.com/ZohaibAhmedOG/leakveil/issues/31)
+- **[ZohaibAhmedOG/leakveil]** [feat(detector): add Resend API Key detector (re_...)](https://github.com/ZohaibAhmedOG/leakveil/issues/30)
+- **[ZohaibAhmedOG/leakveil]** [feat(detector): add Figma Personal Access Token detector (figd_...)](https://github.com/ZohaibAhmedOG/leakveil/issues/29)
+- **[career-ops-hq/career-ops]** [fix(tracker-addition): a score summary bulleted with `•` is not read](https://github.com/career-ops-hq/career-ops/issues/6754)
 
 ## 🔍 Top Repositories Needing Topic/Description Boost
 
+- `anime-pilot` — Add description & GitHub topics for higher search discovery
+- `arnabx-omega-engine` — Add description & GitHub topics for higher search discovery
+- `arnabx-zero-audit` — Add description & GitHub topics for higher search discovery
+- `awesome-wasm` — Add description & GitHub topics for higher search discovery
