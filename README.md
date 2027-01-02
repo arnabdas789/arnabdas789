@@ -1,18 +1,3 @@
-<div align="center">
-  <img src="./assets/sovereign-10x-header.svg" alt="ArnabX Sovereign 10x Command" width="100%" />
-</div>
-
-| Quest Milestone | Current Progress | Target Tier | Live Engine Status |
-| :--- | :--- | :--- | :--- |
-| **Pull Shark** | `x4` (`3` External Merged) | Silver `128` • Gold `1024` | `0` Local PR Branches Built |
-| **Pair Extraordinaire** | Co-Author Trailer Active | Silver `24` • Gold `48` | Ready for Batch Push |
-| **Starstruck** | Top Repo: `3★` (`9★` Total) | Default `16` • Silver `512` • Gold `4096` | `215` Public Repos Synced |
-| **Galaxy Brain & Security** | Live Telemetry Hunter | Silver `16` • Gold `32` | `0` Code Sinks • `0` Q&A Leads |
-
-<details>
-<summary><b>⚡ Open Full Heavy-Compute Proof Matrix, 1080p Raytracer, 8K Mandelbrot & Repo Leaderboard</b></summary>
-<br/>
-
 <p align="center">
   <img src="assets/v7000-cyber-core.svg" alt="ArnabX V7000 Cybernetic Ecosystem Reactor" width="100%" />
   <img src="assets/v7000-tech-dna.svg" alt="ArnabX V7000 Tech DNA Matrix" width="100%" />
@@ -115,6 +100,3 @@
 | **Language Byte Audit (100.00%)** | `HTML (97.98%), Python (1.64%), JavaScript (0.36%), Other (0.02%)` |
 | **Deterministic Merkle Root** | `F823A2D88C507C89A6EB222E` |
 <!-- ARNABX-20-MISSIONS:END -->
-
-
-</details>
