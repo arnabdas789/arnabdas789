@@ -1,17 +1,21 @@
 # 🎯 Live Open-Source Contribution Targets (Auto-Updated by 100K Swarm)
 
-- **[LeoBernazzoli/co-op]** [Java: what a case of a switch names (case Circle c -> c.radius()) is not followed](https://github.com/LeoBernazzoli/co-op/issues/736)
-- **[berlinstold/euro-office-zotero-plugin]** [Translations: help wanted](https://github.com/berlinstold/euro-office-zotero-plugin/issues/8)
-- **[betterbohol/better-bohol]** [Fall back safely when the browser blocks storage in the admin](https://github.com/betterbohol/better-bohol/issues/82)
-- **[LeoBernazzoli/co-op]** [A Rust file that borrows a variable called `raw` is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/778)
-- **[LeoBernazzoli/co-op]** [A Python file with "lazy import" (Python 3.15) is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/777)
-- **[LeoBernazzoli/co-op]** [One Go method with type parameters of its own (Go 1.27), and nothing is told about its whole package](https://github.com/LeoBernazzoli/co-op/issues/776)
-- **[LeoBernazzoli/co-op]** [coop-server invite takes a web page, or two addresses in one, for the repository, and the person does not get in](https://github.com/LeoBernazzoli/co-op/issues/732)
-- **[LeoBernazzoli/co-op]** [In a git worktree, coop status says to delete .git/coop/client-id, and there is no such file](https://github.com/LeoBernazzoli/co-op/issues/734)
-- **[AGhaith/bardi]** [Translate the README into German](https://github.com/AGhaith/bardi/issues/415)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://heritage.ecoledesponts.fr/ark:/12148/btv1b10484829h](https://github.com/stdlib-js/stdlib/issues/18129)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: http://www.moshier.net/#Cephes](https://github.com/stdlib-js/stdlib/issues/18128)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/contributing/using_ai_tools.md](https://github.com/stdlib-js/stdlib/issues/18127)
+- **[Ayaan-20-11/Zentro-]** [[A11y]: Respect prefers-reduced-motion media query for animations across all pages](https://github.com/Ayaan-20-11/Zentro-/issues/44)
+- **[anipiro/kartuli]** [Add ISO 9984 transliteration](https://github.com/anipiro/kartuli/issues/9)
+- **[LeoBernazzoli/co-op]** [A note to your own name is "kept and delivered when they connect", and it never comes](https://github.com/LeoBernazzoli/co-op/issues/1318)
+- **[viaanshetty3-debug/relay-whatsapp-mcp]** [Show how many results were found in message search](https://github.com/viaanshetty3-debug/relay-whatsapp-mcp/issues/65)
+- **[benogoulart/DevStats]** [ci: add a GitHub Actions workflow that runs the unit tests](https://github.com/benogoulart/DevStats/issues/25)
+- **[hacker-194/IshAstra]** [Review the Nepali texts of the dashboard](https://github.com/hacker-194/IshAstra/issues/22)
+- **[hacker-194/IshAstra]** [Try IshAstra on Windows and report what happens](https://github.com/hacker-194/IshAstra/issues/21)
+- **[hacker-194/IshAstra]** [Install IshAstra and tell us where you got stuck](https://github.com/hacker-194/IshAstra/issues/20)
+- **[karthikrshet/Career-Agents]** [Add a career path: data analyst, data scientist, mobile or QA](https://github.com/karthikrshet/Career-Agents/issues/101)
+- **[karthikrshet/Career-Agents]** [Suggest the closest command after a typing mistake](https://github.com/karthikrshet/Career-Agents/issues/98)
+- **[Afnan-0206/clarify-by-examples]** [Publish a reproducible fresh-chat skill activation smoke checklist](https://github.com/Afnan-0206/clarify-by-examples/issues/76)
+- **[GHOSTRIDER74/Yearlight]** [Solid panels for people who ask for less transparency](https://github.com/GHOSTRIDER74/Yearlight/issues/4)
 
 ## 🔍 Top Repositories Needing Topic/Description Boost
 
+- `arnabx-zero-audit` — Add description & GitHub topics for higher search discovery
+- `awesome-wasm` — Add description & GitHub topics for higher search discovery
+- `raven` — Add description & GitHub topics for higher search discovery
+- `setup-raven` — Add description & GitHub topics for higher search discovery
