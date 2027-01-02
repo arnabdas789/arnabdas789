@@ -1,17 +1,23 @@
 # 🎯 Live Open-Source Contribution Targets (Auto-Updated by 100K Swarm)
 
-- **[LeoBernazzoli/co-op]** [Java: what a case of a switch names (case Circle c -> c.radius()) is not followed](https://github.com/LeoBernazzoli/co-op/issues/736)
-- **[berlinstold/euro-office-zotero-plugin]** [Translations: help wanted](https://github.com/berlinstold/euro-office-zotero-plugin/issues/8)
-- **[betterbohol/better-bohol]** [Fall back safely when the browser blocks storage in the admin](https://github.com/betterbohol/better-bohol/issues/82)
-- **[LeoBernazzoli/co-op]** [A Rust file that borrows a variable called `raw` is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/778)
-- **[LeoBernazzoli/co-op]** [A Python file with "lazy import" (Python 3.15) is not read, so nothing is told about it](https://github.com/LeoBernazzoli/co-op/issues/777)
-- **[LeoBernazzoli/co-op]** [One Go method with type parameters of its own (Go 1.27), and nothing is told about its whole package](https://github.com/LeoBernazzoli/co-op/issues/776)
-- **[LeoBernazzoli/co-op]** [coop-server invite takes a web page, or two addresses in one, for the repository, and the person does not get in](https://github.com/LeoBernazzoli/co-op/issues/732)
-- **[LeoBernazzoli/co-op]** [In a git worktree, coop status says to delete .git/coop/client-id, and there is no such file](https://github.com/LeoBernazzoli/co-op/issues/734)
-- **[AGhaith/bardi]** [Translate the README into German](https://github.com/AGhaith/bardi/issues/415)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://heritage.ecoledesponts.fr/ark:/12148/btv1b10484829h](https://github.com/stdlib-js/stdlib/issues/18129)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: http://www.moshier.net/#Cephes](https://github.com/stdlib-js/stdlib/issues/18128)
-- **[stdlib-js/stdlib]** [Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/contributing/using_ai_tools.md](https://github.com/stdlib-js/stdlib/issues/18127)
+- **[tisankanj/slop-check]** [home-path flags container accounts such as /home/jovyan, /home/pptruser and /home/pwuser](https://github.com/tisankanj/slop-check/issues/1112)
+- **[Shriii19/DataClue]** [Show TXT support in the import panel](https://github.com/Shriii19/DataClue/issues/5)
+- **[XHToken/spark-ace-harness]** [HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛](https://github.com/XHToken/spark-ace-harness/issues/7)
+- **[m3nt41/webedithor]** [Reject unexpected positional arguments in create and dev](https://github.com/m3nt41/webedithor/issues/56)
+- **[m3nt41/webedithor]** [Measure visible page title length in CLI audit](https://github.com/m3nt41/webedithor/issues/55)
+- **[uniqueopensource/permissionproof]** [Return the results of the action to later steps](https://github.com/uniqueopensource/permissionproof/issues/67)
+- **[Shriii19/DataClue]** [Test chart selection when switching from Sum to Average](https://github.com/Shriii19/DataClue/issues/9)
+- **[Shriii19/DataClue]** [Test the README examples against the bundled CSV files](https://github.com/Shriii19/DataClue/issues/7)
+- **[Shriii19/DataClue]** [Explain how blank survey responses are counted](https://github.com/Shriii19/DataClue/issues/8)
+- **[Shriii19/DataClue]** [Keep emoji intact when shortening download filenames](https://github.com/Shriii19/DataClue/issues/6)
+- **[LeoBernazzoli/co-op]** [coop-server invite takes the page of a branch on a Gitea or Forgejo for a repository, and the invite opens nothing](https://github.com/LeoBernazzoli/co-op/issues/1294)
+- **[PastVu/pastvu]** [Добавить фильтр по числу просмотров](https://github.com/PastVu/pastvu/issues/825)
 
 ## 🔍 Top Repositories Needing Topic/Description Boost
 
+- `anime-pilot` — Add description & GitHub topics for higher search discovery
+- `arnabx-omega-engine` — Add description & GitHub topics for higher search discovery
+- `arnabx-zero-audit` — Add description & GitHub topics for higher search discovery
+- `awesome-wasm` — Add description & GitHub topics for higher search discovery
+- `raven` — Add description & GitHub topics for higher search discovery
+- `setup-raven` — Add description & GitHub topics for higher search discovery
