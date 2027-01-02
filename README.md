@@ -49,3 +49,10 @@
 | [**pomodoro-timer**](https://github.com/arnabdas789/pomodoro-timer) | Pomodoro timer, 25 min focus 5 min break, built wi | ⭐ 1 | **100/100** |
 
 <p align="center"><sub>10-Part Sovereign Quantum Engine • AST + Raytracer + N-Body Physics + Merkle Proof • 02 Jan 2027 • 04:29 AM IST</sub></p>
+
+<!-- ARNABX-LIVE-PULSE:START -->
+### ⚡ Live GitHub & Project Stats
+- **Public Repositories:** `209` | **Total Stars:** `1` | **Followers:** `31`
+- **Live Tools Hub:** [Explore All Web Apps →](https://arnabdas789.github.io/arnabdas789/tools.html)
+- **Recent Web Projects:** [arnabx-c23-forge](https://github.com/arnabdas789/arnabx-c23-forge) • [arnabx-zero-audit](https://github.com/arnabdas789/arnabx-zero-audit) • [awesome-wasm](https://github.com/arnabdas789/awesome-wasm) • [arnabx-json-diff-viewer](https://github.com/arnabdas789/arnabx-json-diff-viewer) • [arnabx-css-clamp-gen](https://github.com/arnabdas789/arnabx-css-clamp-gen)
+<!-- ARNABX-LIVE-PULSE:END -->
