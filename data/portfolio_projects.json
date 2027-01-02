@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T23:42:03.521664+00:00",
-  "total_public_repos": 204,
+  "updated_at": "2027-01-02T06:24:54.494880+00:00",
+  "total_public_repos": 205,
   "total_stars": 56,
   "featured_projects": [
     {
@@ -675,6 +675,22 @@
       ]
     },
     {
+      "name": "arnabx-hash-hmac-workbench",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "description": "WebCrypto SHA-256, SHA-512 & HMAC Signature Lab",
+      "repo_url": "https://github.com/arnabdas789/arnabx-hash-hmac-workbench",
+      "demo_url": "https://github.com/arnabdas789/arnabx-hash-hmac-workbench",
+      "topics": [
+        "cryptography",
+        "devtools",
+        "security",
+        "sha256",
+        "webcrypto"
+      ]
+    },
+    {
       "name": "arnabx-zero-audit",
       "stars": 0,
       "forks": 0,
@@ -698,22 +714,6 @@
         "javascript",
         "json",
         "web-app"
-      ]
-    },
-    {
-      "name": "arnabx-css-clamp-gen",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "description": "Responsive CSS Clamp() Fluid Typography Generator",
-      "repo_url": "https://github.com/arnabdas789/arnabx-css-clamp-gen",
-      "demo_url": "https://github.com/arnabdas789/arnabx-css-clamp-gen",
-      "topics": [
-        "css",
-        "devtools",
-        "frontend",
-        "typography",
-        "web-design"
       ]
     }
   ]
