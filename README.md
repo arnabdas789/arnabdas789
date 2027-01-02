@@ -17,23 +17,52 @@
 <p align="center"><img src="assets/v400000-command-terminal.svg" width="100%" alt="V400000 Live Command Terminal"/></p>
 <!-- V250000-QUANTUM-END -->
 
-<p align="center"><img src="./assets/raytraced-banner.svg?v=1798862148" width="100%"/></p>
-<p align="center"><img src="./assets/achievements-bar.svg?v=1798862148" width="100%"/></p>
-<p align="center"><img src="./assets/procedural-terrain-city.svg?v=1798862148" width="100%"/></p>
-<p align="center"><img src="./assets/physics-galaxy.svg?v=1798862148" width="100%"/></p>
-<p align="center"><img src="./assets/commit-heatmap-dna.svg?v=1798862148" width="100%"/></p>
+<p align="center"><img src="./assets/raytraced-banner.svg?v=1798812629" width="100%"/></p>
+<p align="center"><img src="./assets/achievements-bar.svg?v=1798812629" width="100%"/></p>
+<p align="center"><img src="./assets/procedural-terrain-city.svg?v=1798812629" width="100%"/></p>
+<p align="center"><img src="./assets/physics-galaxy.svg?v=1798812629" width="100%"/></p>
+<p align="center"><img src="./assets/commit-heatmap-dna.svg?v=1798812629" width="100%"/></p>
 
 
 ### ⚡ Verified Heavy-Compute Proof Matrix (`Completed in 28.33s • Termux ARM64`)
 
-- **1920×1080 Full-HD Raytracer (`2,073,600` px):** [assets/raytraced-1080p.png](./assets/raytraced-1080p.png)
+- **1920×1080 Full-HD Raytracer (`2,073,600` px):** [assets/raytraced-1080p.png](./assets/raytraced-1080p.png) (Pure-math Phong reflection + floor shadows)
 - **206-Star N-Body Physics (`10,000` Frames):** [assets/galaxy-10k-frames.svg](./assets/galaxy-10k-frames.svg)
-- **1 Crore (`10,000,000`) SHA-256 Chain:** `097b4e0813d9622d369892cf...`
-- **10 Lakh Prime Sieve (`1,000,000`):** `78,498` primes (Peak: `999983`)
+- **1 Crore (`10,000,000`) SHA-256 Chain:** `097b4e0813d9622d369892cf...c7899cc8`
+- **10 Lakh Prime Sieve (`1,000,000`):** `78,498` primes verified (Peak: `999983`)
+- **5,000-Frame SMIL DNA + 365-Day Skyline:** [assets/dna-5k-frames.svg](./assets/dna-5k-frames.svg) • [assets/city-365-evolution.svg](./assets/city-365-evolution.svg) • `608` files AST-scanned
 
 <p align="center"><img src="./assets/raytraced-1080p.png" alt="1920x1080 Raytraced Render" width="100%"/></p>
 
-### 🛡️ Merkle-Verified Repository Leaderboard (`Root: 2c8eeb77be8fa2cb...`)
+
+### 🌌 Extreme 7-Stage Quantum Compute Proof (`Completed in 459.45s • Checkpoint-Verified`)
+
+| Stage | Extreme Workload | Verified Output / Proof |
+| :--- | :--- | :--- |
+| **01** | **Monte-Carlo Path Tracer (`1,000` SPP)** | [assets/pathtraced-1000spp.png](./assets/pathtraced-1000spp.png) (`5.41s`) |
+| **02** | **Mandelbrot 8K Deep Zoom (`7680×4320`, `10k` iter)** | [assets/mandelbrot-8k-zoom.png](./assets/mandelbrot-8k-zoom.png) (`33,173,184` escaped px) |
+| **03** | **$\pi$ Chudnovsky (`10,00,000` Digits)** | Tail: `...22090106105779458151` • SHA-256: `130203eb055a962b...` |
+| **04** | **5,000-Star N-Body Physics Galaxy** | `5,000` interacting stars simulated (`1.06s`) |
+| **05** | **10 Crore (`100,000,000`) SHA-256 Chain** | `fe70126673ce8806c2dbaac5...` (`10M`-step checkpoints) |
+| **06** | **Full Commit-by-Commit Tree Audit** | `1,756` commits • `7,946` Git objects |
+| **07** | **Unified 20,000-Frame Cine-Canvas** | [assets/unified-20k-cine.svg](./assets/unified-20k-cine.svg) (DNA + 365d City + 5k Galaxy) |
+
+<p align="center"><img src="./assets/unified-20k-cine.svg" alt="Unified 20,000-Frame Cine-Canvas" width="100%"/></p>
+<p align="center"><img src="./assets/pathtraced-1000spp.png" alt="1000 SPP Path Traced Render" width="49%"/> <img src="./assets/mandelbrot-8k-zoom.png" alt="8K Mandelbrot Deep Zoom" width="49%"/></p>
+
+
+### 🏆 20-Stage Hard Compute Pipeline (`Completed in 192.8s • 2,00,00,000 Chained Hashes`)
+
+- **Hash Chains (Stages 1, 7, 13, 18, 20):** `20L -> 30L -> 40L -> 50L -> 60L` (`20,000,000` total SHA-256 rounds) • Final Seal: `dfd41e1046f06371efec5ec8...`
+- **Prime Sieves (Stages 2, 9, 15):** `20,000` (`2262` primes) -> `30,000` (`3245` primes) -> `40,000` (`4203` primes, Peak `39989`)
+- **BigInt Fibonacci (Stages 5, 11, 17):** `F(200,000)` (`41,798` digits) -> `F(300,000)` (`62,696` digits) -> `F(400,000)` (`83,595` digits, SHA-256 `0cbd4c14b015ae42`)
+- **Mandelbrot Progressive Zoom (Stages 3, 8, 14, 19):** `800×600` -> `1000×750` -> `1200×900` -> [1600×1200 Ultra Zoom](./assets/mandelbrot-s19-1600x1200.png) (`1,905,868` escaped px)
+- **N-Body Galaxies & Full AST (Stages 4, 6, 10, 12, 16):** `300 -> 400 -> 500` Stars ([assets/galaxy-s16-500stars.svg](./assets/galaxy-s16-500stars.svg)) • `621` files (`122,672` lines) • `155` Py-Fn & `9267` JS-Fn
+
+<p align="center"><img src="./assets/galaxy-s16-500stars.svg" alt="Stage 16 500-Star Galaxy" width="100%"/></p>
+<p align="center"><img src="./assets/mandelbrot-s19-1600x1200.png" alt="Stage 19 1600x1200 Mandelbrot" width="100%"/></p>
+
+### 🛡️ Merkle-Verified Repository Leaderboard (`Root: 493f9d91c3835de5...`)
 
 | Repository | Architecture | Stars | Health |
 | :--- | :--- | :---: | :---: |
@@ -53,4 +82,21 @@
 | [**notes-app**](https://github.com/arnabdas789/notes-app) | Notes app, save notes in browser, built with HTML, | ⭐ 1 | **100/100** |
 | [**pomodoro-timer**](https://github.com/arnabdas789/pomodoro-timer) | Pomodoro timer, 25 min focus 5 min break, built wi | ⭐ 1 | **100/100** |
 
-<p align="center"><sub>10-Part Sovereign Quantum Engine • AST + Raytracer + N-Body Physics + Merkle Proof • 02 Jan 2027 • 09:25 AM IST</sub></p>
+<p align="center"><sub>10-Part Sovereign Quantum Engine • AST + Raytracer + N-Body Physics + Merkle Proof • 01 Jan 2027 • 07:40 PM IST</sub></p>
+
+<!-- ARNABX-LIVE-PULSE:START -->
+### ⚡ Live GitHub & Project Stats
+- **Public Repositories:** `209` | **Total Stars:** `0` | **Followers:** `31`
+- **Live Tools Hub:** [Explore All Web Apps →](https://arnabdas789.github.io/arnabdas789/tools.html)
+- **Recent Web Projects:** [arnabx-zero-audit](https://github.com/arnabdas789/arnabx-zero-audit) • [awesome-wasm](https://github.com/arnabdas789/awesome-wasm) • [arnabx-json-diff-viewer](https://github.com/arnabdas789/arnabx-json-diff-viewer) • [arnabx-css-clamp-gen](https://github.com/arnabdas789/arnabx-css-clamp-gen) • [anime-pilot](https://github.com/arnabdas789/anime-pilot)
+<!-- ARNABX-LIVE-PULSE:END -->
+
+<!-- ARNABX-20-MISSIONS:START -->
+![ArnabX Verified Telemetry](./assets/missions-telemetry.svg)
+
+| Verified Proof Metric | Exact Value |
+| :--- | :--- |
+| **Repositories / Live Demos / Stars** | `205` Repos • `70` HTTP-Live Demos • `55` Stars |
+| **Language Byte Audit (100.00%)** | `HTML (97.98%), Python (1.64%), JavaScript (0.36%), Other (0.02%)` |
+| **Deterministic Merkle Root** | `F823A2D88C507C89A6EB222E` |
+<!-- ARNABX-20-MISSIONS:END -->
